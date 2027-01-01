@@ -1,0 +1,77 @@
+[
+ {
+  "it": "aderenti (al Fondo)",
+  "bn": "যোগদানকারী সদস্য",
+  "note": "গ্যারান্টি তহবিলে যোগ দেওয়া বীমা প্রতিষ্ঠান/মধ্যস্থতাকারী"
+ },
+ {
+  "it": "autorizzazione (all'esercizio dell'attività assicurativa)",
+  "bn": "অনুমোদন (ব্যবসার লাইসেন্স)",
+  "note": ""
+ },
+ {
+  "it": "dotazione finanziaria (del Fondo)",
+  "bn": "আর্থিক ভান্ডার",
+  "note": "তহবিলের বাধ্যতামূলক চাঁদায় গড়া অর্থ"
+ },
+ {
+  "it": "ultima società controllante italiana",
+  "bn": "সর্বশেষ ইতালীয় নিয়ন্ত্রক কোম্পানি",
+  "note": "বীমা গ্রুপের শীর্ষ ইতালীয় মালিক-কোম্পানি"
+ },
+ {
+  "it": "gruppo assicurativo",
+  "bn": "বীমা গ্রুপ",
+  "note": ""
+ },
+ {
+  "it": "direzione e coordinamento",
+  "bn": "পরিচালনা ও সমন্বয়",
+  "note": "শীর্ষ কোম্পানির গ্রুপ পরিচালনার কার্যক্রম"
+ },
+ {
+  "it": "concordato preventivo",
+  "bn": "আগাম আপস-নিষ্পত্তি (কনকর্দাতো প্রেভেন্তিভো)",
+  "note": ""
+ },
+ {
+  "it": "amministratore giudiziario",
+  "bn": "আদালত-নিযুক্ত প্রশাসক",
+  "note": "দেওয়ানি বিধি ২৪০৯ ধারার অনিয়মের ক্ষেত্রে"
+ },
+ {
+  "it": "stato di insolvenza",
+  "bn": "ঋণ শোধে অক্ষমতা (ইনসলভেন্সি)",
+  "note": ""
+ },
+ {
+  "it": "azione revocatoria",
+  "bn": "অকার্যকর ঘোষণার মামলা (আজিওনে রেভোকাতোরিয়া)",
+  "note": "দেউলিয়ার আগে করা লেনদেন আদালতে অকার্যকর করানো"
+ },
+ {
+  "it": "registro delle imprese",
+  "bn": "কোম্পানি রেজিস্টার",
+  "note": ""
+ },
+ {
+  "it": "codice della crisi e dell'insolvenza",
+  "bn": "সংকট ও দেউলিয়াত্ব বিধি",
+  "note": "D.Lgs. 14/2019"
+ },
+ {
+  "it": "camera di consiglio",
+  "bn": "রুদ্ধদ্বার শুনানি",
+  "note": ""
+ },
+ {
+  "it": "passaggio delle consegne",
+  "bn": "দায়িত্ব হস্তান্তর",
+  "note": ""
+ },
+ {
+  "it": "indennizzo",
+  "bn": "ক্ষতিপূরণ-অর্থ (ইনদেন্নিৎসো)",
+  "note": "risarcimento (ক্ষতিপূরণ) থেকে আলাদা রাখতে"
+ }
+]

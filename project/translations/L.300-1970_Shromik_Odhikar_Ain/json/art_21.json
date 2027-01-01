@@ -1,0 +1,56 @@
+{
+ "id": "IT-L-300-1970-ART-21",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_21",
+ "article": "21",
+ "title_it": "(Referendum)",
+ "title_bn": "কর্মস্থলে গণভোট (রেফারেন্ডাম)",
+ "text_it": "(Referendum)\n Il datore di lavoro deve consentire nell'ambito aziendale lo svolgimento, fuori dell'orario di lavoro, di referendum, sia generali che per categoria, su materie inerenti all'attivita' sindacale, indetti da tutte le rappresentanze sindacali aziendali tra i lavoratori, con diritto di partecipazione di tutti i lavoratori appartenenti alla unita' produttiva e alla categoria particolarmente interessata.\n Ulteriori modalita' per lo svolgimento del referendum possono essere stabilite dai contratti collettivi di lavoro anche aziendali.",
+ "text_bn": "মালিককে প্রতিষ্ঠানের ভেতরে, কাজের সময়ের বাইরে, ইউনিয়ন কার্যক্রম সংক্রান্ত বিষয়ে সাধারণ বা শ্রেণিভিত্তিক গণভোট আয়োজনের সুযোগ দিতে হবে, যা সব প্রতিষ্ঠান-পর্যায়ের ইউনিয়ন প্রতিনিধি মিলে শ্রমিকদের মধ্যে ডাকে, এবং উৎপাদন ইউনিট ও বিশেষভাবে সংশ্লিষ্ট শ্রেণির সব শ্রমিকের অংশ নেওয়ার অধিকার থাকবে।\nগণভোট আয়োজনের আরও নিয়ম সমষ্টিগত শ্রমচুক্তিতে (প্রতিষ্ঠান-পর্যায়েরও) ঠিক করা যায়।",
+ "summary_bn": "ইউনিয়নের বিষয়ে (যেমন নতুন চুক্তি মানব কিনা) কর্মস্থলে কাজের সময়ের বাইরে শ্রমিকদের ভোট নেওয়া যায়; মালিক বাধা দিতে পারে না।",
+ "explanation_bn": "যেমন ইউনিয়ন মালিকের সাথে একটা নতুন চুক্তির খসড়া বানাল (বেতন বাড়বে, কিন্তু শনিবার কাজ)। সব শ্রমিক মানে কিনা জানতে কর্মস্থলে ভোট হতে পারে। সব RSA মিলে ডাকে, সব কর্মী ভোট দিতে পারেন (ইউনিয়নের সদস্য না হলেও), কাজের সময়ের বাইরে। মালিককে জায়গা দিতে হবে। বিদেশি কর্মীরাও সমান ভোট দেন।",
+ "problem_bn": "ইউনিয়নের সিদ্ধান্তে সব শ্রমিকের মত নেওয়ার গণতান্ত্রিক সুযোগ।",
+ "applies_to_bn": "১৫ জনের বেশি কর্মীর ইউনিটের সব শ্রমিক।",
+ "consequences_bn": "মালিক বাধা দিলে ধারা ২৮-এর মামলা।",
+ "what_to_do_bn": [
+  "ভোটের নোটিশ দেখলে ভোট দিন; বিষয়টা না বুঝলে ইউনিয়নকে বুঝিয়ে দিতে বলুন।"
+ ],
+ "examples_bn": [
+  "এক গাড়ির যন্ত্রাংশের কারখানায় নতুন শিফট ব্যবস্থার চুক্তি নিয়ে ভোট হলো; বাংলাদেশি কর্মী মাসুদও ভোট দিলেন, চুক্তি ৬০% ভোটে পাস হলো।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "referendum",
+  "consultazione dei lavoratori",
+  "fuori dell'orario di lavoro"
+ ],
+ "keywords_bn": [
+  "কর্মস্থলে ভোট",
+  "রেফারেন্ডাম",
+  "শ্রমিকদের মত"
+ ],
+ "related": [
+  "L. 300/1970 art. 19",
+  "L. 300/1970 art. 20",
+  "L. 300/1970 art. 28"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "মালিক ভোট আটকালে ইউনিয়ন ধারা ২৮-এর মামলা করে।"
+ ],
+ "evidence_witness_bn": "ভোট ডাকার নোটিশ, মালিকের অস্বীকারের প্রমাণ।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art21",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

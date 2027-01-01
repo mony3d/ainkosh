@@ -1,0 +1,74 @@
+{
+ "id": "IT-DLGS-209-2005-ART-322",
+ "law_urn": "urn:nir:stato:decreto.legislativo:2005-09-07;209",
+ "law_short": "D.Lgs. 209/2005",
+ "law_name_it": "Codice delle assicurazioni private",
+ "law_name_bn": "বেসরকারি বীমা আইন (বীমা কোড)",
+ "eId": "art_322",
+ "article": "322",
+ "title_it": "Doveri del revisore legale e della societa' di revisione legale",
+ "title_bn": "আইনগত নিরীক্ষক ও আইনগত নিরীক্ষা প্রতিষ্ঠানের দায়িত্ব",
+ "text_it": "1. il revisore legale e i legali rappresentanti della societa' di revisione legale di un'impresa di assicurazione o di riassicurazione che omettono le comunicazioni previste dall'articolo 190, commi 1, 2 e 4, sono segnalati dall'IVASS alla CONSOB ai fini dell'adozione dei provvedimenti ((di competenza)). ((45)) 2. La medesima segnalazione e' disposta nei confronti del revisore legale e dei legali rappresentanti della societa' di revisione legale che sono incaricate dalle societa' che controllano un'impresa di assicurazione o di riassicurazione o che sono da queste controllate i quali omettono le comunicazioni previste dall'articolo 190, commi 1, 2, 4 e 5. 3. La CONSOB informa l'IVASS dei provvedimenti adottati.\n------------\nAGGIORNAMENTO (45)\nIl D.Lgs. 21 maggio 2018, n. 68 ha disposto (con l'art. 4, comma 3) che \"Le modifiche apportate al Titolo XVIII del decreto legislativo 7 settembre 2005, n. 209, si applicano alle violazioni commesse dopo l'entrata in vigore delle disposizioni adottate dall'IVASS ai sensi dell'art. 331-bis del medesimo decreto legislativo. Alle violazioni commesse prima della data di entrata in vigore delle disposizioni adottate dall'IVASS continuano ad applicarsi le norme del Titolo XVIII del decreto legislativo 7 settembre 2005, n. 209, vigenti prima della data di entrata in vigore del presente decreto\". Ha inoltre disposto (con l'art. 4, comma 7) che \"Le disposizioni di cui agli articoli 1 e 2 del presente decreto legislativo trovano applicazione dal 1° ottobre 2018, conformemente a quanto previsto dalla direttiva (UE) 2018/411 del Parlamento europeo e del Consiglio, che modifica la direttiva (UE) 2016/97 per quanto riguarda la data di applicazione delle misure di recepimento degli Stati membri\".",
+ "text_bn": "১. বীমা বা পুনর্বীমা প্রতিষ্ঠানের আইনগত নিরীক্ষক এবং আইনগত নিরীক্ষা প্রতিষ্ঠানের আইনি প্রতিনিধিরা যদি ১৯০ ধারার ১, ২ ও ৪ উপধারায় নির্ধারিত তথ্য জানানো থেকে বিরত থাকেন, তাহলে IVASS তাঁদের বিষয়ে CONSOB-কে জানায়, যাতে CONSOB তার এখতিয়ারভুক্ত ব্যবস্থা নিতে পারে।\n২. একই রকম জানানো (রিপোর্ট) করা হয় সেই আইনগত নিরীক্ষক ও আইনগত নিরীক্ষা প্রতিষ্ঠানের আইনি প্রতিনিধিদের বিষয়েও, যাঁদের নিয়োগ দিয়েছে কোনো বীমা বা পুনর্বীমা প্রতিষ্ঠানের নিয়ন্ত্রক কোম্পানি বা তার দ্বারা নিয়ন্ত্রিত কোম্পানি, এবং যাঁরা ১৯০ ধারার ১, ২, ৪ ও ৫ উপধারায় নির্ধারিত তথ্য জানানো থেকে বিরত থাকেন।\n৩. CONSOB যে ব্যবস্থা নেয়, তা IVASS-কে জানায়।",
+ "summary_bn": "বীমা কোম্পানির বাইরের হিসাব-নিরীক্ষক (অডিটর) ১৯০ ধারা অনুযায়ী অনিয়মের খবর না জানালে IVASS তাঁকে CONSOB-এর কাছে রিপোর্ট করে, আর CONSOB শাস্তির ব্যবস্থা নিয়ে IVASS-কে জানায়।",
+ "explanation_bn": "এটা কী:\nবীমা কোম্পানির হিসাব প্রতি বছর বাইরের একজন পেশাদার যাচাই করেন — তাঁকে বলে আইনগত নিরীক্ষক (revisore legale, অডিটর), অথবা একটা আইনগত নিরীক্ষা প্রতিষ্ঠান (অডিট ফার্ম)। ১৯০ ধারা বলে, হিসাব যাচাই করতে গিয়ে বড় অনিয়ম, আইন ভাঙা বা কোম্পানির টিকে থাকার ঝুঁকি দেখলে তাঁরা IVASS (ইতালির বীমা তদারকি সংস্থা)-কে জানাবেন। এই ধারা বলে: না জানালে IVASS নিজে তাঁদের জরিমানা করে না, বরং CONSOB (ইতালির শেয়ারবাজার ও অডিটরদের তদারকি কমিশন)-কে জানায়। কারণ অডিটরদের ওপর শাস্তির ক্ষমতা মূলত CONSOB-এর। পরে CONSOB কী ব্যবস্থা নিল, তা IVASS-কে জানায়।\n\nকেন এল:\nঅডিটর হলো বাইরের চোখ। তারা চুপ থাকলে কোম্পানির ভুয়া হিসাব ধরা পড়ে না। আবার দুই সংস্থার কাজ যেন একে অপরের সাথে না জড়ায়, তাই 'IVASS জানাবে, CONSOB শাস্তি দেবে' — এই ভাগ করা হয়েছে।\n\nকার জন্য:\n- বীমা ও পুনর্বীমা প্রতিষ্ঠানের অডিটর ও অডিট ফার্মের আইনি প্রতিনিধি।\n- বীমা প্রতিষ্ঠানের মালিক (নিয়ন্ত্রক) কোম্পানি বা তার অধীন (নিয়ন্ত্রিত) কোম্পানির অডিটররাও।\n\nনা মানলে:\nCONSOB তার নিজের আইন (মূলত D.Lgs. 39/2010) অনুযায়ী ব্যবস্থা নিতে পারে — যেমন জরিমানা বা নিবন্ধন-সংক্রান্ত ব্যবস্থা। এই ধারায় নিজে কোনো টাকার অঙ্ক লেখা নেই।\n\nসাধারণ মানুষের জন্য মানে:\nএটা বড় কোম্পানি ও পেশাদার অডিটরদের বিষয়, সাধারণ প্রবাসীর দৈনন্দিন জীবনে সরাসরি খাটে না। কিন্তু আপনার জীবনবীমা বা গাড়ির বীমার টাকা যে কোম্পানিতে আছে, তার হিসাব যেন সত্যি হয় — এই নিয়ম সেটা নিশ্চিত করতে সাহায্য করে।\nকী করবেন:\n১) অচেনা, খুব সস্তা অফার দেওয়া কোম্পানি থেকে বীমা নেওয়ার আগে IVASS-এর তালিকায় যাচাই করুন।\n২) কোম্পানির সমস্যা নিয়ে খবর শুনলে নিজের পলিসি ও রসিদ গুছিয়ে রাখুন।\n৩) দরকার হলে IVASS-এ অভিযোগ করুন।",
+ "problem_bn": "অডিটররা কোম্পানির অনিয়ম দেখেও না জানালে কেউ টের পায় না। এই ধারা নিশ্চিত করে যে এমন অডিটরের কথা CONSOB জানবে ও ব্যবস্থা নেবে, আর দুই তদারকি সংস্থা তথ্য আদান-প্রদান করবে।",
+ "applies_to_bn": "বীমা/পুনর্বীমা প্রতিষ্ঠানের এবং তাদের নিয়ন্ত্রক বা নিয়ন্ত্রিত কোম্পানির আইনগত নিরীক্ষক ও আইনগত নিরীক্ষা প্রতিষ্ঠানের আইনি প্রতিনিধিদের ওপর, যখন তারা ১৯০ ধারার নির্ধারিত তথ্য জানায় না।",
+ "consequences_bn": "IVASS তাদের কথা CONSOB-কে জানায়; CONSOB নিজের এখতিয়ারের শাস্তি/ব্যবস্থা নেয় এবং ফলাফল IVASS-কে জানায়।",
+ "what_to_do_bn": [
+  "সাধারণ গ্রাহক হিসেবে আপনার সরাসরি কিছু করার নেই।",
+  "বীমা কোম্পানির অনুমোদন IVASS-এর ওয়েবসাইটে যাচাই করুন।",
+  "পলিসির কাগজপত্র ও রসিদ রেখে দিন।",
+  "কোম্পানির আচরণ নিয়ে সমস্যা হলে কোম্পানিতে লিখিত অভিযোগ, পরে IVASS-এ অভিযোগ করুন।"
+ ],
+ "case_against_you_bn": [
+  "পরিস্থিতি: আপনি একজন নিরীক্ষক (revisore legale — কোম্পানির হিসাব পরীক্ষক) বা নিরীক্ষা প্রতিষ্ঠানের আইনি প্রতিনিধি, আর ১৯০ ধারার জানানোর কাজ না করায় IVASS আপনাকে CONSOB-এর কাছে 'রিপোর্ট' করেছে। এই ধারায় IVASS নিজে জরিমানা করে না — রিপোর্ট পাঠায়, বাকি ব্যবস্থা CONSOB নেয়।",
+  "CONSOB-এর কাছ থেকে চিঠি এলে তারিখ আর জবাবের শেষ দিন দেখুন; সময় চিঠিতেই লেখা থাকে। সময়মতো লিখিত জবাব দিন।",
+  "একজন আইনজীবীর সাহায্য নিন; তিনি দেখবেন আপনার ওপর কোন নিয়ম খাটে।",
+  "নিজের কাজের কাগজ (কবে কী জানিয়েছিলেন) সাজিয়ে জমা দিন।",
+  "আদেশ আপনার বিরুদ্ধে গেলে আপিল (ricorso) করা যায়; সময়সীমা আদেশে লেখা থাকে। আয় কম হলে সরকারি খরচে আইনি সহায়তা (patrocinio a spese dello Stato) চাওয়া যায়।",
+  "কী করবেন না: জানানোর তারিখ বদলে কাগজ বানাবেন না; এতে বিপদ বাড়ে।"
+ ],
+ "bring_case_bn": [
+  "পরিস্থিতি: আপনার সন্দেহ যে কোম্পানির নিরীক্ষক গুরুতর বিষয় IVASS-কে জানাননি।",
+  "সাধারণ মানুষ সরাসরি এই ধারায় ব্যবস্থা নিতে পারেন না; IVASS রিপোর্ট করে, CONSOB সিদ্ধান্ত নেয়।",
+  "আগে কোম্পানিকে লিখিত অভিযোগ (reclamo) দিন, PEC বা রেজিস্ট্রি চিঠিতে।",
+  "তারপর IVASS-এ অনলাইন ফর্ম (www.ivass.it) বা PEC দিয়ে জানান; কাগজের কপি জুড়ুন। খরচ লাগে না।",
+  "ব্যক্তিগত ক্ষতি হলে আইনজীবীর মাধ্যমে আলাদা দেওয়ানি মামলা করুন।"
+ ],
+ "evidence_witness_bn": "কাগজই মূল: নিরীক্ষা-প্রতিবেদন, ১৯০ ধারার চিঠি বা তার অনুপস্থিতির প্রমাণ, PEC/ইমেইলের তারিখ। বিচারক ও কর্তৃপক্ষ তারিখওয়ালা লিখিত কাগজকে মুখের কথার চেয়ে বেশি ধরেন। নিরপেক্ষ সাক্ষী (যেমন অন্য নিরীক্ষা-দলের সদস্য) আত্মীয়ের চেয়ে ভারী। সাক্ষীর কথা ঘটনার পরপরই লিখিয়ে রাখুন।",
+ "examples_bn": [
+  "রহিম Venezia/Mestre-তে থাকেন, তাঁর একটা জীবনবীমা পলিসি আছে। খবরে দেখলেন, একটা বীমা কোম্পানির অডিট ফার্ম হিসাবের গুরুতর গরমিল IVASS-কে জানায়নি, তাই IVASS বিষয়টা CONSOB-কে জানিয়েছে। রহিম বুঝলেন, এখানে শাস্তি দেবে CONSOB, IVASS নয়।",
+  "কামাল Milano-র একটি অডিট ফার্মে জুনিয়র হিসাবরক্ষক। তাঁর ম্যানেজার বললেন, বীমা কোম্পানির হিসাবে বড় অনিয়ম পেলে IVASS-কে জানাতেই হবে, না হলে ফার্মের প্রতিনিধিদের বিরুদ্ধে CONSOB ব্যবস্থা নিতে পারে।",
+  "বিরোধের উদাহরণ: রোমে কাজ করা আনোয়ার একটা বীমা কোম্পানির হিসাব-কর্মী। তাঁর সন্দেহ হলো, নিরীক্ষক গুরুতর ত্রুটি IVASS-কে জানাননি। তিনি ইমেইল আর হিসাবের কাগজ তারিখসহ জমিয়ে IVASS-এর অনলাইন ফর্মে তথ্য দিলেন। IVASS যাচাই করে দেখল জানানো হয়নি, তাই ৩২২ ধারা মতো নিরীক্ষককে CONSOB-এর কাছে রিপোর্ট করল। নিরীক্ষক আইনজীবী নিয়ে CONSOB-এ নিজের কাগজ দেখালেন। আনোয়ারের ভূমিকা শুধু তথ্য ও প্রমাণ দেওয়া; সিদ্ধান্ত CONSOB-এর।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "revisore legale",
+  "società di revisione legale",
+  "CONSOB",
+  "segnalazione",
+  "articolo 190"
+ ],
+ "keywords_bn": [
+  "আইনগত নিরীক্ষক",
+  "আইনগত নিরীক্ষা প্রতিষ্ঠান",
+  "CONSOB",
+  "রিপোর্ট করা",
+  "১৯০ ধারা"
+ ],
+ "related": [
+  "D.Lgs. 209/2005 art. 190",
+  "D.Lgs. 209/2005 art. 321",
+  "D.Lgs. 39/2010"
+ ],
+ "amendments_bn": "১ উপধারায় \"di competenza\" (এখতিয়ারভুক্ত) শব্দগুলো পরে সংশোধিত/যোগ; টীকা (45) অনুযায়ী এটি D.Lgs. 68/2018-এর সাথে সম্পর্কিত। D.Lgs. 68/2018-এর ৪ ধারার ৩ উপধারা: অষ্টাদশ খণ্ডের পরিবর্তন শুধু IVASS-এর বাস্তবায়ন বিধান (৩৩১-bis ধারা) কার্যকর হওয়ার পরের লঙ্ঘনে খাটে; ৪ ধারার ৭ উপধারা: ১ ও ২ ধারা ১ অক্টোবর ২০১৮ থেকে প্রযোজ্য।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art322",
+  "text_version": "vigente al 15-12-2026 (Normattiva AKN, scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

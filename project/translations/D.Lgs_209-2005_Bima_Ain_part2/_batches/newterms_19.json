@@ -1,0 +1,37 @@
+[
+ {
+  "it": "organi di controllo",
+  "bn": "নিয়ন্ত্রণ পর্ষদ",
+  "note": "কোম্পানির অভ্যন্তরীণ নিয়ন্ত্রণ সংস্থা, যেমন collegio sindacale"
+ },
+ {
+  "it": "revisore legale",
+  "bn": "আইনগত নিরীক্ষক",
+  "note": "revisione legale=আইনগত নিরীক্ষা-র সাথে মিল রেখে"
+ },
+ {
+  "it": "società di revisione legale",
+  "bn": "আইনগত নিরীক্ষা প্রতিষ্ঠান",
+  "note": "অডিট ফার্ম; società di revisione=নিরীক্ষা প্রতিষ্ঠান-এর সাথে মিল"
+ },
+ {
+  "it": "sanzione amministrativa pecuniaria",
+  "bn": "আর্থিক প্রশাসনিক জরিমানা",
+  "note": "sanzione amministrativa=প্রশাসনিক জরিমানা-র আর্থিক রূপ"
+ },
+ {
+  "it": "società di partecipazione assicurativa",
+  "bn": "বীমা হোল্ডিং কোম্পানি",
+  "note": "বীমা প্রতিষ্ঠানের মালিকানাধারী কোম্পানি"
+ },
+ {
+  "it": "società di partecipazione finanziaria mista",
+  "bn": "মিশ্র আর্থিক হোল্ডিং কোম্পানি",
+  "note": "ব্যাংক ও বীমা দুই খাতের মালিকানাধারী"
+ },
+ {
+  "it": "CONSOB",
+  "bn": "CONSOB (ইতালির শেয়ারবাজার তদারকি কমিশন)",
+  "note": "প্রথমবার পূর্ণ রূপ, পরে CONSOB"
+ }
+]

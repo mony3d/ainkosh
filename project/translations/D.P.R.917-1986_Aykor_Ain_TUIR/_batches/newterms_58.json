@@ -1,0 +1,77 @@
+[
+ {
+  "it": "soggetti controllati non residenti",
+  "bn": "অনিবাসী নিয়ন্ত্রিত সত্তা",
+  "note": "CFC"
+ },
+ {
+  "it": "tassazione effettiva",
+  "bn": "কার্যকর করের হার",
+  "note": ""
+ },
+ {
+  "it": "imposte anticipate e differite",
+  "bn": "অগ্রিম ও বিলম্বিত কর",
+  "note": "হিসাবরক্ষণের ধারণা"
+ },
+ {
+  "it": "utile ante imposte",
+  "bn": "কর-পূর্ব মুনাফা",
+  "note": ""
+ },
+ {
+  "it": "utile contabile netto",
+  "bn": "হিসাবভিত্তিক নিট মুনাফা",
+  "note": ""
+ },
+ {
+  "it": "imposta minima nazionale equivalente",
+  "bn": "সমতুল্য জাতীয় ন্যূনতম কর",
+  "note": "Pillar 2 / QDMTT"
+ },
+ {
+  "it": "interposta persona",
+  "bn": "মধ্যবর্তী ব্যক্তি (বেনামি)",
+  "note": ""
+ },
+ {
+  "it": "società fiduciaria",
+  "bn": "ট্রাস্ট প্রতিষ্ঠান",
+  "note": "গ্লসারিতে আছে"
+ },
+ {
+  "it": "valore economico aggiunto scarso o nullo",
+  "bn": "সামান্য বা শূন্য অর্থনৈতিক মূল্য সংযোজন",
+  "note": ""
+ },
+ {
+  "it": "esimente",
+  "bn": "অব্যাহতি-কারণ",
+  "note": "যে প্রমাণ দিলে নিয়ম খাটে না"
+ },
+ {
+  "it": "adempimento collaborativo",
+  "bn": "সহযোগিতামূলক কর-পালন ব্যবস্থা",
+  "note": "বড় কোম্পানির জন্য"
+ },
+ {
+  "it": "imputazione (del reddito)",
+  "bn": "(আয়) আরোপ — অন্যের আয় বলে গণ্য করা",
+  "note": ""
+ },
+ {
+  "it": "organismo di investimento collettivo del risparmio (OICR)",
+  "bn": "যৌথ সঞ্চয়-বিনিয়োগ প্রতিষ্ঠান (OICR)",
+  "note": "মিউচুয়াল ফান্ড জাতীয়"
+ },
+ {
+  "it": "imposta regionale sulle attività produttive (IRAP)",
+  "bn": "আঞ্চলিক উৎপাদন কর (IRAP)",
+  "note": ""
+ },
+ {
+  "it": "svalutazione / accantonamenti",
+  "bn": "মূল্যহ্রাস / তহবিলে সঞ্চয়",
+  "note": ""
+ }
+]

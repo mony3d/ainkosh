@@ -1,0 +1,161 @@
+{
+ "code": "CPMP",
+ "records": [
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "34",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/3/elementi/6",
+   "title_it": "Decorrenza delle pene militari accessorie",
+   "text_it_current": "Le pene della degradazione e della rimozione decorrono, a ogni effetto, dal giorno in cui la sentenza e' divenuta irrevocabile.\nLe pene della sospensione dall'impiego e della sospensione dal grado decorrono dal momento in cui ha inizio l'esecuzione della pena principale.",
+   "text_it_original": "Art. 34. \n \n (Decorrenza delle pene militari accessorie). \n \n Le pene della degradazione e della rimozione decorrono, a ogni effetto, dal giorno in cui la sentenza e' divenuta irrevocabile. \n \n Le pene della sospensione dall'impiego e della sospensione dal grado decorrono dal momento in cui ha inizio l'esecuzione della pena principale.",
+   "text_bn": "ধারা ৩৪। আনুষঙ্গিক সামরিক দণ্ড কার্যকর হওয়ার সূচনা\n\nসামরিক সদস্যের মর্যাদাচ্যুতি ও পদমর্যাদা থেকে অপসারণের দণ্ড সব ক্ষেত্রে সেই দিন থেকে কার্যকর হবে যেদিন রায় আর প্রত্যাহারযোগ্য থাকে না।\n\nচাকরি ও পদমর্যাদা সাময়িকভাবে স্থগিত রাখার দণ্ড প্রধান দণ্ড কার্যকর করা শুরুর মুহূর্ত থেকে কার্যকর হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "35",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/3/elementi/7",
+   "title_it": "Condizione giuridica del condannato alla pena di morte con degradazione",
+   "text_it_current": "Il condannato alla pena di morte con degradazione e' equiparato al condannato all'ergastolo, per quanto concerne la sua condizione giuridica.",
+   "text_it_original": "Art. 35. \n \n(Condizione giuridica del condannato alla pena di morte con degradazione). \n \n Il condannato alla pena di morte con degradazione e' equiparato al condannato all'ergastolo, per quanto concerne la sua condizione giuridica.",
+   "text_bn": "ধারা ৩৫। সামরিক সদস্যের মর্যাদাচ্যুতিসহ মৃত্যুদণ্ডপ্রাপ্ত ব্যক্তির আইনি অবস্থান\n\nআইনি অবস্থানের দিক থেকে সামরিক সদস্যের মর্যাদাচ্যুতিসহ মৃত্যুদণ্ডপ্রাপ্ত ব্যক্তিকে যাবজ্জীবন কারাদণ্ডপ্রাপ্ত ব্যক্তির সমতুল্য গণ্য করা হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "36",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/3/elementi/8",
+   "title_it": "Condanna per reati commessi con abuso di un pubblico ufficio",
+   "text_it_current": "In caso di condanna per reati militari, non si applica la disposizione dell'articolo 31 del codice penale.",
+   "text_it_original": "Art. 36. \n \n (Condanna per reati commessi con abuso di un pubblico ufficio). \n \n In caso di condanna per reati militari, non si applica la disposizione dell'articolo 31 del codice penale.",
+   "text_bn": "ধারা ৩৬। সরকারি পদের অপব্যবহার করে সংঘটিত অপরাধের জন্য দণ্ডাদেশ\n\nসামরিক অপরাধে দণ্ডিত হওয়ার ক্ষেত্রে সাধারণ দণ্ডসংহিতার ৩১ ধারার বিধান প্রযোজ্য হবে না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "37",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/4/elementi/0",
+   "title_it": "Reato militare",
+   "text_it_current": "Qualunque violazione della legge penale militare e' reato militare.\nE' reato esclusivamente militare quello costituito da un fatto che, nei suoi elementi materiali costitutivi, non e', in tutto o in parte, preveduto come reato dalla legge penale comune.\nI reati preveduti da questo codice, e quelli per i quali qualsiasi altra legge penale militare commina una delle pene indicate nell'articolo 22, sono delitti.",
+   "text_it_original": "Art. 37. \n \n (Reato militare). \n \n Qualunque violazione della legge penale militare e' reato militare. \n \n E' reato esclusivamente militare quello costituito da un fatto che, nei suoi elementi materiali costitutivi, non e', in tutto o in parte, preveduto come reato dalla legge penale comune. \n \n I reati preveduti da questo codice, e quelli per i quali qualsiasi altra legge penale militare commina una delle pene indicate nell'articolo 22, sono delitti.",
+   "text_bn": "ধারা ৩৭। সামরিক অপরাধ\n\nসামরিক দণ্ডবিধির যেকোনো লঙ্ঘনই সামরিক অপরাধ। এমন কোনো কাজের দ্বারা গঠিত অপরাধকে একান্তভাবে সামরিক অপরাধ বলা হয়, যে কাজের বস্তুগত গঠন-উপাদানগুলোকে সাধারণ ফৌজদারি আইনে সম্পূর্ণ বা আংশিকভাবে অপরাধ হিসেবে নির্ধারণ করা হয়নি।\n\nএই সংহিতায় বর্ণিত অপরাধগুলো এবং যেসব অপরাধের জন্য অন্য কোনো সামরিক দণ্ড আইনে ২২ ধারায় উল্লিখিত দণ্ডগুলোর কোনোটি নির্ধারিত রয়েছে, সেগুলো গুরুতর অপরাধের শ্রেণিভুক্ত (delitti)।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "38",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/4/elementi/1",
+   "title_it": "Trasgressione disciplinare",
+   "text_it_current": "Le violazioni dei doveri del servizio e della disciplina militare, non costituenti reato, sono prevedute dalla legge ovvero dai regolamenti militari approvati con decreto Reale, e sono punite con le sanzioni in essi stabilite.",
+   "text_it_original": "Art. 38. \n \n (Trasgressione disciplinare). \n \n Le violazioni dei doveri del servizio e della disciplina militare, non costituenti reato, sono prevedute dalla legge ovvero dai regolamenti militari approvati con decreto Reale, e sono punite con le sanzioni in essi stabilite.",
+   "text_bn": "ধারা ৩৮। শৃঙ্খলাভঙ্গ\n\nসামরিক সেবা ও শৃঙ্খলাসংক্রান্ত কর্তব্যের যেসব লঙ্ঘন ফৌজদারি অপরাধ নয়, সেগুলো আইন অথবা রাজকীয় ডিক্রি দ্বারা অনুমোদিত সামরিক বিধিমালায় নির্দিষ্ট করা হয় এবং সেগুলোর জন্য সেখানে নির্ধারিত শাস্তি দেওয়া হয়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "39",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/4/elementi/2",
+   "title_it": "Ignoranza dei doveri militari",
+   "text_it_current": "Il militare non puo' invocare a propria scusa l'ignoranza dei doveri inerenti al suo stato militare.((39))",
+   "text_it_original": "Art. 39. \n \n (Ignoranza dei doveri militari). \n \n Il militare non puo' invocare a propria scusa l'ignoranza dei doveri inerenti al suo stato militare.",
+   "text_bn": "ধারা ৩৯। সামরিক কর্তব্য সম্পর্কে অজ্ঞতা\n\nকোনো সামরিক সদস্য নিজের সামরিক অবস্থানের সঙ্গে সংশ্লিষ্ট কর্তব্য সম্পর্কে অজ্ঞতাকে আত্মপক্ষসমর্থনের অজুহাত হিসেবে দেখাতে পারবেন না।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (39)\nLa Corte Costituzionale con sentenza 20- 24 febbraio 1995, n. 61 (in G.U. 1a s.s. 01/03/1995 n. 9) ha dichiarato \"l'illegittimita' costituzionale dell'art. 39 del codice penale militare di pace, nella parte in cui non esclude dall'inescusabilita' dell'ignoranza dei doveri inerenti allo stato militare l'ignoranza inevitabile\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "40",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/4/elementi/3",
+   "title_it": "Adempimento di un dovere",
+   "text_it_current": "((ARTICOLO ABROGATO DALLA L. 11 LUGLIO 1978, N. 382))",
+   "text_it_original": "Art. 40. \n \n (Adempimento di un dovere). \n \n Per i reati militari, in luogo dell'articolo 51 del codice penale, si applicano le disposizioni dei commi seguenti. \n \n L'adempimento di un dovere, imposto da una norma giuridica o da un ordine del superiore o di altra Autorita' competente, esclude la punibilita'. \n \n Se un fatto costituente reato e' commesso per ordine del superiore o di altra Autorita', del reato risponde sempre chi ha dato l'ordine. \n \n Nel caso preveduto dal comma precedente, risponde del fatto anche il militare che ha eseguito l'ordine, quando l'esecuzione di questo costituisce manifestamente reato.",
+   "text_bn": "ধারা ৪০। কর্তব্য পালন\n\nসামরিক অপরাধের ক্ষেত্রে সাধারণ দণ্ডসংহিতার ৫১ ধারার পরিবর্তে পরবর্তী অনুচ্ছেদগুলোর বিধান প্রযোজ্য হবে।\n\nআইনি বিধান অথবা ঊর্ধ্বতন কর্মকর্তা বা অন্য কোনো ক্ষমতাপ্রাপ্ত কর্তৃপক্ষের আদেশে আরোপিত কর্তব্য পালন করলে তার জন্য শাস্তি দেওয়া যাবে না।\n\nঊর্ধ্বতন কর্মকর্তা বা অন্য কোনো কর্তৃপক্ষের আদেশে অপরাধমূলক কাজ সংঘটিত হলে যিনি আদেশ দিয়েছেন তিনি সর্বদাই ওই অপরাধের জন্য দায়ী থাকবেন।\n\nআগের অনুচ্ছেদে বর্ণিত ক্ষেত্রে আদেশ পালন যে অপরাধ তা সুস্পষ্ট হলে, আদেশ পালনকারী সামরিক সদস্যও ওই কাজের জন্য দায়ী থাকবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "42",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/4/elementi/5",
+   "title_it": "Difesa legittima",
+   "text_it_current": "Per i reati militari, in luogo dell'articolo 52 del codice penale, si applicano le disposizioni dei commi seguenti.\nNon e' punibile chi ha commesso un fatto costituente reato militare, per esservi stato costretto dalla necessita' di respingere da se' o da altri una violenza attuale e ingiusta, sempre che la difesa sia proporzionata all'offesa.\nNon e' punibile il militare, che ha commesso alcuno dei fatti preveduti dai capi terzo e quarto del titolo terzo, libro secondo, per esservi stato costretto dalla necessita':\n1° di difendere i propri beni contro gli autori di rapina, estorsione, o sequestro di persona a scopo di rapina o estorsione, ovvero dal saccheggio;\n2° di respingere gli autori di scalata, rottura o incendio alla casa o ad altro edificio di abitazione o alle loro appartenenze, se cio' avviene di notte; ovvero se la casa o l'edificio di abitazione, o le loro appartenenze, sono in luogo isolato, e vi e' fondato timore per la sicurezza personale di chi vi si trovi.\nSe il fatto e' commesso nell'atto di respingere gli autori di scalata, rottura o incendio alla casa o ad altro edificio di abitazione, o alle loro appartenenze, e non ricorrono le condizioni prevedute dal numero 2° del comma precedente, alla pena di morte con degradazione e' sostituita la reclusione non inferiore a dieci anni; alla pena dell'ergastolo e' sostituita la reclusione da sei a venti anni; e le altre pene sono diminuite da un terzo alla meta'.",
+   "text_it_original": "Art. 42. \n \n (Difesa legittima). \n \n Per i reati militari, in luogo dell'articolo 52 del codice penale, si applicano le disposizioni dei commi seguenti. \n \n Non e' punibile chi ha commesso un fatto costituente reato militare, per esservi stato costretto dalla necessita' di respingere da se' o da altri una violenza attuale e ingiusta, sempre che la difesa sia proporzionata all'offesa. \n \n Non e' punibile il militare, che ha commesso alcuno dei fatti preveduti dai capi terzo e quarto del titolo terzo, libro secondo, per esservi stato costretto dalla necessita': \n \n 1° di difendere i propri beni contro gli autori di rapina, estorsione, o sequestro di persona a scopo di rapina o estorsione, ovvero dal saccheggio; \n \n 2° di respingere gli autori di scalata, rottura o incendio alla casa o ad altro edificio di abitazione o alle loro appartenenze, se cio' avviene di notte; ovvero se la casa o l'edificio di abitazione, o le loro appartenenze, sono in luogo isolato, e vi e' fondato timore per la sicurezza personale di chi vi si trovi. \n \n Se il fatto e' commesso nell'atto di respingere gli autori di scalata, rottura o incendio alla casa o ad altro edificio di abitazione, o alle loro appartenenze, e non ricorrono le condizioni prevedute dal numero 2° del comma precedente, alla pena di morte con degradazione e' sostituita la reclusione non inferiore a dieci anni; alla pena dell'ergastolo e' sostituita la reclusione da sei a venti anni; e le altre pene sono diminuite da un terzo alla meta'.",
+   "text_bn": "ধারা ৪২। বৈধ আত্মরক্ষা ও অন্যের প্রতিরক্ষা\n\nসামরিক অপরাধের ক্ষেত্রে সাধারণ দণ্ডসংহিতার ৫২ ধারার পরিবর্তে পরবর্তী অনুচ্ছেদগুলোর বিধান প্রযোজ্য হবে।\n\nনিজের বা অন্যের ওপর চলমান অন্যায় সহিংসতা প্রতিহত করার প্রয়োজনে কেউ সামরিক অপরাধের অন্তর্ভুক্ত কোনো কাজ করতে বাধ্য হলে তাঁকে শাস্তি দেওয়া যাবে না, যদি প্রতিরক্ষা আক্রমণের আনুপাতিক হয়।\n\nকোনো সামরিক সদস্য দ্বিতীয় পুস্তকের তৃতীয় শিরোনামের তৃতীয় ও চতুর্থ অধ্যায়ে বর্ণিত কোনো কাজ নিম্নলিখিত প্রয়োজনে করতে বাধ্য হলে তাঁকে শাস্তি দেওয়া যাবে না।\n\n১) ডাকাতি, জোরপূর্বক অর্থ বা সম্পদ আদায় কিংবা এসব উদ্দেশ্যে কাউকে আটক করার অপরাধীদের হাত থেকে অথবা লুটপাট থেকে নিজের সম্পত্তি রক্ষা করতে।\n\n২) বাড়ি বা অন্য আবাসিক ভবন অথবা সেগুলোর আনুষঙ্গিক স্থাপনায় বেয়ে ওঠা, ভাঙচুর বা অগ্নিসংযোগকারী ব্যক্তিদের প্রতিহত করতে, যদি ঘটনাটি রাতে ঘটে, অথবা ওই বাড়ি, আবাসিক ভবন বা আনুষঙ্গিক স্থাপনা নির্জন স্থানে অবস্থিত হয় এবং সেখানে উপস্থিত ব্যক্তিদের নিরাপত্তা নিয়ে যুক্তিসংগত আশঙ্কা থাকে।\n\nবাড়ি বা অন্য আবাসিক ভবন অথবা সেগুলোর আনুষঙ্গিক স্থাপনায় বেয়ে ওঠা, ভাঙচুর বা অগ্নিসংযোগকারী ব্যক্তিদের প্রতিহত করার সময় কাজটি করা হলে অথচ আগের অনুচ্ছেদের ২ নম্বর দফার শর্তগুলো পূরণ না হলে, সামরিক মর্যাদাচ্যুতিসহ মৃত্যুদণ্ডের পরিবর্তে অন্তত দশ বছরের কারাদণ্ড এবং যাবজ্জীবন কারাদণ্ডের পরিবর্তে ছয় থেকে বিশ বছরের কারাদণ্ড হবে। অন্য দণ্ডগুলো এক-তৃতীয়াংশ থেকে অর্ধেক পর্যন্ত কমানো হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "43",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/4/elementi/6",
+   "title_it": "Nozione della violenza",
+   "text_it_current": "Agli effetti della legge penale militare, sotto la denominazione di violenza si comprendono l'omicidio, ancorche' tentato o preterintenzionale, le lesioni personali, le percosse, i maltrattamenti, e qualsiasi tentativo di offendere con armi.",
+   "text_it_original": "Art. 43. \n \n (Nozione della violenza). \n \n Agli effetti della legge penale militare, sotto la denominazione di violenza si comprendono l'omicidio, ancorche' tentato o preterintenzionale, le lesioni personali, le percosse, i maltrattamenti, e qualsiasi tentativo di offendere con armi.",
+   "text_bn": "ধারা ৪৩। সহিংসতার অর্থ\n\nসামরিক দণ্ডবিধির উদ্দেশ্যে সহিংসতা বলতে নরহত্যা, এমনকি নরহত্যার চেষ্টা বা অভিপ্রায়ের চেয়ে গুরুতর ফল হিসেবে সংঘটিত নরহত্যা, শারীরিক জখম, মারধর, নির্যাতন এবং অস্ত্র দিয়ে আঘাত করার যেকোনো চেষ্টা বোঝায়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "44",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/4/elementi/7",
+   "title_it": "Casi particolari di necessita' militare",
+   "text_it_current": "Non e' punibile il militare, che ha commesso un fatto costituente reato, per esservi stato costretto dalla necessita' di impedire l'ammutinamento, la rivolta, il saccheggio, la devastazione, o comunque fatti tali da compromettere la sicurezza del posto, della nave o dell'aeromobile.",
+   "text_it_original": "Art. 44. \n \n (Casi particolari di necessita' militare). \n \n Non e' punibile il militare, che ha commesso un fatto costituente reato, per esservi stato costretto dalla necessita' di impedire l'ammutinamento, la rivolta, il saccheggio, la devastazione, o comunque fatti tali da compromettere la sicurezza del posto, della nave o dell'aeromobile.",
+   "text_bn": "ধারা ৪৪। সামরিক প্রয়োজনের বিশেষ ক্ষেত্র\n\nসম্মিলিত সামরিক অবাধ্যতা, বিদ্রোহ, লুটপাট, ব্যাপক ধ্বংসযজ্ঞ অথবা যেকোনোভাবে সামরিক চৌকি, জাহাজ বা উড়োজাহাজের নিরাপত্তা বিপন্ন করতে পারে এমন ঘটনা ঠেকানোর প্রয়োজনে কোনো সামরিক সদস্য অপরাধের অন্তর্ভুক্ত কোনো কাজ করতে বাধ্য হলে তাঁকে শাস্তি দেওয়া যাবে না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "45",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/4/elementi/8",
+   "title_it": "Eccesso colposo",
+   "text_it_current": "Quando, nel commettere alcuno dei fatti preveduti dagli articoli 40, 41, 42, escluso l'ultimo comma, e 44, si eccedono colposamente i limiti stabiliti dalla legge o dall'ordine del superiore o di altra Autorita', ovvero imposti dalla necessita', si applicano le disposizioni concernenti i reati colposi, se il fatto e' preveduto dalla legge come reato colposo.",
+   "text_it_original": "Art. 45. \n \n (Eccesso colposo). \n \n Quando, nel commettere alcuno dei fatti preveduti dagli articoli 40, 41, 42, escluso l'ultimo comma, e 44, si eccedono colposamente i limiti stabiliti dalla legge o dall'ordine del superiore o di altra Autorita', ovvero imposti dalla necessita', si applicano le disposizioni concernenti i reati colposi, se il fatto e' preveduto dalla legge come reato colposo.",
+   "text_bn": "ধারা ৪৫। অবহেলাজনিত সীমালঙ্ঘন\n\n৪০, ৪১, ৪২ (শেষ অনুচ্ছেদ বাদে) ও ৪৪ ধারায় বর্ণিত কোনো কাজ করতে গিয়ে কেউ অবহেলাবশত আইন, ঊর্ধ্বতন কর্মকর্তা বা অন্য কর্তৃপক্ষের আদেশ অথবা পরিস্থিতির প্রয়োজন দ্বারা নির্ধারিত সীমা অতিক্রম করলে অবহেলাজনিত অপরাধের বিধান প্রযোজ্য হবে, যদি আইন ওই কাজকে অবহেলাজনিত অপরাধ হিসেবে নির্ধারণ করে থাকে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "47",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/5/elementi/0",
+   "title_it": "Circostanze aggravanti comuni",
+   "text_it_current": "Oltre le circostanze aggravanti comuni prevedute dal codice penale, aggravano il reato militare, quando non ne sono elementi costitutivi o circostanze aggravanti speciali, le circostanze seguenti:\n1° l'avere agito per timore di un pericolo, al quale il colpevole aveva un particolare dovere giuridico di esporsi;\n2° l'essere il militare colpevole rivestito di un grado o investito di un comando;\n3° l'avere commesso il fatto con le armi di dotazione militare, o durante un servizio militare, ovvero a bordo di una nave militare o di un aeromobile militare;\n4° l'avere commesso il fatto alla presenza di tre o piu' militari, o comunque in circostanze di luogo, per le quali possa verificarsi pubblico scandalo;\n5° l'avere il militare commesso il fatto in territorio estero, mentre vi si trovava per causa di servizio, o mentre vestiva, ancorche' indebitamente, l'uniforme militare.",
+   "text_it_original": "Art. 47. \n \n (Circostanze aggravanti comuni). \n \n Oltre le circostanze aggravanti comuni prevedute dal codice penale, aggravano il reato militare, quando non ne sono elementi costitutivi o circostanze aggravanti speciali, le circostanze seguenti: \n \n 1° l'avere agito per timore di un pericolo, al quale il colpevole aveva un particolare dovere giuridico di esporsi; \n \n 2° l'essere il militare colpevole rivestito di un grado o investito di un comando; \n \n 3° l'avere commesso il fatto con le armi di dotazione militare, o durante un servizio militare, ovvero a bordo di una nave militare o di un aeromobile militare; \n \n 4° l'avere commesso il fatto alla presenza di tre o piu' militari, o comunque in circostanze di luogo, per le quali possa verificarsi pubblico scandalo; \n \n 5° l'avere il militare commesso il fatto in territorio estero, mentre vi si trovava per causa di servizio, o mentre vestiva, ancorche' indebitamente, l'uniforme militare.",
+   "text_bn": "ধারা ৪৭। দণ্ড বৃদ্ধির সাধারণ পরিস্থিতি\n\nসাধারণ দণ্ডসংহিতায় বর্ণিত দণ্ড বৃদ্ধির সাধারণ পরিস্থিতি ছাড়াও নিম্নলিখিত পরিস্থিতিগুলো সামরিক অপরাধের গুরুতরতা বাড়ায়, যদি সেগুলো ওই অপরাধের গঠনমূলক উপাদান বা দণ্ড বৃদ্ধির বিশেষ পরিস্থিতি না হয়।\n\n১) এমন বিপদের ভয়ে কাজটি করা, যে বিপদের মুখোমুখি হওয়া অপরাধীর বিশেষ আইনগত কর্তব্য ছিল।\n\n২) অপরাধী সামরিক সদস্য কোনো পদমর্যাদার অধিকারী হওয়া বা তাঁর ওপর কমান্ডের দায়িত্ব অর্পিত থাকা।\n\n৩) সামরিক বাহিনী থেকে বরাদ্দ করা অস্ত্র দিয়ে, সামরিক দায়িত্ব পালনকালে অথবা সামরিক জাহাজ বা উড়োজাহাজে কাজটি করা।\n\n৪) তিন বা ততোধিক সামরিক সদস্যের উপস্থিতিতে কাজটি করা অথবা এমন স্থানে বা পারিপার্শ্বিক অবস্থায় তা করা যাতে জনসমক্ষে কেলেঙ্কারি ঘটতে পারে।\n\n৫) সামরিক সদস্য বিদেশে অবস্থানকালে কাজটি করা, যদি তিনি কর্তব্যসূত্রে সেখানে থাকেন অথবা সামরিক পোশাক পরা থাকেন, এমনকি সেই পোশাক পরার অধিকার তাঁর না থাকলেও।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "48",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/5/elementi/1",
+   "title_it": "Circostanze attenuanti comuni",
+   "text_it_current": "Oltre le circostanze attenuanti comuni prevedute dal codice penale, e salva la disposizione dell'articolo seguente, attenuano il reato militare, quando non ne sono elementi costitutivi o circostanze attenuanti speciali, le circostanze seguenti:(15)\n1° l'avere commesso il fatto per eccesso di zelo nell'adempimento dei doveri militari;\n2° l'essere il fatto commesso da militare, che non abbia ancora compiuto trenta giorni di servizio alle armi, quando trattasi di reato esclusivamente militare;\n((3° l'aver commesso il fatto per i modi non convenienti usati da altro militare)).\nPer i reati militari, la pena puo' essere diminuita, quando il colpevole sia militare di ottima condotta o di provato valore.",
+   "text_it_original": "Art. 48. \n \n (Circostanze attenuanti comuni). \n \n Oltre le circostanze attenuanti comuni prevedute dal codice penale, e salva la disposizione dell'articolo seguente, attenuano il reato militare, quando non ne sono elementi costitutivi o circostanze attenuanti speciali, le circostanze seguenti: \n \n 1° l'avere commesso il fatto per eccesso di zelo nell'adempimento dei doveri militari; \n \n 2° l'essere il fatto commesso da militare, che non abbia ancora compiuto trenta giorni di servizio alle armi, quando trattasi di reato esclusivamente militare; \n \n 3° l'avere commesso il fatto per i modi non convenienti usati dal superiore. \n \n Per i reati militari, la pena puo' essere diminuita, quando il colpevole sia militare di ottima condotta o di provato valore.",
+   "text_bn": "ধারা ৪৮। দণ্ড লাঘবের সাধারণ পরিস্থিতি\n\nসাধারণ দণ্ডসংহিতায় বর্ণিত দণ্ড লাঘবের সাধারণ পরিস্থিতি ছাড়াও এবং পরবর্তী ধারার বিধান সাপেক্ষে নিম্নলিখিত পরিস্থিতিগুলো সামরিক অপরাধের গুরুতরতা কমায়, যদি সেগুলো ওই অপরাধের গঠনমূলক উপাদান বা দণ্ড লাঘবের বিশেষ পরিস্থিতি না হয়।\n\n১) সামরিক কর্তব্য পালনে অতিরিক্ত উৎসাহের কারণে কাজটি করা।\n\n২) একান্তভাবে সামরিক অপরাধের ক্ষেত্রে, এমন সামরিক সদস্যের কাজটি করা যাঁর সক্রিয় সামরিক কর্তব্যের ত্রিশ দিন তখনো পূর্ণ হয়নি।\n\n৩) ঊর্ধ্বতন কর্মকর্তার অনুচিত আচরণের কারণে কাজটি করা।\n\nসামরিক অপরাধে দোষী সদস্যের আচরণ অত্যুত্তম হলে অথবা তাঁর বীরত্ব প্রমাণিত হলে দণ্ড কমানো যেতে পারে।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (15)\nLa Corte Costituzionale con sentenza 12-18 luglio 1984 n. 213 (in G.U. 1a s.s. 25/07/1984 n. 204) ha dichiarato \"ex art. 27 della legge 11 marzo 1953, n. 87, l'illegittimita' costituzionale dell'art. 48 dello stesso codice limitatamente all'inciso \"e salva la disposizione dell'articolo seguente\"\".",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

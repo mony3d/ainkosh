@@ -1,0 +1,62 @@
+[
+ {
+  "it": "dichiarazione pubblica",
+  "bn": "প্রকাশ্য বক্তব্য",
+  "note": "বিজ্ঞাপন, লেবেল, প্রচারে দেওয়া বক্তব্য"
+ },
+ {
+  "it": "beni con elementi digitali",
+  "bn": "ডিজিটাল উপাদানযুক্ত পণ্য",
+  "note": "সফটওয়্যারসহ পণ্য: ফোন, স্মার্ট টিভি ইত্যাদি (out30-এর সাথে মিল রেখে)"
+ },
+ {
+  "it": "aggiornamento (di sicurezza)",
+  "bn": "(নিরাপত্তা) আপডেট",
+  "note": ""
+ },
+ {
+  "it": "installazione",
+  "bn": "স্থাপন (ইনস্টলেশন)",
+  "note": ""
+ },
+ {
+  "it": "proprietà intellettuale",
+  "bn": "মেধাস্বত্ব (বুদ্ধিবৃত্তিক সম্পত্তি)",
+  "note": "ব্র্যান্ড, পেটেন্ট, সফটওয়্যার, কপিরাইট"
+ },
+ {
+  "it": "annullamento (del contratto)",
+  "bn": "রদকরণ",
+  "note": "glossary-র 'azione di annullamento' এর সাথে মিল"
+ },
+ {
+  "it": "venditore finale",
+  "bn": "চূড়ান্ত বিক্রেতা",
+  "note": "যে শেষ ধাপে ভোক্তার কাছে বিক্রি করে"
+ },
+ {
+  "it": "catena contrattuale distributiva / catena di transazioni commerciali",
+  "bn": "বিতরণ-চুক্তির শৃঙ্খল / বাণিজ্যিক লেনদেনের শৃঙ্খল",
+  "note": "উৎপাদক → আমদানিকারক → পাইকার → দোকান"
+ },
+ {
+  "it": "beni usati",
+  "bn": "ব্যবহৃত (পুরোনো) পণ্য",
+  "note": ""
+ },
+ {
+  "it": "dolosamente occultati (difetti)",
+  "bn": "ইচ্ছাকৃতভাবে (প্রতারণা করে) লুকানো",
+  "note": ""
+ },
+ {
+  "it": "eccezione di inadempimento",
+  "bn": "চুক্তি পালন না করার আপত্তি",
+  "note": "Codice civile art. 1460"
+ },
+ {
+  "it": "rimedio",
+  "bn": "প্রতিকার",
+  "note": ""
+ }
+]

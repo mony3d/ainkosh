@@ -1,0 +1,66 @@
+{
+ "72": {
+  "article": "72",
+  "title_it": "Successione a cui sarebbe chiamata la persona della quale e' stata dichiarata la morte presunta",
+  "title_bn_old": "যে উত্তরাধিকারে অনুমিত মৃত ঘোষিত ব্যক্তি আহূত হতেন",
+  "repealed": false,
+  "text_it_vigente": "Quando s'apre una successione alla quale sarebbe chiamata in tutto o in parte una persona di cui e' stata dichiarata la morte presunta, coloro ai quali, in sua mancanza, e' devoluta la successione devono innanzi tutto procedere all'inventario dei beni.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n(Successione a cui sarebbe chiamata la persona della quale e' stata dichiarata la morte presunta). \n \n Quando s'apre una successione alla quale sarebbe chiamata in tutto o in parte una persona di cui e' stata dichiarata la morte presunta, coloro ai quali, in sua mancanza, e' devoluta la successione devono innanzi tutto procedere all'inventario dei beni."
+ },
+ "73": {
+  "article": "73",
+  "title_it": "Estinzione dei diritti spettanti alla persona di cui e' stata dichiarata la morte presunta",
+  "title_bn_old": "অনুমিত মৃত ঘোষিত ব্যক্তির প্রাপ্য অধিকারের বিলুপ্তি",
+  "repealed": false,
+  "text_it_vigente": "Se la persona di cui e stata dichiarata la morte presunta ritorna o ne e' provata l'esistenza al momento dell'apertura della successione, essa o i suoi eredi o aventi causa possono esercitare la petizione di eredita' e far valere ogni altro diritto, ma non possono recuperare i beni se non nello stato in cui si trovano, e non possono ripetere che il prezzo di quelli alienati, quando e' ancora dovuto, o i beni nei quali esso e' stato investito, salvi gli effetti della prescrizione o dell'usucapione. \n Si applica la disposizione del secondo comma dell'art. 71.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n(Estinzione dei diritti spettanti alla persona di cui e' stata dichiarata la morte presunta). \n \n Se la persona di cui e stata dichiarata la morte presunta ritorna o ne e' provata l'esistenza al momento dell'apertura della successione, essa o i suoi eredi o aventi causa possono esercitare la petizione di eredita' e far valere ogni altro diritto, ma non possono recuperare i beni se non nello stato in cui si trovano, e non possono ripetere che il prezzo di quelli alienati, quando e' ancora dovuto, o i beni nei quali esso e' stato investito, salvi gli effetti della prescrizione o dell'usucapione. \n \n Si applica la disposizione del secondo comma dell'art. 71."
+ },
+ "74": {
+  "article": "74",
+  "title_it": "Parentela",
+  "title_bn_old": "আত্মীয়তা",
+  "repealed": false,
+  "text_it_vigente": "La parentela e' il vincolo tra le persone che discendono da uno stesso stipite, sia nel caso in cui la filiazione e' avvenuta all'interno del matrimonio, sia nel caso in cui e' avvenuta al di fuori di esso, sia nel caso in cui il figlio e' adottivo. Il vincolo di parentela non sorge nei casi di adozione di persone maggiori di eta', di cui agli articoli 291 e seguenti.((223))",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Parentela). \n \n La parentela e' il vincolo tra le persone che discendono da uno stesso stipite.",
+  "update_notes_it": " AGGIORNAMENTO (223)\n Il D.Lgs. 28 dicembre 2013, n. 154 ha disposto (con l'art. 104, comma 4) che \"I diritti successori che discendono dall'articolo 74 del codice civile, come modificato dalla legge 10 dicembre 2012, n. 219, sulle eredita' aperte anteriormente al termine della sua entrata in vigore si prescrivono a far data da suddetto termine\"."
+ },
+ "75": {
+  "article": "75",
+  "title_it": "Linee della parentela",
+  "title_bn_old": "আত্মীয়তার রেখা",
+  "repealed": false,
+  "text_it_vigente": "Sono parenti in linea retta le persone di cui l'una discende dall'altra; in linea collaterale quelle che, pur avendo uno stipite comune, non discendono l'una dall'altra.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Linee della parentela). \n \n Sono parenti in linea retta le persone di cui l'una discende dall'altra; in linea collaterale quelle che, pur avendo uno stipite comune, non discendono l'una dall'altra."
+ },
+ "76": {
+  "article": "76",
+  "title_it": "Computo dei gradi",
+  "title_bn_old": "আত্মীয়তার স্তর গণনা",
+  "repealed": false,
+  "text_it_vigente": "Nella linea retta si computano altrettanti gradi quante sono le generazioni, escluso lo stipite. \n Nella linea collaterale i gradi si computano dalle generazioni, salendo da uno dei parenti fino allo stipite comune e da questo discendendo all'altro parente, sempre restando escluso lo stipite.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Computo dei gradi). \n \n Nella linea retta si computano altrettanti gradi quante sono le generazioni, escluso lo stipite. \n \n Nella linea collaterale i gradi si computano dalle generazioni, salendo da uno dei parenti fino allo stipite comune e da questo discendendo all'altro parente, sempre restando escluso lo stipite."
+ },
+ "77": {
+  "article": "77",
+  "title_it": "Limite della parentela",
+  "title_bn_old": "আত্মীয়তার সীমা",
+  "repealed": false,
+  "text_it_vigente": "La legge non riconosce il vincolo di parentela oltre il sesto grado, salvo che per alcuni effetti specialmente determinati.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Limite della parentela). \n \n La legge non riconosce il vincolo di parentela oltre il sesto grado, salvo che per alcuni effetti specialmente determinati."
+ },
+ "78": {
+  "article": "78",
+  "title_it": "Affinita'",
+  "title_bn_old": "বৈবাহিক সূত্রে আত্মীয়তা",
+  "repealed": false,
+  "text_it_vigente": "L'affinita' e' il vincolo tra un coniuge e i parenti dell'altro coniuge. \n Nella linea e nel grado in cui taluno e' parente d'uno dei coniugi, egli e' affine dell'altro coniuge. \n L'affinita' non cessa per la morte, anche senza prole, del coniuge da cui deriva, salvo che per alcuni effetti specialmente determinati.\nCessa se il matrimonio e' dichiarato nullo, salvi gli effetti di cui all'art. 87, n. 4.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Affinita'). \n \n L'affinita' e' il vincolo tra un coniuge e i parenti dell'altro coniuge. \n \n Nella linea e nel grado in cui taluno e' parente d'uno dei coniugi, egli e' affine dell'altro coniuge. \n \n L'affinita' non cessa per la morte, anche senza prole, del coniuge da cui deriva, salvo che per alcuni effetti specialmente determinati.\nCessa se il matrimonio e' dichiarato nullo, salvi gli effetti di cui all'art. 87, n. 4."
+ }
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "it": "forme pensionistiche complementari",
+  "bn": "পরিপূরক পেনশন ব্যবস্থা",
+  "note": "fondo pensione, PIP; D.Lgs. 252/2005"
+ },
+ {
+  "it": "servizi di investimento",
+  "bn": "বিনিয়োগ সেবা",
+  "note": ""
+ },
+ {
+  "it": "servizio accessorio / contratto accessorio",
+  "bn": "আনুষঙ্গিক সেবা / আনুষঙ্গিক চুক্তি",
+  "note": "মূল চুক্তির সাথে জুড়ে দেওয়া, যেমন ঋণের সাথে বীমা"
+ },
+ {
+  "it": "penale",
+  "bn": "চুক্তিগত জরিমানা (পেনালে)",
+  "note": "চুক্তিতে লেখা জরিমানা; multa/ammenda নয়"
+ },
+ {
+  "it": "chiarimenti adeguati",
+  "bn": "যথাযথ ব্যাখ্যা",
+  "note": ""
+ },
+ {
+  "it": "intervento umano",
+  "bn": "মানুষের হস্তক্ষেপ (মানুষের সাথে কথা বলা)",
+  "note": "চ্যাটবটের বদলে"
+ },
+ {
+  "it": "onere della prova",
+  "bn": "প্রমাণের দায়",
+  "note": ""
+ },
+ {
+  "it": "interfaccia online",
+  "bn": "অনলাইন ইন্টারফেস",
+  "note": "ওয়েবসাইট/অ্যাপের স্ক্রিন"
+ },
+ {
+  "it": "autorità di vigilanza",
+  "bn": "তদারকি কর্তৃপক্ষ",
+  "note": "Banca d'Italia, IVASS, Consob, COVIP"
+ },
+ {
+  "it": "soggetti vigilati",
+  "bn": "তদারকির অধীন প্রতিষ্ঠান",
+  "note": ""
+ },
+ {
+  "it": "d'ufficio",
+  "bn": "নিজ উদ্যোগে",
+  "note": "কেউ আবেদন না করলেও"
+ },
+ {
+  "it": "previdenza complementare",
+  "bn": "পরিপূরক পেনশন",
+  "note": ""
+ }
+]

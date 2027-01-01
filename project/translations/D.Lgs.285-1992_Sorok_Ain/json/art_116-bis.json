@@ -1,0 +1,61 @@
+{
+ "id": "IT-DLGS-285-1992-ART-116-BIS",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1992-04-30;285",
+ "law_short": "D.Lgs. 285/1992",
+ "law_name_it": "Nuovo codice della strada",
+ "law_name_bn": "সড়ক পরিবহন আইন (নতুন সড়ক বিধি, কোদিচে দেল্লা স্ত্রাদা)",
+ "eId": "art_116-bis",
+ "article": "116-bis",
+ "title_it": "( (Rete dell'Unione europea delle patenti di guida",
+ "title_bn": "ইউরোপীয় ইউনিয়নের ড্রাইভিং লাইসেন্স নেটওয়ার্ক",
+ "text_it": "(( (Rete dell'Unione europea delle patenti di guida). )) \n ((\n 1.\n Lo scambio di informazioni con gli altri Stati dell'Unione europea e dello Spazio economico europeo, relative al rilascio, alla conversione, ai duplicati, ai rinnovi di validita' e alle revoche delle patenti avviene mediante la rete dell'Unione europea delle patenti di guida, di seguito \"rete\". \n 2.\n La rete puo' essere utilizzata anche per lo scambio di informazioni per finalita' di controllo previste dalla legislazione dell'Unione. \n 3.\n L'accesso alla rete e' protetto. Lo scambio di informazioni sulla rete dell'Unione europea si conforma alle norme vigenti in materia di protezione dei dati personali e l'accesso alla stessa e' consentita esclusivamente alle autorita' competenti responsabili per il rilascio, la gestione ed il controllo e delle patenti di guida e delle qualificazioni dei conducenti professionali.",
+ "text_bn": "১. লাইসেন্স দেওয়া, রূপান্তর (conversione), প্রতিলিপি, বৈধতা নবায়ন ও বাতিল সংক্রান্ত তথ্য ইউরোপীয় ইউনিয়ন ও ইউরোপীয় অর্থনৈতিক এলাকার অন্য রাষ্ট্রগুলোর সাথে বিনিময় হয় ইউরোপীয় ইউনিয়নের ড্রাইভিং লাইসেন্স নেটওয়ার্কের মাধ্যমে, যাকে এরপর 'নেটওয়ার্ক' বলা হলো।\n২. ইউনিয়নের আইনে বলা নিয়ন্ত্রণের উদ্দেশ্যে তথ্য বিনিময়েও নেটওয়ার্ক ব্যবহার করা যায়।\n৩. নেটওয়ার্কে প্রবেশ সুরক্ষিত। ইউরোপীয় নেটওয়ার্কে তথ্য বিনিময় ব্যক্তিগত তথ্য সুরক্ষার বর্তমান নিয়ম মেনে হয়, আর এতে প্রবেশ করতে পারে শুধু ড্রাইভিং লাইসেন্স ও পেশাদার চালকের যোগ্যতা দেওয়া, পরিচালনা ও নিয়ন্ত্রণের দায়িত্বপ্রাপ্ত কর্তৃপক্ষ।\n[হালনাগাদ: এই ধারা পরে যোগ — Normattiva-তে নতুন অংশ হিসেবে চিহ্নিত, আইনের নম্বর যাচাই বাকি।]",
+ "summary_bn": "ইউরোপের দেশগুলো 'RESPER' নামের একটা সুরক্ষিত নেটওয়ার্কে লাইসেন্সের তথ্য ভাগ করে — কে কোথায় লাইসেন্স পেল, রূপান্তর করল, বাতিল হলো। শুধু সরকারি কর্তৃপক্ষ দেখতে পারে, ব্যক্তিগত তথ্য সুরক্ষার নিয়ম মেনে।",
+ "explanation_bn": "কী বলে: ইতালি আর অন্য EU দেশের লাইসেন্স অফিস একে অপরের সাথে অনলাইনে তথ্য ভাগ করে — লাইসেন্স দেওয়া, রূপান্তর, প্রতিলিপি, নবায়ন, বাতিল।\n\nআমাদের জন্য এর মানে:\n• এক দেশে লাইসেন্স বাতিল বা স্থগিত হলে আরেক দেশে গিয়ে নতুন লাইসেন্স নেওয়া যায় না — ধরা পড়বে।\n• একই সাথে দুই EU দেশের লাইসেন্স রাখা যায় না (ধারা ১১৬ উপধারা ৭) — নেটওয়ার্কে দেখা যায়।\n• অন্য EU দেশে (যেমন পর্তুগাল, স্পেন) থেকে ইতালিতে এলে লাইসেন্স রূপান্তর সহজ হয়, কারণ তথ্য সরাসরি যাচাই হয়।",
+ "problem_bn": "ইউরোপে লাইসেন্স জালিয়াতি ও 'লাইসেন্স পর্যটন' ঠেকানো এবং রূপান্তর সহজ করা।",
+ "applies_to_bn": "EU/EEA-র লাইসেন্স কর্তৃপক্ষ; পরোক্ষভাবে সব লাইসেন্সধারী।",
+ "consequences_bn": "এই ধারায় সরাসরি শাস্তি নেই।",
+ "what_to_do_bn": [
+  "অন্য EU দেশ থেকে ইতালিতে এলে নিজের লাইসেন্স রূপান্তর বা নিবন্ধন করুন — দুটো লাইসেন্স রাখবেন না।"
+ ],
+ "examples_bn": [
+  "পর্তুগাল থেকে ইতালিতে আসা মাসুদ ভাই পর্তুগিজ লাইসেন্স ইতালিতে রূপান্তর করলেন; Motorizzazione নেটওয়ার্কে সরাসরি যাচাই করল, তাই কাজ দ্রুত হলো।",
+  "এক ব্যক্তির লাইসেন্স জার্মানিতে স্থগিত ছিল, ইতালিতে নতুন লাইসেন্সের আবেদন করলেন — নেটওয়ার্কে ধরা পড়ল, আবেদন বাতিল।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "rete UE patenti di guida",
+  "RESPER",
+  "scambio di informazioni",
+  "conversione",
+  "protezione dei dati personali"
+ ],
+ "keywords_bn": [
+  "ইউরোপীয় লাইসেন্স নেটওয়ার্ক",
+  "RESPER",
+  "তথ্য বিনিময়",
+  "রূপান্তর",
+  "ব্যক্তিগত তথ্য সুরক্ষা"
+ ],
+ "related": [
+  "art_116",
+  "art_135",
+  "art_136-bis"
+ ],
+ "amendments_bn": "ইউরোপীয় নির্দেশিকা ২০০৬/১২৬/EC বাস্তবায়নে পরে যোগ (নম্বর যাচাই বাকি)।",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "আপনার লাইসেন্সের তথ্য ভুল দেখালে (যেমন বাতিল দেখায় অথচ বৈধ) Motorizzazione-এ লিখিত সংশোধনের আবেদন করুন; ব্যক্তিগত তথ্য নিয়ে অভিযোগ Garante della privacy-তে দেওয়া যায়।"
+ ],
+ "evidence_witness_bn": "লাইসেন্সের কপি, Motorizzazione-এর রেকর্ড, অন্য দেশের লাইসেন্স অফিসের চিঠি।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art116bis",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

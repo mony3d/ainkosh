@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "642",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/9",
+   "title_it": "Esecuzione provvisoria",
+   "text_it_current": "Se il credito e' fondato su cambiale, assegno bancario, assegno circolare, certificato di liquidazione di borsa, o su atto ricevuto da notaio o da altro pubblico ufficiale autorizzato, il giudice, su istanza del ricorrente, ingiunge al debitore di pagare o consegnare senza dilazione, autorizzando in mancanza l'esecuzione provvisoria del decreto e fissando il termine ai soli effetti dell'opposizione.\nL'esecuzione provvisoria puo' essere concessa anche se vi e' pericolo di grave pregiudizio nel ritardo, ((ovvero se il ricorrente produce documentazione sottoscritta dal debitore, comprovante il diritto fatto valere;))\n((. . .)) il giudice puo' imporre al ricorrente una cauzione.((116))\nIn tali casi il giudice puo' anche autorizzare l'esecuzione senza l'osservanza del termine di cui all'articolo 482.",
+   "text_it_original": "Art. 642. \n (Esecuzione provvisoria). \n \n Se il credito e' fondato su cambiale, assegno bancario, assegno circolare, certificato di liquidazione di borsa, o su atto ricevuto da notaio o da altro pubblico ufficiale autorizzato, il giudice, su istanza del ricorrente, ingiunge al debitore di pagare o consegnare senza dilazione, autorizzando in mancanza l'esecuzione provvisoria del decreto e fissando il termine ai soli effetti dell'opposizione. \n \n L'esecuzione provvisoria puo' essere concessa anche se vi e' pericolo di grave pregiudizio nel ritardo, ma il giudice puo' imporre al ricorrente una cauzione. \n \n In tali casi il giudice puo' anche autorizzare l'esecuzione senza l'osservanza del termine di cui all'articolo 482.",
+   "text_bn": "ধারা ৬৪২। সাময়িকভাবে কার্যকরকরণ\n\nপাওনার ভিত্তি যদি হয় কাম্বিয়ালে (cambiale), ব্যাংক চেক, ব্যাংকের নিজস্ব ইস্যু করা চেক (assegno circolare), শেয়ারবাজারের নিষ্পত্তি সনদ অথবা নোটারি বা অন্য ক্ষমতাপ্রাপ্ত সরকারি কর্মকর্তার কাছে সম্পাদিত দলিল, তবে বিচারক আবেদনকারীর অনুরোধে দেনাদারকে অবিলম্বে অর্থ পরিশোধ বা সামগ্রী হস্তান্তর করতে বলেন। তা না করলে নির্দেশটি সাময়িকভাবে কার্যকর করার অনুমতি দেন এবং কেবল আপত্তি জানানোর জন্য সময়সীমা নির্ধারণ করেন।\n\nবিলম্বে গুরুতর ক্ষতির আশঙ্কা থাকলেও সাময়িক কার্যকরকরণের অনুমতি দেওয়া যায়। তবে বিচারক আবেদনকারীর কাছ থেকে জামানত চাইতে পারেন।\n\nএসব ক্ষেত্রে বিচারক ৪৮২ ধারার সময়সীমার জন্য অপেক্ষা না করেও কার্যকরকরণের অনুমতি দিতে পারেন।",
+   "update_notes_it": "------------------\nAGGIORNAMENTO (116)\nLa L. 28 dicembre 2005, n. 263, come modificata dal D.L. 30 dicembre 2005, n. 273, convertito, con modificazioni, dalla L. 23 febbraio 2006, n. 51, ha disposto (con l'art. 2, comma 4) che \"Le disposizioni dei commi 1, 2 e 3 entrano in vigore il 1° marzo 2006 e si applicano ai procedimenti instaurati successivamente a tale data di entrata in vigore.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "643",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/10",
+   "title_it": "Notificazione del decreto",
+   "text_it_current": "L'originale del ricorso e del decreto rimane depositato in cancelleria.\nIl ricorso e il decreto sono notificati per copia autentica a norma degli articoli 137 e seguenti.\nLa notificazione determina la pendenza della lite.",
+   "text_it_original": "Art. 643. \n (Notificazione del decreto). \n \n L'originale del ricorso e del decreto rimane depositato in cancelleria. \n \n Il ricorso e il decreto sono notificati per copia autentica a norma degli articoli 137 e seguenti. \n \n La notificazione determina la pendenza della lite.",
+   "text_bn": "ধারা ৬৪৩। নির্দেশ জারি\n\nআবেদন ও নির্দেশের মূল কপি রেজিস্ট্রিতে দাখিল অবস্থায় থাকে।\n\n১৩৭ ও পরবর্তী ধারাগুলি অনুসারে আবেদন ও নির্দেশের প্রত্যয়িত অনুলিপি জারি করা হয়।\n\nজারির মধ্য দিয়ে বিরোধটি বিচারাধীন হয়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "644",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/11",
+   "title_it": "Mancata notificazione del decreto",
+   "text_it_current": "Il decreto d'ingiunzione diventa inefficace qualora la notificazione non sia eseguita nel termine di ((sessanta giorni)) dalla pronuncia, se deve avvenire nel territorio del Regno escluse le province libiche, e di novanta giorni negli altri casi; ma la domanda puo' essere riproposta.",
+   "text_it_original": "Art. 644. \n (Mancata notificazione del decreto). \n \n Il decreto d'ingiunzione diventa inefficace qualora la notificazione non sia eseguita nel termine di quaranta giorni dalla pronuncia, se deve avvenire nel territorio del Regno escluse le province libiche, e di novanta giorni negli altri casi; ma la domanda puo' essere riproposta.",
+   "text_bn": "ধারা ৬৪৪। নির্দেশ জারি না করা\n\nলিবীয় প্রদেশগুলি বাদে রাজ্যের ভূখণ্ডে জারি করার ক্ষেত্রে নির্দেশ ঘোষণার চল্লিশ দিনের মধ্যে, আর অন্য ক্ষেত্রে নব্বই দিনের মধ্যে জারি না করলে পরিশোধ বা হস্তান্তরের নির্দেশ কার্যকারিতা হারায়। তবে আবেদন আবার করা যায়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "645",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/12",
+   "title_it": "Opposizione",
+   "text_it_current": "((L'opposizione si propone davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto. L'atto introduttivo e' notificato al ricorrente nei modi di cui all'articolo 638.\nContemporaneamente l'ufficiale giudiziario deposita copia dell'atto nel fascicolo d'ufficio contenente il decreto affinche' il cancelliere ne prenda nota.\nIn seguito all'opposizione il giudizio si svolge secondo le norme del processo di cognizione davanti al giudice adito. Quando si svolge nelle forme del rito ordinario, l'anticipazione di cui all'articolo 163-bis, secondo comma, deve essere disposta fissando l'udienza per la comparizione delle parti non oltre trenta giorni dalla scadenza del termine minimo a comparire.))\n((178))",
+   "text_it_original": "Art. 645. \n (Opposizione). \n \n L'opposizione si propone davanti all'ufficio giudiziario al quale appartiene il giudice che ha emesso il decreto, con atto di citazione notificato al ricorrente nei luoghi di cui all'articolo 638.\nContemporaneamente l'ufficiale giudiziario deve notificare avviso dell'opposizione al cancelliere affinche' ne prenda nota sull'originale del decreto. \n \n In seguito all'opposizione il giudizio si svolge secondo le norme del procedimento ordinario davanti al giudice adito; ma i termini di costituzione sono ridotti alla meta'.",
+   "text_bn": "ধারা ৬৪৫। আপত্তি\n\nযে বিচারক নির্দেশ দিয়েছেন তাঁর বিচারিক দপ্তরের সামনে আপত্তি তুলতে হয়। ৬৩৮ ধারায় নির্দিষ্ট স্থানে আবেদনকারীকে সমনপত্র জারি করে এই আপত্তি জানানো হয়। একই সঙ্গে বিচারিক কর্মচারীকে রেজিস্ট্রারের কাছে আপত্তির নোটিশ জারি করতে হবে যাতে তিনি মূল নির্দেশের ওপর বিষয়টি নথিভুক্ত করেন।\n\nআপত্তি তোলার পর সংশ্লিষ্ট বিচারকের সামনে সাধারণ বিচারপদ্ধতির নিয়মে কার্যক্রম চলে। তবে মামলায় আনুষ্ঠানিক উপস্থিতি নথিভুক্ত করার সময়সীমা অর্ধেক হয়।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "646",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/13",
+   "title_it": "Opposizione ai decreti riguardanti crediti di lavoro",
+   "text_it_current": "Quando il decreto e' stato pronunciato per crediti dipendenti da rapporti individuali di lavoro, entro cinque giorni dalla notificazione l'atto di opposizione deve essere denunciato a norma dell'art. 430 all'associazione sindacale legalmente riconosciuta alla quale appartiene l'opponente.\nIn tale caso il termine per la comparizione in giudizio decorre dalla scadenza del ventesimo giorno successivo a quello della notificazione dell'opposizione.\nDurante il corso del termine stabilito per il tentativo di conciliazione, l'opponente puo' chiedere con ricorso al giudice la sospensione dell'esecuzione provvisoria del decreto. Il giudice provvede con decreto, che, in caso di accoglimento dell'istanza, deve essere notificato alla controparte.(88)((90))",
+   "text_it_original": "Art. 646. \n (Opposizione ai decreti riguardanti crediti di lavoro). \n \n Quando il decreto e' stato pronunciato per crediti dipendenti da rapporti individuali di lavoro, entro cinque giorni dalla notificazione l'atto di opposizione deve essere denunciato a norma dell'articolo 430 all'associazione sindacale legalmente riconosciuta alla quale appartiene l'opponente. \n \n In tale caso il termine per la costituzione in giudizio decorre dalla scadenza del ventesimo giorno successivo a quello della notificazione dell'opposizione. \n \n Durante il corso del termine stabilito per il tentativo di conciliazione, l'opponente puo' chiedere con ricorso al pretore o al presidente la sospensione dell'esecuzione provvisoria del decreto. Il giudice provvede con decreto, che, in caso di accoglimento dell'istanza, deve essere notificato alla controparte.",
+   "text_bn": "ধারা ৬৪৬। শ্রমসম্পর্কিত পাওনার নির্দেশের বিরুদ্ধে আপত্তি\n\nব্যক্তিগত শ্রমসম্পর্ক থেকে উদ্ভূত পাওনার জন্য নির্দেশ দেওয়া হলে, আপত্তির নথি জারির পাঁচ দিনের মধ্যে ৪৩০ ধারা অনুসারে আপত্তিকারী যে আইনত স্বীকৃত পেশাগত সংগঠনের অন্তর্গত সেই সংগঠনকে আপত্তির কথা জানাতে হবে।\n\nএ ক্ষেত্রে আনুষ্ঠানিক উপস্থিতি নথিভুক্ত করার সময় গণনা শুরু হয় আপত্তি জারির দিনের পরবর্তী বিশতম দিন শেষ হলে।\n\nমীমাংসার চেষ্টার জন্য নির্ধারিত সময় চলাকালে আপত্তিকারী প্রেতোরে বা সভাপতির কাছে লিখিত আবেদন করে নির্দেশটির সাময়িক কার্যকরকরণ স্থগিত চাইতে পারেন। বিচারক লিখিত নির্দেশে সিদ্ধান্ত দেন। আবেদন মঞ্জুর হলে সেই নির্দেশ অপর পক্ষকে জারি করতে হবে।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51, ha disposto (con l'art. 247, comma 1) che \" Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n-------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998,n . 51, come modificato dalla L. 16 giugno 1998, n.188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "647",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/14",
+   "title_it": "Esecutorieta' per mancata opposizione o per mancata attivita' dell'opponente",
+   "text_it_current": "Se non e' stata fatta opposizione nel termine stabilito, oppure l'opponente non si e' costituito, il giudice che ha pronunciato il decreto, su istanza anche verbale del ricorrente, lo dichiara esecutivo. Nel primo caso il giudice deve ordinare che sia rinnovata la notificazione, quando risulta o appare probabile che l'intimato non abbia avuto conoscenza del decreto.(88)((90))\nQuando il decreto e' stato dichiarato esecutivo a norma del presente articolo, l'opposizione non puo' essere piu' proposta ne' proseguita, salvo il disposto dell'articolo 650, e la cauzione eventualmente prestata e' liberata.",
+   "text_it_original": "Art. 647. \n(Esecutorieta' per mancata opposizione o per mancata attivita' dell'opponente). \n \n Se non e' stata fatta opposizione nel termine stabilito, oppure l'opponente non si e' costituito, il conciliatore, il pretore o il presidente, su istanza anche verbale del ricorrente, dichiara esecutivo il decreto. Nel primo caso il giudice deve ordinare che sia rinnovata la notificazione, quando risulta o appare probabile che l'intimato non abbia avuto conoscenza del decreto. \n \n Quando il decreto e' stato dichiarato esecutivo a norma del presente articolo, l'opposizione non puo' essere piu' proposta ne' proseguita, salvo il disposto dell'articolo 650, e la cauzione eventualmente prestata e' liberata.",
+   "text_bn": "ধারা ৬৪৭। আপত্তি না তোলা বা আপত্তিকারীর নিষ্ক্রিয়তার ফলে কার্যকরযোগ্যতা\n\nনির্ধারিত সময়ের মধ্যে আপত্তি না উঠলে অথবা আপত্তিকারী মামলায় আনুষ্ঠানিক উপস্থিতি নথিভুক্ত না করলে, আবেদনকারীর মৌখিক অনুরোধেও মীমাংসা বিচারক, প্রেতোরে বা সভাপতি নির্দেশটি কার্যকরযোগ্য ঘোষণা করেন। প্রথম ক্ষেত্রে যাঁকে নির্দেশ দেওয়া হয়েছে তিনি তা জানতে পারেননি বলে প্রতীয়মান হলে বা তেমন সম্ভাবনা দেখা দিলে বিচারককে পুনরায় জারির আদেশ দিতে হবে।\n\nএই ধারা অনুসারে নির্দেশটি কার্যকরযোগ্য ঘোষিত হলে ৬৫০ ধারার বিধান সাপেক্ষে আর আপত্তি দায়ের বা চালিয়ে যাওয়া যায় না এবং কোনো জামানত দেওয়া হয়ে থাকলে তা অবমুক্ত হয়।",
+   "update_notes_it": "---------------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51, ha disposto (con l'art. 247, comma 1) che \" Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n------------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998,n . 51, come modificato dalla L. 16 giugno 1998, n.188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "648",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/15",
+   "title_it": "Esecuzione provvisoria in pendenza di opposizione",
+   "text_it_current": "Il giudice istruttore, se l'opposizione non e' fondata su prova scritta o di pronta soluzione, puo' concedere, provvedendo in prima udienza, con ordinanza non impugnabile, l'esecuzione provvisoria del decreto, qualora non sia gia' stata concessa a norma dell'articolo 642. Il giudice deve concedere l'esecuzione provvisoria parziale del decreto ingiuntivo opposto limitatamente alle somme non contestate, salvo che l'opposizione sia proposta per vizi procedurali.(103)\nDeve in ogni caso concederla, se la parte che l'ha chiesta offre cauzione per l'ammontare delle eventuali restituzioni, spese e danni.(38)\n((Se ricorrono ragioni di urgenza specificamente indicate nell'istanza, la parte costituita puo' chiedere che la decisione sulla concessione della provvisoria esecuzione sia pronunciata prima dell'udienza di comparizione. Il giudice, sentite le parti, provvede con ordinanza non impugnabile.))\n((178))",
+   "text_it_original": "Art. 648. \n (Esecuzione provvisoria in pendenza di opposizione). \n \n Il giudice istruttore, se l'opposizione non e' fondata su prova scritta o di pronta soluzione, puo' concedere, con ordinanza non impugnabile, l'esecuzione provvisoria del decreto, qualora non sia gia' stata concessa a norma dell'articolo 642. \n \n Deve in ogni caso concederla, se la parte che l'ha chiesta offre cauzione per l'ammontare delle eventuali restituzioni, spese e danni.",
+   "text_bn": "ধারা ৬৪৮। আপত্তি বিচারাধীন অবস্থায় সাময়িক কার্যকরকরণ\n\nআপত্তির ভিত্তি লিখিত প্রমাণ নয় এবং তা দ্রুত নিষ্পত্তিযোগ্যও নয় এমন ক্ষেত্রে, ৬৪২ ধারা অনুসারে ইতিমধ্যে অনুমতি দেওয়া না হয়ে থাকলে, মামলার প্রস্তুতি ও সাক্ষ্যগ্রহণের দায়িত্বপ্রাপ্ত বিচারক এমন আদেশের মাধ্যমে নির্দেশটির সাময়িক কার্যকরকরণের অনুমতি দিতে পারেন যা চ্যালেঞ্জ করা যায় না।\n\nযে পক্ষ কার্যকরকরণের অনুমতি চেয়েছে সে সম্ভাব্য ফেরতযোগ্য অর্থ, খরচ ও ক্ষতিপূরণের পরিমাণের সমান জামানত দেওয়ার প্রস্তাব করলে বিচারককে সব ক্ষেত্রেই সেই অনুমতি দিতে হবে।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (38)\nLa Corte Costituzionale con sentenza 2-4 maggio 1984, n. 137 (in G.U. 1a s.s. 9/5/1984, n. 127) ha dichiarato \"l'illegittimita' costituzionale dell'art. 648 comma secondo c.p.c. nella parte in cui dispone che nel giudizio di opposizione il giudice istruttore, se la parte che ha chiesto l'esecuzione provvisoria del decreto d'ingiunzione offre cauzione per l'ammontare delle eventuali restituzioni, spese e danni, debba e non gia' possa concederla sol dopo aver delibato gli elementi probatori di cui all'art. 648 comma primo e la corrispondenza della offerta cauzione all'entita' degli oggetti indicati nel comma secondo dello stesso art. 648\".\n-------------\nAGGIORNAMENTO (103)\nIl D.Lgs. 9 ottobre 2002, n. 231, ha disposto (con l'art. 11, comma 1) che \"Le disposizioni del presente decreto non si applicano ai contratti conclusi prima dell'8 agosto 2002.\"\n---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "649",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/16",
+   "title_it": "Sospensione dell'esecuzione provvisoria",
+   "text_it_current": "Il giudice istruttore, su istanza dell'opponente, quando ricorrono gravi motivi, puo', con ordinanza non impugnabile, sospendere l'esecuzione provvisoria del decreto concesso a norma dell'articolo 642.",
+   "text_it_original": "Art. 649. \n (Sospensione dell'esecuzione provvisoria). \n \n Il giudice istruttore, su istanza dell'opponente, quando ricorrono gravi motivi, puo', con ordinanza non impugnabile, sospendere l'esecuzione provvisoria del decreto concesso a norma dell'articolo 642.",
+   "text_bn": "ধারা ৬৪৯। সাময়িক কার্যকরকরণ স্থগিত\n\nগুরুতর কারণ থাকলে আপত্তিকারীর আবেদনে মামলার প্রস্তুতি ও সাক্ষ্যগ্রহণের দায়িত্বপ্রাপ্ত বিচারক ৬৪২ ধারা অনুসারে দেওয়া নির্দেশের সাময়িক কার্যকরকরণ স্থগিত করতে পারেন। তাঁর এই আদেশ চ্যালেঞ্জ করা যায় না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "650",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/17",
+   "title_it": "Opposizione tardiva",
+   "text_it_current": "L'intimato puo' fare opposizione anche dopo scaduto il termine fissato nel decreto, se prova di non averne avuta tempestiva conoscenza per irregolarita' della notificazione o per caso fortuito o forza maggiore.((26))\nIn questo caso l'esecutorieta' puo' essere sospesa a norma dell'articolo precedente.\nL'opposizione non e' piu' ammessa decorsi dieci giorni dal primo atto di esecuzione.",
+   "text_it_original": "Art. 650. \n (Opposizione tardiva). \n \n L'intimato puo' fare opposizione anche dopo scaduto il termine fissato nel decreto, se prova di non averne avuta tempestiva conoscenza per irregolarita' della notificazione o per caso fortuito o forza maggiore. \n \n In questo caso l'esecutorieta' puo' essere sospesa a norma dell'articolo precedente. \n \n L'opposizione non e' piu' ammessa decorsi dieci giorni dal primo atto di esecuzione.",
+   "text_bn": "ধারা ৬৫০। বিলম্বে আপত্তি\n\nযাঁকে নির্দেশ দেওয়া হয়েছে তিনি যদি প্রমাণ করেন যে জারির অনিয়ম, আকস্মিক ঘটনা বা অনিবার্য পরিস্থিতির কারণে যথাসময়ে তা জানতে পারেননি, তবে নির্দেশে নির্ধারিত সময় পার হওয়ার পরেও আপত্তি জানাতে পারেন।\n\nএক্ষেত্রে পূর্ববর্তী ধারা অনুসারে কার্যকরযোগ্যতা স্থগিত করা যায়।\n\nকার্যকরকরণের প্রথম পদক্ষেপের পর দশ দিন পার হলে আর আপত্তি গ্রহণযোগ্য নয়।",
+   "update_notes_it": "-------------------\nAGGIORNAMENTO (26)\nLa Corte Costituzionale con sentenza 7-20 maggio 1976, n. 120 (in G.U. 1a s.s. 26/5/1976, n. 139) ha dichiarato \"l'illegittimita' costituzionale dell'art. 650, comma primo, del codice di procedura civile nella parte in cui non consente la opposizione tardiva dell'intimato che, pur avendo avuto conoscenza del decreto ingiuntivo, non abbia potuto, per caso fortuito o forza maggiore, fare opposizione entro il termine fissato nel decreto.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "651",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/18",
+   "title_it": "Deposito, per il caso di soccombenza",
+   "text_it_current": "((ARTICOLO ABROGATO DALLA L. 18 OTTOBRE 1977, N. 793))",
+   "text_it_original": "Art. 651. \n (Deposito, per il caso di soccombenza). \n \n L'opposizione di cui all'articolo precedente e quella contro il decreto pronunciato nei casi previsti nell'articolo 642 primo comma, debbono essere precedute dal deposito di lire cento, se proposte davanti al conciliatore o al pretore, di lire duecento, se proposte davanti al tribunale o alla corte d'appello. A tale deposito si applicano le norme relative al deposito per il ricorso per cassazione.",
+   "text_bn": "ধারা ৬৫১। পরাজয়ের সম্ভাবনার জন্য অর্থ জমা\n\nপূর্ববর্তী ধারার আপত্তি অথবা ৬৪২ ধারার প্রথম অনুচ্ছেদে বর্ণিত ক্ষেত্রে প্রদত্ত নির্দেশের বিরুদ্ধে আপত্তি পেশ করার আগে অর্থ জমা দিতে হবে। মীমাংসা বিচারক বা প্রেতোরের কাছে আপত্তি জানালে একশ লিরা এবং ট্রাইব্যুনাল বা আপিল আদালতে জানালে দুইশ লিরা জমা দিতে হবে। ক্যাসেশন আবেদনের জন্য অর্থ জমার বিধিগুলি এই জমার ক্ষেত্রেও প্রযোজ্য।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

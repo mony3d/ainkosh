@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "245",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/33/elementi/1",
+   "title_it": "Ordinanza di ammissione",
+   "text_it_current": "Con l'ordinanza che ammette la prova il giudice istruttore riduce le liste dei testimoni sovrabbondanti ed elimina i testimoni che non possono essere sentiti per legge.\nLa rinuncia fatta da una parte all'audizione dei testimoni da essa indicati non ha effetto se le altre non vi aderiscono e se il giudice non vi consente.",
+   "text_it_original": "Art. 245. \n (Ordinanza di ammissione). \n \n Con l'ordinanza che ammette la prova il giudice istruttore riduce le liste dei testimoni sovrabbondanti ed elimina i testimoni che non possono essere sentiti per legge. \n \n La rinuncia fatta da una parte all'audizione dei testimoni da essa indicati non ha effetto se le altre non vi aderiscono e se il giudice non vi consente.",
+   "text_bn": "ধারা ২৪৫ — সাক্ষ্য গ্রহণের অনুমতির আদেশ\n\nপ্রমাণ গ্রহণের অনুমতি দেওয়ার আদেশে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক সাক্ষীর তালিকা প্রয়োজনের তুলনায় দীর্ঘ হলে তা সংক্ষিপ্ত করবেন এবং আইন অনুসারে যাঁদের সাক্ষ্য নেওয়া যায় না তাঁদের নাম বাদ দেবেন।\n\nকোনো পক্ষ তার মনোনীত সাক্ষীদের সাক্ষ্য নেওয়ার অনুরোধ প্রত্যাহার করলে তা কার্যকর হতে অন্য পক্ষগুলির সম্মতি এবং বিচারকের অনুমতি প্রয়োজন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "246",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/33/elementi/2",
+   "title_it": "Incapacita' a testimoniare",
+   "text_it_current": "Non possono essere assunte come testimoni le persone aventi nella causa un interesse che potrebbe legittimare la loro partecipazione al giudizio.",
+   "text_it_original": "Art. 246. \n (Incapacita' a testimoniare). \n \n Non possono essere assunte come testimoni le persone aventi nella causa un interesse che potrebbe legittimare la loro partecipazione al giudizio.",
+   "text_bn": "ধারা ২৪৬ — সাক্ষী হওয়ার অযোগ্যতা\n\nকোনো ব্যক্তির যদি মামলায় এমন স্বার্থ থাকে যা তাঁকে ওই মামলায় পক্ষ হিসেবে অংশ নেওয়ার অধিকার দিতে পারে, তবে তাঁকে সাক্ষী হিসেবে গ্রহণ করা যায় না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "247",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/33/elementi/3",
+   "title_it": "Divieto di testimoniare",
+   "text_it_current": "Non possono deporre il coniuge ancorche' separato, i parenti o affini in linea retta e coloro che sono legati a una delle parti da vincoli di affiliazione, salvo che la causa verta su questioni di stato, di separazione personale o relative a rapporti di famiglia.\n((23))",
+   "text_it_original": "Art. 247. \n (Divieto di testimoniare). \n \n Non possono deporre il coniuge ancorche' separato, i parenti o affini in linea retta e coloro che sono legati a una delle parti da vincoli di affiliazione, salvo che la causa verta su questioni di stato, di separazione personale o relative a rapporti di famiglia.",
+   "text_bn": "ধারা ২৪৭ — সাক্ষ্য দেওয়ার নিষেধাজ্ঞা\n\nকোনো পক্ষের স্বামী বা স্ত্রী, এমনকি তাঁরা পৃথক থাকলেও, সেই পক্ষের সঙ্গে সরাসরি ঊর্ধ্বতন বা অধস্তন ধারায় রক্তসম্পর্কে বা বিবাহসূত্রে সম্পর্কিত ব্যক্তি এবং সেই পক্ষের সঙ্গে তৎকালীন আইনের ‘affiliazione’ নামের পারিবারিক বন্ধনে আবদ্ধ ব্যক্তি সাক্ষ্য দিতে পারবেন না। তবে মামলা ব্যক্তির আইনগত মর্যাদা, স্বামী-স্ত্রীর ব্যক্তিগত বিচ্ছেদ বা পারিবারিক সম্পর্কসংক্রান্ত প্রশ্ন নিয়ে হলে এই নিষেধাজ্ঞা প্রযোজ্য হবে না।",
+   "update_notes_it": "--------------------\nAGGIORNAMENTO (23)\nLa Corte Costituzionale, con sentenza 10 - 23 luglio 1974, n. 248 (in G.U. 1a s.s. 31/07/1974, n. 201), ha dichiarato \"la illegittimita' costituzionale dell'art. 247 del codice di procedura civile\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "248",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/33/elementi/4",
+   "title_it": "Audizione dei minori degli anni quattordici",
+   "text_it_current": "I minori degli anni quattordici possono essere sentiti solo quando la loro audizione e' resa necessaria da particolari circostanze. Essi non prestano giuramento.\n((24))",
+   "text_it_original": "Art. 248. \n (Audizione dei minori degli anni quattordici). \n \n I minori degli anni quattordici possono essere sentiti solo quando la loro audizione e' resa necessaria da particolari circostanze. Essi non prestano giuramento.",
+   "text_bn": "ধারা ২৪৮ — চৌদ্দ বছরের কম বয়সীদের সাক্ষ্য শোনা\n\nবিশেষ পরিস্থিতিতে তাদের সাক্ষ্য শোনা আবশ্যক হলেই চৌদ্দ বছরের কম বয়সীদের সাক্ষ্য শোনা যাবে। তারা শপথ নেবে না।",
+   "update_notes_it": "--------------------\nAGGIORNAMENTO (24)\nLa Corte Costituzionale, con sentenza 4 - 11 giugno 1975, n. 139 (in G.U. 1a s.s. 18/06/1975, n. 159), ha dichiarato \"la illegittimita' costituzionale dell'art. 248 del codice di procedura civile\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "249",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/33/elementi/5",
+   "title_it": "Facolta' d'astensione",
+   "text_it_current": "Si applicano all'audizione dei testimoni le disposizioni ((degli articoli 200, 201 e 202 del codice di procedura penale)) relative alla facolta' d'astensione dei testimoni.",
+   "text_it_original": "Art. 249. \n (Facolta' d'astensione). \n \n Si applicano all'audizione dei testimoni le disposizioni degli articoli 351 e 352 del codice di procedura penale relative alla facolta' d'astensione dei testimoni.",
+   "text_bn": "ধারা ২৪৯ — সাক্ষ্যদান থেকে বিরত থাকার অধিকার\n\nসাক্ষীদের সাক্ষ্য শোনার ক্ষেত্রে ফৌজদারি কার্যবিধির ৩৫১ ও ৩৫২ ধারায় সাক্ষ্যদান থেকে বিরত থাকার অধিকার সম্পর্কে যে বিধান রয়েছে তা প্রযোজ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "250",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/33/elementi/6",
+   "title_it": "Intimazione ai testimoni",
+   "text_it_current": "L'ufficiale giudiziario, su richiesta della parte interessata, intima ai testimoni ammessi dal giudice istruttore di comparire nel luogo, nel giorno e nell'ora fissati, indicando il giudice che assume la prova e la causa nella quale debbono essere sentiti.\nL'intimazione di cui al primo comma, se non e' eseguita in mani proprie del destinatario o mediante servizio postale ((o posta elettronica certificata all'indirizzo risultante da pubblici elenchi)), e' effettuata in busta chiusa e sigillata. ((178))\nL'intimazione al testimone ammesso su richiesta delle parti private a comparire in udienza puo' essere effettuata dal difensore attraverso l'invio di copia dell'atto mediante lettera raccomandata con avviso di ricevimento o a mezzo posta elettronica certificata ((all'indirizzo risultante da pubblici elenchi)). (134) ((178)).\n((Il difensore deposita copia dell'atto inviato e dell'avviso di ricevimento o la ricevuta di avvenuta consegna.))\n((178))",
+   "text_it_original": "Art. 250. \n (Intimazione ai testimoni). \n \n L'ufficiale giudiziario, su richiesta della parte interessata, intima ai testimoni ammessi dal giudice istruttore di comparire nel luogo, nel giorno e nell'ora fissati, indicando il giudice che assume la prova e la causa nella quale debbono essere sentiti.",
+   "text_bn": "ধারা ২৫০ — সাক্ষীদের হাজির হওয়ার আনুষ্ঠানিক তলব\n\nস্বার্থসংশ্লিষ্ট পক্ষের অনুরোধে আদালতের জারিকারক, মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক যাঁদের সাক্ষ্য গ্রহণের অনুমতি দিয়েছেন, তাঁদের নির্ধারিত স্থান, দিন ও সময়ে হাজির হতে আনুষ্ঠানিকভাবে তলব করবেন। কে সাক্ষ্য গ্রহণ করবেন এবং কোন মামলায় তাঁদের সাক্ষ্য শোনা হবে, তা তলবে উল্লেখ করবেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (134)\nLa L. 12 novembre 2011, n. 183 ha disposto (con l'art. 25, comma 5) che la presente modifica si applica decorsi trenta giorni dalla data di entrata in vigore della legge medesima.\n---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "251",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/33/elementi/7",
+   "title_it": "Giuramento dei testimoni",
+   "text_it_current": "I testimoni sono esaminati separatamente.\nIl giudice istruttore ammonisce il testimone sulla importanza religiosa e morale del giuramento e sulle conseguenze penali delle dichiarazioni false o reticenti, e legge la formula: \"consapevole della responsabilita' che con il giuramento assumete davanti a Dio e agli uomini, giurate di dire la verita', null'altro che la verita'\".\nQuindi il testimone, in piedi, presta il giuramento pronunciando le parole: \"lo giuro\". (33) ((74))",
+   "text_it_original": "Art. 251. \n (Giuramento dei testimoni). \n \n I testimoni sono esaminati separatamente. \n \n Il giudice istruttore ammonisce il testimone sulla importanza religiosa e morale del giuramento e sulle conseguenze penali delle dichiarazioni false o reticenti, e legge la formula: \"consapevole della responsabilita' che con il giuramento assumete davanti a Dio e agli uomini, giurate di dire la verita', null'altro che la verita'\".\nQuindi il testimone, in piedi, presta il giuramento pronunciando le parole: \"lo giuro\".",
+   "text_bn": "ধারা ২৫১ — সাক্ষীদের শপথ\n\nপ্রত্যেক সাক্ষীকে আলাদাভাবে জিজ্ঞাসাবাদ করা হবে।\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক সাক্ষীকে শপথের ধর্মীয় ও নৈতিক তাৎপর্য এবং মিথ্যা বলা বা জেনে তথ্য গোপন করার ফৌজদারি পরিণতি সম্পর্কে সতর্ক করবেন। তিনি শপথবাক্য পড়বেন, “এই শপথের মাধ্যমে ঈশ্বর ও মানুষের সামনে যে দায়িত্ব নিচ্ছেন তা জেনে, শপথ করুন যে সত্য বলবেন, সত্য ছাড়া আর কিছু বলবেন না।” তারপর সাক্ষী দাঁড়িয়ে “আমি শপথ করছি” বলে শপথ নেবেন।",
+   "update_notes_it": "--------------------\nAGGIORNAMENTO (33)\nLa Corte Costituzionale, con sentenza 2 - 10 ottobre 1979, n. 117 (in G.U. 1a s.s. 17/10/1979, n. 284), ha dichiarato \"la illegittimita' costituzionale dell'art. 251, secondo comma, del codice di procedura civile, nella parte in cui, dopo le parole \"il giudice istruttore ammonisce il testimone sulla importanza religiosa...\" e dopo le parole \"consapevole della responsabilita' che con il giuramento assumete davanti a Dio...\" non e' contenuto l'inciso \"se credente\"\".251\n--------------------\nAGGIORNAMENTO (74)\nLa Corte Costituzionale, con sentenza 4 - 5 maggio 1995, n. 149 (in G.U. 1a s.s. 10/05/1995, n. 19), ha dichiarato \"l'illegittimita' costituzionale dell'art. 251, secondo comma, del codice di procedura civile:\na) nella parte in cui prevede che il giudice istruttore \"ammonisce il testimone sull'importanza religiosa, se credente, e morale del giuramento e sulle\", anziche' stabilire che il giudice istruttore \"avverte il testimone dell'obbligo di dire la verita' e delle\";\nb) nella parte in cui prevede che il giudice istruttore \"legge la formula: \"Consapevole della responsabilita' che con il giuramento assumete davanti a Dio, se credente, e agli uomini, giurate di dire la verita', null'altro che la verita'\", anziche' stabilire che il giudice istruttore \"lo invita a rendere la seguente dichiarazione: \"Consapevole della responsabilita' morale e giuridica che assumo con la mia deposizione, mi impegno a dire tutta la verita' e a non nascondere nulla di quanto e' a mia conoscenza\";\nc) nella parte in cui prevede: \"Quindi il testimone, in piedi, presta il giuramento pronunciando le parole: \"lo giuro\"\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "252",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/33/elementi/8",
+   "title_it": "Identificazione dei testimoni",
+   "text_it_current": "Il giudice istruttore richiede al testimone il nome, il cognome, la paternita', l'eta' e la professione, lo invita a dichiarare se ha rapporti di parentela, affinita', affiliazione o dipendenza con alcuna delle parti, oppure interesse nella causa.\nLe parti possono fare osservazioni sull'attendibilita' del testimone, e questi deve fornire in proposito i chiarimenti necessari. Delle osservazioni e dei chiarimenti si fa menzione nel processo verbale prima dell'audizione del testimone.",
+   "text_it_original": "Art. 252. \n (Identificazione dei testimoni). \n \n Il giudice istruttore richiede al testimone il nome, il cognome, la paternita', l'eta' e la professione, lo invita a dichiarare se ha rapporti di parentela, affinita', affiliazione o dipendenza con alcuna delle parti, oppure interesse nella causa. \n \n Le parti possono fare osservazioni sull'attendibilita' del testimone, e questi deve fornire in proposito i chiarimenti necessari. Delle osservazioni e dei chiarimenti si fa menzione nel processo verbale prima dell'audizione del testimone.",
+   "text_bn": "ধারা ২৫২ — সাক্ষীদের পরিচয় নির্ধারণ\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক সাক্ষীর নাম, পদবি, পিতার পরিচয়, বয়স ও পেশা জানতে চাইবেন। তিনি সাক্ষীকে জানাতে বলবেন যে কোনো পক্ষের সঙ্গে তাঁর রক্তসম্পর্ক, বিবাহসূত্রের সম্পর্ক, ‘affiliazione’ নামের পারিবারিক বন্ধন বা অধীনতার সম্পর্ক আছে কি না, কিংবা মামলায় তাঁর কোনো স্বার্থ আছে কি না।\n\nপক্ষগুলি সাক্ষীর বিশ্বাসযোগ্যতা নিয়ে বক্তব্য দিতে পারে। সাক্ষীকে সে বিষয়ে প্রয়োজনীয় ব্যাখ্যা দিতে হবে। সাক্ষ্য শোনার আগে ওই বক্তব্য ও ব্যাখ্যা কার্যবিবরণীতে উল্লেখ করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "253",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/33/elementi/9",
+   "title_it": "Interrogazioni e risposte",
+   "text_it_current": "Il giudice istruttore interroga il testimone sui fatti intorno ai quali e' chiamato a deporre. Puo' altresi' rivolgergli, d'ufficio o su istanza di parte, tutte le domande che ritiene utili a chiarire i fatti medesimi.\nE' vietato alle parti e al pubblico ministero di interrogare direttamente i testimoni.\nAlle risposte dei testimoni si applica la disposizione dell'articolo 231.",
+   "text_it_original": "Art. 253. \n (Interrogazioni e risposte). \n \n Il giudice istruttore interroga il testimone sui fatti intorno ai quali e' chiamato a deporre. Puo' altresi' rivolgergli, d'ufficio o su istanza di parte, tutte le domande che ritiene utili a chiarire i fatti medesimi. \n \n E' vietato alle parti e al pubblico ministero di interrogare direttamente i testimoni. \n \n Alle risposte dei testimoni si applica la disposizione dell'articolo 231.",
+   "text_bn": "ধারা ২৫৩ — সাক্ষীকে প্রশ্ন ও তাঁর উত্তর\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক সাক্ষীকে যে ঘটনাগুলি সম্পর্কে সাক্ষ্য দিতে ডাকা হয়েছে, সেগুলি নিয়ে প্রশ্ন করবেন। ওই ঘটনাগুলি স্পষ্ট করতে যে প্রশ্নগুলি উপযোগী মনে করেন, তিনি নিজ উদ্যোগে বা কোনো পক্ষের আবেদনে সেগুলিও করতে পারবেন।\n\nপক্ষগুলি ও সরকারি কৌঁসুলি সরাসরি সাক্ষীদের প্রশ্ন করতে পারবেন না।\n\nসাক্ষীদের উত্তরের ক্ষেত্রে ২৩১ ধারার বিধান প্রযোজ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "254",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/33/elementi/10",
+   "title_it": "Confronto dei testimoni",
+   "text_it_current": "Se vi sono divergenze tra le deposizioni di due o piu' testimoni, il giudice istruttore, su istanza di parte o d'ufficio, puo' disporre che essi siano messi a confronto.",
+   "text_it_original": "Art. 254. \n (Confronto dei testimoni). \n \n Se vi sono divergenze tra le deposizioni di due o piu' testimoni, il giudice istruttore, su istanza di parte o d'ufficio, puo' disporre che essi siano messi a confronto.",
+   "text_bn": "ধারা ২৫৪ — সাক্ষীদের মুখোমুখি করা\n\nদুই বা ততোধিক সাক্ষীর জবানবন্দিতে অমিল থাকলে, মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক কোনো পক্ষের আবেদনে বা নিজ উদ্যোগে তাঁদের মুখোমুখি করার আদেশ দিতে পারবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

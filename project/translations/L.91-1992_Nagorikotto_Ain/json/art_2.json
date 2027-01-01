@@ -1,0 +1,63 @@
+{
+ "id": "IT-L-91-1992-ART-2",
+ "law_urn": "urn:nir:stato:legge:1992-02-05;91",
+ "law_short": "L. 91/1992",
+ "law_name_it": "Nuove norme sulla cittadinanza",
+ "law_name_bn": "নাগরিকত্ব আইন (নাগরিকত্ব বিষয়ে নতুন বিধান)",
+ "eId": "art_2",
+ "article": "2",
+ "title_it": "Articolo 2 (senza rubrica)",
+ "title_bn": "পিতৃত্ব/মাতৃত্ব স্বীকৃতির পর নাগরিকত্ব",
+ "text_it": "1.\n Il riconoscimento o la dichiarazione giudiziale della filiazione durante la minore eta' del figlio ne determina la cittadinanza secondo le norme della presente legge. \n 2.\n Se il figlio riconosciuto o dichiarato e' maggiorenne conserva il proprio stato di cittadinanza, ma puo' dichiarare, entro un anno dal riconoscimento o dalla dichiarazione giudiziale, ovvero dalla dichiarazione di efficacia del provvedimento straniero, di eleggere la cittadinanza determinata dalla filiazione. \n 3.\n Le disposizioni del presente articolo si applicano anche ai figli per i quali la paternita' o maternita' non puo' essere dichiarata, purche' sia stato riconosciuto giudizialmente il loro diritto al mantenimento o agli alimenti.",
+ "text_bn": "১. সন্তান নাবালক থাকা অবস্থায় যদি পিতৃত্ব/মাতৃত্ব স্বীকার করা হয় বা আদালত ঘোষণা করে, তাহলে এই আইনের নিয়ম অনুযায়ী তার নাগরিকত্ব নির্ধারিত হয়।\n২. স্বীকৃত বা ঘোষিত সন্তান যদি প্রাপ্তবয়স্ক হয়, সে নিজের আগের নাগরিকত্ব রাখে; তবে স্বীকৃতি বা আদালতের ঘোষণার, অথবা বিদেশি আদেশ ইতালিতে কার্যকর ঘোষণার এক বছরের মধ্যে সে ঘোষণা দিতে পারে যে সে এই সম্পর্কসূত্রের নাগরিকত্ব বেছে নিচ্ছে।\n৩. যেসব সন্তানের পিতৃত্ব বা মাতৃত্ব ঘোষণা করা যায় না, কিন্তু আদালত তাদের ভরণপোষণ বা খোরপোশের অধিকার স্বীকার করেছে, তাদের ক্ষেত্রেও এই ধারা খাটে।",
+ "summary_bn": "পরে যদি জানা বা মানা হয় যে বাবা বা মা ইতালীয়, তাহলে নাবালক সন্তান আপনা-আপনি ইতালীয় হয়; প্রাপ্তবয়স্ক হলে এক বছরের মধ্যে নিজে বেছে নিতে হয়।",
+ "explanation_bn": "অনেক সময় বাচ্চা জন্মের সময় বাবার নাম কাগজে থাকে না। পরে বাবা গিয়ে বলেন, 'এটা আমার বাচ্চা' (একে বলে স্বীকৃতি, riconoscimento), অথবা মা মামলা করে আদালত থেকে রায় নেন যে এই লোকই বাবা।\n\nযদি বাবা ইতালীয় হন আর এই স্বীকৃতি হয় যখন বাচ্চা ১৮ বছরের নিচে, তাহলে বাচ্চা আপনা-আপনি ইতালীয় হয়ে যায়, ঠিক যেন জন্ম থেকেই বাবার পরিচয় ছিল।\n\nকিন্তু বাচ্চা যদি ততদিনে ১৮ পার হয়ে যায়, তাহলে আপনা-আপনি হয় না। তাকে নিজে এক বছরের মধ্যে কমুনে বা কনস্যুলেটে গিয়ে ঘোষণা দিতে হয়: 'আমি ইতালির নাগরিকত্ব নিতে চাই।' এক বছর পার হলে এই সহজ সুযোগ চলে যায়।\n\nউপধারা ৩: কখনো আইনি কারণে বাবার নাম ঘোষণা করা যায় না, কিন্তু আদালত বলেছে ওই লোক বাচ্চার খরচ দেবে। সেই বাচ্চারাও এই সুবিধা পায়।",
+ "problem_bn": "জন্মের পরে বাবা বা মায়ের পরিচয় প্রতিষ্ঠা হলে সন্তানের নাগরিকত্ব কী হবে, তা ঠিক করা।",
+ "applies_to_bn": "যে সন্তানের ইতালীয় বাবা বা মাকে পরে স্বীকৃতি বা আদালতের রায়ের মাধ্যমে প্রতিষ্ঠা করা হয়েছে।",
+ "consequences_bn": "নাবালক হলে সাথে সাথে নাগরিক। প্রাপ্তবয়স্ক হলে এক বছরের মধ্যে ঘোষণা না দিলে এই পথে নাগরিকত্ব পাওয়া যায় না।",
+ "what_to_do_bn": [
+  "ইতালীয় বাবা স্বীকৃতি দিলে কমুনের জন্ম নিবন্ধনে বাবার নাম যোগ করান।",
+  "সন্তান ১৮+ হলে স্বীকৃতি/রায়ের তারিখ থেকে এক বছরের মধ্যে কমুনের উফিচো স্তাতো চিভিলে বা কনস্যুলেটে নাগরিকত্ব বেছে নেওয়ার ঘোষণা দিন।",
+  "বিদেশি আদালতের রায় হলে আগে ইতালিতে সেটা কার্যকর (riconoscimento della sentenza) করান।"
+ ],
+ "examples_bn": [
+  "বাংলাদেশি নাসরিনের ছেলে ব্রেশাতে জন্মেছে, কাগজে বাবার নাম ছিল না। ছেলের ৫ বছর বয়সে ইতালীয় বাবা মার্কো কমুনে গিয়ে স্বীকৃতি দিলেন। ছেলে সেই দিন থেকে ইতালীয় নাগরিক।",
+  "একই ঘটনা যদি ছেলের ২০ বছর বয়সে হয়, ছেলেকে এক বছরের মধ্যে নিজে কমুনে গিয়ে ঘোষণা দিতে হবে, নইলে সে বাংলাদেশিই থাকবে।"
+ ],
+ "deadlines": [
+  "প্রাপ্তবয়স্ক সন্তান: স্বীকৃতি/আদালতের রায়/বিদেশি রায় কার্যকরের তারিখ থেকে ১ বছর"
+ ],
+ "keywords_it": [
+  "riconoscimento del figlio",
+  "dichiarazione giudiziale della filiazione",
+  "elezione della cittadinanza",
+  "figlio naturale",
+  "mantenimento",
+  "alimenti"
+ ],
+ "keywords_bn": [
+  "সন্তান স্বীকৃতি",
+  "পিতৃত্ব মামলা",
+  "নাগরিকত্ব বেছে নেওয়া",
+  "ভরণপোষণ",
+  "খোরপোশ"
+ ],
+ "related": [
+  "L. 91/1992 art. 1",
+  "L. 91/1992 art. 23"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art2",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

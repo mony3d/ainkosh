@@ -1,0 +1,13 @@
+[
+ {"it":"condizione sospensiva","bn":"স্থগিতকারী শর্ত","note":"শর্ত পূরণ হলে তবে দান কার্যকর"},
+ {"it":"condizione risolutiva","bn":"অবসানকারী শর্ত","note":"এখনই কার্যকর, শর্ত পূরণ হলে শেষ"},
+ {"it":"idonea garanzia","bn":"উপযুক্ত জামানত","note":"ব্যাংক গ্যারান্টি, বন্ধক, জামিনদার ইত্যাদি"},
+ {"it":"onerato","bn":"দানের দায় যার ঘাড়ে","note":"নির্দিষ্ট দান দিতে বাধ্য ওয়ারিশ/প্রাপক"},
+ {"it":"termine finale","bn":"শেষ-সময়সীমা","note":""},
+ {"it":"amministratore dell'eredità","bn":"উত্তরাধিকার-সম্পত্তির প্রশাসক","note":""},
+ {"it":"sostituzione (testamentaria)","bn":"বিকল্প ওয়ারিশ নিয়োগ","note":""},
+ {"it":"diritto di accrescimento","bn":"অংশবৃদ্ধির অধিকার","note":"একজন না পেলে তার অংশ অন্যদের ভাগে যোগ"},
+ {"it":"presunto erede legittimo","bn":"সম্ভাব্য আইনগত ওয়ারিশ","note":""},
+ {"it":"giusti motivi","bn":"ন্যায্য কারণ","note":""},
+ {"it":"nascituro / non concepito / concepito","bn":"অনাগত সন্তান / গর্ভে না আসা সন্তান / গর্ভস্থ সন্তান","note":""}
+]

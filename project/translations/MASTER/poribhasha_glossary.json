@@ -1,0 +1,972 @@
+{
+ "_about": "স্থায়ী পরিভাষা তালিকা: ইতালিয়ান আইনি শব্দ = একমাত্র বাংলা শব্দ। সব অনুবাদে এই শব্দই ব্যবহার হবে। নতুন শব্দ যোগ করার আগে ফাইলটা আবার পড়ুন, শুধু নতুন শব্দ যোগ করুন, পুরোনোটা বদলাবেন না।",
+ "_format": "it: ইতালিয়ান শব্দ; bn: স্থির বাংলা শব্দ; note: দরকার হলে ছোট ব্যাখ্যা; domain: কোন আইনে প্রথম এসেছে",
+ "terms": [
+  {
+   "it": "impresa di assicurazione",
+   "bn": "বীমা প্রতিষ্ঠান",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "riassicurazione",
+   "bn": "পুনর্বীমা",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "bilancio (di esercizio)",
+   "bn": "(বার্ষিক) আর্থিক বিবরণী",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "bilancio consolidato",
+   "bn": "একীভূত আর্থিক বিবরণী",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "nota integrativa",
+   "bn": "পরিপূরক টীকা",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "relazione sulla gestione",
+   "bn": "ব্যবস্থাপনা প্রতিবেদন",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "amministratori",
+   "bn": "পরিচালকবৃন্দ",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "società di revisione",
+   "bn": "নিরীক্ষা প্রতিষ্ঠান",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "impresa controllante / controllata",
+   "bn": "নিয়ন্ত্রক প্রতিষ্ঠান / নিয়ন্ত্রিত প্রতিষ্ঠান",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "sinistro",
+   "bn": "দাবি (ক্ষতির ঘটনা)",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "ramo (vita / danni)",
+   "bn": "শাখা (জীবনবীমা / ক্ষতিবীমা)",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "portafoglio assicurativo",
+   "bn": "বীমা পোর্টফোলিও",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "regolamento",
+   "bn": "প্রবিধান",
+   "note": "সরকারি বিধিমালা। 'regolamento di attuazione' = বাস্তবায়ন প্রবিধান",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "statuto",
+   "bn": "গঠনতন্ত্র",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "vigilanza",
+   "bn": "তদারকি",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "principi contabili internazionali",
+   "bn": "আন্তর্জাতিক হিসাবমান (IFRS)",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "Stato membro",
+   "bn": "সদস্যরাষ্ট্র (ইউরোপীয় ইউনিয়নের)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "codice civile",
+   "bn": "দেওয়ানি বিধি",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "codice penale",
+   "bn": "দণ্ডবিধি",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "decreto legislativo (D.Lgs.)",
+   "bn": "আইনসম্মত ডিক্রি",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "decreto-legge (D.L.)",
+   "bn": "জরুরি আইন-ডিক্রি",
+   "note": "সরকার জরুরি ভিত্তিতে জারি করে, ৬০ দিনের মধ্যে সংসদকে আইনে রূপ দিতে হয়",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "testo unico",
+   "bn": "সমন্বিত আইন",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "comma",
+   "bn": "উপধারা",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "articolo",
+   "bn": "ধারা",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "straniero",
+   "bn": "বিদেশি",
+   "note": "এই আইনে: ইউরোপীয় ইউনিয়নের বাইরের দেশের নাগরিক বা রাষ্ট্রহীন ব্যক্তি",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "apolide",
+   "bn": "রাষ্ট্রহীন ব্যক্তি",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "cittadino",
+   "bn": "নাগরিক",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "cittadinanza",
+   "bn": "নাগরিকত্ব",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "permesso di soggiorno",
+   "bn": "বসবাসের অনুমতিপত্র (পারমেসো)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "permesso di soggiorno UE per soggiornanti di lungo periodo",
+   "bn": "দীর্ঘমেয়াদি বাসিন্দার ইইউ বসবাস অনুমতিপত্র (কার্তা দি সজর্নো)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "carta di soggiorno",
+   "bn": "বসবাস কার্ড",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "rinnovo",
+   "bn": "নবায়ন",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "rilascio",
+   "bn": "প্রদান (জারি)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "revoca",
+   "bn": "প্রত্যাহার (বাতিল)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "rifiuto",
+   "bn": "প্রত্যাখ্যান",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "visto (d'ingresso)",
+   "bn": "ভিসা (প্রবেশ ভিসা)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "nulla osta",
+   "bn": "অনাপত্তিপত্র (নুল্লা অস্তা)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "ingresso",
+   "bn": "প্রবেশ",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "soggiorno",
+   "bn": "বসবাস",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "regolarmente soggiornante",
+   "bn": "বৈধভাবে বসবাসকারী",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "soggiorno irregolare / clandestino",
+   "bn": "অবৈধ বসবাস",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "respingimento",
+   "bn": "সীমান্ত থেকে ফেরত পাঠানো",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "espulsione",
+   "bn": "বহিষ্কার",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "accompagnamento alla frontiera",
+   "bn": "পুলিশ পাহারায় সীমান্তে পৌঁছে দেওয়া",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "rimpatrio",
+   "bn": "নিজ দেশে ফেরত পাঠানো (প্রত্যাবাসন)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "rimpatrio volontario assistito",
+   "bn": "সহায়তাসহ স্বেচ্ছায় দেশে ফেরা",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "trattenimento",
+   "bn": "আটক রাখা",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "CPR (centro di permanenza per i rimpatri)",
+   "bn": "প্রত্যাবাসন আটককেন্দ্র (CPR)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "divieto di reingresso",
+   "bn": "পুনঃপ্রবেশ নিষেধাজ্ঞা",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "questore / questura",
+   "bn": "পুলিশ প্রধান (কোয়েস্তোরে) / পুলিশ সদর দপ্তর (কোয়েস্তুরা)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "prefetto / prefettura",
+   "bn": "প্রিফেক্ট / প্রিফেকচার (প্রেফেত্তুরা, সরকারের প্রাদেশিক কার্যালয়)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "sportello unico per l'immigrazione",
+   "bn": "অভিবাসন একক সেবাকেন্দ্র (স্পোর্তেল্লো উনিকো)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "rappresentanza diplomatica o consolare",
+   "bn": "দূতাবাস বা কনস্যুলেট",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "Ministero dell'interno",
+   "bn": "স্বরাষ্ট্র মন্ত্রণালয়",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "Ministero del lavoro e delle politiche sociali",
+   "bn": "শ্রম ও সমাজনীতি মন্ত্রণালয়",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "Presidente del Consiglio dei ministri",
+   "bn": "প্রধানমন্ত্রী (মন্ত্রিপরিষদের সভাপতি)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "Costituzione",
+   "bn": "সংবিধান",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "diritti fondamentali",
+   "bn": "মৌলিক অধিকার",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "parità di trattamento",
+   "bn": "সমান আচরণ",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "reciprocità",
+   "bn": "পারস্পরিকতা (দুই দেশের সমান সুবিধা)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "tutela giurisdizionale",
+   "bn": "আদালতের সুরক্ষা",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "pubblica amministrazione",
+   "bn": "সরকারি প্রশাসন",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "pubblico ufficiale",
+   "bn": "সরকারি কর্মকর্তা",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "autorità giudiziaria",
+   "bn": "বিচার কর্তৃপক্ষ",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "autorità di pubblica sicurezza",
+   "bn": "জননিরাপত্তা কর্তৃপক্ষ (পুলিশ)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "ordine pubblico",
+   "bn": "জনশৃঙ্খলা",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "sicurezza dello Stato / sicurezza nazionale",
+   "bn": "রাষ্ট্রের নিরাপত্তা / জাতীয় নিরাপত্তা",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "pericolosità sociale",
+   "bn": "সমাজের জন্য বিপজ্জনকতা",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "flussi d'ingresso / decreto flussi",
+   "bn": "প্রবেশ কোটা / কোটা ডিক্রি (ডেক্রেতো ফ্লুসি)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "lavoro subordinato",
+   "bn": "চাকরি (অধীনস্থ কাজ)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "lavoro autonomo",
+   "bn": "স্বনিযুক্ত কাজ",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "lavoro stagionale",
+   "bn": "মৌসুমি কাজ",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "datore di lavoro",
+   "bn": "মালিক (নিয়োগকর্তা)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "lavoratore",
+   "bn": "শ্রমিক (কর্মী)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "contratto di soggiorno",
+   "bn": "বসবাস চুক্তি",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "ricongiungimento familiare",
+   "bn": "পরিবার পুনর্মিলন (ফ্যামিলি ভিসা)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "coesione familiare",
+   "bn": "পারিবারিক একত্রবাস",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "familiare a carico",
+   "bn": "নির্ভরশীল পরিবার-সদস্য",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "minore / minore straniero non accompagnato",
+   "bn": "নাবালক / সঙ্গীহীন বিদেশি নাবালক",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "idoneità alloggiativa",
+   "bn": "বাসস্থান উপযুক্ততার সনদ",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "reddito",
+   "bn": "আয়",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "assegno sociale",
+   "bn": "সামাজিক ভাতা",
+   "note": "পরিবার পুনর্মিলন ও দীর্ঘমেয়াদি অনুমতিপত্রে ন্যূনতম আয়ের মাপকাঠি",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "accordo di integrazione",
+   "bn": "সমাজে একীভূত হওয়ার চুক্তি",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "protezione speciale",
+   "bn": "বিশেষ সুরক্ষা",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "protezione internazionale / asilo / rifugiato",
+   "bn": "আন্তর্জাতিক সুরক্ষা / আশ্রয় / শরণার্থী",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "protezione sociale",
+   "bn": "সামাজিক সুরক্ষা",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "sfruttamento lavorativo / caporalato",
+   "bn": "শ্রম শোষণ / অবৈধ দালালি (কাপোরালাতো)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "ricorso",
+   "bn": "আপিল (আবেদন-চ্যালেঞ্জ)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "giudice di pace",
+   "bn": "শান্তি-বিচারক (জুদিচে দি পাচে)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "tribunale",
+   "bn": "আদালত (ত্রিবুনালে)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "TAR (tribunale amministrativo regionale)",
+   "bn": "আঞ্চলিক প্রশাসনিক আদালত (TAR)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "Corte di cassazione",
+   "bn": "সর্বোচ্চ আপিল আদালত (কাসাৎসিওনে)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "convalida",
+   "bn": "বৈধতা অনুমোদন (আদালতের)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "reato / delitto / contravvenzione",
+   "bn": "অপরাধ / গুরুতর অপরাধ / লঘু অপরাধ",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "reclusione / arresto",
+   "bn": "কারাদণ্ড / স্বল্পমেয়াদি কারাদণ্ড (লঘু অপরাধে)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "multa / ammenda",
+   "bn": "অর্থদণ্ড (গুরুতর অপরাধে) / অর্থদণ্ড (লঘু অপরাধে)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "sanzione amministrativa",
+   "bn": "প্রশাসনিক জরিমানা",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "condanna / sentenza",
+   "bn": "দণ্ডাদেশ / রায়",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "procedimento penale",
+   "bn": "ফৌজদারি মামলা",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "difensore / avvocato",
+   "bn": "আইনজীবী",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "patrocinio a spese dello Stato",
+   "bn": "সরকারি খরচে আইনি সহায়তা",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "interprete",
+   "bn": "দোভাষী",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "Servizio sanitario nazionale (SSN)",
+   "bn": "জাতীয় স্বাস্থ্যসেবা (SSN)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "iscrizione anagrafica / residenza",
+   "bn": "পৌর নিবন্ধন / রেসিডেনৎসা (বাসিন্দা নিবন্ধন)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "codice fiscale",
+   "bn": "কর নম্বর (কোদিচে ফিসকালে)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "ricevuta (della domanda)",
+   "bn": "আবেদনের রসিদ (রিচেভুতা)",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "rilievi fotodattiloscopici",
+   "bn": "ছবি ও আঙুলের ছাপ নেওয়া",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "Carta blu UE",
+   "bn": "ইইউ ব্লু কার্ড",
+   "domain": "D.Lgs. 286/1998"
+  },
+  {
+   "it": "accordo / convenzione internazionale",
+   "bn": "আন্তর্জাতিক চুক্তি / আন্তর্জাতিক কনভেনশন",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "regioni / province autonome",
+   "bn": "অঞ্চল (রেজিওনে) / স্বায়ত্তশাসিত প্রদেশ",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "comune",
+   "bn": "পৌরসভা (কমুনে)",
+   "domain": "সাধারণ"
+  },
+  {
+   "it": "intermediario assicurativo",
+   "bn": "বীমা মধ্যস্থতাকারী",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "agente di assicurazione",
+   "bn": "বীমা এজেন্ট",
+   "domain": "D.Lgs. 209/2005",
+   "note": "বীমা কোম্পানির পক্ষে কাজ করে"
+  },
+  {
+   "it": "broker / mediatore di assicurazione",
+   "bn": "ব্রোকার",
+   "domain": "D.Lgs. 209/2005",
+   "note": "গ্রাহকের পক্ষে কাজ করে"
+  },
+  {
+   "it": "produttore diretto",
+   "bn": "সরাসরি প্রতিনিধি",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "intermediario a titolo accessorio",
+   "bn": "আনুষঙ্গিক বীমা মধ্যস্থতাকারী",
+   "domain": "D.Lgs. 209/2005",
+   "note": "দোকান, ডিলার, ট্রাভেল এজেন্সি"
+  },
+  {
+   "it": "RUI (Registro unico degli intermediari)",
+   "bn": "মধ্যস্থতাকারীদের একক রেজিস্টার (RUI)",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "distribuzione assicurativa",
+   "bn": "বীমা বিতরণ",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "cancellazione (dal registro)",
+   "bn": "নিবন্ধন বাতিল",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "radiazione",
+   "bn": "রেজিস্টার থেকে নাম কাটা (স্থায়ী বহিষ্কার)",
+   "domain": "D.Lgs. 209/2005",
+   "note": "\"বহিষ্কার\" একা শুধু espulsione-এর জন্য (দেশ থেকে বের করে দেওয়া)"
+  },
+  {
+   "it": "reiscrizione",
+   "bn": "পুনঃনিবন্ধন",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "requisiti di onorabilità",
+   "bn": "সুনামের শর্ত",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "prova di idoneità",
+   "bn": "যোগ্যতা পরীক্ষা",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "polizza RC professionale",
+   "bn": "পেশাগত দায়-বীমা",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "riserve tecniche",
+   "bn": "কারিগরি সংরক্ষিত তহবিল",
+   "domain": "D.Lgs. 209/2005",
+   "note": "ভবিষ্যৎ দাবির জন্য রাখা টাকা"
+  },
+  {
+   "it": "riscatto",
+   "bn": "আগাম নগদায়ন",
+   "domain": "D.Lgs. 209/2005",
+   "note": "জীবনবীমা ভেঙে টাকা তোলা"
+  },
+  {
+   "it": "recesso",
+   "bn": "প্রত্যাহার",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "reclamo",
+   "bn": "অভিযোগ",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "premio",
+   "bn": "প্রিমিয়াম",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "contraente",
+   "bn": "চুক্তিকারী",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "revisione legale",
+   "bn": "আইনগত নিরীক্ষা",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "condanna irrevocabile",
+   "bn": "চূড়ান্ত দণ্ডাদেশ",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "riabilitazione",
+   "bn": "পুনর্বাসন",
+   "domain": "D.Lgs. 209/2005",
+   "note": "আদালতের আদেশে সাজার প্রভাব মুছে যাওয়া"
+  },
+  {
+   "it": "fallimento",
+   "bn": "দেউলিয়া",
+   "domain": "D.Lgs. 209/2005"
+  },
+  {
+   "it": "concessione della cittadinanza",
+   "bn": "নাগরিকত্ব মঞ্জুর",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "acquisto della cittadinanza",
+   "bn": "নাগরিকত্ব অর্জন",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "riacquisto della cittadinanza",
+   "bn": "নাগরিকত্ব ফিরে পাওয়া",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "rinuncia alla cittadinanza",
+   "bn": "নাগরিকত্ব ত্যাগ",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "perdita della cittadinanza",
+   "bn": "নাগরিকত্ব হারানো",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "revoca della cittadinanza",
+   "bn": "নাগরিকত্ব প্রত্যাহার (বাতিল)",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "riconoscimento della cittadinanza",
+   "bn": "নাগরিকত্বের স্বীকৃতি",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "cittadino per nascita",
+   "bn": "জন্মসূত্রে নাগরিক",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "giuramento",
+   "bn": "শপথ",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "residenza legale",
+   "bn": "বৈধ বসবাস",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "coniuge",
+   "bn": "স্বামী/স্ত্রী",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "adozione",
+   "bn": "দত্তক",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "ascendente / discendente in linea retta",
+   "bn": "সরাসরি রক্তের পূর্বপুরুষ / বংশধর",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "maggiore età / maggiorenne",
+   "bn": "প্রাপ্তবয়স্কতা (১৮ বছর) / প্রাপ্তবয়স্ক",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "Consiglio di Stato",
+   "bn": "রাষ্ট্রীয় পরিষদ (কনসিলিও দি স্তাতো)",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "Presidente della Repubblica",
+   "bn": "রাষ্ট্রপতি",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "ufficiale dello stato civile",
+   "bn": "সিভিল রেজিস্ট্রি কর্মকর্তা (স্তাতো চিভিলে)",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "sindaco",
+   "bn": "মেয়র (সিন্দাকো)",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "istanza / domanda",
+   "bn": "আবেদন",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "dichiarazione",
+   "bn": "ঘোষণা",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "separazione personale dei coniugi",
+   "bn": "স্বামী-স্ত্রীর আইনগত পৃথক বসবাস (সেপারাৎসিওনে)",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "scioglimento del matrimonio / divorzio",
+   "bn": "বিয়ে বিচ্ছেদ / তালাক",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "cause ostative",
+   "bn": "বাধা (প্রতিবন্ধক কারণ)",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "sentenza definitiva / passaggio in giudicato",
+   "bn": "চূড়ান্ত রায় / রায় চূড়ান্ত হওয়া",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "notifica",
+   "bn": "আনুষ্ঠানিকভাবে জানানো (নোটিফিকা)",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "trascrizione / annotazione",
+   "bn": "রেজিস্টারে তোলা / রেজিস্টারে টীকা",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "contributo",
+   "bn": "ফি (সরকারি চাঁদা)",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "marca da bollo",
+   "bn": "সরকারি স্ট্যাম্প (মার্কা দা বোল্লো)",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "rifugiato (status di)",
+   "bn": "শরণার্থী মর্যাদা",
+   "domain": "L. 91/1992"
+  },
+  {
+   "it": "licenziamento",
+   "bn": "ছাঁটাই",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "licenziamento illegittimo / nullo",
+   "bn": "বেআইনি ছাঁটাই / বাতিল ছাঁটাই",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "reintegrazione (nel posto di lavoro)",
+   "bn": "চাকরি ফেরত (পুনর্বহাল)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "indennità risarcitoria",
+   "bn": "ক্ষতিপূরণ",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "giusta causa",
+   "bn": "গুরুতর কারণ (জুস্তা কাউজা)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "giustificato motivo soggettivo / oggettivo",
+   "bn": "ব্যক্তিগত ন্যায্য কারণ / বস্তুগত (অর্থনৈতিক) ন্যায্য কারণ",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "impugnazione del licenziamento",
+   "bn": "ছাঁটাইয়ে লিখিত আপত্তি",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "sanzione disciplinare",
+   "bn": "শৃঙ্খলামূলক শাস্তি",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "contestazione disciplinare",
+   "bn": "লিখিত অভিযোগ (কন্তেস্তাৎসিওনে)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "sindacato / associazione sindacale",
+   "bn": "ইউনিয়ন (শ্রমিক সংগঠন)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "RSA / RSU",
+   "bn": "প্রতিষ্ঠানের ইউনিয়ন প্রতিনিধিত্ব (RSA) / একক ইউনিয়ন প্রতিনিধিত্ব (RSU)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "contratto collettivo (CCNL)",
+   "bn": "সমষ্টিগত শ্রমচুক্তি (জাতীয় হলে CCNL)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "sciopero",
+   "bn": "ধর্মঘট",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "condotta antisindacale",
+   "bn": "ইউনিয়ন-বিরোধী আচরণ",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "mansioni",
+   "bn": "কাজের ধরন (মানসিওনি)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "trasferimento",
+   "bn": "বদলি",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "Ispettorato del lavoro (ITL/INL)",
+   "bn": "শ্রম পরিদর্শক দপ্তর",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "unità produttiva",
+   "bn": "উৎপাদন ইউনিট (শাখা/কারখানা)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "retribuzione",
+   "bn": "বেতন",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "permesso retribuito / non retribuito",
+   "bn": "বেতনসহ ছুটি / বেতন ছাড়া ছুটি",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "aspettativa",
+   "bn": "অবৈতনিক দীর্ঘ ছুটি (আসপেত্তাতিভা)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "assemblea",
+   "bn": "শ্রমিক সভা",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "videosorveglianza / controllo a distanza",
+   "bn": "ভিডিও নজরদারি / দূর থেকে নিয়ন্ত্রণ",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "visita fiscale",
+   "bn": "অসুস্থতা যাচাইয়ের সরকারি পরিদর্শন (ভিজিতা ফিসকালে)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "istituto di patronato",
+   "bn": "প্যাট্রোনাতো (শ্রমিক সহায়তা প্রতিষ্ঠান)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "discriminazione",
+   "bn": "বৈষম্য",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "pretore / giudice del lavoro",
+   "bn": "বিচারক (প্রেতোরে, এখন শ্রম আদালতের বিচারক)",
+   "domain": "L. 300/1970"
+  },
+  {
+   "it": "dimissioni",
+   "bn": "পদত্যাগ",
+   "domain": "L. 300/1970"
+  }
+ ]
+}

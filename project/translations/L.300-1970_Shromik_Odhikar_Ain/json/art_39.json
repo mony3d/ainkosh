@@ -1,0 +1,53 @@
+{
+ "id": "IT-L-300-1970-ART-39",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_39",
+ "article": "39",
+ "title_it": "(Versamento delle ammende al Fondo adeguamento pensioni)",
+ "title_bn": "অর্থদণ্ডের টাকা পেনশন তহবিলে",
+ "text_it": "(Versamento delle ammende al Fondo adeguamento pensioni)\n L'importo delle ammende e' versato al Fondo adeguamento pensioni dei lavoratori.",
+ "text_bn": "অর্থদণ্ডের টাকা শ্রমিকদের পেনশন সমন্বয় তহবিলে জমা হয়।",
+ "summary_bn": "এই আইনের জরিমানার টাকা শ্রমিকদের পেনশন তহবিলে যায়।",
+ "explanation_bn": "মালিক এই আইন ভেঙে যে অর্থদণ্ড দেয়, সেই টাকা সাধারণ সরকারি কোষাগারে না গিয়ে শ্রমিকদের পেনশন তহবিলে (INPS) যায়। মানে শাস্তির টাকা শ্রমিকদের কাজেই লাগে। আপনি ব্যক্তিগতভাবে এই টাকা পান না।",
+ "problem_bn": "শাস্তির টাকা শ্রমিক কল্যাণে ব্যবহার।",
+ "applies_to_bn": "প্রযোজ্য নয় (প্রশাসনিক বিধান)",
+ "consequences_bn": "প্রযোজ্য নয়",
+ "what_to_do_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "examples_bn": [
+  "এক মালিক বেআইনি তল্লাশির জন্য ১,০০০ ইউরো অর্থদণ্ড দিল; টাকাটা INPS-এর পেনশন তহবিলে গেল।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "fondo adeguamento pensioni",
+  "ammende"
+ ],
+ "keywords_bn": [
+  "পেনশন তহবিল",
+  "জরিমানার টাকা"
+ ],
+ "related": [
+  "L. 300/1970 art. 16",
+  "L. 300/1970 art. 38"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art39",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

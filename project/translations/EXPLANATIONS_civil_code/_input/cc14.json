@@ -1,0 +1,204 @@
+{
+ "500": {
+  "article": "500",
+  "title_it": "Termine per la liquidazione",
+  "title_bn_old": "সম্পদ অবসায়নের সময়সীমা",
+  "repealed": false,
+  "text_it_vigente": "L'autorita' giudiziaria, su istanza di alcuno dei creditori o legatari, puo' assegnare un termine all'erede per liquidare le attivita' ereditarie e per formare lo stato di graduazione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Termine per la liquidazione). \n \n L'autorita' giudiziaria, su istanza di alcuno dei creditori o legatari, puo' assegnare un termine all'erede per liquidare le attivita' ereditarie e per formare lo stato di graduazione."
+ },
+ "501": {
+  "article": "501",
+  "title_it": "Reclami",
+  "title_bn_old": "আপত্তি",
+  "repealed": false,
+  "text_it_vigente": "Compiuto lo stato di graduazione, il notaio ne da' avviso con raccomandata ai creditori e legatari di cui e' noto il domicilio o la residenza, e provvede alla pubblicazione di un estratto dello stato nel foglio degli annunzi legali della provincia. Trascorsi senza reclami trenta giorni dalla data di questa pubblicazione, lo stato di graduazione diviene definitivo.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Reclami) \n \n Compiuto lo stato di graduazione, il notaio ne da' avviso con raccomandata ai creditori e legatari di cui e' noto il domicilio o la residenza, e provvede alla pubblicazione di un estratto dello stato nel foglio degli annunzi legali della provincia. Trascorsi senza reclami trenta giorni dalla data di questa pubblicazione, lo stato di graduazione diviene definitivo."
+ },
+ "502": {
+  "article": "502",
+  "title_it": "Pagamento dei creditori e dei legatari",
+  "title_bn_old": "পাওনাদার ও উইলসূত্রে সম্পদপ্রাপকদের পরিশোধ",
+  "repealed": false,
+  "text_it_vigente": "Divenuto definitivo lo stato di graduazione o passata in giudicato la sentenza che pronunzia sui reclami, l'erede deve soddisfare i creditori e i legatari in conformita' dello stato medesimo. Questo costituisce titolo esecutivo contro l'erede. \n La collocazione dei crediti condizionali non impedisce il pagamento dei creditori posteriori, sempre che questi diano cauzione. \n I creditori e i legatari che non si sono presentati hanno azione contro l'erede solo nei limiti della somma che residua dopo il pagamento dei creditori e dei legatari collocati nello stato di graduazione. Questa azione si prescrive in tre anni dal giorno in cui lo stato e' divenuto definitivo o e' passata in giudicato la sentenza che ha pronunziato sui reclami, salvo che il credito sia anteriormente prescritto.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Pagamento dei creditori e dei legatari). \n \n Divenuto definitivo lo stato di graduazione o passata in giudicato la sentenza che pronunzia sui reclami, l'erede deve soddisfare i creditori e i legatari in conformita' dello stato medesimo. Questo costituisce titolo esecutivo contro l'erede. \n \n La collocazione dei crediti condizionali non impedisce il pagamento dei creditori posteriori, sempre che questi diano cauzione. \n \n I creditori e i legatari che non si sono presentati hanno azione contro l'erede solo nei limiti della somma che residua dopo il pagamento dei creditori e dei legatari collocati nello stato di graduazione. Questa azione si prescrive in tre anni dal giorno in cui lo stato e' divenuto definitivo o e' passata in giudicato la sentenza che ha pronunziato sui reclami, salvo che il credito sia anteriormente prescritto."
+ },
+ "503": {
+  "article": "503",
+  "title_it": "Liquidazione promossa dall'erede",
+  "title_bn_old": "উত্তরাধিকারীর উদ্যোগে অবসায়ন",
+  "repealed": false,
+  "text_it_vigente": "Anche quando non vi e' opposizione di creditori o di legatari, l'erede puo' valersi della procedura di liquidazione prevista dagli articoli precedenti. \n Il pagamento fatto a creditori privilegiati o ipotecari non impedisce all'erede di valersi di questa procedura.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Liquidazione promossa dall'erede). \n \n Anche quando non vi e' opposizione di creditori o di legatari, l'erede puo' valersi della procedura di liquidazione prevista dagli articoli precedenti. \n \n Il pagamento fatto a creditori privilegiati o ipotecari non impedisce all'erede di valersi di questa procedura."
+ },
+ "504": {
+  "article": "504",
+  "title_it": "Liquidazione nel caso di piu' eredi",
+  "title_bn_old": "একাধিক উত্তরাধিকারীর ক্ষেত্রে অবসায়ন",
+  "repealed": false,
+  "text_it_vigente": "Se vi sono piu' eredi con beneficio d'inventario, ciascuno puo' promuovere la liquidazione; ma deve convocare i propri coeredi davanti al notaio nel termine che questi ha stabilito per la dichiarazione dei crediti. I coeredi che non si presentano sono rappresentati nella liquidazione dal notaio.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Liquidazione nel caso di piu' eredi) \n \n Se vi sono piu' eredi con beneficio d'inventario, ciascuno puo' promuovere la liquidazione; ma deve convocare i propri coeredi davanti al notaio nel termine che questi ha stabilito per la dichiarazione dei crediti. I coeredi che non si presentano sono rappresentati nella liquidazione dal notaio."
+ },
+ "505": {
+  "article": "505",
+  "title_it": "Decadenza dal beneficio",
+  "title_bn_old": "তালিকার সুবিধা হারানো",
+  "repealed": false,
+  "text_it_vigente": "L'erede che, in caso di opposizione, non osserva le norme stabilite dall'art. 498 o non compie la liquidazione o lo stato di graduazione nel termine stabilito dall'art. 500, decade dal beneficio d'inventario. \n Parimenti decade dal beneficio d'inventario l'erede che, nel caso previsto dall'art. 503, dopo l'invito ai creditori di presentare le dichiarazioni di credito, esegue pagamenti prima che sia definita la procedura di liquidazione o non osserva il termine che gli e' stato prefisso a norma dell'art. 500. \n La decadenza non si verifica quando si tratta di pagamenti a favore di creditori privilegiati o ipotecari. \n In ogni caso la decadenza dal beneficio d'inventario puo' essere fatta valere solo dai creditori del defunto e dai legatari.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Decadenza dal beneficio). \n \n L'erede che, in caso di opposizione, non osserva le norme stabilite dall'art. 498 o non compie la liquidazione o lo stato di graduazione nel termine stabilito dall'art. 500, decade dal beneficio d'inventario. \n \n Parimenti decade dal beneficio d'inventario l'erede che, nel caso previsto dall'art. 503, dopo l'invito ai creditori di presentare le dichiarazioni di credito, esegue pagamenti prima che sia definita la procedura di liquidazione o non osserva il termine che gli e' stato prefisso a norma dell'art. 500. \n \n La decadenza non si verifica quando si tratta di pagamenti a favore di creditori privilegiati o ipotecari. \n \n In ogni caso la decadenza dal beneficio d'inventario puo' essere fatta valere solo dai creditori del defunto e dai legatari."
+ },
+ "506": {
+  "article": "506",
+  "title_it": "Procedure individuali",
+  "title_bn_old": "পৃথক কার্যধারা",
+  "repealed": false,
+  "text_it_vigente": "Eseguita la pubblicazione prescritta dal terzo comma dell'art. 498, non possono essere promosse procedure esecutive a istanza dei creditori. Possono tuttavia essere continuate quelle in corso, ma la parte di prezzo che residua dopo il pagamento dei creditori privilegiati e ipotecari deve essere distribuita in base allo stato di graduazione previsto dall'art. 499. \n I crediti a termine diventano esigibili. Resta tuttavia il beneficio del termine, quando il credito e' munito di garanzia reale su beni la cui alienazione non si renda necessaria ai fini della liquidazione, e la garanzia stessa e' idonea ad assicurare il soddisfacimento integrale del credito. \n Dalla data di pubblicazione dell'invito ai creditori previsto dal terzo comma dell'art. 498 e' sospeso il decorso degl'interessi dei crediti chirografari. I creditori tuttavia hanno diritto, compiuta la liquidazione, al collocamento degli interessi sugli eventuali residui.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Procedure individuali). \n \n Eseguita la pubblicazione prescritta dal terzo comma dell'art. 498, non possono essere promosse procedure esecutive a istanza dei creditori. Possono tuttavia essere continuate quelle in corso, ma la parte di prezzo che residua dopo il pagamento dei creditori privilegiati e ipotecari deve essere distribuita in base allo stato di graduazione previsto dall'art. 499. \n \n I crediti a termine diventano esigibili. Resta tuttavia il beneficio del termine, quando il credito e' munito di garanzia reale su beni la cui alienazione non si renda necessaria ai fini della liquidazione, e la garanzia stessa e' idonea ad assicurare il soddisfacimento integrale del credito. \n \n Dalla data di pubblicazione dell'invito ai creditori previsto dal terzo comma dell'art. 498 e' sospeso il decorso degl'interessi dei crediti chirografari. I creditori tuttavia hanno diritto, compiuta la liquidazione, al collocamento degli interessi sugli eventuali residui."
+ },
+ "507": {
+  "article": "507",
+  "title_it": "Rilascio dei beni ai creditori e ai legatari",
+  "title_bn_old": "পাওনাদার ও উইলসূত্রে সম্পদপ্রাপকদের অনুকূলে সম্পদ সমর্পণ",
+  "repealed": false,
+  "text_it_vigente": "L'erede, non oltre un mese dalla scadenza del termine stabilito per presentare le dichiarazioni di credito, se non ha provveduto ad alcun atto di liquidazione, puo' rilasciare tutti i beni ereditari a favore dei creditori e dei legatari. \n A tal fine l'erede deve, nelle forme indicate dall'articolo 498, dare avviso ai creditori e ai legatari dei quali e' noto il domicilio o la residenza; deve iscrivere la dichiarazione di rilascio nel registro delle successioni, annotarla in margine alla trascrizione prescritta dal secondo comma dell'art. 484, e trascriverla presso gli uffici dei registri immobiliari dei luoghi in cui si trovano gli immobili ereditari e presso gli uffici dove sono registrati i beni mobili. \n Dal momento in cui e' trascritta la dichiarazione di rilascio, gli atti di disposizione dei beni ereditari compiuti dall'erede sono senza effetto rispetto ai creditori e ai legatari. \n L'erede deve consegnare i beni al curatore nominato secondo le norme dell'articolo seguente. Eseguita la consegna, egli resta liberato da ogni responsabilita' per i debiti ereditari.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Rilascio dei beni ai creditori e ai legatari). \n \n L'erede, non oltre un mese dalla scadenza del termine stabilito per presentare le dichiarazioni di credito, se non ha provveduto ad alcun atto di liquidazione, puo' rilasciare tutti i beni ereditari a favore dei creditori e dei legatari. \n \n A tal fine l'erede deve, nelle forme indicate dall'articolo 498, dare avviso ai creditori e ai legatari dei quali e' noto il domicilio o la residenza; deve iscrivere la dichiarazione di rilascio nel registro delle successioni, annotarla in margine alla trascrizione prescritta dal secondo comma dell'art. 484, e trascriverla presso gli uffici dei registri immobiliari dei luoghi in cui si trovano gli immobili ereditari e presso gli uffici dove sono registrati i beni mobili. \n \n Dal momento in cui e' trascritta la dichiarazione di rilascio, gli atti di disposizione dei beni ereditari compiuti dall'erede sono senza effetto rispetto ai creditori e ai legatari. \n \n L'erede deve consegnare i beni al curatore nominato secondo le norme dell'articolo seguente. Eseguita la consegna, egli resta liberato da ogni responsabilita' per i debiti ereditari."
+ },
+ "508": {
+  "article": "508",
+  "title_it": "Nomina del curatore",
+  "title_bn_old": "তত্ত্বাবধায়ক নিয়োগ",
+  "repealed": false,
+  "text_it_vigente": "Trascritta la dichiarazione di rilascio, il tribunale del luogo dell'aperta successione, su istanza dell'erede o di uno dei creditori o legatari, o anche d'ufficio, nomina un curatore, perche' provveda alla liquidazione secondo le norme degli articoli 498 e seguenti.(111)((112a)) \n Il decreto di nomina del curatore e' iscritto nel registro delle successioni. \n Le attivita' che residuano, pagate le spese della curatela e soddisfatti i creditori e i legatari collocati nello stato di graduazione, spettano all'erede, salva l'azione dei creditori e legatari, che non si sono presentati, nei limiti determinati dal terzo comma dell'art. 502.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Nomina del curatore). \n \n Trascritta la dichiarazione di rilascio, il pretore del luogo dell'aperta successione, su istanza dell'erede o di uno dei creditori o legatari, o anche d'ufficio, nomina un curatore, perche' provveda alla liquidazione secondo le norme degli articoli 498 e seguenti. \n \n Il decreto di nomina del curatore e' iscritto nel registro delle successioni. \n \n Le attivita' che residuano, pagate le spese della curatela e soddisfatti i creditori e i legatari collocati nello stato di graduazione, spettano all'erede, salva l'azione dei creditori e legatari, che non si sono presentati, nei limiti determinati dal terzo comma dell'art. 502.",
+  "update_notes_it": " AGGIORNAMENTO (111)\n Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\" \n ------------------\n AGGIORNAMENTO (112a)\n Il D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\""
+ },
+ "509": {
+  "article": "509",
+  "title_it": "Liquidazione proseguita su istanza dei creditori o legatari",
+  "title_bn_old": "পাওনাদার বা উইলসূত্রে সম্পদপ্রাপকদের আবেদনে অবসায়ন অব্যাহত রাখা",
+  "repealed": false,
+  "text_it_vigente": "Se, dopo la scadenza del termine stabilito per presentare le dichiarazioni di credito, l'erede incorre nella decadenza dal beneficio d'inventario, ma nessuno dei creditori o legatari la fa valere, il tribunale del luogo dell'aperta successione, su istanza di uno dei creditori o legatari, sentiti l'erede e coloro che hanno presentato le dichiarazioni di credito, puo' nominare un curatore con l'incarico di provvedere alla liquidazione dell'eredita' secondo le norme degli articoli 499 e seguenti. Dopo la nomina del curatore, la decadenza dal beneficio non puo' piu' essere fatta valere.(111)((112a)) \n Il decreto di nomina del curatore e' iscritto nel registro delle successioni, annotato a margine della trascrizione prescritta dal secondo comma dell'art. 484, e trascritto negli uffici dei registri immobiliari dei luoghi dove si trovano gli immobili ereditari e negli uffici dove sono registrati i beni mobili. \n L'erede perde l'amministrazione dei beni ed e' tenuto a consegnarli al curatore. Gli atti di disposizione che l'erede compie dopo trascritto il decreto di nomina del curatore sono senza effetto rispetto ai creditori e ai legatari.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Liquidazione proseguita su istanza dei creditori o legatari). \n \n Se, dopo la scadenza del termine stabilito per presentare le dichiarazioni di credito, l'erede incorre nella decadenza dal beneficio d'inventario, ma nessuno dei creditori o legatari la fa valere, il pretore del luogo dell'aperta successione, su istanza di uno dei creditori o legatari, sentiti l'erede e coloro che hanno presentato le dichiarazioni di credito, puo' nominare un curatore con l'incarico di provvedere alla liquidazione dell'eredita' secondo le norme degli articoli 499 e seguenti. Dopo la nomina del curatore, la decadenza dal beneficio non puo' piu' essere fatta valere. \n \n Il decreto di nomina del curatore e' iscritto nel registro delle successioni, annotato a margine della trascrizione prescritta dal secondo comma dell'art. 484, e trascritto negli uffici dei registri immobiliari dei luoghi dove si trovano gli immobili ereditari e negli uffici dove sono registrati i beni mobili. \n \n L'erede perde l'amministrazione dei beni ed e' tenuto a consegnarli al curatore. Gli atti di disposizione che l'erede compie dopo trascritto il decreto di nomina del curatore sono senza effetto rispetto ai creditori e ai legatari.",
+  "update_notes_it": " AGGIORNAMENTO (111)\n Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\" \n --------------\n AGGIORNAMENTO (112a)\n Il D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\""
+ },
+ "510": {
+  "article": "510",
+  "title_it": "Accettazione o inventario fatti da uno dei chiamati",
+  "title_bn_old": "উত্তরাধিকার আহ্বানপ্রাপ্তদের একজনের গ্রহণ বা সম্পত্তির তালিকা প্রস্তুত",
+  "repealed": false,
+  "text_it_vigente": "L'accettazione con beneficio d'inventario fatta da uno dei chiamati giova a tutti gli altri, anche se l'inventario e' compiuto da un chiamato diverso da quello che ha fatto la dichiarazione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Accettazione o inventario fatti da uno dei chiamati). \n \n L'accettazione con beneficio d'inventario fatta da uno dei chiamati giova a tutti gli altri, anche se l'inventario e' compiuto da un chiamato diverso da quello che ha fatto la dichiarazione."
+ },
+ "511": {
+  "article": "511",
+  "title_it": "Spese",
+  "title_bn_old": "ব্যয়",
+  "repealed": false,
+  "text_it_vigente": "Le spese dell'apposizione dei sigilli, dell'inventario e di ogni altro atto dipendente dall'accettazione con beneficio d'inventario sono a carico dell'eredita'.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Spese). \n \n Le spese dell'apposizione dei sigilli, dell'inventario e di ogni altro atto dipendente dall'accettazione con beneficio d'inventario sono a carico dell'eredita'."
+ },
+ "512": {
+  "article": "512",
+  "title_it": "Oggetto della separazione",
+  "title_bn_old": "সম্পদ পৃথকীকরণের বিষয়বস্তু",
+  "repealed": false,
+  "text_it_vigente": "La separazione dei beni del defunto da quelli dell'erede assicura il soddisfacimento, con i beni del defunto, dei creditori di lui e dei legatari che l'hanno esercitata, a preferenza dei creditori dell'erede. \n Il diritto alla separazione spetta anche ai creditori o legatari che hanno altre garanzie sui beni del defunto. \n La separazione non impedisce ai creditori e ai legatari che l'hanno esercitata, di soddisfarsi anche sui beni propri dell'erede.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Oggetto della separazione). \n \n La separazione dei beni del defunto da quelli dell'erede assicura il soddisfacimento, con i beni del defunto, dei creditori di lui e dei legatari che l'hanno esercitata, a preferenza dei creditori dell'erede. \n \n Il diritto alla separazione spetta anche ai creditori o legatari che hanno altre garanzie sui beni del defunto. \n \n La separazione non impedisce ai creditori e ai legatari che l'hanno esercitata, di soddisfarsi anche sui beni propri dell'erede."
+ },
+ "513": {
+  "article": "513",
+  "title_it": "Separazione contro i legatari di specie",
+  "title_bn_old": "নির্দিষ্ট সম্পদের উইলপ্রাপকদের বিরুদ্ধে পৃথকীকরণ",
+  "repealed": false,
+  "text_it_vigente": "I creditori del defunto possono esercitare la separazione anche rispetto ai beni che formano oggetto di legato di specie.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Separazione contro i legatari di specie). \n \n I creditori del defunto possono esercitare la separazione anche rispetto ai beni che formano oggetto di legato di specie."
+ },
+ "514": {
+  "article": "514",
+  "title_it": "Rapporti tra creditori separatisti e non separatisti",
+  "title_bn_old": "পৃথকীকরণকারী ও পৃথকীকরণ না করা দাবিদারদের সম্পর্ক",
+  "repealed": false,
+  "text_it_vigente": "I creditori e i legatari che hanno esercitato la separazione hanno diritto di soddisfarsi sui beni separati a preferenza dei creditori e dei legatari che non l'hanno esercitata, quando il valore della parte di patrimonio non separata sarebbe stato sufficiente a soddisfare i creditori e i legatari non separatisti. \n Fuori di questo caso, i creditori e i legatari non separatisti possono concorrere con coloro che hanno esercitato la separazione; ma, se parte del patrimonio non e' stata separata, il valore di questa si aggiunge al prezzo dei beni separati per determinare quanto spetterebbe a ciascuno dei concorrenti, e quindi si considera come attribuito integralmente ai creditori e ai legatari non separatisti. \n Quando la separazione e' esercitata da creditori e legatari, i creditori sono preferiti ai legatari. La preferenza e' anche accordata, nel caso previsto dal comma precedente, ai creditori non separatisti di fronte ai legatari separatisti. \n Restano salve in ogni caso le cause di prelazione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Rapporti tra creditori separatisti e non separatisti). \n \n I creditori e i legatari che hanno esercitato la separazione hanno diritto di soddisfarsi sui beni separati a preferenza dei creditori e dei legatari che non l'hanno esercitata, quando il valore della parte di patrimonio non separata sarebbe stato sufficiente a soddisfare i creditori e i legatari non separatisti. \n \n Fuori di questo caso, i creditori e i legatari non separatisti possono concorrere con coloro che hanno esercitato la separazione; ma, se parte del patrimonio non e' stata separata, il valore di questa si aggiunge al prezzo dei beni separati per determinare quanto spetterebbe a ciascuno dei concorrenti, e quindi si considera come attribuito integralmente ai creditori e ai legatari non separatisti. \n \n Quando la separazione e' esercitata da creditori e legatari, i creditori sono preferiti ai legatari. La preferenza e' anche accordata, nel caso previsto dal comma precedente, ai creditori non separatisti di fronte ai legatari separatisti. \n \n Restano salve in ogni caso le cause di prelazione."
+ },
+ "515": {
+  "article": "515",
+  "title_it": "Cessazione della separazione",
+  "title_bn_old": "পৃথকীকরণের অবসান",
+  "repealed": false,
+  "text_it_vigente": "L'erede puo' impedire o far cessare la separazione pagando i creditori e i legatari, e dando cauzione per il pagamento di quelli il cui diritto e' sospeso da condizione o sottoposto a termine, oppure e' contestato.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Cessazione della separazione). \n \n L'erede puo' impedire o far cessare la separazione pagando i creditori e i legatari, e dando cauzione per il pagamento di quelli il cui diritto e' sospeso da condizione o sottoposto a termine, oppure e' contestato."
+ },
+ "516": {
+  "article": "516",
+  "title_it": "Termine per l'esercizio del diritto alla separazione",
+  "title_bn_old": "পৃথকীকরণের অধিকার প্রয়োগের সময়সীমা",
+  "repealed": false,
+  "text_it_vigente": "Il diritto alla separazione deve essere esercitato entro il termine di tre mesi dall'apertura della successione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Termine per l'esercizio del diritto alla separazione). \n \n Il diritto alla separazione deve essere esercitato entro il termine di tre mesi dall'apertura della successione."
+ },
+ "517": {
+  "article": "517",
+  "title_it": "Separazione riguardo ai mobili",
+  "title_bn_old": "অস্থাবর সম্পদের পৃথকীকরণ",
+  "repealed": false,
+  "text_it_vigente": "Il diritto alla separazione riguardo ai mobili si esercita mediante domanda giudiziale. \n La domanda si propone con ricorso al tribunale del luogo dell'aperta successione, il quale ordina l'inventario, se non e' ancora fatto, e da' le disposizioni necessarie per la conservazione dei beni stessi.(111)((112a)) \n Riguardo ai mobili gia' alienati dall'erede, il diritto alla separazione comprende soltanto il prezzo non ancora pagato.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Separazione riguardo ai mobili). \n \n Il diritto alla separazione riguardo ai mobili si esercita mediante domanda giudiziale. \n \n La domanda si propone con ricorso al pretore del luogo dell'aperta successione, il quale ordina l'inventario, se non e' ancora fatto, e da' le disposizioni necessarie per la conservazione dei beni stessi. \n \n Riguardo ai mobili gia' alienati dall'erede, il diritto alla separazione comprende soltanto il prezzo non ancora pagato.",
+  "update_notes_it": " AGGIORNAMENTO (111)\n Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\" \n ------------------\n AGGIORNAMENTO (112a)\n Il D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\""
+ },
+ "518": {
+  "article": "518",
+  "title_it": "Separazione riguardo agli immobili",
+  "title_bn_old": "স্থাবর সম্পদের পৃথকীকরণ",
+  "repealed": false,
+  "text_it_vigente": "Riguardo agli immobili e agli altri beni capaci d'ipoteca, il diritto alla separazione si esercita mediante l'iscrizione del credito o del legato sopra ciascuno dei beni stessi. L'iscrizione si esegue nei modi stabiliti per iscrivere le ipoteche, indicando il nome del defunto e quello dell'erede, se e' conosciuto, e dichiarando che l'iscrizione stessa viene presa a titolo di separazione dei beni.\nPer tale iscrizione non e' necessario esibire il titolo. \n Le iscrizioni a titolo di separazione, anche se eseguite in tempi diversi, prendono tutte il grado della prima e prevalgono sulle trascrizioni ed iscrizioni contro l'erede o il legatario, anche se anteriori. \n Alle iscrizioni a titolo di separazione sono applicabili le norme sulle ipoteche.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Separazione riguardo agli immobili). \n \n Riguardo agli immobili e agli altri beni capaci d'ipoteca, il diritto alla separazione si esercita mediante l'iscrizione del credito o del legato sopra ciascuno dei beni stessi. L'iscrizione si esegue nei modi stabiliti per iscrivere le ipoteche, indicando il nome del defunto e quello dell'erede, se e' conosciuto, e dichiarando che l'iscrizione stessa viene presa a titolo di separazione dei beni.\nPer tale iscrizione non e' necessario esibire il titolo. \n \n Le iscrizioni a titolo di separazione, anche se eseguite in tempi diversi, prendono tutte il grado della prima e prevalgono sulle trascrizioni ed iscrizioni contro l'erede o il legatario, anche se anteriori. \n \n Alle iscrizioni a titolo di separazione sono applicabili le norme sulle ipoteche."
+ },
+ "519": {
+  "article": "519",
+  "title_it": "Dichiarazione di rinunzia",
+  "title_bn_old": "উত্তরাধিকার প্রত্যাখ্যানের ঘোষণা",
+  "repealed": false,
+  "text_it_vigente": "La rinunzia all'eredita' deve farsi con dichiarazione, ricevuta da un notaio o dal cancelliere del tribunale del circondario in cui si e' aperta la successione, e inserita nel registro delle successioni.(111)((112a)) \n La rinunzia fatta gratuitamente a favore di tutti coloro ai quali si sarebbe devoluta la quota del rinunziante non ha effetto finche', a cura di alcuna delle parti, non siano osservate le forme indicate nel comma precedente.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Dichiarazione di rinunzia) \n \n La rinunzia all'eredita' deve farsi con dichiarazione, ricevuta da un notaio o dal cancelliere della pretura del mandamento in cui si e' aperta la successione, e inserita nel registro delle successioni. \n \n La rinunzia fatta gratuitamente a favore di tutti coloro ai quali si sarebbe devoluta la quota del rinunziante non ha effetto finche', a cura di alcuna delle parti, non siano osservate le forme indicate nel comma precedente.",
+  "update_notes_it": " AGGIORNAMENTO (111)\n Il D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\" \n ------------------\n AGGIORNAMENTO (112a)\n Il D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\""
+ },
+ "520": {
+  "article": "520",
+  "title_it": "Rinunzia condizionata, a termine o parziale",
+  "title_bn_old": "শর্তযুক্ত, সময়সীমাযুক্ত বা আংশিক প্রত্যাখ্যান",
+  "repealed": false,
+  "text_it_vigente": "E' nulla la rinunzia fatta sotto condizione o a termine o solo per parte.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Rinunzia condizionata, a termine o parziale). \n \n E' nulla la rinunzia fatta sotto condizione o a termine o solo per parte."
+ },
+ "521": {
+  "article": "521",
+  "title_it": "Retroattivita' della rinunzia",
+  "title_bn_old": "প্রত্যাখ্যানের ভূতাপেক্ষ কার্যকারিতা",
+  "repealed": false,
+  "text_it_vigente": "Chi rinunzia all'eredita' e' considerato come se non vi fosse mai stato chiamato. \n Il rinunziante puo' tuttavia ritenere la donazione o domandare il legato a lui fatto sino alla concorrenza della porzione disponibile, salve le disposizioni degli articoli 551 e 552.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Retroattivita' della rinunzia). \n \n Chi rinunzia all'eredita' e' considerato come se non vi fosse mai stato chiamato. \n \n Il rinunziante puo' tuttavia ritenere la donazione o domandare il legato a lui fatto sino alla concorrenza della porzione disponibile, salve le disposizioni degli articoli 551 e 552."
+ }
+}

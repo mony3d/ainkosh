@@ -1,0 +1,57 @@
+{
+ "id": "IT-DLGS-209-2005-ART-323",
+ "law_urn": "urn:nir:stato:decreto.legislativo:2005-09-07;209",
+ "law_short": "D.Lgs. 209/2005",
+ "law_name_it": "Codice delle assicurazioni private",
+ "law_name_bn": "বেসরকারি বীমা আইন (বীমা কোড)",
+ "eId": "art_323",
+ "article": "323",
+ "title_it": "Articolo abrogato",
+ "title_bn": "বাতিল ধারা",
+ "text_it": "((ARTICOLO ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 74))",
+ "text_bn": "[ধারা বাতিল — D.Lgs. 74/2015]",
+ "summary_bn": "বীমা কোডের ৩২৩ ধারা এখন আর চালু নেই; এটি D.Lgs. 74/2015 (Solvency II বাস্তবায়ন) দিয়ে বাতিল করা হয়েছে।",
+ "explanation_bn": "এটা কী: বীমা কোডের ৩২৩ ধারা এখন আর কার্যকর নেই। ২০১৫ সালে D.Lgs. 74/2015 এটা বাতিল করে দিয়েছে।\n\nকেন এল: D.Lgs. 74/2015 ইউরোপের Solvency II নির্দেশিকা (বীমা কোম্পানির মূলধন ও ঝুঁকি নিয়ন্ত্রণের নতুন ইউরোপীয় নিয়ম) ইতালিতে চালু করে। তখন বীমা কোডের অনেক ধারা নতুন করে লেখা বা মুছে ফেলা হয়, এটা তার একটি।\n\nআপনার জন্য মানে: সাধারণ বীমাগ্রাহকের এই ধারা নিয়ে কিছু করার নেই। বীমা কোম্পানির বিরুদ্ধে অভিযোগ থাকলে বীমা কোডের চালু ধারাগুলো দেখুন এবং দরকার হলে IVASS (ইতালির বীমা তদারকি সংস্থা)-এ অভিযোগ করুন।",
+ "problem_bn": "পুরোনো নিয়ম ইউরোপের নতুন Solvency II ব্যবস্থার সাথে মিলছিল না, তাই বাতিল করা হয়েছে।",
+ "applies_to_bn": "এখন কারও ওপর খাটে না।",
+ "consequences_bn": "ধারাটি বাতিল, এর ভিত্তিতে নতুন কোনো শাস্তি বা বাধ্যবাধকতা নেই।",
+ "what_to_do_bn": [
+  "এই ধারার জন্য আপনার কিছু করার দরকার নেই।",
+  "বীমা কোম্পানি নিয়ে সমস্যা হলে প্রথমে কোম্পানিতে লিখিত অভিযোগ দিন, তারপর IVASS-এ অভিযোগ করুন।"
+ ],
+ "case_against_you_bn": [
+  "প্রযোজ্য নয় — ধারাটি বাতিল"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয় — ধারাটি বাতিল"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয় — ধারাটি বাতিল",
+ "examples_bn": [
+  "সুমি Palermo-তে থাকেন। পুরোনো একটা বইয়ে বীমা কোডের ৩২৩ ধারার উল্লেখ দেখে Normattiva-তে খুঁজে জানলেন, ২০১৫ সালে D.Lgs. 74/2015 দিয়ে ধারাটা বাতিল হয়ে গেছে।",
+  "রহিম Roma-য় বীমা এজেন্সিতে কাজ শিখছেন। প্রশিক্ষক বললেন, Solvency II আসার পর অনেক পুরোনো ধারা বাতিল হয়েছে, তাই সবসময় Normattiva-র চালু (vigente) পাঠ দেখতে হবে।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "articolo abrogato",
+  "D.Lgs. 74/2015",
+  "Solvency II"
+ ],
+ "keywords_bn": [
+  "বাতিল ধারা",
+  "D.Lgs. 74/2015",
+  "Solvency II"
+ ],
+ "related": [
+  "D.Lgs. 74/2015",
+  "D.Lgs. 209/2005 art. 321"
+ ],
+ "amendments_bn": "ধারাটি D.Lgs. 74/2015 (Solvency II বাস্তবায়ন) দ্বারা বাতিল।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-07;209~art323",
+  "text_version": "vigente al 15-12-2026 (Normattiva AKN, scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

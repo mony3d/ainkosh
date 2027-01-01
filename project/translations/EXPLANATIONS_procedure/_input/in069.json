@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "652",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/19",
+   "title_it": "Conciliazione",
+   "text_it_current": "Se nel giudizio di opposizione le parti si conciliano, il giudice, con ordinanza non impugnabile, dichiara o conferma l'esecutorieta' del decreto, oppure riduce la somma o la quantita' a quella stabilita dalle parti. In quest'ultimo caso, rimane ferma la validita' degli atti esecutivi compiuti e dell'ipoteca iscritta, fino a concorrenza della somma o quantita' ridotta. Della riduzione deve effettuarsi apposita annotazione nei ((registri immobiliari)).",
+   "text_it_original": "Art. 652. \n (Conciliazione). \n \n Se nel giudizio di opposizione le parti si conciliano, il giudice, con ordinanza non impugnabile, dichiara o conferma l'esecutorieta' del decreto, oppure riduce la somma o la quantita' a quella stabilita dalle parti. In quest'ultimo caso, rimane ferma la validita' degli atti esecutivi compiuti e dell'ipoteca iscritta, fino a concorrenza della somma o quantita' ridotta. Della riduzione deve effettuarsi apposita annotazione nei registri ipotecari.",
+   "text_bn": "ধারা ৬৫২। মীমাংসা\n\nআপত্তির বিচারে পক্ষগুলির মীমাংসা হলে বিচারক এমন আদেশে যা চ্যালেঞ্জ করা যায় না, নির্দেশটির কার্যকরযোগ্যতা ঘোষণা বা বহাল রাখেন, অথবা প্রদেয় অর্থ বা সামগ্রীর পরিমাণ কমিয়ে পক্ষগুলির সম্মত পরিমাণ নির্ধারণ করেন। শেষের ক্ষেত্রে কমানো অর্থ বা পরিমাণ পর্যন্ত ইতিমধ্যে সম্পাদিত কার্যকরকরণের পদক্ষেপ ও নিবন্ধিত বন্ধক বৈধ থাকে। হ্রাসের বিষয়টি বন্ধক নিবন্ধনবইয়ে আলাদাভাবে টীকা দিয়ে লিখতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "653",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/20",
+   "title_it": "Rigetto o accoglimento parziale dell'opposizione",
+   "text_it_current": "Se l'opposizione e' rigettata con sentenza passata in giudicato o provvisoriamente esecutiva, oppure e' dichiarata con ordinanza l'estinzione del processo, il decreto, che non ne sia gia' munito, acquista efficacia esecutiva.\nSe l'opposizione e' accolta solo in parte, il titolo esecutivo e' costituito esclusivamente dalla sentenza, ma gli atti di esecuzione gia' compiuti in base al decreto conservano i loro effetti nei limiti della somma o della quantita' ridotta.\nCon la sentenza che rigetta totalmente o in parte l'opposizione avverso il decreto ingiuntivo emesso sulla base dei titoli aventi efficacia esecutiva in base alle vigenti disposizioni, il giudice liquida anche le spese e gli onorari del decreto ingiuntivo. ((48))",
+   "text_it_original": "Art. 653. \n (Rigetto o accoglimento parziale dell'opposizione). \n \n Se l'opposizione e' rigettata con sentenza passata in giudicato o provvisoriamente esecutiva, oppure e' dichiarata con ordinanza l'estinzione del processo, il decreto, che non ne sia gia' munito, acquista efficacia esecutiva. \n \n Se l'opposizione e' accolta solo in parte, il titolo esecutivo e' costituito esclusivamente dalla sentenza, ma gli atti di esecuzione gia' compiuti in base al decreto conservano i loro effetti nei limiti della somma o della quantita' ridotta.",
+   "text_bn": "ধারা ৬৫৩। আপত্তি খারিজ বা আংশিক মঞ্জুর\n\nচূড়ান্ত অথবা সাময়িকভাবে কার্যকরযোগ্য রায়ে আপত্তি খারিজ হলে, বা আদেশ দিয়ে বিচারপ্রক্রিয়ার অবসান ঘোষণা করলে, মূল নির্দেশের কার্যকরযোগ্যতা আগে না থাকলে তখন তা অর্জিত হয়।\n\nআপত্তি আংশিক মঞ্জুর হলে কেবল রায়টিই কার্যকরযোগ্য দলিল হয়। তবে মূল নির্দেশের ভিত্তিতে ইতিমধ্যে সম্পাদিত কার্যকরকরণের পদক্ষেপগুলি হ্রাসপ্রাপ্ত অর্থ বা সামগ্রীর পরিমাণ পর্যন্ত কার্যকর থাকে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (48)\nLa Corte Costituzionale con sentenza 31 dicembre 1986, n. 303 (in G.U. 1a ss. 9 gennaio 1987, n. 2) ha dichiarato ai sensi dell'art. 27 della L. 11 marzo 1953, n. 87, l'illegittimita' costituzionale dell'art. 653, comma 3, c.p.c. come sostituito dall'art. 3 della L. 10 maggio 1976, n. 358.",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "654",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/21",
+   "title_it": "Dichiarazione di esecutorieta' ed esecuzione",
+   "text_it_current": "L'esecutorieta' non disposta con la sentenza o con l'ordinanza di cui all'articolo precedente e' conferita con decreto del conciliatore, del pretore o del presidente ((...)). (88) (90) ((178))\nAi fini dell'esecuzione non occorre una nuova notificazione del decreto esecutivo; ma nel precetto deve farsi menzione del provvedimento che ha disposto l'esecutorieta'. (171) (173)",
+   "text_it_original": "Art. 654. \n (Dichiarazione di esecutorieta' ed esecuzione). \n \n L'esecutorieta' non disposta con la sentenza o con l'ordinanza di cui all'articolo precedente e' conferita con decreto del conciliatore, del pretore o del presidente scritto in calce all'originale del decreto d'ingiunzione. \n \n Ai fini dell'esecuzione non occorre una nuova notificazione del decreto esecutivo; ma nel precetto deve farsi menzione del provvedimento che ha disposto l'esecutorieta' e dell'apposizione della formula.",
+   "text_bn": "ধারা ৬৫৪। কার্যকরযোগ্যতার ঘোষণা ও কার্যকরকরণ\n\nপূর্ববর্তী ধারায় বর্ণিত রায় বা আদেশে কার্যকরযোগ্যতা দেওয়া না হলে মীমাংসা বিচারক, প্রেতোরে বা সভাপতি পরিশোধ বা হস্তান্তরের মূল নির্দেশটির নিচে লিখিত নির্দেশ দিয়ে কার্যকরযোগ্যতা দেন।\n\nকার্যকর করার জন্য কার্যকরযোগ্য নির্দেশটি নতুন করে জারি করার প্রয়োজন নেই। তবে বাধ্যবাধকতা পালনের নোটিশে কার্যকরযোগ্যতা প্রদানকারী সিদ্ধান্ত এবং নির্ধারিত কার্যকরকরণ-বাক্য যুক্ত করার কথা উল্লেখ করতে হবে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51, ha disposto (con l'art. 103, comma 1) che \"Nel primo comma dell'articolo 654 del codice di procedura civile le parole \"del giudice di pace, del pretore o del presidente\" sono sostituite dalle parole \"del giudice che ha pronunciato l'ingiunzione\".\"\nHa inoltre disposto (con l'art. 247, comma 1) che \" Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998,n . 51, come modificato dalla L. 16 giugno 1998, n.188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (171)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (173)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "655",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/22",
+   "title_it": "Iscrizione d'ipoteca",
+   "text_it_current": "I decreti dichiarati esecutivi a norma degli articoli 642, 647 e 648, e quelli rispetto ai quali e' rigettata l'opposizione costituiscono titolo per l'iscrizione dell'ipoteca giudiziale.",
+   "text_it_original": "Art. 655. \n (Iscrizione d'ipoteca). \n \n I decreti dichiarati esecutivi a norma degli articoli 642, 647 e 648, e quelli rispetto ai quali e' rigettata l'opposizione costituiscono titolo per l'iscrizione dell'ipoteca giudiziale.",
+   "text_bn": "ধারা ৬৫৫। বন্ধক নিবন্ধন\n\n৬৪২, ৬৪৭ ও ৬৪৮ ধারা অনুসারে কার্যকরযোগ্য ঘোষিত নির্দেশগুলি এবং যেসব নির্দেশের বিরুদ্ধে আপত্তি খারিজ হয়েছে, সেগুলি বিচারিক বন্ধক নিবন্ধনের ভিত্তি দলিল।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "656",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/89/elementi/23",
+   "title_it": "Impugnazioni",
+   "text_it_current": "Il decreto d'ingiunzione, divenuto esecutivo a norma dell'articolo 647, puo' impugnarsi per revocazione nei casi indicati nei numeri 1, 2, 5 e 6 dell'articolo 395 e con opposizione di terzo nei casi previsti nell'articolo 404 secondo comma.",
+   "text_it_original": "Art. 656. \n (Impugnazioni). \n \n Il decreto d'ingiunzione, divenuto esecutivo a norma dell'articolo 647, puo' impugnarsi per revocazione nei casi indicati nei numeri 1, 2, 5 e 6 dell'articolo 395 e con opposizione di terzo nei casi previsti nell'articolo 404 secondo comma.",
+   "text_bn": "ধারা ৬৫৬। আদেশ চ্যালেঞ্জের উপায়\n\n৬৪৭ ধারা অনুসারে কার্যকরযোগ্য হয়ে ওঠা পরিশোধ বা হস্তান্তরের আদেশের বিরুদ্ধে ৩৯৫ ধারার ১, ২, ৫ ও ৬ দফায় উল্লিখিত ক্ষেত্রে রায় প্রত্যাহারের আবেদন করা যায়। ৪০৪ ধারার দ্বিতীয় অনুচ্ছেদে বর্ণিত ক্ষেত্রে তৃতীয় ব্যক্তিও আপত্তি জানাতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "657",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/90/elementi/0",
+   "title_it": "Intimazione di licenza e di sfratto per finita locazione",
+   "text_it_current": "Il locatore o il concedente puo' intimare al conduttore, al comodatario di beni immobili, all'affittuario di azienda, all'affittuario coltivatore diretto, al mezzadro o al colono licenza per finita locazione, prima della scadenza del contratto, con la contestuale citazione per la convalida, rispettando i termini prescritti dal contratto, dalla legge o dagli usi locali. (171) ((173))\nPuo' altresi' intimare lo sfratto, con la contestuale citazione per la convalida, dopo la scadenza del contratto, se, in virtu' del contratto stesso o per effetto di atti o intimazioni precedenti, e' esclusa la tacita riconduzione.",
+   "text_it_original": "Art. 657. \n (Intimazione di licenza e di sfratto per finita locazione). \n \n Il locatore puo' intimare al conduttore, mezzadro, mezzaiuolo o colono licenza per finita locazione, prima della scadenza del contratto, con la contestuale citazione per la convalida, rispettando i termini prescritti dal contratto, dalla legge o dagli usi locali. \n \n Puo' altresi' intimare lo sfratto, con la contestuale citazione per la convalida, dopo la scadenza del contratto, se, in virtu' del contratto stesso o per effetto di atti o intimazioni precedenti, e' esclusa la tacita riconduzione.",
+   "text_bn": "ধারা ৬৫৭। ভাড়ার মেয়াদ শেষে সম্পত্তি ছাড়ার নোটিশ ও উচ্ছেদের নোটিশ\n\nচুক্তির মেয়াদ শেষ হওয়ার আগেই ভাড়াদাতা ভাড়াটিয়া অথবা ফসল ভাগ করে চাষ করেন এমন কৃষককে (mezzadro, mezzaiuolo বা colono) মেয়াদ শেষে সম্পত্তি ছাড়ার নোটিশ দিতে পারেন। একই সঙ্গে নোটিশটির বিচারিক অনুমোদনের শুনানির জন্য সমন দিতে হবে। চুক্তি, আইন বা স্থানীয় প্রথায় নির্ধারিত সময়সীমা মানতে হবে।\n\nমেয়াদ শেষ হওয়ার পরও ভাড়াদাতা উচ্ছেদের নোটিশ ও একই সঙ্গে তা অনুমোদনের শুনানির সমন দিতে পারেন, যদি চুক্তির শর্তে অথবা আগের কোনো কার্য বা নোটিশের ফলে চুক্তির নীরব নবায়নের সুযোগ বাদ পড়ে থাকে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (171)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (173)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "658",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/90/elementi/1",
+   "title_it": "Intimazione di sfratto per morosita'",
+   "text_it_current": "Il locatore puo' intimare al conduttore ((, all'affittuario di azienda, all'affittuario coltivatore diretto, al mezzadro o al colono)) lo sfratto con le modalita' stabilite nell'articolo precedente anche in caso di mancato pagamento del canone di affitto alle scadenze, e chiedere nello stesso atto l'ingiunzione di pagamento per i canoni scaduti. ((178))\nSe il canone consiste in derrate, il locatore deve dichiarare a norma dell'articolo 639 la somma che e' disposto ad accettare in sostituzione.",
+   "text_it_original": "Art. 658. \n (Intimazione di sfratto per morosita'). \n \n Il locatore puo' intimare al conduttore lo sfratto con le modalita' stabilite nell'articolo precedente anche in caso di mancato pagamento del canone d'affitto alle scadenze, e chiedere nello stesso atto l'ingiunzione di pagamento per i canoni scaduti, se non superano, nel loro ammontare, la competenza del conciliatore o del pretore. \n \n Se il canone consiste in derrate, il locatore deve dichiarare a norma dell'articolo 639 la somma che e' disposto ad accettare in sostituzione.",
+   "text_bn": "ধারা ৬৫৮। ভাড়া বকেয়ার কারণে উচ্ছেদের নোটিশ\n\nনির্ধারিত দিনে ভাড়া পরিশোধ না হলেও ভাড়াদাতা আগের ধারার পদ্ধতিতে ভাড়াটিয়াকে উচ্ছেদের নোটিশ দিতে পারেন। বকেয়া ভাড়ার মোট পরিমাণ মীমাংসা বিচারক (conciliatore) বা স্থানীয় বিচারকের (pretore) আর্থিক এখতিয়ার অতিক্রম না করলে একই দলিলে সেই ভাড়া পরিশোধের আদেশও চাইতে পারেন।\n\nভাড়া শস্য বা পণ্য দিয়ে পরিশোধযোগ্য হলে ৬৩৯ ধারা অনুসারে ভাড়াদাতাকে জানাতে হবে, বিকল্প হিসেবে কত টাকা নিতে তিনি রাজি।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "659",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/90/elementi/2",
+   "title_it": "Rapporto di locazione d'opera",
+   "text_it_current": "Se il godimento di un immobile e' il corrispettivo anche parziale di una prestazione d'opera, l'intimazione di licenza o di sfratto con la contestuale citazione per la convalida, a norma degli articoli precedenti, puo' essere fatta quando il contratto viene a cessare per qualsiasi causa.",
+   "text_it_original": "Art. 659. \n (Rapporto di locazione d'opera). \n \n Se il godimento di un immobile e' il corrispettivo anche parziale di una prestazione d'opera, l'intimazione di licenza o di sfratto con la contestuale citazione per la convalida, a norma degli articoli precedenti, puo' essere fatta quando il contratto viene a cessare per qualsiasi causa.",
+   "text_bn": "ধারা ৬৫৯। কাজ সম্পাদনের চুক্তির সঙ্গে যুক্ত সম্পত্তির ব্যবহার\n\nকোনো স্থাবর সম্পত্তি ব্যবহার করতে দেওয়া যদি কাজ সম্পাদনের সম্পূর্ণ বা আংশিক প্রতিদান হয়, তবে যেকোনো কারণে চুক্তিটির অবসান হলে আগের ধারাগুলি অনুসারে সম্পত্তি ছাড়ার বা উচ্ছেদের নোটিশ এবং একই সঙ্গে তা অনুমোদনের শুনানির সমন দেওয়া যায়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "660",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/90/elementi/3",
+   "title_it": "Forma dell'intimazione",
+   "text_it_current": "Le intimazioni di licenza o di sfratto indicate negli articoli precedenti debbono essere notificate a norma degli articoli 137 e seguenti, esclusa la notificazione al domicilio eletto.\n((Il locatore puo' indicare nell'atto un indirizzo di posta elettronica certificata risultante da pubblici elenchi o eleggere un domicilio digitale speciale, altrimenti l'opposizione prevista nell'articolo 668 e qualsiasi altro atto del giudizio gli sono notificati presso il procuratore costituito.))\n((178))\nLa citazione per la convalida, redatta a norma dell'articolo 125, in luogo dell'invito e dell'avvertimento al convenuto previsti nell'articolo 163, terzo comma, numero 7), deve contenere, con l'invito a comparire nell'udienza indicata, l'avvertimento che se non comparisce o, comparendo, non si oppone, il giudice convalida la licenza o lo sfratto ai sensi dell'articolo 663 ((e che sussistendo i presupposti di legge la parte puo' presentare istanza per l'ammissione al patrocinio a spese dello Stato)). ((178))\nTra il giorno della notificazione dell'intimazione e quello dell'udienza debbono intercorrere termini liberi non minori di venti giorni. Nelle cause che richiedono pronta spedizione il giudice puo', su istanza dell'intimante, con decreto motivato, scritto in calce all'originale e alle copie dell'intimazione, abbreviare fino alla meta' i termini di comparizione.(88)(90)\nLe parti si costituiscono depositando ((...)) l'intimazione con la relazione di notificazione o la comparsa di risposta, oppure presentando tali atti al giudice in udienza. ((178))\nAi fini dell'opposizione e del compimento delle attivita' previste negli articoli da 663 a 666, e' sufficiente la comparizione personale dell'intimato.\nSe l'intimazione non e' stata notificata in mani proprie, l'ufficiale giudiziario deve spedire avviso all'intimato dell'effettuata notificazione a mezzo di lettera raccomandata, e allegare all'originale dell'atto la ricevuta di spedizione.",
+   "text_it_original": "Art. 660. \n (Forma dell'intimazione). \n \n Le intimazioni di licenza o di sfratto indicate negli articoli precedenti debbono essere notificate a norma degli articoli 137 e seguenti, esclusa la notificazione al domicilio eletto. \n \n Il locatore deve dichiarare nell'atto la propria residenza o eleggere domicilio nel comune dove ha sede il giudice adito, altrimenti l'opposizione prevista nell'articolo 668 e qualsiasi altro atto del giudizio possono essergli notificati presso la cancelleria. \n \n Se l'intimazione non e' stata notificata in mani proprie, l'ufficiale giudiziario deve spedire avviso all'intimato dell'effettuata notificazione a mezzo di lettera raccomandata, e allegare all'originale dell'atto la ricevuta di spedizione.",
+   "text_bn": "ধারা ৬৬০। নোটিশের পদ্ধতি\n\nআগের ধারাগুলিতে বর্ণিত সম্পত্তি ছাড়ার বা উচ্ছেদের নোটিশ ১৩৭ ও পরবর্তী ধারাগুলি অনুসারে জারি করতে হবে। জারির জন্য নির্বাচিত ঠিকানায় জারি করার পদ্ধতি এখানে প্রযোজ্য নয়।\n\nযে পৌর এলাকায় সংশ্লিষ্ট বিচারকের আসন, সেখানে ভাড়াদাতাকে নিজের বাসস্থান ঘোষণা করতে বা নথি জারির ঠিকানা নির্বাচন করতে হবে এবং নোটিশে তা উল্লেখ করতে হবে। তা না করলে ৬৬৮ ধারার আপত্তি এবং মামলার অন্য যেকোনো কার্যপত্র আদালতের দপ্তরে তাঁর উদ্দেশে জারি করা যাবে।\n\nনোটিশ সরাসরি প্রাপকের হাতে জারি করা না হলে, আদালতের জারিকারককে রেজিস্ট্রি চিঠি পাঠিয়ে প্রাপককে জারির কথা জানাতে হবে এবং চিঠি পাঠানোর রসিদ মূল নোটিশের সঙ্গে যুক্ত করতে হবে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51, ha disposto (con l'art. 247, comma 1) che \" Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998,n . 51, come modificato dalla L. 16 giugno 1998, n.188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "661",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/90/elementi/4",
+   "title_it": "Giudice competente",
+   "text_it_current": "Quando si intima la licenza o lo sfratto, la citazione a comparire deve farsi inderogabilmente davanti al tribunale del luogo in cui si trova la cosa locata. (88) ((90))",
+   "text_it_original": "Art. 661. \n (Giudice competente). \n \n Quando si intima la licenza o lo sfratto, la citazione a comparire deve farsi, osservate le regole della competenza per valore, inderogabilmente davanti al conciliatore o al pretore del luogo in cui si trova la cosa locata.",
+   "text_bn": "ধারা ৬৬১। এখতিয়ারসম্পন্ন বিচারক\n\nসম্পত্তি ছাড়ার বা উচ্ছেদের নোটিশ দেওয়া হলে, মামলার মূল্য অনুযায়ী এখতিয়ারের নিয়ম মেনে, ভাড়া দেওয়া সম্পত্তি যেখানে অবস্থিত কেবল সেখানকার মীমাংসা বিচারক বা স্থানীয় বিচারকের সামনে হাজির হওয়ার সমন দিতে হবে। এই স্থানগত এখতিয়ার পরিবর্তন করা যায় না।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

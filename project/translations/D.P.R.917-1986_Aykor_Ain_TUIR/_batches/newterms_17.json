@@ -1,0 +1,127 @@
+[
+ {
+  "it": "lottizzazione",
+  "bn": "জমি প্লট আকারে ভাগ (লত্তিৎসাৎসিওনে)",
+  "note": ""
+ },
+ {
+  "it": "terreni suscettibili di utilizzazione edificatoria / terreni edificabili",
+  "bn": "নির্মাণ-উপযোগী জমি",
+  "note": ""
+ },
+ {
+  "it": "successione",
+  "bn": "উত্তরাধিকার",
+  "note": "acquisiti per successione = উত্তরাধিকারসূত্রে পাওয়া"
+ },
+ {
+  "it": "donazione / donante",
+  "bn": "দান / দাতা",
+  "note": ""
+ },
+ {
+  "it": "partecipazioni qualificate / non qualificate",
+  "bn": "উল্লেখযোগ্য শেয়ার-অংশ (পার্তেচিপাৎসিওনি কোয়ালিফিকাতে) / অ-উল্লেখযোগ্য শেয়ার-অংশ",
+  "note": ""
+ },
+ {
+  "it": "azioni di risparmio",
+  "bn": "সঞ্চয়-শেয়ার (আৎসিওনি দি রিস্পারমিও)",
+  "note": "ভোটাধিকারহীন বিশেষ শেয়ার"
+ },
+ {
+  "it": "mercati regolamentati",
+  "bn": "নিয়ন্ত্রিত বাজার",
+  "note": "স্টক এক্সচেঞ্জ ইত্যাদি"
+ },
+ {
+  "it": "strumenti finanziari",
+  "bn": "আর্থিক উপকরণ",
+  "note": ""
+ },
+ {
+  "it": "organismi d'investimento collettivo (del risparmio) (OICR)",
+  "bn": "যৌথ (সঞ্চয়-)বিনিয়োগ তহবিল",
+  "note": "মিউচুয়াল ফান্ড ইত্যাদি"
+ },
+ {
+  "it": "valute estere",
+  "bn": "বিদেশি মুদ্রা",
+  "note": ""
+ },
+ {
+  "it": "metalli preziosi",
+  "bn": "মূল্যবান ধাতু",
+  "note": ""
+ },
+ {
+  "it": "cripto-attività",
+  "bn": "ক্রিপ্টো-সম্পদ",
+  "note": ""
+ },
+ {
+  "it": "tecnologia di registro distribuito (DLT)",
+  "bn": "বিতরণকৃত খতিয়ান প্রযুক্তি (ডিস্ট্রিবিউটেড লেজার)",
+  "note": ""
+ },
+ {
+  "it": "permuta",
+  "bn": "বিনিময় (বদলাবদলি)",
+  "note": ""
+ },
+ {
+  "it": "vincite",
+  "bn": "জেতা অর্থ (পুরস্কার)",
+  "note": ""
+ },
+ {
+  "it": "usufrutto",
+  "bn": "ভোগদখল-স্বত্ব (উজুফ্রুত্তো)",
+  "note": ""
+ },
+ {
+  "it": "diritti reali di godimento",
+  "bn": "ভোগ-সংক্রান্ত সম্পত্তি-অধিকার",
+  "note": ""
+ },
+ {
+  "it": "sublocazione",
+  "bn": "সাবলেট",
+  "note": ""
+ },
+ {
+  "it": "azienda",
+  "bn": "ব্যবসা-প্রতিষ্ঠান (আজিয়েন্দা)",
+  "note": "impresa (ব্যবসা) থেকে আলাদা: ব্যবসার সম্পদ-সমষ্টি"
+ },
+ {
+  "it": "associante / associazione in partecipazione",
+  "bn": "অংশীদারি-প্রধান (অ্যাসোসিয়ান্তে) / অংশীদারি-সমিতি চুক্তি",
+  "note": ""
+ },
+ {
+  "it": "patrimonio netto contabile",
+  "bn": "হিসাবভিত্তিক নিট সম্পদ",
+  "note": ""
+ },
+ {
+  "it": "trasformazione eterogenea",
+  "bn": "ভিন্নধর্মী রূপান্তর",
+  "note": "কোম্পানি থেকে অ-কোম্পানি সত্তায় রূপান্তর বা বিপরীত"
+ },
+ {
+  "it": "opere dell'ingegno",
+  "bn": "মেধাকর্ম",
+  "note": ""
+ },
+ {
+  "it": "cessione a titolo oneroso",
+  "bn": "মূল্যের বিনিময়ে হস্তান্তর",
+  "note": ""
+ },
+ {
+  "it": "stabile organizzazione",
+  "bn": "স্থায়ী প্রতিষ্ঠান (স্থায়ী শাখা)",
+  "note": ""
+ }
+]

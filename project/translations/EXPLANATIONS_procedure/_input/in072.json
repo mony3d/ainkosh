@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "682",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/91/elementi/12",
+   "title_it": "Decisione separata sulla convalida",
+   "text_it_current": "ARTICOLO ABROGATO DALLA L. 26 NOVEMBRE 1990, N. 353 (67) ((72))",
+   "text_it_original": "Art. 682. \n (Decisione separata sulla convalida). \n \n Nei casi previsti negli articoli 680 e 681 secondo comma, il giudice istruttore, se la trattazione del merito richiede una lunga istruzione, puo' disporre che le questioni relative alla convalida siano decise con sentenza parziale, prima del merito.",
+   "text_bn": "ধারা ৬৮২। ক্রোক বহাল রাখার বিষয়ে পৃথক সিদ্ধান্ত\n\n৬৮০ ধারা ও ৬৮১ ধারার দ্বিতীয় অনুচ্ছেদে উল্লিখিত ক্ষেত্রে মূল বিরোধ বিচারের জন্য দীর্ঘ সাক্ষ্যপ্রমাণ গ্রহণ ও অনুসন্ধান দরকার হলে, মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক নির্দেশ দিতে পারেন যে মূল বিরোধ নিষ্পত্তির আগেই আংশিক রায়ের মাধ্যমে ক্রোক বহাল রাখার প্রশ্নগুলি নিষ্পত্তি হবে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (67)\nLa L. 26 novembre 1990, n. 353, come modificata dalla L. 4 dicembre 1992, n. 477, ha disposto (con l'art. 92, comma 1) che \"Ai giudizi pendenti a tale data si applicano, fino al 2 gennaio 1994, le disposizioni anteriormente vigenti.\"\n---------------\nAGGIORNAMENTO (72)\nLa L. 26 novembre 1990, n. 353, come modificata dal D.L. 7 ottobre 1994, n. 571, convertito con modificazioni dalla L. 6 dicembre 1994, n. 673, ha disposto (con l'art. 92, comma 1) che \"Ai giudizi pendenti a tale data si applicano, fino al 30 aprile 1995, le disposizioni anteriormente vigenti.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "683",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/91/elementi/13",
+   "title_it": "Inefficacia del sequestro",
+   "text_it_current": "ARTICOLO ABROGATO DALLA L. 26 NOVEMBRE 1990, N. 353 (67) ((72))",
+   "text_it_original": "Art. 683. \n (Inefficacia del sequestro). \n \n Il sequestro perde la sua efficacia se il sequestrante non osserva le disposizioni degli articoli 680 e 681, se l'istanza di convalida e' rigettata con sentenza passata in giudicato, o se il giudizio sul merito si estingue per qualunque causa. \n \n Il sequestro perde inoltre la sua efficacia se con sentenza passata in giudicato e' dichiarato inesistente il diritto a cautela del quale era stato concesso. \n \n In questi casi il giudice, su ricorso del sequestrato, dichiara con decreto l'inefficacia del sequestro e, quando occorre, ordina la cancellazione della trascrizione.",
+   "text_bn": "ধারা ৬৮৩। ক্রোকের কার্যকারিতা লোপ\n\nক্রোককারী ৬৮০ ও ৬৮১ ধারার বিধান পালন না করলে, চূড়ান্ত রায়ে ক্রোক বহাল রাখার আবেদন প্রত্যাখ্যাত হলে অথবা যে কারণেই হোক মূল বিরোধের বিচারকার্য লুপ্ত হলে ক্রোকের কার্যকারিতা লোপ পায়।\n\nযে অধিকার সুরক্ষার জন্য ক্রোক মঞ্জুর করা হয়েছিল, চূড়ান্ত রায়ে সেই অধিকারের অস্তিত্ব নেই বলে ঘোষণা করা হলেও ক্রোকের কার্যকারিতা লোপ পায়।\n\nএসব ক্ষেত্রে যার সম্পত্তি ক্রোক হয়েছে তাঁর আবেদনে বিচারক ডিক্রির মাধ্যমে ক্রোক অকার্যকর ঘোষণা করবেন এবং প্রয়োজন হলে ক্রোকের নিবন্ধন মোছার নির্দেশ দেবেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (67)\nLa L. 26 novembre 1990, n. 353, come modificata dalla L. 4 dicembre 1992, n. 477, ha disposto (con l'art. 92, comma 1) che \"Ai giudizi pendenti a tale data si applicano, fino al 2 gennaio 1994, le disposizioni anteriormente vigenti.\"\n---------------\nAGGIORNAMENTO (72)\nLa L. 26 novembre 1990, n. 353, come modificata dal D.L. 7 ottobre 1994, n. 571, convertito con modificazioni dalla L. 6 dicembre 1994, n. 673, ha disposto (con l'art. 92, comma 1) che \"Ai giudizi pendenti a tale data si applicano, fino al 30 aprile 1995, le disposizioni anteriormente vigenti.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "684",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/91/elementi/14",
+   "title_it": "Revoca del sequestro",
+   "text_it_current": "Il debitore puo' ottenere dal giudice istruttore, con ordinanza non impugnabile, la revoca del sequestro conservativo, prestando idonea cauzione per l'ammontare del credito che ha dato causa al sequestro e per le spese, in ragione del valore delle cose sequestrate.",
+   "text_it_original": "Art. 684. \n (Revoca del sequestro). \n \n Il debitore puo' ottenere dal giudice istruttore, con ordinanza non impugnabile, la revoca del sequestro conservativo, prestando idonea cauzione per l'ammontare del credito che ha dato causa al sequestro e per le spese, in ragione del valore delle cose sequestrate.",
+   "text_bn": "ধারা ৬৮৪। ক্রোক প্রত্যাহার\n\nক্রোককৃত সামগ্রীর মূল্য বিবেচনায় নিয়ে, যে পাওনার কারণে ক্রোক হয়েছে তার অঙ্ক ও খরচের জন্য উপযুক্ত জামানত দিয়ে দেনাদার মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের কাছ থেকে সংরক্ষণমূলক ক্রোক প্রত্যাহারের আদেশ পেতে পারেন। এই আদেশ চ্যালেঞ্জ করা যায় না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "685",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/91/elementi/15",
+   "title_it": "Vendita delle cose deteriorabili",
+   "text_it_current": "In caso di pericolo di deteriorazione delle cose che formano oggetto del sequestro, il giudice, con lo stesso provvedimento di concessione o con altro successivo, puo' ordinarne la vendita nei modi stabiliti per le cose pignorate.\nIl prezzo ricavato dalla vendita rimane sequestrato in luogo delle cose vendute.",
+   "text_it_original": "Art. 685. \n (Vendita delle cose deteriorabili). \n \n In caso di pericolo di deteriorazione delle cose che formano oggetto del sequestro, il giudice, con lo stesso provvedimento di concessione o con altro successivo, puo' ordinarne la vendita nei modi stabiliti per le cose pignorate. \n \n Il prezzo ricavato dalla vendita rimane sequestrato in luogo delle cose vendute.",
+   "text_bn": "ধারা ৬৮৫। নষ্ট হওয়ার ঝুঁকিতে থাকা সামগ্রী বিক্রয়\n\nক্রোককৃত সামগ্রীর অবনতি ঘটার আশঙ্কা থাকলে বিচারক ক্রোক মঞ্জুরের আদেশেই বা পরবর্তী কোনো আদেশে নির্বাহের জন্য ক্রোককৃত সামগ্রী বিক্রয়ের নির্ধারিত পদ্ধতিতে তা বিক্রির নির্দেশ দিতে পারেন।\n\nবিক্রীত সামগ্রীর পরিবর্তে বিক্রয়লব্ধ অর্থ ক্রোকাধীন থাকবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "686",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/91/elementi/16",
+   "title_it": "Conversione del sequestro conservativo in pignoramento",
+   "text_it_current": "Il sequestro conservativo si converte in pignoramento al momento in cui il creditore sequestrante ottiene sentenza di condanna esecutiva.\nSe i beni sequestrati sono stati oggetto di esecuzione da parte di altri creditori, il sequestrante partecipa con essi alla distribuzione della somma ricavata.",
+   "text_it_original": "Art. 686. \n (Conversione del sequestro conservativo in pignoramento). \n \n Il sequestro conservativo si converte in pignoramento al momento in cui il creditore sequestrante ottiene sentenza di condanna esecutiva. \n \n Se i beni sequestrati sono stati oggetto di esecuzione da parte di altri creditori, il sequestrante partecipa con essi alla distribuzione della somma ricavata.",
+   "text_bn": "ধারা ৬৮৬। সংরক্ষণমূলক ক্রোক নির্বাহের জন্য ক্রোকে রূপান্তর\n\nক্রোককারী পাওনাদার যেই মুহূর্তে তাঁর অনুকূলে দায় পালনের নির্দেশসংবলিত নির্বাহযোগ্য রায় পান, সেই মুহূর্তেই সংরক্ষণমূলক ক্রোক নির্বাহের জন্য ক্রোকে রূপান্তরিত হয়।\n\nঅন্য পাওনাদারেরা ক্রোককৃত সম্পত্তির ওপর নির্বাহের ব্যবস্থা নিয়ে থাকলে ক্রোককারীও তাঁদের সঙ্গে আদায়কৃত অর্থের বণ্টনে অংশ নেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "687",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/91/elementi/17",
+   "title_it": "Casi speciali di sequestro",
+   "text_it_current": "Il giudice puo' ordinare il sequestro delle somme o delle cose che il debitore ha offerto o messo comunque a disposizione del creditore per la sua liberazione, quando e' controverso l'obbligo o il modo del pagamento o della consegna, o l'idoneita' della cosa offerta.",
+   "text_it_original": "Art. 687. \n (Casi speciali di sequestro). \n \n Il giudice puo' ordinare il sequestro delle somme o delle cose che il debitore ha offerto o messo comunque a disposizione del creditore per la sua liberazione, quando e' controverso l'obbligo o il modo del pagamento o della consegna, o l'idoneita' della cosa offerta.",
+   "text_bn": "ধারা ৬৮৭। ক্রোকের বিশেষ ক্ষেত্র\n\nদায়মুক্তির জন্য দেনাদার যে অর্থ বা সামগ্রী পাওনাদারকে দেওয়ার প্রস্তাব করেছেন বা যেকোনোভাবে তাঁর গ্রহণের জন্য রেখেছেন, বিচারক তা ক্রোকের আদেশ দিতে পারেন, যদি অর্থ প্রদান বা সামগ্রী হস্তান্তরের বাধ্যবাধকতা বা পদ্ধতি নিয়ে, কিংবা প্রস্তাবিত সামগ্রীর উপযুক্ততা নিয়ে বিরোধ থাকে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "688",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/92/elementi/0",
+   "title_it": "Forma dell'istanza",
+   "text_it_current": "La denuncia di nuova opera o di danno temuto si propone con ricorso al giudice competente a norma dell'articolo 21. (88) ((90))\nQuando vi e' causa pendente per il merito, la denuncia si propone a norma dell'articolo 669-quater. (67) (72)",
+   "text_it_original": "Art. 688. \n (Forma dell'istanza). \n \n La denuncia di nuova opera o di danno temuto si propone con ricorso al pretore competente a norma dell'articolo 21. \n \n Quando vi e' causa pendente per il merito, la denuncia si propone a norma dell'articolo 673.",
+   "text_bn": "ধারা ৬৮৮। আবেদনের রূপ\n\nনতুন নির্মাণকাজ বা আশঙ্কিত ক্ষতি সম্পর্কে প্রতিকার চাইতে ২১ ধারা অনুযায়ী এখতিয়ারসম্পন্ন প্রেতোরে বিচারকের কাছে আবেদনপত্র দাখিল করতে হবে।\n\nমূল বিরোধ নিয়ে মামলা বিচারাধীন থাকলে ৬৭৩ ধারা অনুযায়ী আবেদন করতে হবে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (67)\nLa L. 26 novembre 1990, n. 353, come modificata dalla L. 4 dicembre 1992, n. 477, ha disposto (con l'art. 92, comma 1) che \"Fatta eccezione per la disposizione di cui all'articolo 1, la presente legge entra in vigore il 1 gennaio 1993. Ai giudizi pendenti a tale data si applicano, fino al 2 gennaio 1994, le disposizioni anteriormente vigenti.\"\n---------------\nAGGIORNAMENTO (72)\nLa L. 26 novembre 1990, n. 353, come modificata dal D.L. 7 ottobre 1994, n. 571, convertito con modificazioni dalla L. 6 dicembre 1994, n. 673, ha disposto (con l'art. 92, comma 1) che \"Fatta eccezione per la disposizione di cui all'articolo 1, la presente legge entra in vigore il 1 gennaio 1993. Ai giudizi pendenti a tale data si applicano, fino al 30 aprile 1995, le disposizioni anteriormente vigenti.\"\nIl D.L. 7 ottobre 1994, n. 571 convertito con modificazioni dalla L. 6 dicembre 1994, n. 673 nel modificare l'art. 76, comma 1 della L. 26 novembre 1990, n. 353 ha conseguentemente disposto (con l'art. 4, comma 5) che \"Gli articoli 74, 75, 76, 77, 85 e 86 della legge 26 novembre 1990, n. 353, e successive modifiche ed integrazioni, si applicano, in quanto compatibili, ai giudizi pendenti alla data di entrata in vigore del presente decreto; tutti i sequestri anteriormente autorizzati perdono la loro efficacia se con sentenza, anche non passata in giudicato, e' rigettata l'istanza di convalida ovvero e' dichiarato inesistente il diritto a cautela del quale erano stati concessi.\".\n-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "689",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/92/elementi/1",
+   "title_it": "Provvedimenti immediati",
+   "text_it_current": "ARTICOLO ABROGATO DALLA L. 26 NOVEMBRE 1990, N. 353 (67) ((72))",
+   "text_it_original": "Art. 689. \n (Provvedimenti immediati). \n \n Il giudice puo' dare immediatamente con decreto i provvedimenti necessari, assunte quando occorre sommarle informazioni; ma puo' disporre che siano citate le parti interessate, anche a ora fissa. \n \n Deve sempre ordinare la citazione delle parti interessate quando crede necessario procedere a ispezioni di luoghi o ad audizione di testimoni. \n \n Puo' sentire i testimoni che gli sono presentati dalle parti e puo' richiederli personalmente quando li trova sul luogo. \n \n Puo' farsi assistere da un consulente tecnico o demandargli singole indagini. \n \n Quando ordina la citazione delle parti, pronuncia con ordinanza i provvedimenti necessari e, se e' competente, procede alla trattazione della causa; altrimenti rimette le parti al giudice competente, fissando un termine perentorio per la riassunzione.",
+   "text_bn": "ধারা ৬৮৯। তাৎক্ষণিক ব্যবস্থা\n\nপ্রয়োজনে সংক্ষিপ্তভাবে তথ্য সংগ্রহ করে বিচারক ডিক্রির মাধ্যমে অবিলম্বে প্রয়োজনীয় ব্যবস্থা নিতে পারেন। তিনি সংশ্লিষ্ট পক্ষদের সমন করার নির্দেশও দিতে পারেন, এমনকি হাজিরার নির্দিষ্ট ঘণ্টাও বেঁধে দিতে পারেন।\n\nস্থান পরিদর্শন বা সাক্ষীদের বক্তব্য শোনা প্রয়োজন মনে করলে বিচারককে অবশ্যই সংশ্লিষ্ট পক্ষদের সমন করার নির্দেশ দিতে হবে।\n\nপক্ষরা যেসব সাক্ষী হাজির করেন বিচারক তাঁদের বক্তব্য শুনতে পারেন এবং ঘটনাস্থলে সাক্ষীদের পেলে নিজেই তাঁদের সাক্ষ্য দিতে বলতে পারেন।\n\nবিচারক কারিগরি বিশেষজ্ঞের সহায়তা নিতে বা নির্দিষ্ট অনুসন্ধান তাঁকে অর্পণ করতে পারেন।\n\nপক্ষদের সমন করার নির্দেশ দিলে বিচারক আদেশের মাধ্যমে প্রয়োজনীয় ব্যবস্থা নেবেন। তাঁর এখতিয়ার থাকলে তিনি মামলার শুনানি চালাবেন। অন্যথায় তিনি পক্ষদের এখতিয়ারসম্পন্ন বিচারকের কাছে পাঠাবেন এবং সেখানে কার্যধারা পুনরায় চালুর বাধ্যতামূলক সময়সীমা নির্ধারণ করবেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (67)\nLa L. 26 novembre 1990, n. 353, come modificata dalla L. 4 dicembre 1992, n. 477, ha disposto (con l'art. 92, comma 1) che \"Ai giudizi pendenti a tale data si applicano, fino al 2 gennaio 1994, le disposizioni anteriormente vigenti.\"\n---------------\nAGGIORNAMENTO (72)\nLa L. 26 novembre 1990, n. 353, come modificata dal D.L. 7 ottobre 1994, n. 571, convertito con modificazioni dalla L. 6 dicembre 1994, n. 673, ha disposto (con l'art. 92, comma 1) che \"Ai giudizi pendenti a tale data si applicano, fino al 30 aprile 1995, le disposizioni anteriormente vigenti.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "690",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/92/elementi/2",
+   "title_it": "Pronuncia sui provvedimenti immediati",
+   "text_it_current": "ARTICOLO ABROGATO DALLA L. 26 NOVEMBRE 1990, N. 353 (67) ((72))",
+   "text_it_original": "Art. 690. \n (Pronuncia sui provvedimenti immediati). \n \n Se non ha disposto la citazione delle parti interessate, il giudice, col decreto di cui al primo comma dell'articolo precedente, fissa l'udienza di comparizione delle parti davanti a se' e stabilisce il termine perentorio per la notificazione del ricorso e del decreto. \n \n All'udienza, il giudice con ordinanza conferma, modifica o revoca i provvedimenti immediati e provvede in ordine alla trattazione della causa a norma dell'ultimo comma dell'articolo precedente.",
+   "text_bn": "ধারা ৬৯০। তাৎক্ষণিক ব্যবস্থা সম্পর্কে সিদ্ধান্ত\n\nসংশ্লিষ্ট পক্ষদের সমন করার নির্দেশ আগে না দিয়ে থাকলে বিচারক পূর্ববর্তী ধারার প্রথম অনুচ্ছেদে উল্লিখিত ডিক্রিতে নিজের সামনে পক্ষদের হাজিরার দিন এবং আবেদনপত্র ও ডিক্রি আনুষ্ঠানিকভাবে জানানোর বাধ্যতামূলক সময়সীমা নির্ধারণ করবেন।\n\nশুনানিতে বিচারক আদেশের মাধ্যমে তাৎক্ষণিক ব্যবস্থাগুলি বহাল রাখবেন, পরিবর্তন করবেন বা প্রত্যাহার করবেন এবং পূর্ববর্তী ধারার শেষ অনুচ্ছেদ অনুযায়ী মামলার পরবর্তী শুনানির ব্যবস্থা করবেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (67)\nLa L. 26 novembre 1990, n. 353, come modificata dalla L. 4 dicembre 1992, n. 477, ha disposto (con l'art. 92, comma 1) che \"Ai giudizi pendenti a tale data si applicano, fino al 2 gennaio 1994, le disposizioni anteriormente vigenti.\"\n---------------\nAGGIORNAMENTO (72)\nLa L. 26 novembre 1990, n. 353, come modificata dal D.L. 7 ottobre 1994, n. 571, convertito con modificazioni dalla L. 6 dicembre 1994, n. 673, ha disposto (con l'art. 92, comma 1) che \"Ai giudizi pendenti a tale data si applicano, fino al 30 aprile 1995, le disposizioni anteriormente vigenti.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "691",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/92/elementi/3",
+   "title_it": "Contravvenzione al divieto del giudice",
+   "text_it_current": "Se la parte alla quale e' fatto divieto di compiere l'atto dannoso o di mutare lo stato di fatto contravviene all'ordine, il giudice, su ricorso della parte interessata, puo' disporre con ordinanza che le cose siano rimesse al pristino stato a spese del contravventore.",
+   "text_it_original": "Art. 691. \n (Contravvenzione al divieto del giudice). \n \n Se la parte alla quale e' fatto divieto di compiere l'atto dannoso o di mutare lo stato di fatto contravviene all'ordine, il giudice, su ricorso della parte interessata, puo' disporre con ordinanza che le cose siano rimesse al pristino stato a spese del contravventore.",
+   "text_bn": "ধারা ৬৯১। বিচারকের নিষেধাজ্ঞা অমান্য\n\nক্ষতিকর কাজ করা বা বিদ্যমান বাস্তব অবস্থা বদলানো থেকে যে পক্ষকে বিরত থাকতে বলা হয়েছে, সে পক্ষ নির্দেশ অমান্য করলে সংশ্লিষ্ট পক্ষের আবেদনে বিচারক আদেশ দিতে পারেন যে নির্দেশ অমান্যকারীর খরচে আগের অবস্থা ফিরিয়ে আনতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

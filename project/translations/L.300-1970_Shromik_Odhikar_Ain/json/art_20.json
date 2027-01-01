@@ -1,0 +1,59 @@
+{
+ "id": "IT-L-300-1970-ART-20",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_20",
+ "article": "20",
+ "title_it": "(Assemblea)",
+ "title_bn": "শ্রমিকদের সভা (অ্যাসেম্বলি)",
+ "text_it": "(Assemblea)\n I lavoratori hanno diritto di riunirsi, nella unita' produttiva in cui prestano la loro opera, fuori dell'orario di lavoro, nonche' durante l'orario di lavoro, nei limiti di dieci ore annue, per le quali verra' corrisposta la normale retribuzione. Migliori condizioni possono essere stabilite dalla contrattazione collettiva.\n Le riunioni - che possono riguardare la generalita' dei lavoratori o gruppi di essi - sono indette, singolarmente o congiuntamente, dalle rappresentanze sindacali aziendali nell'unita' produttiva, con ordine del giorno su materie di interesse sindacale e del lavoro e secondo l'ordine di precedenza delle convocazioni, comunicate al datore di lavoro.\n Alle riunioni possono partecipare, previo preavviso al datore di lavoro, dirigenti esterni del sindacato che ha costituito la rappresentanza sindacale aziendale.\n Ulteriori modalita' per l'esercizio del diritto di assemblea possono essere stabilite dai contratti collettivi di lavoro, anche aziendali.",
+ "text_bn": "শ্রমিকরা যে উৎপাদন ইউনিটে কাজ করেন সেখানে কাজের সময়ের বাইরে, এবং কাজের সময়ের মধ্যেও বছরে দশ ঘণ্টা পর্যন্ত, সভা করার অধিকার রাখেন; এই সময়ের জন্য স্বাভাবিক বেতন দেওয়া হবে। সমষ্টিগত চুক্তিতে আরও ভালো শর্ত ঠিক করা যায়।\nসভা, যা সব শ্রমিকের বা তাদের কোনো দলের হতে পারে, ডাকে উৎপাদন ইউনিটের প্রতিষ্ঠান-পর্যায়ের ইউনিয়ন প্রতিনিধিরা, এককভাবে বা যৌথভাবে, ইউনিয়ন ও কাজের বিষয়ে আলোচ্যসূচিসহ এবং ডাকার ক্রম অনুযায়ী, মালিককে জানিয়ে।\nমালিককে আগে জানিয়ে, যে ইউনিয়ন RSA গঠন করেছে তার বাইরের নেতারা সভায় অংশ নিতে পারেন।\nসভার অধিকার প্রয়োগের আরও নিয়ম সমষ্টিগত শ্রমচুক্তিতে (প্রতিষ্ঠান-পর্যায়েরও) ঠিক করা যায়।",
+ "summary_bn": "শ্রমিকরা কাজের জায়গায় সভা করতে পারেন; কাজের সময়ের মধ্যে বছরে ১০ ঘণ্টা পর্যন্ত বেতনসহ।",
+ "explanation_bn": "এটা কী: বেতন, শিফট, নিরাপত্তা, নতুন চুক্তি নিয়ে আলোচনা করতে শ্রমিকরা কাজের জায়গায় একসাথে বসতে পারেন (assemblea)।\n\nনিয়ম:\n• কাজের সময়ের বাইরে যত খুশি।\n• কাজের সময়ের ভেতরে বছরে ১০ ঘণ্টা পর্যন্ত, পুরো বেতনসহ (অনেক CCNL-এ বেশি)।\n• সভা ডাকে RSA/RSU, আলোচ্যসূচি দিয়ে মালিককে জানিয়ে।\n• ইউনিয়নের বাইরের নেতাও আসতে পারেন, আগে জানিয়ে।\n\nআপনার জন্য: সভায় যাওয়ার জন্য বেতন কাটা যাবে না, শাস্তি দেওয়া যাবে না। ভাষা বুঝতে সমস্যা হলে সহকর্মী বা ইউনিয়নকে অনুবাদের অনুরোধ করুন।\n\nশর্ত: ১৫ জনের বেশি কর্মীর ইউনিটে (ধারা ৩৫)।",
+ "problem_bn": "শ্রমিকরা যেন নিজেদের সমস্যা নিয়ে একসাথে আলোচনা করতে পারে, বেতন না হারিয়ে।",
+ "applies_to_bn": "১৫ জনের বেশি কর্মীর ইউনিটের সব শ্রমিক (কৃষিতে ৫ জনের বেশি)।",
+ "consequences_bn": "মালিক বাধা দিলে ধারা ২৮-এর মামলা; সভার সময়ের বেতন কাটা বেআইনি।",
+ "what_to_do_bn": [
+  "সভার নোটিশ দেখলে অংশ নিন; বেতন কাটা হলে বেতনের স্লিপ রাখুন ও ইউনিয়নকে জানান।"
+ ],
+ "examples_bn": [
+  "এক খাদ্য কারখানায় RSU নতুন চুক্তি নিয়ে ২ ঘণ্টার সভা ডাকল কাজের সময়ে। শামীমসহ সবাই গেলেন; ওই ২ ঘণ্টার বেতন কাটা যাবে না।"
+ ],
+ "deadlines": [
+  "কাজের সময়ে সভা: বছরে ১০ ঘণ্টা পর্যন্ত বেতনসহ"
+ ],
+ "keywords_it": [
+  "assemblea",
+  "diritto di assemblea",
+  "dieci ore annue",
+  "ordine del giorno",
+  "retribuzione"
+ ],
+ "keywords_bn": [
+  "শ্রমিক সভা",
+  "অ্যাসেম্বলি",
+  "বছরে ১০ ঘণ্টা",
+  "সভার অধিকার"
+ ],
+ "related": [
+  "L. 300/1970 art. 19",
+  "L. 300/1970 art. 28",
+  "L. 300/1970 art. 35"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "সভায় যাওয়ার জন্য অভিযোগের চিঠি এলে জবাবে সভার নোটিশের কপি দিন এবং ইউনিয়নকে জানান।"
+ ],
+ "bring_case_bn": [
+  "বেতন কাটা হলে ইউনিয়নের মাধ্যমে ফেরত দাবি; মালিক সভা আটকালে ইউনিয়ন ধারা ২৮-এর মামলা করে।"
+ ],
+ "evidence_witness_bn": "সভার নোটিশ, মালিককে জানানোর প্রমাণ, বেতনের স্লিপে কাটা ঘণ্টা, সহকর্মী সাক্ষী।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art20",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

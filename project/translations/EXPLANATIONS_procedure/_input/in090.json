@@ -1,0 +1,125 @@
+{
+ "code": "DACPC",
+ "records": [
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "10",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/1/elementi/6",
+   "title_it": "Composizione del collegio giudicante",
+   "text_it_current": "Per ogni causa il primo presidente designa con decreto a comporre il collegio giudicante due esperti scelti nel ruolo di cui all'articolo precedente, salvo che per motivi eccezionali debba fare la scelta fuori del ruolo tra gli iscritti nell'albo.\nIl cancelliere da' comunicazione del decreto ai designati e li invita a presentarsi davanti al presidente della magistratura del lavoro nel giorno e nel luogo da questo fissati.",
+   "text_it_original": "Art. 10. \n \n (Composizione del collegio giudicante). \n \n Per ogni causa il primo presidente designa con decreto a comporre il collegio giudicante due esperti scelti nel ruolo di cui all'articolo precedente, salvo che per motivi eccezionali debba fare la scelta fuori del ruolo tra gli iscritti nell'albo. \n \n Il cancelliere da' comunicazione del decreto ai designati e li invita a presentarsi davanti al presidente della magistratura del lavoro nel giorno e nel luogo da questo fissati.",
+   "text_bn": "ধারা ১০। বিচারকমণ্ডলী গঠন\n\nপ্রতিটি মামলায় প্রথম সভাপতি ডিক্রি দিয়ে পূর্ববর্তী ধারার বার্ষিক তালিকা থেকে দুজন বিশেষজ্ঞকে বিচারকমণ্ডলীর সদস্য মনোনীত করবেন। তবে ব্যতিক্রমী কারণে বার্ষিক তালিকার বাইরে থেকে বেছে নেওয়ার প্রয়োজন হলে তিনি নিবন্ধনবইয়ে নাম রয়েছে এমন ব্যক্তিদের মধ্য থেকে তাঁদের বেছে নেবেন।\n\nরেজিস্ট্রার মনোনীত ব্যক্তিদের ডিক্রিটি জানাবেন এবং শ্রম আদালতের সভাপতির নির্ধারিত দিন ও স্থানে তাঁর সামনে হাজির হতে তাঁদের আহ্বান জানাবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "11",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/1/elementi/7",
+   "title_it": "Astensione e ricusazione degli esperti",
+   "text_it_current": "Per l'astensione e per la ricusazione degli esperti si applicano le disposizioni degli articoli 51 e seguenti del codice. La ricusazione puo' essere proposta anche per gravi ragioni di convenienza.\nAgli effetti dell'applicazione degli articoli indicati nel comma precedente gli esperti sono considerati consiglieri d'appello.",
+   "text_it_original": "Art. 11. \n \n (Astensione e ricusazione degli esperti). \n \n Per l'astensione e per la ricusazione degli esperti si applicano le disposizioni degli articoli 51 e seguenti del codice. La ricusazione puo' essere proposta anche per gravi ragioni di convenienza. \n \n Agli effetti dell'applicazione degli articoli indicati nel comma precedente gli esperti sono considerati consiglieri d'appello.",
+   "text_bn": "ধারা ১১। বিশেষজ্ঞের নিজেকে প্রত্যাহার ও তাঁকে প্রত্যাখ্যানের আবেদন\n\nবিশেষজ্ঞের নিজেকে প্রত্যাহার এবং তাঁকে প্রত্যাখ্যানের আবেদনের ক্ষেত্রে কার্যবিধির ৫১ ও পরবর্তী ধারাগুলি প্রযোজ্য। কোনো বিশেষজ্ঞের দায়িত্ব পালন সমীচীন হবে না বলে গুরুতর কারণ থাকলেও তাঁকে প্রত্যাখ্যানের আবেদন করা যায়।\n\nপূর্ববর্তী অনুচ্ছেদে উল্লিখিত ধারাগুলি প্রয়োগের উদ্দেশ্যে বিশেষজ্ঞদের আপিল আদালতের বিচারক হিসেবে গণ্য করা হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "12",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/1/elementi/8",
+   "title_it": "Indennita' dovute agli esperti",
+   "text_it_current": "Gli esperti chiamati a comporre la magistratura del lavoro hanno diritto ad una indennita' di lire cento per ogni giorno di effettivo esercizio delle funzioni del collegio; ad essi inoltre spettano le indennita' di trasferta e di soggiorno stabilite per i consiglieri di cori d'appello.",
+   "text_it_original": "Art. 12. \n \n (Indennita' dovute agli esperti). \n \n Gli esperti chiamati a comporre la magistratura del lavoro hanno diritto ad una indennita' di lire cento per ogni giorno di effettivo esercizio delle funzioni del collegio; ad essi inoltre spettano le indennita' di trasferta e di soggiorno stabilite per i consiglieri di cori d'appello.",
+   "text_bn": "ধারা ১২। বিশেষজ্ঞদের প্রাপ্য ভাতা\n\nশ্রমবিষয়ক বিচারকমণ্ডলীতে অংশ নেওয়ার জন্য আহূত বিশেষজ্ঞরা বাস্তবে বিচারকমণ্ডলীর দায়িত্ব পালনের প্রতিটি দিনের জন্য একশো লিরা ভাতা পাওয়ার অধিকারী। তাঁরা আপিল আদালতের বিচারকদের জন্য নির্ধারিত সফর ও অবস্থান ভাতাও পাবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "13",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/2/elementi/0",
+   "title_it": "Albo dei consulenti tecnici",
+   "text_it_current": "Presso ogni tribunale e' istituito un albo dei consulenti tecnici.\nL'albo e' diviso in categorie.\n((COMMA ABROGATO DAL D.LGS. 31 OTTOBRE 2024, N. 164)). ((59))\nCon decreto del Ministro della giustizia, adottato di concerto con i Ministri dell'economia e delle finanze e dello sviluppo economico, sono stabilite le ((...)) categorie dell'albo e i settori di specializzazione di ciascuna categoria. Con lo stesso decreto sono indicati i requisiti per l'iscrizione all'albo nonche' i contenuti e le modalita' della comunicazione ai fini della formazione, della tenuta e dell'aggiornamento dell'elenco nazionale di cui all'articolo 24-bis. (54) (55) ((59))",
+   "text_it_original": "Art. 13. \n \n (Albo dei consulenti tecnici). \n \n Presso ogni tribunale e' istituito un albo dei consulenti tecnici. \n \n L'albo e' diviso in categorie. \n \n Debbono essere sempre comprese nell'albo le categorie: 1) medico-chirurgica; 2) industriale; 3) commerciale; 4) agricola; 5) bancaria; 6) assicurativa.",
+   "text_bn": "ধারা ১৩। কারিগরি পরামর্শকদের নিবন্ধনবই\n\nপ্রতিটি ট্রাইব্যুনালে কারিগরি পরামর্শকদের একটি নিবন্ধনবই প্রতিষ্ঠিত হবে।\n\nনিবন্ধনবইটি বিভিন্ন শ্রেণিতে বিভক্ত থাকবে।\n\nনিম্নলিখিত শ্রেণিগুলি নিবন্ধনবইয়ে সর্বদা অন্তর্ভুক্ত থাকতে হবে। ১) চিকিৎসা ও শল্যবিদ্যা, ২) শিল্প, ৩) বাণিজ্য, ৪) কৃষি, ৫) ব্যাংকিং এবং ৬) বিমা।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (54)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (55)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (59)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "14",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/2/elementi/1",
+   "title_it": "Formazione dell'albo",
+   "text_it_current": "((L'albo e' tenuto dal presidente del tribunale ed e' formato da un comitato da lui presieduto e composto dal procuratore del Regno e da un professionista iscritto nell'albo professionale, designato dal consiglio dall'ordine o del collegio della categoria a cui appartiene il richiedente la iscrizione nell'albo dei consulenti tecnici.\nIl consiglio predetto ha facolta' di designare, quando lo ritenga opportuno, un professionista iscritto nell'albo di altro ordine o collegio, previa comunicazione al consiglio che tiene l'albo a cui appartiene il professionista stesso.\nQuando trattasi di domande presentate da periti estimatori, la designazione e' fatta dalla Camera di commercio, industria e agricoltura.\nLe funzioni di segretario del comitato sono esercitate dal cancelliere del tribunale)).",
+   "text_it_original": "Art. 14. \n \n (Formazione dell'albo). \n \n L'albo e' tenuto dal presidente del tribunale ed e' formato da un comitato da lui presieduto e composto dal procuratore del Re Imperatore e dal presidente della unione fascista dei professionisti ed artisti, il quale puo' farsi rappresentare dal segretario del sindacato medico, o del sindacato ingegneri, o del sindacato dottori commercialisti e ragionieri, o del sindacato periti estimatori. \n \n Le funzioni di segretario del comitato sono esercitate dal cancelliere del tribunale.",
+   "text_bn": "ধারা ১৪। নিবন্ধনবই প্রস্তুত\n\nট্রাইব্যুনালের সভাপতি নিবন্ধনবইটি রক্ষণাবেক্ষণ করবেন। তাঁর সভাপতিত্বে একটি কমিটি তা প্রস্তুত করবে। কমিটির অপর সদস্যরা হলেন রাজা-সম্রাটের সরকারি কৌঁসুলি এবং পেশাজীবী ও শিল্পীদের ফ্যাসিস্ট ইউনিয়নের সভাপতি। শেষোক্ত ব্যক্তি চিকিৎসক, প্রকৌশলী, পেশাদার বাণিজ্যিক হিসাববিশারদ ও হিসাবরক্ষক, অথবা মূল্যায়ন বিশেষজ্ঞদের সংশ্লিষ্ট সংগঠনের সচিবকে নিজের প্রতিনিধি করতে পারেন।\n\nট্রাইব্যুনালের রেজিস্ট্রার কমিটির সচিবের দায়িত্ব পালন করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "15",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/2/elementi/2",
+   "title_it": "Iscrizione nell'albo",
+   "text_it_current": "Iscrizione e permanenza nell'albo (54) ((55))\nPossono ottenere l'iscrizione nell'albo coloro che rispettano i requisiti determinati con il decreto di cui all'articolo 13, quarto comma, sono di condotta morale e politica specchiata e sono iscritti nelle rispettive associazioni professionali.(54) ((55))\nCon riferimento alla categoria di cui all'articolo 13, terzo comma, numero 7), la speciale competenza tecnica sussiste qualora ricorrano, alternativamente o congiuntamente, i seguenti requisiti:\n1) comprovata esperienza professionale in materia di violenza domestica e nei confronti di minori;\n2) possesso di adeguati titoli di specializzazione o approfondimento post-universitari in psichiatria, psicoterapia, psicologia dell'eta' evolutiva o psicologia giuridica o forense, purche' iscritti da almeno cinque anni nei rispettivi albi professionali;\n3) aver svolto per almeno cinque anni attivita' clinica con minori presso strutture pubbliche o private. (53)\nNessuno puo' essere iscritto in piu' di un albo.\nSulle domande di iscrizione decide il comitato indicato nell'articolo precedente.\nContro il provvedimento del comitato e' ammesso reclamo, entro quindici giorni dalla notificazione, al comitato previsto nell'articolo 5.\nCon il decreto di cui all'articolo 13, quarto comma, sono stabiliti, per ciascuna categoria, i requisiti per l'iscrizione, gli obblighi di formazione continua e gli altri obblighi da assolvere per il mantenimento dell'iscrizione, nonche' le modalita' per la verifica del loro assolvimento. (54) ((55))\nCon lo stesso decreto sono stabiliti altresi' i casi di sospensione volontaria dall'albo. (54) ((55))",
+   "text_it_original": "Art. 15. \n \n (Iscrizione nell'albo). \n \n Possono ottenere l'iscrizione nell'albo coloro che sono forniti di speciale competenza tecnica in una determinata materia, sono di condotta morale e politica specchiata e sono iscritti nelle rispettive associazioni professionali. \n \n Nessuno puo' essere iscritto in piu' di un albo. \n \n Sulle domande di iscrizione decide il comitato indicato nell'articolo precedente. \n \n Contro il provvedimento del comitato e' ammesso reclamo, entro quindici giorni dalla notificazione, al comitato previsto nell'articolo 5.",
+   "text_bn": "ধারা ১৫। নিবন্ধনবইয়ে নাম তোলা\n\nকোনো নির্দিষ্ট বিষয়ে বিশেষ কারিগরি দক্ষতা, নিষ্কলঙ্ক নৈতিক ও রাজনৈতিক আচরণ এবং নিজ নিজ পেশাজীবী সংগঠনের সদস্যপদ রয়েছে এমন ব্যক্তিরা নিবন্ধিত হতে পারেন।\n\nকেউ একাধিক নিবন্ধনবইয়ে নাম তুলতে পারবেন না।\n\nপূর্ববর্তী ধারায় বর্ণিত কমিটি নিবন্ধনের আবেদনের বিষয়ে সিদ্ধান্ত নেবে।\n\nকমিটির সিদ্ধান্ত আনুষ্ঠানিকভাবে জানানোর পনেরো দিনের মধ্যে ৫ ধারায় নির্ধারিত কমিটির কাছে প্রতিকার আবেদন করা যাবে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (53)\nLa L. 26 novembre 2021, n. 206, ha disposto (con l'art. 1, comma 37) che \"Le disposizioni dei commi da 27 a 36 del presente articolo si applicano ai procedimenti instaurati a decorrere dal centottantesimo giorno successivo alla data di entrata in vigore della presente legge\".\n--------------\nAGGIORNAMENTO (54)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (55)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "16",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/2/elementi/3",
+   "title_it": "Domande d'iscrizione",
+   "text_it_current": "Coloro che aspirano all'iscrizione nell'albo debbono farne domanda al presidente del tribunale.\nLa domanda deve essere corredata dai seguenti documenti:\n1) estratto dell'atto di nascita;\n2) certificato generale del casellario giudiziario di data non anteriore a tre mesi dalla presentazione;\n3) certificato di residenza nella circoscrizione del tribunale;\n4) certificato di iscrizione all'associazione professionale;\n5) i titoli e i documenti che l'aspirante crede di esibire per dimostrare la sua speciale capacita' tecnica; (54) (55)\n5-bis. gli ulteriori documenti richiesti ai sensi del decreto ministeriale di cui all'articolo 13, quarto comma. (54) (55)\n((Gli stati, le qualita' personali e i fatti di cui al secondo comma, numeri 1), 2) e 3) possono essere comprovati con dichiarazioni sostitutive di certificazioni ai sensi dell'articolo 46 del decreto del Presidente della Repubblica 28 dicembre 2000, n. 445.))\n((59))",
+   "text_it_original": "Art. 16. \n \n (Domande d'iscrizione). \n \n Coloro che aspirano all'iscrizione nell'albo debbono farne domanda al presidente del tribunale. \n \n La domanda deve essere corredata dai seguenti documenti: \n \n 1) estratto dell'atto di nascita; \n \n 2) certificato generale del casellario giudiziario di data non anteriore a tre mesi dalla presentazione; \n \n 3) certificato di residenza nella circoscrizione del tribunale; \n \n 4) certificato di iscrizione all'associazione professionale; \n \n 5) i titoli e i documenti che l'aspirante crede di esibire per dimostrare la sua speciale capacita' tecnica.",
+   "text_bn": "ধারা ১৬। নিবন্ধনের আবেদন\n\nনিবন্ধনবইয়ে নাম তুলতে ইচ্ছুক ব্যক্তিদের ট্রাইব্যুনালের সভাপতির কাছে আবেদন করতে হবে।\n\nআবেদনের সঙ্গে নিম্নলিখিত নথিগুলি দিতে হবে।\n\n১) জন্মনিবন্ধন দলিলের উদ্ধৃতাংশ।\n\n২) বিচারিক রেকর্ডের সাধারণ সনদ, যা আবেদন দাখিলের তারিখের আগের তিন মাসের বেশি পুরোনো হবে না।\n\n৩) ট্রাইব্যুনালের বিচারিক এলাকায় বসবাসের সনদ।\n\n৪) পেশাজীবী সংগঠনে নিবন্ধনের সনদ।\n\n৫) নিজের বিশেষ কারিগরি যোগ্যতা প্রমাণের জন্য আবেদনকারী যেসব যোগ্যতার সনদ ও নথি দেখাতে চান সেগুলি।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (54)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (55)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (59)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "17",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/2/elementi/4",
+   "title_it": "Informazioni",
+   "text_it_current": "A cura del presidente del tribunale debbono essere assunte presso le autorita' politiche e di polizia specifiche informazioni sulla condotta pubblica e priva dell'aspirante.",
+   "text_it_original": "Art. 17. \n \n (Informazioni). \n \n A cura del presidente del tribunale debbono essere assunte presso le autorita' politiche e di polizia specifiche informazioni sulla condotta pubblica e priva dell'aspirante.",
+   "text_bn": "ধারা ১৭। তথ্য সংগ্রহ\n\nট্রাইব্যুনালের সভাপতির ব্যবস্থাপনায় রাজনৈতিক ও পুলিশ কর্তৃপক্ষের কাছ থেকে আবেদনকারীর প্রকাশ্য ও ব্যক্তিগত জীবনের আচরণ সম্পর্কে সুনির্দিষ্ট তথ্য সংগ্রহ করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "18",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/2/elementi/5",
+   "title_it": "Revisione dell'albo",
+   "text_it_current": "L'albo e' permanente. Ogni due anni anni il comitato di cui all'articolo 14 deve provvedere alla revisione dell'albo per eliminare i consulenti per i quali e' venuto meno alcuno dei requisiti previsti nell'articolo 15 o e' sorto un impedimento a esercitare l'ufficio. (54)((55))\nContro il provvedimento di esclusione adottato dal comitato e' ammesso reclamo, entro quindici giorni dalla notificazione, al comitato previsto dall'articolo 5. (54) ((55))",
+   "text_it_original": "Art. 18. \n \n (Revisione dell'albo). \n \n L'albo e' permanente. Ogni quattro anni il comitato di cui all'articolo 14 deve provvedere alla revisione dell'albo per eliminare i consulenti per i quali e' venuto meno alcuno dei requisiti previsti nell'articolo 15 o e' sorto un impedimento a esercitare l'ufficio.",
+   "text_bn": "ধারা ১৮। নিবন্ধনবই পুনর্বিবেচনা\n\nনিবন্ধনবইটি স্থায়ী। ১৪ ধারায় বর্ণিত কমিটি প্রতি চার বছর অন্তর তা পুনর্বিবেচনা করবে এবং ১৫ ধারায় নির্ধারিত কোনো যোগ্যতা আর নেই বা দায়িত্ব পালনে বাধা দেখা দিয়েছে এমন পরামর্শকদের নাম বাদ দেবে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (54)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (55)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "19",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/2/elementi/6",
+   "title_it": "Disciplina",
+   "text_it_current": "La vigilanza sui consulenti tecnici e' esercitata dal presidente del tribunale, il quale, d'ufficio o su istanza del procuratore del Re Imperatore o del presidente dell'associazione professionale, puo' promuovere procedimento disciplinare contro i consulenti che non hanno tenuto una condotta morale e politica specchiata o non hanno ottemperato agli obblighi derivanti dagli incarichi ricevuti.\nPer il giudizio disciplinare e' competente il comitato indicato nell'articolo 14.",
+   "text_it_original": "Art. 19. \n \n (Disciplina). \n \n La vigilanza sui consulenti tecnici e' esercitata dal presidente del tribunale, il quale, d'ufficio o su istanza del procuratore del Re Imperatore o del presidente dell'associazione professionale, puo' promuovere procedimento disciplinare contro i consulenti che non hanno tenuto una condotta morale e politica specchiata o non hanno ottemperato agli obblighi derivanti dagli incarichi ricevuti. \n \n Per il giudizio disciplinare e' competente il comitato indicato nell'articolo 14.",
+   "text_bn": "ধারা ১৯। শৃঙ্খলা\n\nট্রাইব্যুনালের সভাপতি কারিগরি পরামর্শকদের তদারকি করবেন। যাঁরা নিষ্কলঙ্ক নৈতিক ও রাজনৈতিক আচরণ বজায় রাখেননি বা তাঁদের ওপর অর্পিত দায়িত্ব থেকে উদ্ভূত কর্তব্য পালন করেননি, তাঁদের বিরুদ্ধে তিনি নিজ উদ্যোগে অথবা রাজা-সম্রাটের সরকারি কৌঁসুলি বা পেশাজীবী সংগঠনের সভাপতির অনুরোধে শৃঙ্খলামূলক কার্যধারা শুরু করতে পারেন।\n\n১৪ ধারায় নির্ধারিত কমিটির শৃঙ্খলাভঙ্গের বিচার করার এখতিয়ার রয়েছে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

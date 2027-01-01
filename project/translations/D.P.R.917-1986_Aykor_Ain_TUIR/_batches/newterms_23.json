@@ -1,0 +1,92 @@
+[
+ {
+  "it": "beni strumentali (mobili)",
+  "bn": "কাজের যন্ত্রপাতি-সম্পদ",
+  "note": "গ্লসারির 'ব্যবসার যন্ত্রপাতি-সম্পদ'-এর স্বনিযুক্ত কাজের প্রসঙ্গে রূপ"
+ },
+ {
+  "it": "valore normale",
+  "bn": "স্বাভাবিক মূল্য (ভালোরে নরমালে)",
+  "note": "বাজারদর"
+ },
+ {
+  "it": "costo non ammortizzato",
+  "bn": "অবচয়-না-হওয়া খরচ",
+  "note": "খাতার অবশিষ্ট দাম"
+ },
+ {
+  "it": "riscatto (leasing)",
+  "bn": "কিনে নেওয়া (রিসকাত্তো)",
+  "note": "লিজিং শেষে কেনার দাম"
+ },
+ {
+  "it": "oggetti d'arte, di antiquariato o da collezione",
+  "bn": "শিল্পকর্ম, প্রাচীন জিনিস বা সংগ্রহের জিনিস",
+  "note": ""
+ },
+ {
+  "it": "riaddebito",
+  "bn": "পুনরায় বিল করা খরচ",
+  "note": "কাজদাতাকে আলাদা করে বিল"
+ },
+ {
+  "it": "codice della crisi d'impresa e dell'insolvenza",
+  "bn": "ব্যবসায়িক সংকট ও দেউলিয়াত্ব বিধি",
+  "note": "D.Lgs. 14/2019"
+ },
+ {
+  "it": "liquidazione giudiziale / liquidazione controllata del sovraindebitato",
+  "bn": "বিচারিক অবসায়ন / অতিঋণগ্রস্তের নিয়ন্ত্রিত অবসায়ন",
+  "note": ""
+ },
+ {
+  "it": "liquidazione coatta amministrativa",
+  "bn": "বাধ্যতামূলক প্রশাসনিক অবসায়ন",
+  "note": ""
+ },
+ {
+  "it": "amministrazione straordinaria delle grandi imprese in crisi",
+  "bn": "সংকটে থাকা বড় প্রতিষ্ঠানের বিশেষ প্রশাসন",
+  "note": ""
+ },
+ {
+  "it": "concordato preventivo / semplificato / minore",
+  "bn": "প্রতিরোধমূলক / সরলীকৃত / ক্ষুদ্র আপস-নিষ্পত্তি (কনকর্দাতো)",
+  "note": ""
+ },
+ {
+  "it": "accordo di ristrutturazione dei debiti / piano attestato di risanamento",
+  "bn": "ঋণ পুনর্গঠন চুক্তি / প্রত্যয়িত পুনরুদ্ধার পরিকল্পনা",
+  "note": ""
+ },
+ {
+  "it": "omologazione",
+  "bn": "আদালতের অনুমোদন (অমোলোগাৎসিওনে)",
+  "note": ""
+ },
+ {
+  "it": "prescrizione (del credito)",
+  "bn": "তামাদি (দাবির মেয়াদ শেষ)",
+  "note": ""
+ },
+ {
+  "it": "noleggio",
+  "bn": "ভাড়ায় নেওয়া (নোলেজ্জো)",
+  "note": "লিজিং নয়, সাধারণ ভাড়া"
+ },
+ {
+  "it": "apparecchiature terminali per servizi di comunicazione elettronica",
+  "bn": "ইলেকট্রনিক যোগাযোগের টার্মিনাল যন্ত্র (মোবাইল ফোন ইত্যাদি)",
+  "note": ""
+ },
+ {
+  "it": "diritti di natura pluriennale",
+  "bn": "বহু-বছর মেয়াদি অধিকার",
+  "note": ""
+ },
+ {
+  "it": "elementi immateriali / beni immateriali",
+  "bn": "অদৃশ্য (অবস্তুগত) উপাদান / সম্পদ",
+  "note": ""
+ }
+]

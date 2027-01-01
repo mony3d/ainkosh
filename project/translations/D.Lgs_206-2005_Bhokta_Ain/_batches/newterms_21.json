@@ -1,0 +1,16 @@
+[
+ {"it": "previdenza complementare", "bn": "পরিপূরক পেনশন", "note": "ব্যাংকিং/বীমা/আর্থিক খাতের পাশে চতুর্থ তদারকি খাত; COVIP"},
+ {"it": "teleriscaldamento", "bn": "দূরবর্তী তাপ-সরবরাহ (তেলেরিস্কালদামেন্তো)", "note": "কেন্দ্রীয় প্ল্যান্ট থেকে পাইপে গরম পানি দিয়ে বাসা গরম করা"},
+ {"it": "passaggio del rischio", "bn": "ঝুঁকি হস্তান্তর", "note": "পথে পণ্য হারানো/নষ্ট হওয়ার দায় কখন ভোক্তার ওপর আসে"},
+ {"it": "termine supplementare", "bn": "অতিরিক্ত সময়", "note": "দেরিতে ডেলিভারিতে ভোক্তার দেওয়া শেষ সুযোগ"},
+ {"it": "pagamento supplementare", "bn": "অতিরিক্ত পেমেন্ট", "note": "মূল দামের বাইরে বাড়তি সেবার টাকা"},
+ {"it": "consenso espresso", "bn": "স্পষ্ট সম্মতি", "note": ""},
+ {"it": "opzioni prestabilite", "bn": "আগে থেকে ঠিক করা (টিক দেওয়া) অপশন", "note": "pre-ticked box"},
+ {"it": "tariffa di base", "bn": "মূল (বেসিক) রেট", "note": "সাধারণ কলের খরচ"},
+ {"it": "istituto di emissione della carta di pagamento", "bn": "কার্ড-ইস্যুকারী প্রতিষ্ঠান", "note": "যে ব্যাংক কার্ড দিয়েছে"},
+ {"it": "avviso armonizzato / etichetta armonizzata", "bn": "সমন্বিত নোটিশ / সমন্বিত লেবেল", "note": "allegato II-octies; Direttiva 2011/83/UE art. 22-bis"},
+ {"it": "competenza territoriale inderogabile", "bn": "অপরিবর্তনীয় আঞ্চলিক এখতিয়ার", "note": "চুক্তিতে বদলানো যায় না"},
+ {"it": "domicilio", "bn": "ঠিকানা (দোমিচিলিও)", "note": "যেখানে আসলে জীবন ও কাজ চলে; residenza থেকে আলাদা"},
+ {"it": "carattere imperativo", "bn": "বাধ্যতামূলক প্রকৃতি", "note": "অধিকার ত্যাগ করা যায় না"},
+ {"it": "giudice ordinario", "bn": "সাধারণ আদালত", "note": ""}
+]

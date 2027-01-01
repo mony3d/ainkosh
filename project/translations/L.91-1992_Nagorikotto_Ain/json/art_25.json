@@ -1,0 +1,55 @@
+{
+ "id": "IT-L-91-1992-ART-25",
+ "law_urn": "urn:nir:stato:legge:1992-02-05;91",
+ "law_short": "L. 91/1992",
+ "law_name_it": "Nuove norme sulla cittadinanza",
+ "law_name_bn": "নাগরিকত্ব আইন (নাগরিকত্ব বিষয়ে নতুন বিধান)",
+ "eId": "art_25",
+ "article": "25",
+ "title_it": "Articolo 25 (senza rubrica)",
+ "title_bn": "বাস্তবায়নের প্রবিধান",
+ "text_it": "1.\n Le disposizioni necessarie per l'esecuzione della presente legge sono emanate, entro un anno dalla sua entrata in vigore, con decreto del Presidente della Repubblica, udito il parere del Consiglio di Stato e previa deliberazione del Consiglio dei Ministri, su proposta dei Ministri degli affari esteri e dell'interno, di concerto con il Ministro di grazia e giustizia.",
+ "text_bn": "১. এই আইন কার্যকর করার জন্য প্রয়োজনীয় বিধান আইন কার্যকরের এক বছরের মধ্যে রাষ্ট্রপতির ডিক্রি দিয়ে জারি হবে, রাষ্ট্রীয় পরিষদের মত শুনে এবং মন্ত্রিপরিষদের সিদ্ধান্তের পর, পররাষ্ট্র ও স্বরাষ্ট্র মন্ত্রীর প্রস্তাবে, বিচারমন্ত্রীর সাথে সমঝোতায়।",
+ "summary_bn": "আইন চালানোর বিস্তারিত নিয়ম আলাদা প্রবিধানে (D.P.R. 572/1993 ও D.P.R. 362/1994) দেওয়া হয়েছে।",
+ "explanation_bn": "আইনে মূল কথা থাকে, আর খুঁটিনাটি (কোন কাগজ, কোন অফিস, আয় কত) থাকে প্রবিধানে। এই ধারা সরকারকে সেই প্রবিধান বানাতে বলেছে। সেই অনুযায়ী এসেছে D.P.R. 572/1993 (নাগরিকত্ব আইনের বাস্তবায়ন প্রবিধান) আর D.P.R. 362/1994 (আবেদনের প্রক্রিয়া)।\n\nযেমন: '১০ বছর বৈধ বসবাস' মানে রেসিডেনৎসা লাগবে, এটা প্রবিধানে লেখা (D.P.R. 572/1993, ধারা ১)। তাই নাগরিকত্বের প্রশ্নে শুধু এই আইন না, প্রবিধানও দেখতে হয়।",
+ "problem_bn": "আইনের বাস্তব প্রয়োগের খুঁটিনাটি ঠিক করা।",
+ "applies_to_bn": "সরকার (প্রবিধান জারির দায়িত্ব)।",
+ "consequences_bn": "প্রযোজ্য নয়",
+ "what_to_do_bn": [
+  "আবেদনের আগে D.P.R. 572/1993-এর শর্তগুলোও দেখুন বা প্যাট্রোনাতো/CAF-এর সাহায্য নিন।"
+ ],
+ "examples_bn": [
+  "সোহাগ জানতে চাইলেন '১০ বছর' কবে থেকে গোনা হয়। উত্তর এই আইনে না, প্রবিধান D.P.R. 572/1993-এ: কমুনে রেসিডেনৎসার তারিখ থেকে।"
+ ],
+ "deadlines": [
+  "প্রবিধান জারি: আইন কার্যকরের ১ বছরের মধ্যে (ঐতিহাসিক)"
+ ],
+ "keywords_it": [
+  "regolamento di esecuzione",
+  "D.P.R. 572/1993",
+  "D.P.R. 362/1994"
+ ],
+ "keywords_bn": [
+  "বাস্তবায়ন প্রবিধান",
+  "নাগরিকত্বের প্রবিধান"
+ ],
+ "related": [
+  "D.P.R. 572/1993",
+  "D.P.R. 362/1994",
+  "L. 91/1992 art. 9"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art25",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

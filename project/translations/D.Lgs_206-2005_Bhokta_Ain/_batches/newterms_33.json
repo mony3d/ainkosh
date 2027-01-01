@@ -1,0 +1,47 @@
+[
+ {
+  "it": "integrazione (del contenuto digitale)",
+  "bn": "সংযোজন (ইন্টিগ্রেশন)",
+  "note": "ডিজিটাল কনটেন্টকে ভোক্তার যন্ত্র/সফটওয়্যারে যুক্ত করা ও বসানো"
+ },
+ {
+  "it": "fornitore di piattaforme",
+  "bn": "প্ল্যাটফর্ম সরবরাহকারী",
+  "note": "যেমন অ্যাপ স্টোর, যদি নিজেই চুক্তির পক্ষ হয়"
+ },
+ {
+  "it": "rappresentazione digitale del valore",
+  "bn": "মূল্যের ডিজিটাল রূপ",
+  "note": "ভাউচার, ই-কুপন, ডিজিটাল মুদ্রা"
+ },
+ {
+  "it": "servizi di comunicazioni elettroniche",
+  "bn": "ইলেকট্রনিক যোগাযোগ সেবা",
+  "note": "ফোন লাইন, ইন্টারনেট সংযোগ"
+ },
+ {
+  "it": "servizio di comunicazione interpersonale senza numero",
+  "bn": "নম্বরবিহীন ব্যক্তিগত যোগাযোগ সেবা",
+  "note": "যেমন WhatsApp, Messenger"
+ },
+ {
+  "it": "licenza libera e aperta",
+  "bn": "মুক্ত ও উন্মুক্ত লাইসেন্স (ওপেন সোর্স)",
+  "note": ""
+ },
+ {
+  "it": "gioco d'azzardo",
+  "bn": "জুয়া",
+  "note": ""
+ },
+ {
+  "it": "codice europeo delle comunicazioni elettroniche",
+  "bn": "ইলেকট্রনিক যোগাযোগের ইউরোপীয় কোড",
+  "note": "নির্দেশিকা (UE) 2018/1972"
+ },
+ {
+  "it": "direttiva (UE)",
+  "bn": "নির্দেশিকা (UE)",
+  "note": "ইউরোপীয় ইউনিয়নের directive"
+ }
+]

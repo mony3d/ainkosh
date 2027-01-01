@@ -1,0 +1,161 @@
+{
+ "code": "CPMP",
+ "records": [
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "198",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/31/elementi/3",
+   "title_it": "Provocazione",
+   "text_it_current": "((Se alcuno dei reati preveduti dai capi terzo e quarto e' commesso nello stato d'ira determinato da un fatto ingiusto del superiore o dell'inferiore, e subito dopo di esso o subito dopo che il colpevole ne ha avuta notizia, alla pena dell'ergastolo e' sostituita la reclusione non inferiore a quindici anni e le altre pene sono diminuite da un terzo alla meta')).",
+   "text_it_original": "Art. 198. \n \n (Provocazione). \n \n Se alcuno dei fatti preveduti dagli articoli precedenti e' commesso nello stato d'ira determinato da un fatto ingiusto dell'inferiore, e subito dopo di esso, o subito dopo che il superiore ne ha avuto notizia, alla pena di morte e' sostituita la reclusione non inferiore a venti anni; all'ergastolo e' sostituita la reclusione non inferiore a quindici anni, e le altre pene sono diminuite dalla meta' a due terzi.",
+   "text_bn": "ধারা ১৯৮। প্ররোচনা\n\nঅধস্তনের কোনো অন্যায় কাজের ফলে সৃষ্ট ক্রোধের অবস্থায়, সেই কাজের অব্যবহিত পরে অথবা ঊর্ধ্বতন ব্যক্তি সেই কাজের খবর পাওয়ার অব্যবহিত পরে, পূর্ববর্তী ধারাগুলোতে বর্ণিত কোনো কাজ সংঘটিত হলে, মৃত্যুদণ্ডের পরিবর্তে অন্তত বিশ বছরের কারাদণ্ড এবং যাবজ্জীবন কারাদণ্ডের পরিবর্তে অন্তত পনেরো বছরের কারাদণ্ড হবে। অন্যান্য দণ্ড অর্ধেক থেকে দুই-তৃতীয়াংশ পর্যন্ত কমবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "199",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/32/elementi/0",
+   "title_it": "Cause estranee al servizio o alla disciplina militare",
+   "text_it_current": "Le disposizioni dei capi terzo e quarto non si applicano quando alcuno dei fatti da esse preveduto e' commesso per cause estranee al servizio e alla disciplina militare, fuori dalla presenza di militari riuniti per servizio e da militare che non si trovi in servizio o a bordo di una nave militare o di un aeromobile militare o in luoghi militari. ((29))",
+   "text_it_original": "Art. 199. \n \n (Fatti d'insubordinazione e di abuso di autorita' a causa d'onore). \n \n Se alcuno dei fatti preveduti dai capi terzo e quarto e' commesso a causa d'onore, nelle circostanze indicate nell'articolo 587 del codice penale, si applicano le disposizioni di detto codice, sostituita la pena della reclusione militare alla pena della reclusione.",
+   "text_bn": "ধারা ১৯৯। সম্মানসংক্রান্ত কারণে অবাধ্যতা ও কর্তৃত্বের অপব্যবহার\n\nতৃতীয় ও চতুর্থ অধ্যায়ে বর্ণিত কোনো কাজ সম্মানসংক্রান্ত কারণে দণ্ডবিধির ৫৮৭ ধারায় উল্লিখিত পরিস্থিতিতে সংঘটিত হলে, ওই দণ্ডবিধির বিধান প্রযোজ্য হবে। তবে সাধারণ কারাদণ্ডের স্থলে সামরিক কারাদণ্ড হবে।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (29)\nLa Corte Costituzionale con sentenza 17 - 24 gennaio 1991, n. 22 (in G.U. 1a s.s. 30/1/1991, n. 5) ha dichiarato \"l'illegittimita' costituzionale dell'art. 199 del codice penale militare di pace, limitatamente alle parole: \"o in luoghi militari\"\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "200",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/33/elementi/0",
+   "title_it": "Disposizioni penali applicabili",
+   "text_it_current": "((In caso di sfida a duello, di accettazione di sfida o di uso delle armi in duello fra militari in servizio, in luogo delle disposizioni del Codice penale relativo ai reati suindicati, si applicano quelle delle sezioni seguenti)).",
+   "text_it_original": "Art. 200. \n \n (Disposizioni penali applicabili). \n \n In caso di sfida a duello, di accettazione di sfida o di uso delle armi in duello fra militari in servizio, o fra militari in servizio e militari in congedo, o fra militari in servizio e persone estranee alle forze armate dello Stato, in luogo delle disposizioni del codice penale, relative ai reati suindicati, si applicano quelle delle sezioni seguenti.",
+   "text_bn": "ধারা ২০০। প্রযোজ্য দণ্ডবিধান\n\nকর্মরত সামরিক সদস্যদের মধ্যে, কর্মরত সামরিক সদস্য ও সক্রিয় সেবার বাইরে থাকা সামরিক সদস্যদের মধ্যে, অথবা কর্মরত সামরিক সদস্য ও রাষ্ট্রের সশস্ত্র বাহিনীর বাইরের ব্যক্তিদের মধ্যে দ্বন্দ্বযুদ্ধের আহ্বান জানানো, সেই আহ্বান গ্রহণ করা বা দ্বন্দ্বযুদ্ধে অস্ত্র ব্যবহার করার ক্ষেত্রে, উল্লিখিত অপরাধগুলো সম্পর্কে দণ্ডবিধির বিধানের পরিবর্তে পরবর্তী বিভাগগুলোর বিধান প্রযোজ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "201",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/34/elementi/0",
+   "title_it": "Inferiore che sfida il superiore; accettazione; duello",
+   "text_it_current": "Il militare, che sfida a duello un superiore, anche se la sfida non e' accettata, e' punito, se il duello non avviene, con la reclusione militare da sei mesi a due anni.\nIl superiore, che accetta la sfida, e' punito con la reclusione militare fino a un anno, sempre che il duello non avvenga.\nSe il duello avviene, si applica la reclusione militare da uno a sette anni per l'inferiore, e da sei mesi a tre anni per il superiore.",
+   "text_it_original": "Art. 201. \n \n (Inferiore che sfida il superiore; accettazione; duello). \n \n Il militare, che sfida a duello un superiore, anche se la sfida non e' accettata, e' punito, se il duello non avviene, con la reclusione militare da sei mesi a due anni. \n \n Il superiore, che accetta la sfida, e' punito con la reclusione militare fino a un anno, sempre che il duello non avvenga. \n \n Se il duello avviene, si applica la reclusione militare da uno a sette anni per l'inferiore, e da sei mesi a tre anni per il superiore.",
+   "text_bn": "ধারা ২০১। অধস্তন কর্তৃক ঊর্ধ্বতনকে দ্বন্দ্বযুদ্ধের আহ্বান, আহ্বান গ্রহণ ও দ্বন্দ্বযুদ্ধ\n\nকোনো সামরিক সদস্য তাঁর ঊর্ধ্বতনকে দ্বন্দ্বযুদ্ধের আহ্বান জানালে এবং দ্বন্দ্বযুদ্ধ না ঘটলে, আহ্বানটি গৃহীত না হলেও, তাঁর ছয় মাস থেকে দুই বছরের সামরিক কারাদণ্ড হবে।\n\nঊর্ধ্বতন সেই আহ্বান গ্রহণ করলে, দ্বন্দ্বযুদ্ধ না ঘটলে তাঁর সর্বোচ্চ এক বছরের সামরিক কারাদণ্ড হবে।\n\nদ্বন্দ্বযুদ্ধ ঘটলে অধস্তনের এক থেকে সাত বছরের এবং ঊর্ধ্বতনের ছয় মাস থেকে তিন বছরের সামরিক কারাদণ্ড হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "202",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/34/elementi/1",
+   "title_it": "Superiore che sfida l'inferiore; accettazione; duello",
+   "text_it_current": "Il militare, che sfida a duello un inferiore, anche se la sfida non e' accettata, e' punito, se il duello non avviene, con la reclusione militare fino a un anno.\nL'inferiore, che accetta la sfida, e' punito con la reclusione militare fino a otto mesi, sempre che il duello non avvenga.\nSe il duello avviene, si applica la reclusione militare da sei mesi a tre anni per il superiore, e da tre mesi a due anni per l'inferiore.",
+   "text_it_original": "Art. 202. \n \n (Superiore che sfida l'inferiore; accettazione; duello). \n \n Il militare, che sfida a duello un inferiore, anche se la sfida non e' accettata, e' punito, se il duello non avviene, con la reclusione militare fino a un anno. \n \n L'inferiore, che accetta la sfida, e' punito con la reclusione militare fino a otto mesi, sempre che il duello non avvenga. \n \n Se il duello avviene, si applica la reclusione militare da sei mesi a tre anni per il superiore, e da tre mesi a due anni per l'inferiore.",
+   "text_bn": "ধারা ২০২। ঊর্ধ্বতন কর্তৃক অধস্তনকে দ্বন্দ্বযুদ্ধের আহ্বান, আহ্বান গ্রহণ ও দ্বন্দ্বযুদ্ধ\n\nকোনো সামরিক সদস্য তাঁর অধস্তনকে দ্বন্দ্বযুদ্ধের আহ্বান জানালে এবং দ্বন্দ্বযুদ্ধ না ঘটলে, আহ্বানটি গৃহীত না হলেও, তাঁর সর্বোচ্চ এক বছরের সামরিক কারাদণ্ড হবে।\n\nঅধস্তন সেই আহ্বান গ্রহণ করলে, দ্বন্দ্বযুদ্ধ না ঘটলে তাঁর সর্বোচ্চ আট মাসের সামরিক কারাদণ্ড হবে।\n\nদ্বন্দ্বযুদ্ধ ঘটলে ঊর্ধ্বতনের ছয় মাস থেকে তিন বছরের এবং অধস্তনের তিন মাস থেকে দুই বছরের সামরিক কারাদণ্ড হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "203",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/34/elementi/2",
+   "title_it": "Promozione dell'inferiore",
+   "text_it_current": "Le disposizioni degli articoli precedenti si applicano anche nel caso in cui la sfida e' portata, o il duello avviene, dopo che l'inferiore e' stato promosso a grado eguale a quello del superiore, ma per cause di servizio anteriori alla promozione.",
+   "text_it_original": "Art. 203. \n \n (Promozione dell'inferiore). \n \n Le disposizioni degli articoli precedenti si applicano anche nel caso in cui la sfida e' portata, o il duello avviene, dopo che l'inferiore e' stato promosso a grado eguale a quello del superiore, ma per cause di servizio anteriori alla promozione.",
+   "text_bn": "ধারা ২০৩। অধস্তনের পদোন্নতি\n\nঅধস্তন ব্যক্তি পদোন্নতি পেয়ে ঊর্ধ্বতনের সমান পদমর্যাদা লাভ করার পরে দ্বন্দ্বযুদ্ধের আহ্বান জানানো হলে বা দ্বন্দ্বযুদ্ধ ঘটলেও পূর্ববর্তী ধারাগুলোর বিধান প্রযোজ্য হবে, যদি তার কারণ পদোন্নতির আগের সামরিক কর্তব্যসংক্রান্ত কোনো বিষয় হয়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "204",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/35/elementi/0",
+   "title_it": "Sfida; accettazione; duello",
+   "text_it_current": "Il militare, che sfida a duello altro militare di pari grado, anche se la sfida non e' accettata, e' punito, se il duello non avviene, con la reclusione militare fino a due mesi.\nLa stessa pena si applica al militare, che accetta la sfida, sempre che il duello non avvenga.\nIl duellante e' punito con la reclusione militare fino a tre anni.",
+   "text_it_original": "Art. 204. \n \n (Sfida; accettazione; duello). \n \n Il militare, che sfida a duello altro militare di pari grado, anche se la sfida non e' accettata, e' punito, se il duello non avviene, con la reclusione militare fino a due mesi. \n \n La stessa pena si applica al militare, che accetta la sfida, sempre che il duello non avvenga. \n \n Il duellante e' punito con la reclusione militare fino a tre anni.",
+   "text_bn": "ধারা ২০৪। দ্বন্দ্বযুদ্ধের আহ্বান, আহ্বান গ্রহণ ও দ্বন্দ্বযুদ্ধ\n\nকোনো সামরিক সদস্য সমপদমর্যাদার অন্য কোনো সামরিক সদস্যকে দ্বন্দ্বযুদ্ধের আহ্বান জানালে এবং দ্বন্দ্বযুদ্ধ না ঘটলে, আহ্বানটি গৃহীত না হলেও, তাঁর সর্বোচ্চ দুই মাসের সামরিক কারাদণ্ড হবে।\n\nযে সামরিক সদস্য আহ্বান গ্রহণ করেন, দ্বন্দ্বযুদ্ধ না ঘটলে তাঁরও একই দণ্ড হবে।\n\nযিনি দ্বন্দ্বযুদ্ধে লড়েন, তাঁর সর্বোচ্চ তিন বছরের সামরিক কারাদণ্ড হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "205",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/36/elementi/0",
+   "title_it": "Casi di non punibilita'",
+   "text_it_current": "Non sono punibili i padrini o secondi, le persone che hanno agevolato il duello e il sanitario che presta la propria assistenza ai duellanti.",
+   "text_it_original": "Art. 205. \n \n (Casi di non punibilita'). \n \n Non sono punibili i padrini o secondi, le persone che hanno agevolato il duello e il sanitario che presta la propria assistenza ai duellanti.",
+   "text_bn": "ধারা ২০৫। যাঁরা শাস্তিযোগ্য নন\n\nদ্বন্দ্বযোদ্ধাদের পক্ষের প্রতিনিধি বা সহচর, দ্বন্দ্বযুদ্ধ সংঘটনে সহায়তাকারী ব্যক্তি এবং দ্বন্দ্বযোদ্ধাদের চিকিৎসাসেবা প্রদানকারী স্বাস্থ্যকর্মী শাস্তিযোগ্য নন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "206",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/36/elementi/1",
+   "title_it": "Circostanze aggravanti e circostanza attenuante",
+   "text_it_current": "Le pene stabilite dalle disposizioni delle sezioni precedenti sono aumentate da un terzo alla meta':\n1° se la sfida e' portata o il duello avviene per causa di servizio;\n2° se il duello avviene, senza che la vertenza sia stata deferita al giuri d'onore e da questo decisa, ovvero dopo che il giuri d'onore ha deciso che non v'era ragione a contesa o che la vertenza doveva essere amichevolmente composta.\nLe pene stabilite dalle disposizioni delle sezioni precedenti sono diminuite fino a un sesto, se il colpevole e' stato indotto alla sfida o al duello da grave insulto o da grave onta.",
+   "text_it_original": "Art. 206. \n \n (Circostanze aggravanti e circostanza attenuante). \n \n Le pene stabilite dalle disposizioni delle sezioni precedenti sono aumentate da un terzo alla meta': \n \n 1° se la sfida e' portata o il duello avviene per causa di servizio; \n \n 2° se il duello avviene, senza che la vertenza sia stata deferita al giuri d'onore e da questo decisa, ovvero dopo che il giuri d'onore ha deciso che non v'era ragione a contesa o che la vertenza doveva essere amichevolmente composta. \n \n Le pene stabilite dalle disposizioni delle sezioni precedenti sono diminuite fino a un sesto, se il colpevole e' stato indotto alla sfida o al duello da grave insulto o da grave onta.",
+   "text_bn": "ধারা ২০৬। শাস্তি বৃদ্ধির পরিস্থিতি ও শাস্তি হ্রাসের পরিস্থিতি\n\nনিচের ক্ষেত্রে পূর্ববর্তী বিভাগগুলোর বিধানে নির্ধারিত দণ্ড এক-তৃতীয়াংশ থেকে অর্ধেক পর্যন্ত বাড়বে।\n\n১° সামরিক কর্তব্যসংক্রান্ত কারণে দ্বন্দ্বযুদ্ধের আহ্বান জানানো হলে বা দ্বন্দ্বযুদ্ধ ঘটলে।\n\n২° বিরোধটি সম্মানবিষয়ক বিচারপরিষদে পেশ করে তার সিদ্ধান্ত নেওয়ার আগেই দ্বন্দ্বযুদ্ধ ঘটলে, অথবা ওই পরিষদ বিবাদের কোনো কারণ নেই বা বিরোধটি আপসে মেটানো উচিত বলে সিদ্ধান্ত দেওয়ার পরেও দ্বন্দ্বযুদ্ধ ঘটলে।\n\nগুরুতর অপমান বা গভীর লাঞ্ছনা অপরাধীকে দ্বন্দ্বযুদ্ধের আহ্বান জানাতে বা দ্বন্দ্বযুদ্ধে অংশ নিতে প্ররোচিত করে থাকলে, পূর্ববর্তী বিভাগগুলোর বিধানে নির্ধারিত দণ্ড সর্বোচ্চ এক-ষষ্ঠাংশ কমবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "207",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/36/elementi/2",
+   "title_it": "Esclusione della rimozione",
+   "text_it_current": "La condanna per alcuno dei reati preveduti dalle sezioni precedenti non importa la rimozione.",
+   "text_it_original": "Art. 207. \n \n (Esclusione della rimozione). \n \n La condanna per alcuno dei reati preveduti dalle sezioni precedenti non importa la rimozione.",
+   "text_bn": "ধারা ২০৭। পদ থেকে অপসারণ প্রযোজ্য নয়\n\nপূর্ববর্তী বিভাগগুলোতে বর্ণিত কোনো অপরাধে দণ্ডিত হওয়ার ফলে সামরিক পদ থেকে অপসারণ ঘটবে না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "208",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/36/elementi/3",
+   "title_it": "Omesso deferimento della vertenza al giuri' d'onore",
+   "text_it_current": "Ciascuno dei militari rappresentanti delle parti, il quale, nel caso in cui non sia stato possibile comporre la vertenza sorta fra due militari, omette di deferirla al giuri d'onore, e' punito con la reclusione militare fino a un anno.",
+   "text_it_original": "Art. 208. \n \n (Omesso deferimento della vertenza al giuri' d'onore). \n \n Ciascuno dei militari rappresentanti delle parti, il quale, nel caso in cui non sia stato possibile comporre la vertenza sorta fra due militari, omette di deferirla al giuri d'onore, e' punito con la reclusione militare fino a un anno.",
+   "text_bn": "ধারা ২০৮। বিরোধ সম্মানবিষয়ক বিচারপরিষদে পেশ না করা\n\nদুই সামরিক সদস্যের মধ্যে উদ্ভূত বিরোধ মেটানো সম্ভব না হলে, পক্ষগুলোর প্রতিনিধিত্বকারী সামরিক সদস্যদের মধ্যে যিনি বিরোধটি সম্মানবিষয়ক বিচারপরিষদে পেশ করতে বিরত থাকেন, তাঁর সর্বোচ্চ এক বছরের সামরিক কারাদণ্ড হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "209",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/36/elementi/4",
+   "title_it": "Casi di applicazione delle pene stabilite per la insubordinazione, l'abuso di autorita', l'omicidio e la lesione personale",
+   "text_it_current": "Se ricorre alcuna delle circostanze prevedute dal primo comma dell'articolo 397 del codice penale, in luogo delle disposizioni degli articoli precedenti, si applicano:\n1° quelle contenute nei capi terzo e quarto di questo titolo, nel caso di duello fra militari di grado diverso;\n2° quelle relative ai reati contro la vita e l'incolumita' individuale, preveduti da questo codice e dal codice penale, nel caso di scontro fra militari di pari grado.\nLa frode o la violazione delle condizioni stabilite quanto alla scelta delle armi o allo scontro, e' a carico non solo di chi ne e' l'autore, ma anche di quello fra i duellanti, padrini o secondi, che ne ha avuto conoscenza prima o durante lo scontro.\nLe disposizioni del primo comma di questo articolo si applicano anche a chi ha provocato il duello con l'intento di carpire denaro o altra utilita'; ferma, in ogni caso, l'applicazione delle disposizioni dell'articolo 629 del codice penale.",
+   "text_it_original": "Art. 209. \n \n(Casi di applicazione delle pene stabilite per la insubordinazione, l'abuso di autorita', l'omicidio e la lesione personale). \n \n Se ricorre alcuna delle circostanze prevedute dal primo comma dell'articolo 397 del codice penale, in luogo delle disposizioni degli articoli precedenti, si applicano: \n \n 1° quelle contenute nei capi terzo e quarto di questo titolo, nel caso di duello fra militari di grado diverso; \n \n 2° quelle relative ai reati contro la vita e l'incolumita' individuale, preveduti da questo codice e dal codice penale, nel caso di scontro fra militari di pari grado. \n \n La frode o la violazione delle condizioni stabilite quanto alla scelta delle armi o allo scontro, e' a carico non solo di chi ne e' l'autore, ma anche di quello fra i duellanti, padrini o secondi, che ne ha avuto conoscenza prima o durante lo scontro. \n \n Le disposizioni del primo comma di questo articolo si applicano anche a chi ha provocato il duello con l'intento di carpire denaro o altra utilita'; ferma, in ogni caso, l'applicazione delle disposizioni dell'articolo 629 del codice penale.",
+   "text_bn": "ধারা ২০৯। অবাধ্যতা, কর্তৃত্বের অপব্যবহার, নরহত্যা ও শারীরিক আঘাতের জন্য নির্ধারিত দণ্ড প্রয়োগের ক্ষেত্র\n\nদণ্ডবিধির ৩৯৭ ধারার প্রথম অনুচ্ছেদে বর্ণিত পরিস্থিতিগুলোর কোনোটি বিদ্যমান থাকলে পূর্ববর্তী ধারাগুলোর বিধানের পরিবর্তে নিম্নলিখিত বিধান প্রযোজ্য হবে।\n\n১° ভিন্ন পদমর্যাদার সামরিক সদস্যদের মধ্যে দ্বন্দ্বযুদ্ধের ক্ষেত্রে এই শিরোনামের তৃতীয় ও চতুর্থ অধ্যায়ের বিধান।\n\n২° সমপদমর্যাদার সামরিক সদস্যদের মধ্যে সংঘর্ষের ক্ষেত্রে এই বিধি ও দণ্ডবিধিতে বর্ণিত জীবন ও ব্যক্তির শারীরিক নিরাপত্তার বিরুদ্ধে অপরাধসংক্রান্ত বিধান।\n\nঅস্ত্র নির্বাচন বা সংঘর্ষ সম্পর্কে নির্ধারিত শর্ত লঙ্ঘন বা প্রতারণার দায় যিনি তা করেছেন তাঁর ওপর বর্তাবে। দ্বন্দ্বযোদ্ধা, তাঁদের পক্ষের প্রতিনিধি বা সহচরদের মধ্যে যিনি সংঘর্ষের আগে বা সংঘর্ষ চলাকালে তা জেনেছিলেন, তাঁর ওপরও সেই দায় বর্তাবে।\n\nঅর্থ বা অন্য সুবিধা আদায়ের উদ্দেশ্যে যিনি দ্বন্দ্বযুদ্ধ ঘটতে প্ররোচিত করেছেন, তাঁর ক্ষেত্রেও এই ধারার প্রথম অনুচ্ছেদের বিধান প্রযোজ্য হবে। সব ক্ষেত্রেই দণ্ডবিধির ৬২৯ ধারার বিধানের প্রয়োগ অক্ষুণ্ণ থাকবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "210",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/36/elementi/5",
+   "title_it": "Facolta' di non rinviare a giudizio o di non pronunciare condanna",
+   "text_it_current": "Nei casi preveduti dall'articolo 204, quando ricorrono circostanze di particolare valore morale, il giudice puo' astenersi dal rinviare a giudizio, e, qualora si proceda al giudizio, puo', nella stessa sentenza, astenersi dal pronunciare condanna.\nNei casi medesimi, il giudice, qualora non ritenga di astenersi dal rinviare a giudizio o dal pronunciare condanna, puo' diminuire la pena da un terzo a due terzi.",
+   "text_it_original": "Art. 210. \n \n(Facolta' di non rinviare a giudizio o di non pronunciare condanna). \n \n Nei casi preveduti dall'articolo 204, quando ricorrono circostanze di particolare valore morale, il giudice puo' astenersi dal rinviare a giudizio, e, qualora si proceda al giudizio, puo', nella stessa sentenza, astenersi dal pronunciare condanna. \n \n Nei casi medesimi, il giudice, qualora non ritenga di astenersi dal rinviare a giudizio o dal pronunciare condanna, puo' diminuire la pena da un terzo a due terzi.",
+   "text_bn": "ধারা ২১০। বিচারে না পাঠানোর বা দণ্ডাদেশ ঘোষণা থেকে বিরত থাকার ক্ষমতা\n\n২০৪ ধারায় বর্ণিত ক্ষেত্রে বিশেষ নৈতিক গুরুত্বসম্পন্ন পরিস্থিতি বিদ্যমান থাকলে বিচারক মামলাটি বিচারে পাঠানো থেকে বিরত থাকতে পারেন। বিচার অনুষ্ঠিত হলে তিনি রায়েই দণ্ডাদেশ ঘোষণা থেকে বিরত থাকতে পারেন।\n\nএকই ক্ষেত্রগুলোতে বিচারক যদি বিচারে পাঠানো থেকে বা দণ্ডাদেশ ঘোষণা থেকে বিরত থাকা সমীচীন মনে না করেন, তবে তিনি দণ্ড এক-তৃতীয়াংশ থেকে দুই-তৃতীয়াংশ পর্যন্ত কমাতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

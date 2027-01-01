@@ -1,0 +1,59 @@
+{
+ "id": "IT-DLGS-286-1998-ART-14-bis",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1998-07-25;286",
+ "law_short": "D.Lgs. 286/1998",
+ "law_name_it": "Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero",
+ "law_name_bn": "অভিবাসন সমন্বিত আইন (অভিবাসন ও বিদেশিদের অবস্থা বিষয়ক বিধানের সমন্বিত আইন)",
+ "eId": "art_14-bis",
+ "article": "14-bis",
+ "title_it": "(( (Fondo rimpatri). ))",
+ "text_it": "((\n1.\n E' istituito, presso il Ministero dell'interno, un Fondo rimpatri finalizzato a finanziare le spese per il rimpatrio degli stranieri verso i Paesi di origine ovvero di provenienza.\n2. Nel Fondo di cui al comma 1 confluiscono la meta' del gettito conseguito attraverso la riscossione del contributo di cui all'articolo 5, comma 2-ter, nonche' i contributi eventualmente disposti dall'Unione europea per le finalita' del Fondo medesimo. La quota residua del gettito del contributo di cui all'articolo 5, comma 2-ter, e' assegnata allo stato di previsione del Ministero dell'interno, per gli oneri connessi alle attivita' istruttorie inerenti al rilascio e al rinnovo del permesso di soggiorno))",
+ "title_bn": "প্রত্যাবাসন তহবিল",
+ "text_bn": "১. বিদেশিদের উৎস দেশ বা আগের দেশে ফেরত পাঠানোর খরচ জোগাতে স্বরাষ্ট্র মন্ত্রণালয়ে একটি প্রত্যাবাসন তহবিল গঠন করা হলো।\n২. এই তহবিলে জমা হয় ৫ ধারার ২-ter উপধারার ফি (পারমেসোর ফি) থেকে আদায়ের অর্ধেক, এবং এই উদ্দেশ্যে ইইউ যে অনুদান দেয়। ফি আদায়ের বাকি অংশ স্বরাষ্ট্র মন্ত্রণালয়ের বাজেটে যায়, পারমেসো প্রদান ও নবায়নের যাচাই কাজের খরচের জন্য।",
+ "summary_bn": "আপনি পারমেসোর যে ফি দেন, তার অর্ধেক দিয়ে অবৈধদের দেশে ফেরত পাঠানোর খরচ চলে; বাকি অর্ধেক পারমেসোর অফিসের খরচে যায়।",
+ "explanation_bn": "এটা টাকার হিসাবের ধারা। পারমেসো বা নবায়নের সময় যে ফি দেন (আইনে ৮০ থেকে ২০০ ইউরো, ধারা ৫) — সেই টাকার অর্ধেক যায় এই 'ফোন্দো রিমপাত্রি'-তে। এখান থেকে বহিষ্কৃতদের বিমান টিকিট আর সহায়তাসহ স্বেচ্ছায় দেশে ফেরার কর্মসূচির (ধারা ১৪-ter) খরচ দেওয়া হয়। ইইউও টাকা দেয়।\n\nবাকি অর্ধেক যায় কোয়েস্তুরার কাজে — আপনার পারমেসোর ফাইল যাচাই, কার্ড বানানো ইত্যাদি।\n\nগ্রামের ভাষায়: বৈধ প্রবাসীরা যে টাকা দেন, তা দিয়েই সরকার অবৈধদের ফেরত পাঠানোর খরচ চালায়। আপনার করণীয় কিছু নেই, শুধু জানা থাকা ভালো।",
+ "problem_bn": "দেশে ফেরত পাঠানো ও স্বেচ্ছা প্রত্যাবাসনের খরচের একটা স্থায়ী উৎস তৈরি করা।",
+ "applies_to_bn": "সরকার; পরোক্ষভাবে পারমেসোর ফি দেওয়া সব বিদেশি।",
+ "consequences_bn": "প্রযোজ্য নয় (কোনো শাস্তি নেই)।",
+ "what_to_do_bn": [
+  "ব্যক্তিগতভাবে কিছু করার নেই।",
+  "স্বেচ্ছায় দেশে ফিরতে চাইলে ধারা ১৪-ter-এর কর্মসূচি দেখুন — এই তহবিল থেকেই তার খরচ আসে।"
+ ],
+ "examples_bn": [
+  "রিনা নবায়নে ৭০.৪৬ ইউরো ফি দিলেন; তার প্রায় অর্ধেক প্রত্যাবাসন তহবিলে গেল।",
+  "কাগজ ছাড়া থাকা একজন স্বেচ্ছায় দেশে ফেরার কর্মসূচিতে যোগ দিলেন; তাঁর টিকিট ও প্রাথমিক সহায়তার টাকা এই তহবিল ও ইইউ তহবিল থেকে এল।"
+ ],
+ "keywords_it": [
+  "Fondo rimpatri",
+  "contributo permesso di soggiorno",
+  "rimpatrio",
+  "fondi europei"
+ ],
+ "keywords_bn": [
+  "প্রত্যাবাসন তহবিল",
+  "পারমেসোর ফি",
+  "দেশে ফেরত পাঠানো",
+  "ইউরোপীয় তহবিল"
+ ],
+ "related": [
+  "D.Lgs. 286/1998 art. 5",
+  "D.Lgs. 286/1998 art. 14-ter"
+ ],
+ "amendments_bn": "আইন ৯৪/২০০৯ দিয়ে যোগ (পুরো ধারা দুই বন্ধনীতে)। ফির পরিমাণ নিয়ে প্রশাসনিক আদালত ও ইইউ আদালত ২০১৫-২০১৬ সালে পুরোনো বেশি ফি বাতিল করায় এখন সাধারণত ৪০-১০০ ইউরোর ফি স্তর প্রচলিত, আইনের সীমা ৮০-২০০ ইউরো (বছর অনুযায়ী অঙ্ক যাচাই করুন)।",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয় — প্রত্যাবাসন খরচের তহবিলের ধারা"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art14-bis",
+  "text_version": "vigente, consolidato al 28-11-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

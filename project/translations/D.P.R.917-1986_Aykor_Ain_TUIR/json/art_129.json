@@ -1,0 +1,61 @@
+{
+ "id": "IT-DPR-917-1986-ART-129",
+ "law_urn": "urn:nir:presidente.repubblica:decreto:1986-12-22;917",
+ "law_short": "D.P.R. 917/1986",
+ "law_name_it": "Testo unico delle imposte sui redditi",
+ "law_name_bn": "আয়কর সমন্বিত আইন (TUIR)",
+ "eId": "art_129",
+ "article": "129",
+ "title_it": "Disposizioni applicative",
+ "title_bn": "বাস্তবায়ন বিধান",
+ "text_it": "1.\n ((Con decreto di natura non regolamentare del Ministro dell'economia e delle finanze sono adottate le disposizioni applicative della presente sezione)). ((115))",
+ "text_bn": "১. অর্থনীতি ও অর্থ মন্ত্রীর অ-প্রবিধানমূলক প্রকৃতির ডিক্রি দিয়ে এই অংশের (জাতীয় একীভূত কর-ব্যবস্থা) বাস্তবায়ন-নিয়ম গ্রহণ করা হয়।",
+ "summary_bn": "জাতীয় একীভূত কর-ব্যবস্থার খুঁটিনাটি নিয়ম অর্থনীতি ও অর্থ মন্ত্রী একটা ডিক্রি দিয়ে ঠিক করেন।",
+ "explanation_bn": "এটা কী: আইন বড় নিয়ম বলে, কিন্তু ফরম কীভাবে পূরণ হবে, কবে কী জানাতে হবে — এসব খুঁটিনাটি মন্ত্রণালয়ের ডিক্রিতে থাকে। এই ধারা বলে, একীভূত কর-ব্যবস্থার (কনসলিদাতো, ১১৭–১২৮ ধারা) বাস্তবায়নের নিয়ম অর্থনীতি ও অর্থ মন্ত্রী (Ministro dell'economia e delle finanze) একটা ডিক্রি দিয়ে দেবেন। «অ-প্রবিধানমূলক» মানে এটা সাধারণ প্রশাসনিক ডিক্রি, আনুষ্ঠানিক প্রবিধান (রেগোলামেন্তো) নয়।\nকেন এল: আইনকে ছোট রাখতে আর খুঁটিনাটি দ্রুত বদলাতে।\nপ্রবাসীর জন্য মানে: সাধারণ মানুষের কিছু করার নেই। একাধিক S.r.l.-এর মালিক কনসলিদাতো নিলে commercialista এই ডিক্রির নিয়ম মেনে চলবেন।",
+ "problem_bn": "আইনের সাধারণ নিয়ম বাস্তবে চালাতে বিস্তারিত পদ্ধতি দরকার; এই ধারা মন্ত্রীকে সেই ক্ষমতা দেয়।",
+ "applies_to_bn": "অর্থনীতি ও অর্থ মন্ত্রণালয়; পরোক্ষভাবে কনসলিদাতো নেওয়া সব কোম্পানি।",
+ "consequences_bn": "ডিক্রির নিয়ম (যেমন জানানোর ফরম ও সময়) না মানলে বিকল্প অকার্যকর হতে পারে বা জরিমানা হতে পারে।",
+ "what_to_do_bn": [
+  "কনসলিদাতো নিলে commercialista-কে জিজ্ঞেস করুন সর্বশেষ বাস্তবায়ন-ডিক্রি অনুযায়ী কী কী জানাতে হবে।",
+  "সাধারণ ব্যক্তি করদাতার কিছু করার নেই।"
+ ],
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "examples_bn": [
+  "রহিমের দুই কোম্পানি কনসলিদাতো নেবে। commercialista মন্ত্রণালয়ের ডিক্রি দেখে রিটার্নের সঙ্গে কোন ফরমে বিকল্প জানাতে হবে তা ঠিক করলেন।",
+  "নাসরিন জানতে চাইলেন গ্রুপের নিয়ম কোথায় বিস্তারিত লেখা — উত্তর: ১২৯ ধারার ডিক্রিতে।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "decreto ministeriale",
+  "Ministro dell'economia e delle finanze",
+  "disposizioni applicative",
+  "consolidato nazionale"
+ ],
+ "keywords_bn": [
+  "মন্ত্রণালয়ের ডিক্রি",
+  "অর্থনীতি ও অর্থ মন্ত্রী",
+  "বাস্তবায়ন বিধান",
+  "একীভূত কর-ব্যবস্থা (কনসলিদাতো)"
+ ],
+ "related": [
+  "D.P.R. 917/1986 art. 117",
+  "D.P.R. 917/1986 art. 121",
+  "D.P.R. 917/1986 art. 124",
+  "D.P.R. 917/1986 art. 142"
+ ],
+ "amendments_bn": "পাঠ (( )) চিহ্নিত — D.Lgs. 344/2003 (IRES সংস্কার) দিয়ে এসেছে। টীকা (115): পুরোনো আইনে এই ধারার উল্লেখ এখন পুরোনো পাঠের সংশ্লিষ্ট নতুন ১৮৫ ধারাকে বোঝায়।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1986-12-22;917~art129",
+  "text_version": "vigente al 15-12-2026 (Normattiva AKN, scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

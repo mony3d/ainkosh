@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "712",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/97/elementi/0",
+   "title_it": "Forma della domanda",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 712. \n (Forma della domanda). \n \n La domanda per interdizione o inabilitazione si propone con ricorso diretto al tribunale del luogo dove la persona nei confronti della quale e' proposta ha residenza o domicilio. \n \n Nel ricorso debbono essere esposti i fatti sui quali la domanda e' fondata e debbono essere indicati il nome e cognome e la residenza del coniuge, dei parenti entro il quarto grado, degli affini entro il secondo grado e, se vi sono, del tutore o curatore dell'interdicendo o dell'inabilitando.",
+   "text_bn": "ধারা ৭১২। আবেদনের রূপ\n\nকোনো ব্যক্তিকে দেওয়ানি কাজ সম্পাদনে আইনগতভাবে অক্ষম ঘোষণা (interdizione) বা তাঁর সেই সক্ষমতা সীমিত করার (inabilitazione) জন্য আবেদনপত্র দিতে হবে তাঁর বসবাসের স্থান বা আইনগত নিবাসের ট্রাইব্যুনাল বরাবর।\n\nআবেদনপত্রে আবেদনের ভিত্তি হিসেবে উত্থাপিত ঘটনাগুলি বিবৃত করতে হবে। সংশ্লিষ্ট ব্যক্তির স্বামী বা স্ত্রী, চতুর্থ মাত্রা পর্যন্ত আত্মীয়, দ্বিতীয় মাত্রা পর্যন্ত বিবাহসূত্রে আত্মীয় এবং অভিভাবক বা সহায়ক নিযুক্ত থাকলে তাঁরও নাম, পদবি ও বাসস্থান উল্লেখ করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "713",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/97/elementi/1",
+   "title_it": "Provvedimenti del presidente",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 713. \n (Provvedimenti del presidente). \n \n Il presidente ordina la comunicazione del ricorso al pubblico ministero. Quando questi gliene fa richiesta, puo' con decreto rigettare senz'altro la domanda; altrimenti nomina il giudice istruttore e fissa l'udienza di comparizione davanti a lui del ricorrente, dell'interdicendo o dell'inabilitando e delle altre persone indicate nel ricorso, le cui informazioni ritenga utili. \n \n Il ricorso e il decreto sono notificati a cura del ricorrente, entro il termine fissato nel decreto stesso, alle persone indicate nel comma precedente; il decreto e' comunicato al pubblico ministero.",
+   "text_bn": "ধারা ৭১৩। সভাপতির ব্যবস্থা\n\nসভাপতি আবেদনপত্রটি সরকারি কৌঁসুলিকে জানানোর নির্দেশ দেবেন। সরকারি কৌঁসুলি আবেদনটি সরাসরি খারিজ করার অনুরোধ করলে সভাপতি ডিক্রি দিয়ে তা করতে পারেন। অন্যথায় তিনি মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক নিয়োগ করবেন এবং সেই বিচারকের সামনে আবেদনকারী, যাঁর সক্ষমতা হরণ বা সীমিত করার আবেদন করা হয়েছে সেই ব্যক্তি এবং আবেদনপত্রে উল্লিখিত অন্য যাঁদের তথ্য উপযোগী মনে করেন তাঁদের হাজিরার দিন ধার্য করবেন।\n\nডিক্রিতে নির্ধারিত সময়ের মধ্যে আবেদনকারীকে পূর্ববর্তী অনুচ্ছেদে উল্লিখিত ব্যক্তিদের আবেদনপত্র ও ডিক্রি আনুষ্ঠানিকভাবে জানাতে হবে। সরকারি কৌঁসুলিকে ডিক্রিটি জানাতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "714",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/97/elementi/2",
+   "title_it": "Istruzione preliminare",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 714. \n (Istruzione preliminare). \n \n All'udienza, il giudice istruttore, con l'intervento del pubblico ministero, procede all'esame dell'interdicendo o dell'inabilitando, sente il parere delle altre persone citate, interrogandole sulle circostanze che ritiene rilevanti ai fini della decisione e puo' disporre anche d'ufficio l'assunzione di ulteriori informazioni, esercitando tutti i poteri istruttori previsti nell'articolo 414 del libro primo del codice civile.",
+   "text_bn": "ধারা ৭১৪। প্রাথমিক অনুসন্ধান\n\nশুনানিতে সরকারি কৌঁসুলির অংশগ্রহণে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক যাঁর সক্ষমতা হরণ বা সীমিত করার আবেদন হয়েছে তাঁকে জিজ্ঞাসাবাদ করবেন। সিদ্ধান্তের জন্য প্রাসঙ্গিক মনে করা পরিস্থিতি সম্পর্কে সমনপ্রাপ্ত অন্যদের জিজ্ঞাসা করে তাঁদের মতামত শুনবেন। দেওয়ানি সংহিতার প্রথম পুস্তকের ৪১৪ ধারায় বর্ণিত অনুসন্ধানের সব ক্ষমতা প্রয়োগ করে তিনি নিজ উদ্যোগেও আরও তথ্য সংগ্রহের নির্দেশ দিতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "715",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/97/elementi/3",
+   "title_it": "Impedimento a comparire dell'interdicendo o dell'inabilitando",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 715. \n (Impedimento a comparire dell'interdicendo o dell'inabilitando) \n \n Se per legittimo impedimento l'interdicendo o l'inabilitando non puo' presentarsi davanti al giudice istruttore, questi, con l'intervento del pubblico ministero, si reca per sentirlo nel luogo dove si trova.",
+   "text_bn": "ধারা ৭১৫। সংশ্লিষ্ট ব্যক্তির হাজির হতে বাধা\n\nবৈধ বাধার কারণে যাঁর সক্ষমতা হরণ বা সীমিত করার আবেদন হয়েছে তিনি মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের সামনে হাজির হতে না পারলে বিচারক সরকারি কৌঁসুলির অংশগ্রহণে ওই ব্যক্তি যেখানে আছেন সেখানে গিয়ে তাঁর বক্তব্য শুনবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "716",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/97/elementi/4",
+   "title_it": "Capacita' processuale dell'interdicendo e dell'inabilitando",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 716. \n (Capacita' processuale dell'interdicendo e dell'inabilitando). \n \n L'interdicendo e l'inabilitando possono stare in giudizio e compiere da soli tutti gli atti del procedimento, comprese le impugnazioni, anche quando e' stato nominato il tutore o il curatore provvisorio previsto negli articoli 414 e 415 del libro primo del codice civile.",
+   "text_bn": "ধারা ৭১৬। সংশ্লিষ্ট ব্যক্তির নিজে মামলা পরিচালনার সক্ষমতা\n\nযাঁদের সক্ষমতা হরণ বা সীমিত করার আবেদন হয়েছে তাঁরা নিজেরাই মামলায় পক্ষ হিসেবে উপস্থিত থাকতে ও সিদ্ধান্ত চ্যালেঞ্জ করাসহ কার্যধারার সব পদক্ষেপ নিতে পারেন। দেওয়ানি সংহিতার প্রথম পুস্তকের ৪১৪ ও ৪১৫ ধারায় উল্লিখিত অস্থায়ী অভিভাবক বা সহায়ক নিয়োগ করা হলেও এ বিধান প্রযোজ্য।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "717",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/97/elementi/5",
+   "title_it": "Nomina del tutore e del curatore provvisorio",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 717. \n (Nomina del tutore e del curatore provvisorio). \n \n Il tutore o il curatore provvisorio di cui all'articolo precedente e' nominato, anche d'ufficio, con decreto del giudice istruttore. \n \n Finche' non sia pronunciata la sentenza sulla domanda d'interdizione o d'inabilitazione, lo stesso giudice istruttore puo' revocare la nomina, anche d'ufficio.",
+   "text_bn": "ধারা ৭১৭। অস্থায়ী অভিভাবক ও সহায়ক নিয়োগ\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক ডিক্রির মাধ্যমে পূর্ববর্তী ধারায় উল্লিখিত অস্থায়ী অভিভাবক বা সহায়ক নিয়োগ করবেন। তিনি নিজ উদ্যোগেও তা করতে পারেন।\n\nসক্ষমতা হরণ বা সীমিত করার আবেদনের ওপর রায় ঘোষণা পর্যন্ত ওই বিচারক নিজ উদ্যোগেও এই নিয়োগ প্রত্যাহার করতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "718",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/97/elementi/6",
+   "title_it": "Legittimazione all'impugnazione",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 718. \n (Legittimazione all'impugnazione). \n \n La sentenza che provvede sulla domanda d'interdizione o d'inabilitazione puo' essere impugnata da tutti coloro che avrebbero avuto diritto di proporre la domanda, anche se non parteciparono al giudizio, e dal tutore o curatore nominato con la stessa sentenza.",
+   "text_bn": "ধারা ৭১৮। রায় চ্যালেঞ্জ করার অধিকার\n\nসক্ষমতা হরণ বা সীমিত করার আবেদনের নিষ্পত্তিকারী রায় চ্যালেঞ্জ করতে পারেন এমন প্রত্যেক ব্যক্তি যাঁর মূল আবেদন করার অধিকার থাকত, এমনকি তিনি মামলায় অংশ না নিয়ে থাকলেও। একই রায়ে নিযুক্ত অভিভাবক বা সহায়কও রায় চ্যালেঞ্জ করতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "719",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/97/elementi/7",
+   "title_it": "Termine per l'impugnazione",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 719. \n (Termine per l'impugnazione). \n \n Il termine per l'impugnazione decorre per tutte le persone indicate nell'articolo precedente dalla notificazione della sentenza, fatta nelle forme ordinarie a tutti coloro che parteciparono al giudizio. \n \n Se e' stato nominato un tutore o curatore provvisorio, l'atto di impugnazione deve essere notificato anche a lui.",
+   "text_bn": "ধারা ৭১৯। রায় চ্যালেঞ্জের সময়সীমা\n\nমামলায় অংশ নেওয়া সবাইকে সাধারণ পদ্ধতিতে রায় আনুষ্ঠানিকভাবে জানানোর সময় থেকে পূর্ববর্তী ধারায় উল্লিখিত সবার জন্য রায় চ্যালেঞ্জের সময় গণনা শুরু হবে।\n\nঅস্থায়ী অভিভাবক বা সহায়ক নিয়োগ করা হয়ে থাকলে রায় চ্যালেঞ্জের দলিল তাঁকেও আনুষ্ঠানিকভাবে জানাতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "720",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/97/elementi/8",
+   "title_it": "Revoca dell'interdizione o dell'inabilitazione",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 720. \n (Revoca dell'interdizione o dell'inabilitazione). \n \n Per la revoca dell'interdizione o dell'inabilitazione si osservano le norme stabilite per la pronuncia di esse. \n \n Coloro che avevano diritto di promuovere l'interdizione e l'inabilitazione possono intervenire nel giudizio di revoca per opporsi alla domanda, e possono altresi' impugnare la sentenza pronunciata nel giudizio di revoca, anche se non parteciparono al giudizio.",
+   "text_bn": "ধারা ৭২০। সক্ষমতা হরণ বা সীমিত করার ঘোষণা প্রত্যাহার\n\nসক্ষমতা হরণ বা সীমিত করার ঘোষণা প্রত্যাহারে সেই ঘোষণা দেওয়ার জন্য নির্ধারিত বিধিগুলিই অনুসরণ করতে হবে।\n\nযাঁদের মূল ঘোষণা চাওয়ার অধিকার ছিল তাঁরা প্রত্যাহারের আবেদনের বিরোধিতা করতে মামলায় হস্তক্ষেপ করতে পারেন। প্রত্যাহারের মামলায় অংশ না নিলেও তাঁরা সেই মামলার রায় চ্যালেঞ্জ করতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "721",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/98/elementi/0",
+   "title_it": "Provvedimenti conservativi nell'interesse dello scomparso",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 721. \n (Provvedimenti conservativi nell'interesse dello scomparso). \n \n I provvedimenti indicati nell'articolo 45 del libro primo del codice civile sono pronunciati dal tribunale in camera di consiglio, su ricorso degli interessati, sentito il pubblico ministero.",
+   "text_bn": "ধারা ৭২১। নিখোঁজ ব্যক্তির স্বার্থ সুরক্ষার ব্যবস্থা\n\nস্বার্থসংশ্লিষ্ট ব্যক্তিদের আবেদনে সরকারি কৌঁসুলির বক্তব্য শুনে ট্রাইব্যুনাল রুদ্ধদ্বার অধিবেশনে দেওয়ানি সংহিতার প্রথম পুস্তকের ৪৫ ধারায় উল্লিখিত ব্যবস্থাগুলির আদেশ দেবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

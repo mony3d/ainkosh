@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "28",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/10",
+   "title_it": "Foro stabilito per accordo delle parti",
+   "text_it_current": "(Foro stabilito per accordo delle parti).\nLa competenza per territorio puo' essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilita' sia disposta espressamente dalla legge.",
+   "text_it_original": "Art. 28 \n (Foro stabilito per accordo delle parti). \n \n La competenza per territorio puo' essere derogata per accordo delle parti, salvo che per le cause previste nei numeri 1, 2, 3 e 5 dell'articolo 70, per i casi di esecuzione forzata, di opposizione alla stessa, di procedimenti cautelari e possessori, di procedimenti in camera di consiglio e per ogni altro caso in cui l'inderogabilita' sia disposta espressamente dalla legge.",
+   "text_bn": "ধারা ২৮ — পক্ষগুলির চুক্তিতে নির্ধারিত আঞ্চলিক এখতিয়ার\n\nপক্ষগুলি চুক্তি করে আঞ্চলিক এখতিয়ারের নিয়ম পরিবর্তন করতে পারে। তবে ৭০ ধারার ১, ২, ৩ ও ৫ দফায় উল্লিখিত মামলা, বলপূর্বক কার্যকরকরণ ও তার বিরুদ্ধে আপত্তি, অন্তর্বর্তী সুরক্ষামূলক কার্যধারা, দখল রক্ষার কার্যধারা, বিচারকের কক্ষে অনুষ্ঠিত কার্যধারা (camera di consiglio), এবং আইন স্পষ্টভাবে এখতিয়ার পরিবর্তন নিষিদ্ধ করেছে এমন অন্য সব ক্ষেত্রে এই সুযোগ নেই।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "29",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/11",
+   "title_it": "Forma ed effetti dell'accordo delle parti",
+   "text_it_current": "L'accordo delle parti per la deroga della competenza territoriale deve riferirsi ad uno o piu' affari determinati e risultare da atto scritto.\nL'accordo non attribuisce al giudice designato competenza esclusiva quando cio' non e' espressamente stabilito.",
+   "text_it_original": "Art. 29. \n (Forma ed effetti dell'accordo delle parti). \n \n L'accordo delle parti per la deroga della competenza territoriale deve riferirsi ad uno o piu' affari determinati e risultare da atto scritto. \n \n L'accordo non attribuisce al giudice designato competenza esclusiva quando cio' non e' espressamente stabilito.",
+   "text_bn": "ধারা ২৯ — পক্ষগুলির চুক্তির রূপ ও ফল\n\nআঞ্চলিক এখতিয়ারের সাধারণ নিয়ম পরিবর্তনের চুক্তি এক বা একাধিক সুনির্দিষ্ট বিষয় সংক্রান্ত হতে হবে এবং লিখিত দলিলে তার উল্লেখ থাকতে হবে।\n\nচুক্তিতে স্পষ্টভাবে একচ্ছত্র এখতিয়ারের কথা বলা থাকলেই কেবল মনোনীত বিচারক সেই এখতিয়ার পাবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "30",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/12",
+   "title_it": "Foro del domicilio eletto",
+   "text_it_current": "Chi ha eletto domicilio ((a norma dell'art. 47 del codice civile)) puo' essere convenuto davanti al giudice del domicilio stesso.",
+   "text_it_original": "Art. 30. \n (Foro del domicilio eletto). \n \n Chi ha eletto domicilio a norma dell'art. 44 del libro primo del codice civile puo' essere convenuto davanti al giudice del domicilio stesso.",
+   "text_bn": "ধারা ৩০ — নির্বাচিত আইনগত ঠিকানার আদালত\n\nযিনি দেওয়ানি সংহিতার প্রথম বইয়ের ৪৪ ধারা অনুসারে আইনগত ঠিকানা নির্বাচন করেছেন, তাঁর বিরুদ্ধে সেই ঠিকানার স্থানের বিচারকের কাছে মামলা করা যেতে পারে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "31",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/3/elementi/0",
+   "title_it": "Cause accessorie",
+   "text_it_current": "La domanda accessoria puo' essere proposta al giudice territorialmente competente per la domanda principale affinche' sia decisa nello stesso processo, osservata, quanto alla competenza per valore, la disposizione dell'art. 10 secondo comma.\n((COMMA ABROGATO DAL D.LGS. 19 FEBBRAIO 1998, N. 51)).((90))",
+   "text_it_original": "Art. 31. \n (Cause accessorie). \n \n La domanda accessoria puo' essere proposta al giudice territorialmente competente per la domanda principale affinche' sia decisa nello stesso processo, osservata, quanto alla competenza per valore, la disposizione dell'art. 10 secondo comma. \n \n Puo' tuttavia essere proposta allo stesso giudice anche se eccede la sua competenza per valore, qualora la competenza per la causa principale sia determinata per ragione di materia.",
+   "text_bn": "ধারা ৩১ — আনুষঙ্গিক দাবি\n\nমূল দাবির ওপর আঞ্চলিক এখতিয়ারসম্পন্ন বিচারকের কাছে আনুষঙ্গিক দাবিও উত্থাপন করা যায়, যাতে একই কার্যধারায় তার নিষ্পত্তি হয়। দাবির মূল্য অনুসারে এখতিয়ার নির্ধারণের ক্ষেত্রে ১০ ধারার দ্বিতীয় অনুচ্ছেদ মানতে হবে।\n\nতবে মূল মামলার এখতিয়ার বিষয়বস্তুর ভিত্তিতে নির্ধারিত হলে, আনুষঙ্গিক দাবির মূল্য বিচারকের আর্থিক এখতিয়ারের সীমা ছাড়ালেও একই বিচারকের কাছে তা উত্থাপন করা যায়।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \" Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "32",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/3/elementi/1",
+   "title_it": "Cause di garanzia",
+   "text_it_current": "La domanda di garanzia puo' essere proposta al giudice competente per la causa principale affinche' sia decisa nello stesso processo.\nQualora essa ecceda la competenza per valore del giudice adito, questi rimette entrambe le cause al giudice superiore assegnando alle parti un termine perentorio per la riassunzione.(88)((90))",
+   "text_it_original": "Art. 32. \n (Cause di garanzia). \n \n La domanda di garanzia puo' essere proposta al giudice competente per la causa principale affinche' sia decisa nello stesso processo, anche se eccede la sua competenza per valore.",
+   "text_bn": "ধারা ৩২ — দায়ভার বহনের নিশ্চয়তা সংক্রান্ত দাবি\n\nমূল মামলার বিচারকের কাছে দায়ভার বহনের নিশ্চয়তা সংক্রান্ত দাবিও উত্থাপন করা যায়, যাতে একই কার্যধারায় তার নিষ্পত্তি হয়। দাবির মূল্য বিচারকের আর্থিক এখতিয়ারের সীমা ছাড়ালেও এই বিধান প্রযোজ্য।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\".\n-------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "33",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/3/elementi/2",
+   "title_it": "Cumulo soggettivo",
+   "text_it_current": "Le cause contro piu' persone che a norma degli articoli 18 e 19 dovrebbero essere proposte davanti a giudici diversi, se sono connesse per l'oggetto o per il titolo possono essere proposte davanti al giudice del luogo di residenza o domicilio di una di esse, per essere decise nello stesso processo.",
+   "text_it_original": "Art. 33. \n (Cumulo soggettivo). \n \n Le cause contro piu' persone che a norma degli articoli 18 e 19 dovrebbero essere proposte davanti a giudici diversi, se sono connesse per l'oggetto o per il titolo possono essere proposte davanti al giudice del luogo di residenza o domicilio di una di esse, per essere decise nello stesso processo.",
+   "text_bn": "ধারা ৩৩ — একাধিক বিবাদীর বিরুদ্ধে মামলার একত্র বিচার\n\n১৮ ও ১৯ ধারা অনুসারে একাধিক ব্যক্তির বিরুদ্ধে মামলা ভিন্ন ভিন্ন বিচারকের কাছে দায়ের করার কথা থাকলেও, বিষয়বস্তু বা দাবির ভিত্তির যোগসূত্র থাকলে একই কার্যধারায় নিষ্পত্তির জন্য তাঁদের যেকোনো একজনের বাসস্থান বা আইনগত আবাসস্থলের (domicilio) বিচারকের কাছে মামলাগুলি দায়ের করা যায়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "34",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/3/elementi/3",
+   "title_it": "Accertamenti incidentali",
+   "text_it_current": "Il giudice, se per legge o per esplicita domanda di una delle parti e' necessario decidere con efficacia di giudicato una questione pregiudiziale che appartiene per materia o valore alla competenza di un giudice superiore, rimette tutta la causa a quest'ultimo, assegnando alle parti un termine perentorio per la riassunzione della causa davanti a lui.",
+   "text_it_original": "Art. 34. \n (Accertamenti incidentali). \n \n Il giudice, se per legge o per esplicita domanda di una delle parti e' necessario decidere con efficacia di giudicato una questione pregiudiziale che appartiene per materia o valore alla competenza di un giudice superiore, rimette tutta la causa a quest'ultimo, assegnando alle parti un termine perentorio per la riassunzione della causa davanti a lui.",
+   "text_bn": "ধারা ৩৪ — মূল মামলায় পূর্বনির্ধারণযোগ্য প্রশ্নের নিষ্পত্তি\n\nআইনের বিধান বা কোনো পক্ষের স্পষ্ট দাবির ফলে মূল বিরোধ নিষ্পত্তির আগে কোনো প্রশ্ন এমনভাবে মীমাংসা করা আবশ্যক হলে যাতে সিদ্ধান্তটি চূড়ান্ত বিচারের বাধ্যকর প্রভাব পায়, এবং বিষয়বস্তু বা মূল্য অনুসারে সেই প্রশ্ন উচ্চতর বিচারকের এখতিয়ারে পড়লে, বিচারক সমগ্র মামলাটি তাঁর কাছে পাঠাবেন। উচ্চতর বিচারকের সামনে কার্যধারা পুনরায় চালু করার জন্য তিনি পক্ষগুলিকে একটি আবশ্যিক সময়সীমা নির্ধারণ করে দেবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "35",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/3/elementi/4",
+   "title_it": "Eccezione di compensazione",
+   "text_it_current": "Quando e' opposto in compensazione un credito che e' contestato ed eccede la competenza per valore del giudice adito, questi, se la domanda e' fondata su titolo non controverso o facilmente accertabile, puo' decidere su di essa e rimettere le parti al giudice competente per la decisione relativa all'eccezione di compensazione, subordinando, quando occorre, l'esecuzione della sentenza alla prestazione di una cauzione; altrimenti provvede a norma dell'articolo precedente.",
+   "text_it_original": "Art. 35. \n (Eccezione di compensazione). \n \n Quando e' opposto in compensazione un credito che e' contestato ed eccede la competenza per valore del giudice adito, questi, se la domanda e' fondata su titolo non controverso o facilmente accertabile, puo' decidere su di essa e rimettere le parti al giudice competente per la decisione relativa all'eccezione di compensazione, subordinando, quando occorre, l'esecuzione della sentenza alla prestazione di una cauzione; altrimenti provvede a norma dell'articolo precedente.",
+   "text_bn": "ধারা ৩৫ — পাল্টা পাওনা সমন্বয়ের আপত্তি\n\nসমন্বয়ের জন্য উত্থাপিত পাল্টা পাওনা বিতর্কিত হলে এবং তার পরিমাণ মামলাটি যে বিচারকের কাছে আনা হয়েছে তাঁর আর্থিক এখতিয়ারের সীমা ছাড়ালে, মূল দাবির ভিত্তি অবিতর্কিত বা সহজেই নির্ণয়যোগ্য হলে বিচারক মূল দাবির নিষ্পত্তি করতে পারেন। সমন্বয়ের আপত্তি নিষ্পত্তির জন্য তিনি পক্ষগুলিকে এখতিয়ারসম্পন্ন বিচারকের কাছে পাঠাতে পারেন এবং প্রয়োজনে রায় কার্যকর করার শর্ত হিসেবে জামানত দেওয়ার নির্দেশ দিতে পারেন। অন্যথায় তিনি পূর্ববর্তী ধারা অনুসারে ব্যবস্থা নেবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "36",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/3/elementi/5",
+   "title_it": "Cause riconvenzionali",
+   "text_it_current": "Il giudice competente per la causa principale conosce anche delle domande riconvenzionali che dipendono dal titolo dedotto in giudizio dall'attore o da quello che gia' appartiene alla causa come mezzo di eccezione, purche' non eccedano la sua competenza per materia o valore; altrimenti applica le disposizioni dei due articoli precedenti.",
+   "text_it_original": "Art. 36. \n (Cause riconvenzionali). \n \n Il giudice competente per la causa principale conosce anche delle domande riconvenzionali che dipendono dal titolo dedotto in giudizio dall'attore o da quello che gia' appartiene alla causa come mezzo di eccezione, purche' non eccedano la sua competenza per materia o valore; altrimenti applica le disposizioni dei due articoli precedenti.",
+   "text_bn": "ধারা ৩৬ — পাল্টা দাবি\n\nমূল মামলার বিচারক সেই পাল্টা দাবিও বিচার করবেন যার ভিত্তি বাদীর উত্থাপিত দাবির ভিত্তি, অথবা যা এমন কোনো ভিত্তির ওপর নির্ভরশীল যা আপত্তির সমর্থনে ইতিমধ্যে মামলায় উত্থাপিত হয়েছে। শর্ত হলো, পাল্টা দাবিটি বিষয়বস্তু বা মূল্য অনুসারে ওই বিচারকের এখতিয়ার অতিক্রম করবে না। অতিক্রম করলে তিনি পূর্ববর্তী দুই ধারার বিধান প্রয়োগ করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "37",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/4/elementi/0",
+   "title_it": "Difetto di giurisdizione",
+   "text_it_current": "Il difetto di giurisdizione del giudice ordinario nei confronti della pubblica amministrazione e' rilevato, anche d'ufficio, in qualunque stato e grado del processo. Il difetto di giurisdizione del giudice ordinario nei confronti del giudice amministrativo o dei giudici speciali e' rilevato anche d'ufficio nel giudizio di primo grado. Nei giudizi di impugnazione puo' essere rilevato solo se oggetto di specifico motivo, ma l'attore non puo' impugnare la sentenza per denunciare il difetto di giurisdizione del giudice da lui adito.\n(171) ((173))",
+   "text_it_original": "Art. 37. \n (Difetto di giurisdizione). \n \n Il difetto di giurisdizione del giudice ordinario nei confronti della pubblica amministrazione o dei giudici speciali e' rilevato, anche d'ufficio, in qualunque stato e grado del processo. \n \n Il difetto di giurisdizione del giudice italiano nei confronti dello straniero e' rilevato dal giudice d'ufficio in qualunque stato e grado del processo relativamente alle cause che hanno per oggetto beni immobili situati all'estero; in ogni altro caso e' rilevato egualmente d'ufficio dal giudice se il convenuto e' contumace, e puo' essere rilevato soltanto dal convenuto costituito che non abbia accettato espressamente o tacitamente la giurisdizione italiana.",
+   "text_bn": "ধারা ৩৭ — বিচারিক ক্ষমতার অভাব\n\nসরকারি প্রশাসন বা বিশেষ আদালতের তুলনায় সাধারণ আদালতের বিচারিক ক্ষমতার অভাব কার্যধারার যেকোনো পর্যায়ে ও আদালতের যেকোনো স্তরে উত্থাপিত হবে, এমনকি আদালতের নিজ উদ্যোগেও।\n\nবিদেশি ব্যক্তির ক্ষেত্রে ইতালীয় আদালতের বিচারিক ক্ষমতার অভাব বিচারক নিজ উদ্যোগে কার্যধারার যেকোনো পর্যায়ে ও স্তরে উত্থাপন করবেন, যদি মামলার বিষয় বিদেশে অবস্থিত স্থাবর সম্পত্তি হয়। অন্য সব ক্ষেত্রে বিবাদী মামলায় হাজির না হলেও বিচারক নিজ উদ্যোগে বিষয়টি উত্থাপন করবেন। বিবাদী মামলায় হাজির হলে কেবল তিনিই আপত্তিটি উত্থাপন করতে পারেন, যদি তিনি ইতালীয় আদালতের বিচারিক ক্ষমতা প্রকাশ্যে বা আচরণের মাধ্যমে মেনে না নিয়ে থাকেন।",
+   "update_notes_it": "-----------\nAGGIORNAMENTO (171)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n-----------\nAGGIORNAMENTO (173)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

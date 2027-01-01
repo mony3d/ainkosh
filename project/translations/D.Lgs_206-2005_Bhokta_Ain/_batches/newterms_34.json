@@ -1,0 +1,42 @@
+[
+ {
+  "it": "requisiti soggettivi di conformità",
+  "bn": "চুক্তিভিত্তিক শর্ত",
+  "note": "চুক্তিতে লেখা বর্ণনা, মান, কার্যকারিতা ইত্যাদি"
+ },
+ {
+  "it": "requisiti oggettivi di conformità",
+  "bn": "বস্তুগত শর্ত",
+  "note": "লেখা না থাকলেও সাধারণভাবে যা আশা করা যায়"
+ },
+ {
+  "it": "impianto fisico o virtuale",
+  "bn": "বাস্তব বা ভার্চুয়াল যন্ত্র/ব্যবস্থা",
+  "note": "ফোন, কম্পিউটার, ক্লাউড অ্যাকাউন্ট ইত্যাদি"
+ },
+ {
+  "it": "versione di prova o anteprima",
+  "bn": "ট্রায়াল (পরীক্ষামূলক) সংস্করণ বা প্রিভিউ",
+  "note": ""
+ },
+ {
+  "it": "codici di condotta dell'industria",
+  "bn": "শিল্প-আচরণবিধি",
+  "note": ""
+ },
+ {
+  "it": "dolosamente occultato (difetto)",
+  "bn": "ইচ্ছাকৃতভাবে গোপন করা (ত্রুটি)",
+  "note": ""
+ },
+ {
+  "it": "accettare espressamente e separatamente",
+  "bn": "স্পষ্টভাবে ও আলাদাভাবে মেনে নেওয়া",
+  "note": "যেমন আলাদা টিক-বক্সে সম্মতি"
+ },
+ {
+  "it": "annullamento (del contratto)",
+  "bn": "রদকরণ",
+  "note": "glossary-র azione di annullamento অনুযায়ী"
+ }
+]

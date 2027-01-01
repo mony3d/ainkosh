@@ -1,0 +1,157 @@
+[
+ {
+  "it": "proprietà",
+  "bn": "মালিকানা",
+  "note": ""
+ },
+ {
+  "it": "enfiteusi",
+  "bn": "দীর্ঘমেয়াদি ইজারা-স্বত্ব (এনফিতেউসি)",
+  "note": "জমি ব্যবহার ও উন্নত করার দীর্ঘমেয়াদি সম্পত্তিগত অধিকার"
+ },
+ {
+  "it": "usufrutto",
+  "bn": "ভোগস্বত্ব (উজুফ্রুত্তো)",
+  "note": "মালিক না হয়েও ব্যবহার ও আয় ভোগের অধিকার"
+ },
+ {
+  "it": "diritto reale",
+  "bn": "সম্পত্তিগত অধিকার",
+  "note": "জিনিসের ওপর সরাসরি আইনি অধিকার"
+ },
+ {
+  "it": "possesso (dell'immobile)",
+  "bn": "অধিকারে থাকা",
+  "note": ""
+ },
+ {
+  "it": "contitolarità",
+  "bn": "যৌথ অধিকার",
+  "note": ""
+ },
+ {
+  "it": "locatore",
+  "bn": "বাড়িওয়ালা (ভাড়াদাতা)",
+  "note": ""
+ },
+ {
+  "it": "intimazione di sfratto per morosità",
+  "bn": "ভাড়া বকেয়ার কারণে উচ্ছেদ নোটিশ",
+  "note": ""
+ },
+ {
+  "it": "convalida di sfratto",
+  "bn": "উচ্ছেদের বৈধতা অনুমোদন (আদালতের)",
+  "note": "glossary-র convalida অনুযায়ী"
+ },
+ {
+  "it": "ingiunzione di pagamento",
+  "bn": "আদালতের পরিশোধ আদেশ (ইনজুনৎসিওনে দি পাগামেন্তো)",
+  "note": ""
+ },
+ {
+  "it": "unità immobiliare urbana",
+  "bn": "শহুরে স্থাবর ইউনিট",
+  "note": "ফ্ল্যাট, দোকান, গ্যারেজ ইত্যাদি প্রতিটি আলাদা ইউনিট"
+ },
+ {
+  "it": "reddito medio ordinario",
+  "bn": "স্বাভাবিক গড় আয়",
+  "note": ""
+ },
+ {
+  "it": "pertinenze",
+  "bn": "সংলগ্ন অংশ (পেরতিনেনৎসা)",
+  "note": ""
+ },
+ {
+  "it": "catasto",
+  "bn": "কাতাস্তো (সরকারি ভূমি-ভবন রেজিস্টার)",
+  "note": ""
+ },
+ {
+  "it": "tariffe d'estimo",
+  "bn": "কাতাস্তো মূল্যহার (তারিফ্‌ফে দেস্তিমো)",
+  "note": ""
+ },
+ {
+  "it": "stima diretta",
+  "bn": "সরাসরি মূল্যায়ন",
+  "note": ""
+ },
+ {
+  "it": "condomino",
+  "bn": "কন্ডোমিনিয়াম-অংশীদার",
+  "note": ""
+ },
+ {
+  "it": "riduzione forfetaria",
+  "bn": "থোক হারে কমানো",
+  "note": ""
+ },
+ {
+  "it": "mutuo",
+  "bn": "ঋণ (মুতুও)",
+  "note": "টাকা বা জিনিস ধার দেওয়ার চুক্তি"
+ },
+ {
+  "it": "obbligazioni",
+  "bn": "বন্ড (অবলিগাৎসিওনি)",
+  "note": ""
+ },
+ {
+  "it": "azioni",
+  "bn": "শেয়ার",
+  "note": ""
+ },
+ {
+  "it": "utili",
+  "bn": "মুনাফা (লভ্যাংশ)",
+  "note": ""
+ },
+ {
+  "it": "fideiussione",
+  "bn": "জামিনদারি (ফিদেইউস্সিওনে)",
+  "note": ""
+ },
+ {
+  "it": "associazione in partecipazione",
+  "bn": "লাভ-অংশীদারি চুক্তি",
+  "note": ""
+ },
+ {
+  "it": "pronti contro termine",
+  "bn": "রিপো চুক্তি (প্রন্তি কন্ত্রো তেরমিনে)",
+  "note": ""
+ },
+ {
+  "it": "rendita vitalizia",
+  "bn": "আজীবন ভাতা-আয় (রেন্দিতা ভিতালিৎসিয়া)",
+  "note": "rendita catastale থেকে আলাদা"
+ },
+ {
+  "it": "contratto di capitalizzazione",
+  "bn": "মূলধন-সঞ্চয় চুক্তি",
+  "note": ""
+ },
+ {
+  "it": "piattaforme di Peer to Peer Lending",
+  "bn": "পিয়ার-টু-পিয়ার ঋণ প্ল্যাটফর্ম",
+  "note": ""
+ },
+ {
+  "it": "Stati a fiscalità privilegiata",
+  "bn": "সুবিধাজনক (কম) করের দেশ",
+  "note": ""
+ },
+ {
+  "it": "accertamento",
+  "bn": "কর নির্ধারণ তদন্ত (আক্কের্তামেন্তো)",
+  "note": ""
+ },
+ {
+  "it": "trust",
+  "bn": "ট্রাস্ট",
+  "note": ""
+ }
+]

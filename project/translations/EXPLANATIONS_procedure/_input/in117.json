@@ -1,0 +1,173 @@
+{
+ "code": "CPMP",
+ "records": [
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "49",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/5/elementi/2",
+   "title_it": "Provocazione",
+   "text_it_current": "Per i reati militari, l'avere reagito in stato d'ira, determinato da un fatto ingiusto altrui, costituisce circostanza di attenuazione soltanto nei casi espressamente stabiliti dalla legge.((15))",
+   "text_it_original": "Art. 49. \n \n (Provocazione). \n \n Per i reati militari, l'avere reagito in stato d'ira, determinato da un fatto ingiusto altrui, costituisce circostanza di attenuazione soltanto nei casi espressamente stabiliti dalla legge.",
+   "text_bn": "ধারা ৪৯। প্ররোচনা\n\nসামরিক অপরাধের ক্ষেত্রে অন্যের অন্যায় কাজের ফলে সৃষ্ট ক্রোধের বশে প্রতিক্রিয়া দেখানো কেবল আইনে স্পষ্টভাবে নির্ধারিত ক্ষেত্রগুলোতেই দণ্ড লাঘবের পরিস্থিতি বলে গণ্য হয়।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (15)\nLa Corte Costituzionale con sentenza 12-18 luglio 1984 n. 213 (in G.U. 1a s.s. 25/07/1984 n. 204) ha dichiarato \"l'illegittimita' costituzionale dell'art. 49 del codice penale militare di pace\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "50",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/5/elementi/3",
+   "title_it": "Aumento di pena nel caso di una sola circostanza aggravante",
+   "text_it_current": "Quando ricorre una circostanza aggravante, e l'aumento di pena non e' determinato dalla legge, e' aumentata fino a un terzo la pena che dovrebbe essere inflitta per il reato commesso.\nNondimeno, la pena detentiva, temporanea da applicare per effetto dell'aumento non puo' superare gli anni trenta.",
+   "text_it_original": "Art. 50. \n \n (Aumento di pena nel caso di una sola circostanza aggravante). \n \n Quando ricorre una circostanza aggravante, e l'aumento di pena non e' determinato dalla legge, e' aumentata fino a un terzo la pena che dovrebbe essere inflitta per il reato commesso. \n \n Nondimeno, la pena detentiva, temporanea da applicare per effetto dell'aumento non puo' superare gli anni trenta.",
+   "text_bn": "ধারা ৫০। দণ্ড বৃদ্ধির একটি মাত্র পরিস্থিতি থাকলে দণ্ড বৃদ্ধি\n\nদণ্ড বৃদ্ধির একটি পরিস্থিতি থাকলে এবং বৃদ্ধির পরিমাণ আইনে নির্ধারিত না থাকলে সংঘটিত অপরাধের জন্য যে দণ্ড দেওয়ার কথা তা সর্বাধিক এক-তৃতীয়াংশ পর্যন্ত বাড়ানো হবে।\n\nতবে বৃদ্ধির ফলে আরোপযোগ্য মেয়াদি কারাদণ্ড ত্রিশ বছরের বেশি হতে পারবে না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "54",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/6/elementi/1",
+   "title_it": "Concorso di reati che importano l'ergastolo",
+   "text_it_current": "Al colpevole di piu' reati, ciascuno dei quali importa l'ergastolo, si applica la pena di morte con degradazione.",
+   "text_it_original": "Art. 54. \n \n (Concorso di reati che importano l'ergastolo). \n \n Al colpevole di piu' reati, ciascuno dei quali importa l'ergastolo, si applica la pena di morte con degradazione.",
+   "text_bn": "ধারা ৫৪। একাধিক যাবজ্জীবন দণ্ডযোগ্য অপরাধের সমাবেশ\n\nকেউ একাধিক অপরাধে দোষী হলে এবং প্রতিটি অপরাধের জন্য যাবজ্জীবন কারাদণ্ড প্রযোজ্য হলে তাঁকে সামরিক মর্যাদাচ্যুতিসহ মৃত্যুদণ্ড দেওয়া হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "55",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/6/elementi/2",
+   "title_it": "Concorso di reati che importano la reclusione e di reati che importano la reclusione militare",
+   "text_it_current": "Quando concorrono piu' reati, alcuni dei quali importano la reclusione e altri la reclusione militare, si applica una pena unica, osservate le norme seguenti:\n1° se la condanna alla reclusione importa la degradazione, si applica la reclusione; con un aumento pari alla durata complessiva della reclusione militare, che si dovrebbe infliggere per i reati concorrenti;\n2° se la condanna alla reclusione non importa la degradazione, si applica la reclusione militare, con un aumento pari alla durata complessiva della reclusione, che si dovrebbe infliggere per i reati concorrenti.",
+   "text_it_original": "Art. 55. \n \n(Concorso di reati che importano la reclusione e di reati che importano la reclusione militare). \n \n Quando concorrono piu' reati, alcuni dei quali importano la reclusione e altri la reclusione militare, si applica una pena unica, osservate le norme seguenti: \n \n 1° se la condanna alla reclusione importa la degradazione, si applica la reclusione; con un aumento pari alla durata complessiva della reclusione militare, che si dovrebbe infliggere per i reati concorrenti; \n \n 2° se la condanna alla reclusione non importa la degradazione, si applica la reclusione militare, con un aumento pari alla durata complessiva della reclusione, che si dovrebbe infliggere per i reati concorrenti.",
+   "text_bn": "ধারা ৫৫। সাধারণ কারাদণ্ডযোগ্য ও সামরিক কারাদণ্ডযোগ্য অপরাধের সমাবেশ\n\nএকাধিক অপরাধের মধ্যে কয়েকটির জন্য সাধারণ মেয়াদি কারাদণ্ড এবং অন্যগুলোর জন্য সামরিক কারাদণ্ড প্রযোজ্য হলে নিম্নলিখিত নিয়ম মেনে একটিমাত্র দণ্ড দিতে হবে।\n\n১) সাধারণ মেয়াদি কারাদণ্ডের ফলে সামরিক মর্যাদাচ্যুতি ঘটলে সাধারণ কারাদণ্ড দিতে হবে। এর মেয়াদ বাড়াতে হবে একত্রে বিবেচিত অপরাধগুলোর জন্য যে সামরিক কারাদণ্ড দেওয়ার কথা তার মোট মেয়াদের সমান।\n\n২) সাধারণ মেয়াদি কারাদণ্ডের ফলে সামরিক মর্যাদাচ্যুতি না ঘটলে সামরিক কারাদণ্ড দিতে হবে। এর মেয়াদ বাড়াতে হবে একত্রে বিবেচিত অপরাধগুলোর জন্য যে সাধারণ কারাদণ্ড দেওয়ার কথা তার মোট মেয়াদের সমান।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "56",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/6/elementi/3",
+   "title_it": "Limiti dell'aumento di pena",
+   "text_it_current": "Nel caso di concorso di reati, la pena da applicare a norma dell'articolo precedente e dell'articolo 73 del codice penale non puo' essere superiore al quintuplo della piu' grave fra le pene concorrenti, ne', comunque, eccedere trenta anni per la reclusione o la reclusione militare.",
+   "text_it_original": "Art. 56. \n \n (Limiti dell'aumento di pena). \n \n Nel caso di concorso di reati, la pena da applicare a norma dell'articolo precedente e dell'articolo 73 del codice penale non puo' essere superiore al quintuplo della piu' grave fra le pene concorrenti, ne', comunque, eccedere trenta anni per la reclusione o la reclusione militare.",
+   "text_bn": "ধারা ৫৬। দণ্ড বৃদ্ধির সীমা\n\nএকাধিক অপরাধের সমাবেশ ঘটলে আগের ধারা ও সাধারণ দণ্ডসংহিতার ৭৩ ধারা অনুযায়ী আরোপযোগ্য দণ্ড একত্রে বিবেচিত দণ্ডগুলোর মধ্যে সবচেয়ে গুরুতর দণ্ডের পাঁচ গুণের বেশি হতে পারবে না। সাধারণ মেয়াদি কারাদণ্ড বা সামরিক কারাদণ্ড কোনো অবস্থাতেই ত্রিশ বছর ছাড়াতে পারবে না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "57",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/7/elementi/0",
+   "title_it": "Recidiva facoltativa fra reati comuni e reati esclusivamente militari",
+   "text_it_current": "Il giudice, salvo che si tratti di reati della stessa indole, ha facolta' di escludere la recidiva fra reati preveduti dalla legge penale comune e reati esclusivamente militari.",
+   "text_it_original": "Art. 57. \n \n(Recidiva facoltativa fra reati comuni e reati esclusivamente militari). \n \n Il giudice, salvo che si tratti di reati della stessa indole, ha facolta' di escludere la recidiva fra reati preveduti dalla legge penale comune e reati esclusivamente militari.",
+   "text_bn": "ধারা ৫৭। সাধারণ অপরাধ ও একান্তভাবে সামরিক অপরাধের ক্ষেত্রে পুনরপরাধ গণনা সম্পর্কে বিচারকের বিবেচনাধিকার\n\nঅপরাধগুলো একই প্রকৃতির না হলে সাধারণ ফৌজদারি আইনে বর্ণিত অপরাধ ও একান্তভাবে সামরিক অপরাধের মধ্যে একটির পর অন্যটি সংঘটনকে বিচারক পুনরপরাধ হিসেবে গণনা না করার সিদ্ধান্ত নিতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "58",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/8/elementi/0",
+   "title_it": "Circostanze aggravanti",
+   "text_it_current": "Nel caso di concorso di piu' persone nel reato militare, la pena da infliggere per il reato commesso e' aumentata, oltre che nei casi in cui ricorrono le circostanze degli articoli 111 e 112 o quelle del secondo comma dell'articolo 113 del codice penale, anche per il superiore, che e' concorso nel reato con un inferiore.\nLa condanna a pena detentiva, fuori dei casi in cui ne deriva la degradazione, importa, per il militare che e' concorso con l'inferiore, la rimozione.",
+   "text_it_original": "Art. 58. \n \n (Circostanze aggravanti). \n \n Nel caso di concorso di piu' persone nel reato militare, la pena da infliggere per il reato commesso e' aumentata, oltre che nei casi in cui ricorrono le circostanze degli articoli 111 e 112 o quelle del secondo comma dell'articolo 113 del codice penale, anche per il superiore, che e' concorso nel reato con un inferiore. \n \n La condanna a pena detentiva, fuori dei casi in cui ne deriva la degradazione, importa, per il militare che e' concorso con l'inferiore, la rimozione.",
+   "text_bn": "ধারা ৫৮। দণ্ড বৃদ্ধির পরিস্থিতি\n\nএকাধিক ব্যক্তি কোনো সামরিক অপরাধে অংশ নিলে সাধারণ দণ্ডসংহিতার ১১১ ও ১১২ ধারায় অথবা ১১৩ ধারার দ্বিতীয় অনুচ্ছেদে বর্ণিত পরিস্থিতিতে দণ্ড বৃদ্ধি পাবে। এ ছাড়া অধস্তনের সঙ্গে অপরাধে অংশ নেওয়া ঊর্ধ্বতন ব্যক্তির ক্ষেত্রেও ওই অপরাধের জন্য আরোপযোগ্য দণ্ড বাড়ানো হবে।\n\nঅধস্তনের সঙ্গে অপরাধে অংশগ্রহণকারী সামরিক সদস্যকে কারাদণ্ড দেওয়া হলে, সেই দণ্ডের ফলে সামরিক মর্যাদাচ্যুতি না ঘটলে তাঁকে পদমর্যাদা থেকে অপসারণ করা হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "59",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/8/elementi/1",
+   "title_it": "Circostanze attenuanti",
+   "text_it_current": "La pena da infliggere per il reato militare puo' essere diminuita:\n1° per l'inferiore, che e' stato determinato dal superiore a commettere il reato;\n2° per il militare, che nella preparazione o nella esecuzione del reato ha prestato opera di minima importanza; eccettuati i casi indicati nell'articolo precedente.",
+   "text_it_original": "Art. 59. \n \n (Circostanze attenuanti). \n \n La pena da infliggere per il reato militare puo' essere diminuita:  \n 1° per l'inferiore, che e' stato determinato dal superiore a commettere il reato; \n \n 2° per il militare, che nella preparazione o nella esecuzione del reato ha prestato opera di minima importanza; eccettuati i casi indicati nell'articolo precedente.",
+   "text_bn": "ধারা ৫৯। দণ্ড লাঘবের পরিস্থিতি\n\nসামরিক অপরাধের জন্য আরোপযোগ্য দণ্ড নিম্নলিখিত ব্যক্তিদের ক্ষেত্রে কমানো যেতে পারে।\n\n১) যে অধস্তনকে ঊর্ধ্বতন ব্যক্তি অপরাধটি করতে প্ররোচিত করেছেন।\n\n২) যে সামরিক সদস্য অপরাধের প্রস্তুতি বা সংঘটনে অতি সামান্য ভূমিকা রেখেছেন, তবে আগের ধারায় উল্লিখিত ক্ষেত্রগুলো বাদে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "60",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/9/elementi/0",
+   "title_it": "Detenzione ordinata in via disciplinare. Equiparazione alla carcerazione preventiva",
+   "text_it_current": "La detenzione ordinata in via disciplinare dall'Autorita' militare in attesa del procedimento penale e' equiparata, agli effetti della decorrenza della pena, alla carcerazione sofferta prima che la sentenza sia divenuta irrevocabile.",
+   "text_it_original": "Art. 60. \n \n(Detenzione ordinata in via disciplinare. Equiparazione alla carcerazione preventiva). \n \n La detenzione ordinata in via disciplinare dall'Autorita' militare in attesa del procedimento penale e' equiparata, agli effetti della decorrenza della pena, alla carcerazione sofferta prima che la sentenza sia divenuta irrevocabile.",
+   "text_bn": "ধারা ৬০। শৃঙ্খলামূলক আদেশে আটক ও বিচারপূর্ব কারাবাসের সমতুল্যতা\n\nফৌজদারি কার্যধারার অপেক্ষায় সামরিক কর্তৃপক্ষ শৃঙ্খলামূলক ব্যবস্থা হিসেবে যে আটকের আদেশ দেয়, দণ্ডের মেয়াদ গণনার ক্ষেত্রে সেই আটককে রায় চূড়ান্ত হওয়ার আগে ভোগ করা কারাবাসের সমতুল্য গণ্য করা হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "61",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/9/elementi/1",
+   "title_it": "Vigilanza sulla esecuzione della pena militare detentiva.\nOrdinamento degli stabilimenti militari di pena",
+   "text_it_current": "L'esecuzione della pena militare detentiva e' vigilata dal giudice.\nI regolamenti militari approvati con decreto Reale stabiliscono l'ordinamento degli stabilimenti militari di pena, e provvedono relativamente ai modi di esecuzione della pena militare detentiva e alla vigilanza relativa.",
+   "text_it_original": "Art. 61. \n \n(Vigilanza sulla esecuzione della pena militare detentiva.\n Ordinamento degli stabilimenti militari di pena). \n \n L'esecuzione della pena militare detentiva e' vigilata dal giudice. \n \n I regolamenti militari approvati con decreto Reale stabiliscono l'ordinamento degli stabilimenti militari di pena, e provvedono relativamente ai modi di esecuzione della pena militare detentiva e alla vigilanza relativa.",
+   "text_bn": "ধারা ৬১। সামরিক কারাদণ্ড কার্যকরের তদারকি ও সামরিক দণ্ড প্রতিষ্ঠানগুলোর পরিচালনব্যবস্থা\n\nবিচারক সামরিক কারাদণ্ড কার্যকর করার প্রক্রিয়া তদারক করবেন।\n\nরাজকীয় ডিক্রি দ্বারা অনুমোদিত সামরিক বিধিমালা সামরিক দণ্ড প্রতিষ্ঠানগুলোর পরিচালনব্যবস্থা নির্ধারণ করবে এবং সামরিক কারাদণ্ড কার্যকর করার পদ্ধতি ও সংশ্লিষ্ট তদারকির ব্যবস্থা করবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "62",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/9/elementi/2",
+   "title_it": "Infermita' psichica sopravvenuta al condannato",
+   "text_it_current": "Nel caso preveduto dall'articolo 148 del codice penale, il ricovero del condannato in un manicomio comune, anziche' in un manicomio giudiziario, puo' essere disposto anche se la pena inflitta sia la reclusione militare per durata inferiore a tre anni.",
+   "text_it_original": "Art. 62. \n \n (Infermita' psichica sopravvenuta al condannato). \n \n Nel caso preveduto dall'articolo 148 del codice penale, il ricovero del condannato in un manicomio comune, anziche' in un manicomio giudiziario, puo' essere disposto anche se la pena inflitta sia la reclusione militare per durata inferiore a tre anni.",
+   "text_bn": "ধারা ৬২। দণ্ডিত ব্যক্তির পরবর্তী মানসিক অসুস্থতা\n\nসাধারণ দণ্ডসংহিতার ১৪৮ ধারায় বর্ণিত ক্ষেত্রে আরোপিত দণ্ড তিন বছরের কম মেয়াদের সামরিক কারাদণ্ড হলেও দণ্ডিত ব্যক্তিকে বিচার বিভাগের অধীন মানসিক হাসপাতালের পরিবর্তে সাধারণ মানসিক হাসপাতালে ভর্তির নির্দেশ দেওয়া যেতে পারে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "64",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/9/elementi/4",
+   "title_it": "Esecuzione delle pene comuni inflitte ai militari in servizio temporaneo",
+   "text_it_current": "Nella esecuzione delle pene inflitte a militari in servizio temporaneo alle armi, per reati preveduti dalla legge penale comune, si osservano le norme seguenti:\n1° se trattasi dei reati indicati nell'articolo 264, si applicano le disposizioni dell'articolo precedente;\n2° se trattasi di altro reato, si applicano le disposizioni dei numeri 1° e 2° dell'articolo precedente, se la condanna importa la interdizione perpetua dai pubblici uffici;\n3° in ogni altro caso, la pena si sconta alla cessazione del servizio alle armi per ferma di leva o per richiamo dal congedo.",
+   "text_it_original": "Art. 64. \n \n(Esecuzione delle pene comuni inflitte ai militari in servizio temporaneo). \n \n Nella esecuzione delle pene inflitte a militari in servizio temporaneo alle armi, per reati preveduti dalla legge penale comune, si osservano le norme seguenti: \n \n 1° se trattasi dei reati indicati nell'articolo 264, si applicano le disposizioni dell'articolo precedente; \n \n 2° se trattasi di altro reato, si applicano le disposizioni dei numeri 1° e 2° dell'articolo precedente, se la condanna importa la interdizione perpetua dai pubblici uffici; \n \n 3° in ogni altro caso, la pena si sconta alla cessazione del servizio alle armi per ferma di leva o per richiamo dal congedo.",
+   "text_bn": "ধারা ৬৪। অস্থায়ী সামরিক সেবায় নিয়োজিত সদস্যদের ওপর আরোপিত সাধারণ দণ্ড কার্যকর করা\n\nসাধারণ ফৌজদারি আইনে বর্ণিত অপরাধের জন্য অস্থায়ীভাবে সক্রিয় সামরিক কর্তব্যে নিয়োজিত সদস্যদের ওপর আরোপিত দণ্ড কার্যকর করার সময় নিম্নলিখিত নিয়ম মানতে হবে।\n\n১) ২৬৪ ধারায় উল্লিখিত অপরাধগুলোর ক্ষেত্রে আগের ধারার বিধান প্রযোজ্য হবে।\n\n২) অন্য কোনো অপরাধের ক্ষেত্রে দণ্ডাদেশের ফলে চিরস্থায়ীভাবে সরকারি পদ ধারণে নিষেধাজ্ঞা আরোপিত হলে আগের ধারার ১ ও ২ নম্বর দফার বিধান প্রযোজ্য হবে।\n\n৩) অন্য সব ক্ষেত্রে বাধ্যতামূলক নিয়োগের নির্ধারিত মেয়াদে অথবা অব্যাহতির পর পুনরায় তলবের কারণে যে সক্রিয় সামরিক সেবা দিতে হয়, তা শেষ হলে দণ্ড ভোগ করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "65",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/9/elementi/5",
+   "title_it": "Esecuzione delle pene militari inflitte alle persone che non hanno, o che hanno perduto, la qualita' di militare, o che prestano di fatto servizio alle armi",
+   "text_it_current": "Nei casi preveduti dall'articolo 16, per la esecuzione delle pene militari si osservano le norme seguenti:\n1° la pena di morte e' eseguita secondo le norme stabilite dall'articolo 25;\n2° alla pena della reclusione militare e' sostituita la pena della reclusione per eguale durata.\nLe disposizioni di questo articolo si applicano anche quando, per un reato militare, sia pronunciata condanna contro chi ha cessato di appartenere alle forze armate dello Stato, contro gli assimilati ai militari, gli iscritti ai corpi civili militarmente ordinati e le altre persone estranee alle forze predette.",
+   "text_it_original": "Art. 65. \n \n(Esecuzione delle pene militari inflitte alle persone che non hanno, o che hanno perduto, la qualita' di militare, o che prestano di fatto servizio alle armi). \n \n Nei casi preveduti dall'articolo 16, per la esecuzione delle pene militari si osservano le norme seguenti: \n \n 1° la pena di morte e' eseguita secondo le norme stabilite dall'articolo 25; \n \n 2° alla pena della reclusione militare e' sostituita la pena della reclusione per eguale durata. \n \n Le disposizioni di questo articolo si applicano anche quando, per un reato militare, sia pronunciata condanna contro chi ha cessato di appartenere alle forze armate dello Stato, contro gli assimilati ai militari, gli iscritti ai corpi civili militarmente ordinati e le altre persone estranee alle forze predette.",
+   "text_bn": "ধারা ৬৫। সামরিক সদস্যের মর্যাদা নেই বা হারিয়েছেন এমন ব্যক্তি এবং বাস্তবে সক্রিয় সামরিক কর্তব্য পালনকারী ব্যক্তির ওপর আরোপিত সামরিক দণ্ড কার্যকর করা\n\n১৬ ধারায় বর্ণিত ক্ষেত্রে সামরিক দণ্ড কার্যকর করার জন্য নিম্নলিখিত নিয়ম মানতে হবে।\n\n১) ২৫ ধারায় নির্ধারিত বিধান অনুযায়ী মৃত্যুদণ্ড কার্যকর করা হবে।\n\n২) সামরিক কারাদণ্ডের পরিবর্তে সমান মেয়াদের সাধারণ কারাদণ্ড দেওয়া হবে।\n\nসামরিক অপরাধের জন্য এমন ব্যক্তিকে দণ্ডিত করা হলেও এই ধারার বিধান প্রযোজ্য হবে যিনি রাষ্ট্রের সশস্ত্র বাহিনীর সদস্যপদ হারিয়েছেন, যিনি সামরিক সদস্যের সমতুল্য, যিনি সামরিক পদ্ধতিতে সংগঠিত বেসামরিক বাহিনীতে তালিকাভুক্ত অথবা যিনি অন্য কোনোভাবে উল্লিখিত সশস্ত্র বাহিনীর বাইরের ব্যক্তি।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "66",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/10/elementi/0",
+   "title_it": "Norma generale",
+   "text_it_current": "Le disposizioni del codice penale sulla estinzione del reato e della pena, in quanto applicabili in materia penale militare, si osservano anche per il reato e per le pene militari, con le modificazioni stabilite dagli articoli seguenti.\nAgli effetti indicati nel comma precedente, la pena di morte preveduta dalla legge penale militare e la pena della reclusione militare si intendono equiparate, rispettivamente, alla pena di morte e alla pena della reclusione prevedute dal codice penale.",
+   "text_it_original": "Art. 66. \n \n (Norma generale). \n \n Le disposizioni del codice penale sulla estinzione del reato e della pena, in quanto applicabili in materia penale militare, si osservano anche per il reato e per le pene militari, con le modificazioni stabilite dagli articoli seguenti. \n \n Agli effetti indicati nel comma precedente, la pena di morte preveduta dalla legge penale militare e la pena della reclusione militare si intendono equiparate, rispettivamente, alla pena di morte e alla pena della reclusione prevedute dal codice penale.",
+   "text_bn": "ধারা ৬৬। সাধারণ বিধান\n\nঅপরাধ ও দণ্ডের অবসানসংক্রান্ত সাধারণ দণ্ডসংহিতার বিধানগুলো সামরিক ফৌজদারি বিষয়ে যতটা প্রযোজ্য, ততটা সামরিক অপরাধ ও সামরিক দণ্ডের ক্ষেত্রেও মানতে হবে, তবে পরবর্তী ধারাগুলোতে নির্ধারিত পরিবর্তনসহ।\n\nআগের অনুচ্ছেদে বর্ণিত উদ্দেশ্যে সামরিক দণ্ডবিধিতে নির্ধারিত মৃত্যুদণ্ড ও সামরিক কারাদণ্ডকে যথাক্রমে সাধারণ দণ্ডসংহিতায় নির্ধারিত মৃত্যুদণ্ড ও মেয়াদি কারাদণ্ডের সমতুল্য গণ্য করা হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

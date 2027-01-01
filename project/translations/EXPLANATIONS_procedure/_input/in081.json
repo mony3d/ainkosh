@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "772",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/106/elementi/3",
+   "title_it": "Avviso dell'inizio dell'inventario",
+   "text_it_current": "L'ufficiale che procede all'inventario deve dare avviso, almeno tre giorni prima, alle persone indicate nell'articolo precedente del luogo, giorno e ora in cui dara' inizio alle operazioni.\nL'avviso non e' necessario per le persone che non hanno residenza o non hanno eletto domicilio nella circoscrizione del tribunale, nella quale si procede all'inventario; ma in loro vece deve essere avvertito il notaio che, su istanza di chi ha chiesto l'inventario, e' nominato con decreto dal giudice per rappresentarli. (88) ((90))",
+   "text_it_original": "Art. 772. \n (Avviso dell'inizio dell'inventario). \n \n L'ufficiale che procede all'inventario deve dare avviso, almeno tre giorni prima, alle persone indicate nell'articolo precedente del luogo, giorno e ora in cui dara' inizio alle operazioni. \n \n L'avviso non e' necessario per le persone che non hanno residenza o non hanno eletto domicilio nella circoscrizione del tribunale, nella quale si procede all'inventario; ma in loro vece deve essere avvertito il notaio che, su istanza di chi ha chiesto l'inventario, e' nominato con decreto dal pretore per rappresentarli.",
+   "text_bn": "ধারা ৭৭২। তালিকা তৈরির কাজ শুরুর নোটিশ\n\nতালিকা তৈরির দায়িত্বপ্রাপ্ত কর্মকর্তা কোথায়, কোন দিন ও কোন সময়ে কাজ শুরু করবেন, তা অন্তত তিন দিন আগে পূর্ববর্তী ধারায় উল্লিখিত ব্যক্তিদের জানাবেন।\n\nযে ট্রাইব্যুনালের বিচারিক এলাকায় তালিকা তৈরি হচ্ছে সেখানে যাঁদের বাসস্থান নেই বা যাঁরা সেখানে আনুষ্ঠানিক যোগাযোগের ঠিকানা নির্দিষ্ট করেননি, তাঁদের নোটিশ দেওয়া আবশ্যক নয়। তবে তাঁদের পরিবর্তে তাঁদের প্রতিনিধিত্বকারী নোটারিকে জানাতে হবে। যিনি তালিকা তৈরির আবেদন করেছেন তাঁর অনুরোধে প্রেতোরে বিচারক ডিক্রি দিয়ে এই নোটারি নিয়োগ করবেন।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "773",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/106/elementi/4",
+   "title_it": "Nomina di stimatore",
+   "text_it_current": "L'ufficiale che procede all'inventario nomina, quando occorre, uno o piu' stimatori per la valutazione degli oggetti mobili.",
+   "text_it_original": "Art. 773. \n (Nomina di stimatore). \n \n L'ufficiale che procede all'inventario nomina, quando occorre, uno o piu' stimatori per la valutazione degli oggetti mobili.",
+   "text_bn": "ধারা ৭৭৩। মূল্য নির্ধারণকারী নিয়োগ\n\nঅস্থাবর সামগ্রীর মূল্য নির্ধারণের জন্য তালিকা প্রস্তুতকারী কর্মকর্তা প্রয়োজনে এক বা একাধিক মূল্য নির্ধারণকারী নিয়োগ করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "774",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/106/elementi/5",
+   "title_it": "Rinvio delle operazioni",
+   "text_it_current": "Quando l'inventario non puo' essere ultimato nel giorno del suo inizio, l'ufficiale che vi procede ne rinvia la continuazione a un giorno prossimo, avvertendone verbalmente le parti presenti.",
+   "text_it_original": "Art. 774. \n (Rinvio delle operazioni). \n \n Quando l'inventario non puo' essere ultimato nel giorno del suo inizio, l'ufficiale che vi procede ne rinvia la continuazione a un giorno prossimo, avvertendone verbalmente le parti presenti.",
+   "text_bn": "ধারা ৭৭৪। তালিকা তৈরির কাজ মুলতবি\n\nকাজ শুরুর দিনেই সম্পত্তির তালিকা সম্পূর্ণ করা সম্ভব না হলে দায়িত্বপ্রাপ্ত কর্মকর্তা অদূরবর্তী অন্য এক দিনে বাকি কাজ করার সিদ্ধান্ত নেবেন এবং উপস্থিত পক্ষদের তা মৌখিকভাবে জানাবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "775",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/106/elementi/6",
+   "title_it": "Processo verbale d'inventario",
+   "text_it_current": "Il processo verbale d'inventario contiene:\n1) la descrizione degli immobili, mediante l'indicazione della loro natura, della loro situazione, dei loro confini, e dei numeri del catasto e delle mappe censuarie;\n2) la descrizione e la stima dei mobili, con la specificazione del peso e del marchio per gli oggetti d'oro e d'argento;\n3) l'indicazione della quantita' e specie delle monete per il danaro contante;\n4) l'indicazione delle altre attivita' e passivita';\n5) la descrizione delle carte, scritture e note relative allo stato attivo e passivo, le quali debbono essere firmate in principio e in fine dall'ufficiale procedente. Lo stesso ufficiale deve accertare sommariamente lo stato dei libri e dei registri di commercio, firmarne i fogli, e lineare gli intervalli.\nSe alcuno degli interessati contesta l'opportunita' d'inventariare qualche oggetto, l'ufficiale lo descrive nel processo verbale, facendo menzione delle osservazioni e istanze delle parti.",
+   "text_it_original": "Art. 775. \n (Processo verbale d'inventario). \n \n Il processo verbale d'inventario contiene: \n 1) la descrizione degli immobili, mediante l'indicazione della loro natura, della loro situazione, dei loro confini, e dei numeri del catasto e delle mappe censuarie; \n 2) la descrizione e la stima dei mobili, con la specificazione del peso e del marchio per gli oggetti d'oro e d'argento; \n 3) l'indicazione della quantita' e specie delle monete per il danaro contante; \n 4) l'indicazione delle altre attivita' e passivita'; \n 5) la descrizione delle carte, scritture e note relative allo stato attivo e passivo, le quali debbono essere firmate in principio e in fine dall'ufficiale procedente. Lo stesso ufficiale deve accertare sommariamente lo stato dei libri e dei registri di commercio, firmarne i fogli, e lineare gli intervalli. \n \n Se alcuno degli interessati contesta l'opportunita' d'inventariare qualche oggetto, l'ufficiale lo descrive nel processo verbale, facendo menzione delle osservazioni e istanze delle parti.",
+   "text_bn": "ধারা ৭৭৫। সম্পত্তির তালিকা তৈরির কার্যবিবরণী\n\nকার্যবিবরণীতে নিম্নলিখিত বিষয়গুলি থাকতে হবে।\n\n১) স্থাবর সম্পত্তির প্রকৃতি, অবস্থান, সীমানা এবং ভূমি রেজিস্টার ও জরিপ মানচিত্রের নম্বরসহ বিবরণ।\n\n২) অস্থাবর সামগ্রীর বিবরণ ও আনুমানিক মূল্য। সোনা ও রুপার সামগ্রীর ওজন ও ছাপও নির্দিষ্ট করতে হবে।\n\n৩) নগদ অর্থের ক্ষেত্রে মুদ্রার পরিমাণ ও প্রকার।\n\n৪) অন্যান্য সম্পদ ও দায়ের বিবরণ।\n\n৫) সম্পদ ও দায়সংক্রান্ত কাগজপত্র, দলিল ও নোটের বিবরণ। দায়িত্বপ্রাপ্ত কর্মকর্তাকে সেগুলির শুরুতে ও শেষে স্বাক্ষর করতে হবে। একই কর্মকর্তা ব্যবসায়িক হিসাববই ও রেজিস্টারগুলির অবস্থা সংক্ষেপে যাচাই করবেন, পাতাগুলিতে স্বাক্ষর করবেন এবং ফাঁকা জায়গাগুলিতে রেখা টেনে দেবেন।\n\nকোনো বস্তু তালিকাভুক্ত করা সমীচীন কি না সে বিষয়ে স্বার্থসংশ্লিষ্ট কেউ আপত্তি তুললে কর্মকর্তা কার্যবিবরণীতে বস্তুটির বিবরণ দেবেন এবং পক্ষদের বক্তব্য ও আবেদনগুলি উল্লেখ করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "776",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/106/elementi/7",
+   "title_it": "Consegna delle cose mobili inventariate",
+   "text_it_current": "Le cose mobili e le carte inventariate sono consegnate alla persona indicata dalle parti interessate, o, in mancanza, nominata con decreto dal giudice, su istanza di una delle parti, sentite le altre. (88) ((90))",
+   "text_it_original": "Art. 776. \n (Consegna delle cose mobili inventariate). \n \n Le cose mobili e le carte inventariate sono consegnate alla persona indicata dalle parti interessate, o, in mancanza, nominata con decreto dal pretore, su istanza di una delle parti, sentite le altre.",
+   "text_bn": "ধারা ৭৭৬। তালিকাভুক্ত অস্থাবর সামগ্রী হস্তান্তর\n\nতালিকাভুক্ত অস্থাবর সামগ্রী ও কাগজপত্র স্বার্থসংশ্লিষ্ট পক্ষদের মনোনীত ব্যক্তিকে দিতে হবে। তাঁরা কাউকে মনোনীত না করলে একটি পক্ষের আবেদনে অন্য পক্ষদের বক্তব্য শুনে প্রেতোরে বিচারক ডিক্রি দিয়ে যাঁকে নিয়োগ করবেন, তাঁকে সেগুলি দিতে হবে।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "777",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/106/elementi/8",
+   "title_it": "Applicabilita' delle norme agli altri casi d'inventario",
+   "text_it_current": "Le disposizioni contenute in questa sezione si applicano a ogni inventario ordinato dalla legge, salve le formalita' speciali stabilite dal codice civile per l'inventario dei beni dei minori.",
+   "text_it_original": "Art. 777. \n (Applicabilita' delle norme agli altri casi d'inventario). \n \n Le disposizioni contenute in questa sezione si applicano a ogni inventario ordinato dalla legge, salve le formalita' speciali stabilite dal codice civile per l'inventario dei beni dei minori.",
+   "text_bn": "ধারা ৭৭৭। অন্যান্য ক্ষেত্রে তালিকা তৈরিতে বিধিগুলির প্রয়োগ\n\nআইন অনুসারে যে তালিকাই তৈরি করতে হয়, তাতে এই বিভাগের বিধানগুলি প্রযোজ্য। অপ্রাপ্তবয়স্কদের সম্পত্তির তালিকার জন্য দেওয়ানি সংহিতায় নির্ধারিত বিশেষ আনুষ্ঠানিকতাগুলি বহাল থাকবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "778",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/107/elementi/0",
+   "title_it": "Reclami contro lo stato di graduazione",
+   "text_it_current": "I reclami contro lo stato di graduazione previsti nell'articolo 501 del codice civile sono proposti al giudice competente per valore del luogo dell'aperta successione. (88) ((90))\nIl valore della causa e' determinato da quello dell'attivo ereditario calcolato sulla stima di inventario dei mobili e a norma dell'articolo 15 per gli immobili.\nI reclami si propongono con citazione da notificarsi all'erede e a coloro i cui diritti sono contestati, e sono decisi in unico giudizio.",
+   "text_it_original": "Art. 778. \n (Reclami contro lo stato di graduazione). \n \n I reclami contro lo stato di graduazione previsti nell'articolo 46 del libro del codice civile sulle successioni e donazioni sono proposti al pretore o al tribunale competente per valore. \n \n Il valore della causa e' determinato da quello dell'attivo ereditario calcolato sulla stima di inventario dei mobili e a norma dell'articolo 15 per gli immobili. \n \n I reclami si propongono con citazione da notificarsi all'erede e a coloro i cui diritti sono contestati, e sono decisi in unico giudizio.",
+   "text_bn": "ধারা ৭৭৮। পাওনার অগ্রাধিকারক্রমের তালিকার বিরুদ্ধে আপত্তি\n\nদেওয়ানি সংহিতার উত্তরাধিকার ও দানবিষয়ক পুস্তকের ৪৬ ধারায় উল্লিখিত পাওনার অগ্রাধিকারক্রমের তালিকার বিরুদ্ধে আপত্তি, মামলার মূল্য অনুযায়ী এখতিয়ারসম্পন্ন প্রেতোরে বিচারক বা ট্রাইব্যুনালের কাছে দায়ের করতে হবে।\n\nউত্তরাধিকারভুক্ত সম্পদের মূল্যে মামলার মূল্য নির্ধারিত হবে। অস্থাবর সম্পদের ক্ষেত্রে তালিকায় নির্ধারিত মূল্য এবং স্থাবর সম্পদের ক্ষেত্রে ১৫ ধারার বিধান অনুসারে হিসাব করতে হবে।\n\nসমনপত্রের মাধ্যমে আপত্তি দায়ের করতে হবে। উত্তরাধিকারী এবং যাঁদের অধিকার নিয়ে আপত্তি তোলা হয়েছে তাঁদের তা আনুষ্ঠানিকভাবে জানাতে হবে। সব আপত্তি একই বিচারকার্যে নিষ্পত্তি হবে।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "779",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/107/elementi/1",
+   "title_it": "Istanza di liquidazione proposta dai creditori e legatari",
+   "text_it_current": "L'istanza dei creditori e legatari prevista nell'art. 509 del Codice civile si propone con ricorso.\nIl giudice fissa con decreto l'udienza di comparizione dell'erede e di coloro che hanno presentato le dichiarazioni di credito. Il decreto e' comunicato alle parti dal cancelliere. (88) (90)\n((PERIODO SOPPRESSO DAL D.LGS. 19 FEBBRAIO 1998, N. 51)). Il tribunale provvede con ordinanza non impugnabile in camera di consiglio, previa audizione degli interessati a norma del comma precedente. ((90))\nL'istanza di nomina non puo' essere accolta e la nomina avvenuta deve essere revocata in sede di reclamo, se alcuno dei creditori si oppone e dichiara di voler far valere la decadenza dell'erede dal beneficio d'inventario.\nSe l'erede contesta l'esistenza delle condizioni previste nell'articolo 509 del codice civile il giudice provvede all'istruzione della causa, a norma del libro secondo, disponendo gli opportuni mezzi conservativi, compresa eventualmente la nomina del curatore. (88) (90)",
+   "text_it_original": "Art. 779. \n (Istanza di liquidazione proposta dai creditori e legatari). \n \n L'istanza dei creditori e legatari prevista nell'articolo 54 del libro del codice civile sulle successioni e donazioni si propone con ricorso. \n \n Il pretore fissa con decreto l'udienza di comparizione dell'erede e di coloro che hanno presentato le dichiarazioni di credito. Il decreto e' comunicato alle parti dal cancelliere. \n \n Il pretore provvede sull'istanza con ordinanza, contro la quale e' ammesso reclamo a norma dell'articolo 739. Il tribunale provvede con ordinanza non impugnabile in camera di consiglio, previa audizione degli interessati a norma del comma precedente. \n \n L'istanza di nomina non puo' essere accolta e la nomina avvenuta deve essere revocata in sede di reclamo, se alcuno dei creditori si oppone e dichiara di voler far valere la decadenza dell'erede dal beneficio d'inventario. \n \n Se l'erede contesta l'esistenza delle condizioni previste nell'articolo 54 del libro del codice civile sulle successioni e donazioni, il pretore rimette le parti davanti al giudice competente, fissando un termine perentorio per la costituzione e disponendo gli opportuni mezzi conservativi, compresa eventualmente la nomina del curatore.",
+   "text_bn": "ধারা ৭৭৯। পাওনাদার ও উইলে নির্দিষ্ট দানের প্রাপকদের সম্পত্তি নিষ্পত্তির আবেদন\n\nদেওয়ানি সংহিতার উত্তরাধিকার ও দানবিষয়ক পুস্তকের ৫৪ ধারায় বর্ণিত পাওনাদার ও উইলে নির্দিষ্ট দানের প্রাপকদের আবেদন আবেদনপত্রের মাধ্যমে করতে হবে।\n\nপ্রেতোরে বিচারক ডিক্রি দিয়ে উত্তরাধিকারী ও যাঁরা পাওনার বিবৃতি দাখিল করেছেন তাঁদের হাজিরার দিন নির্ধারণ করবেন। রেজিস্ট্রার ডিক্রিটি পক্ষদের জানাবেন।\n\nপ্রেতোরে বিচারক আদেশের মাধ্যমে আবেদনের নিষ্পত্তি করবেন। সেই আদেশের বিরুদ্ধে ৭৩৯ ধারা অনুযায়ী প্রতিকার আবেদন করা যায়। পূর্ববর্তী অনুচ্ছেদ অনুযায়ী স্বার্থসংশ্লিষ্ট ব্যক্তিদের বক্তব্য শুনে ট্রাইব্যুনাল রুদ্ধদ্বার অধিবেশনে এমন আদেশ দেবে যা চ্যালেঞ্জ করা যায় না।\n\nকোনো পাওনাদার নিয়োগে আপত্তি জানিয়ে ঘোষণা করলে যে তিনি তালিকা তৈরিসাপেক্ষে উত্তরাধিকার গ্রহণের সুবিধা থেকে উত্তরাধিকারীর অধিকারচ্যুতির দাবি তুলতে চান, নিয়োগের আবেদন মঞ্জুর করা যাবে না। ইতিমধ্যে নিয়োগ হয়ে থাকলে প্রতিকার আবেদনের শুনানিতে তা প্রত্যাহার করতে হবে।\n\nউত্তরাধিকারী ওই পুস্তকের ৫৪ ধারায় নির্ধারিত শর্তগুলির অস্তিত্ব নিয়ে আপত্তি তুললে প্রেতোরে বিচারক পক্ষদের এখতিয়ারসম্পন্ন বিচারকের কাছে পাঠাবেন। তিনি সেখানে পক্ষ হিসেবে আনুষ্ঠানিকভাবে হাজির হওয়ার বাধ্যতামূলক সময়সীমা নির্ধারণ করবেন এবং প্রয়োজনে তত্ত্বাবধায়ক নিয়োগসহ উপযুক্ত সংরক্ষণমূলক ব্যবস্থা নেবেন।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "780",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/107/elementi/2",
+   "title_it": "Domanda dell'erede contro l'eredita'",
+   "text_it_current": "Le domande dell'erede con beneficio d'inventario contro l'eredita' sono proposte contro gli altri eredi. Se non vi sono eredi o se tutti propongono la stessa domanda, il giudice nomina un curatore in rappresentanza dell'eredita'.",
+   "text_it_original": "Art. 780. \n (Domanda dell'erede contro l'eredita'). \n \n Le domande dell'erede con beneficio d'inventario contro l'eredita' sono proposte contro gli altri eredi. Se non vi sono eredi o se tutti propongono la stessa domanda, il giudice nomina un curatore in rappresentanza dell'eredita'.",
+   "text_bn": "ধারা ৭৮০। উত্তরাধিকারভুক্ত সম্পত্তির বিরুদ্ধে উত্তরাধিকারীর দাবি\n\nতালিকা তৈরিসাপেক্ষে উত্তরাধিকার গ্রহণের সুবিধাভোগী উত্তরাধিকারী উত্তরাধিকারভুক্ত সম্পত্তির বিরুদ্ধে দাবি করলে তা অন্য উত্তরাধিকারীদের বিরুদ্ধে দায়ের করতে হবে। অন্য উত্তরাধিকারী না থাকলে বা সব উত্তরাধিকারী একই দাবি করলে বিচারক উত্তরাধিকারভুক্ত সম্পত্তির প্রতিনিধিত্বের জন্য একজন তত্ত্বাবধায়ক নিয়োগ করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "781",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/108/elementi/0",
+   "title_it": "Notificazione del decreto di nomina",
+   "text_it_current": "Il decreto di nomina del curatore dell'eredita' giacente e' notificato alla persona nominata a cura del cancelliere, nel termine stabilito nello stesso decreto.",
+   "text_it_original": "Art. 781. \n (Notificazione del decreto di nomina). \n \n Il decreto di nomina del curatore dell'eredita' giacente e' notificato alla persona nominata a cura del cancelliere, nel termine stabilito nello stesso decreto.",
+   "text_bn": "ধারা ৭৮১। নিয়োগের ডিক্রির নোটিশ\n\nউত্তরাধিকার গ্রহণের অপেক্ষায় থাকা সম্পত্তির তত্ত্বাবধায়ক নিয়োগের ডিক্রি, তাতে নির্ধারিত সময়ের মধ্যে, রেজিস্ট্রারের ব্যবস্থাপনায় নিযুক্ত ব্যক্তিকে আনুষ্ঠানিকভাবে জানাতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

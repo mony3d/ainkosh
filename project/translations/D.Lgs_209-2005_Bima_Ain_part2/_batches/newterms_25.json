@@ -1,0 +1,57 @@
+[
+ {
+  "it": "contributo di vigilanza",
+  "bn": "তদারকি ফি",
+  "note": "IVASS-কে দেওয়া বার্ষিক অর্থ"
+ },
+ {
+  "it": "elenco annesso (al registro)",
+  "bn": "সংযুক্ত তালিকা",
+  "note": "RUI-র সঙ্গে সংযুক্ত, অন্য ইইউ দেশের মধ্যস্থতাকারীদের তালিকা"
+ },
+ {
+  "it": "Ministro/Ministero dell'economia e delle finanze",
+  "bn": "অর্থনীতি ও অর্থ মন্ত্রী / মন্ত্রণালয়",
+  "note": ""
+ },
+ {
+  "it": "Gazzetta Ufficiale",
+  "bn": "সরকারি গেজেট (গাজেত্তা উফিচালে)",
+  "note": ""
+ },
+ {
+  "it": "Bollettino dell'IVASS",
+  "bn": "IVASS বুলেটিন",
+  "note": ""
+ },
+ {
+  "it": "persona fisica / persona giuridica",
+  "bn": "ব্যক্তি / আইনি সত্তা",
+  "note": ""
+ },
+ {
+  "it": "enti creditizi",
+  "bn": "ঋণদানকারী প্রতিষ্ঠান",
+  "note": "ব্যাংক ইত্যাদি"
+ },
+ {
+  "it": "imprese di investimento",
+  "bn": "বিনিয়োগ প্রতিষ্ঠান",
+  "note": ""
+ },
+ {
+  "it": "ruolo dei periti assicurativi",
+  "bn": "বীমা মূল্যায়নকারীদের তালিকা (রুওলো)",
+  "note": ""
+ },
+ {
+  "it": "CONSAP",
+  "bn": "CONSAP (রাষ্ট্রীয় বীমা সেবা সংস্থা)",
+  "note": "সরকারি মালিকানাধীন কোম্পানি; সড়ক দুর্ঘটনা গ্যারান্টি তহবিল ও পেরিতো তালিকা চালায়"
+ },
+ {
+  "it": "contributo di gestione",
+  "bn": "ব্যবস্থাপনা ফি",
+  "note": ""
+ }
+]

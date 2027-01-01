@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "732",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/99/elementi/0",
+   "title_it": "Provvedimenti su parere del giudice tutelare",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 732. \n (Provvedimenti su parere del giudice tutelare). \n \n I provvedimenti relativi ai minori, agli interdetti e agli inabilitati sono pronunciati dal tribunale in camera di consiglio, salvo che la legge disponga altrimenti. \n \n Quando il tribunale deve pronunciare un provvedimento nell'interesse di minori, interdetti o inabilitati sentito il parere del giudice tutelare, il parere stesso deve essere prodotto dal ricorrente insieme col ricorso. \n \n Qualora non sia prodotto, il presidente provvede a richiederlo d'ufficio.",
+   "text_bn": "ধারা ৭৩২। অভিভাবকত্ববিষয়ক বিচারকের মতামতের ভিত্তিতে ব্যবস্থা\n\nআইনে ভিন্ন বিধান না থাকলে অপ্রাপ্তবয়স্ক এবং দেওয়ানি কাজ সম্পাদনের সক্ষমতা আদালত কর্তৃক হরণ বা সীমিত করা হয়েছে এমন ব্যক্তিদের সম্পর্কে ট্রাইব্যুনাল রুদ্ধদ্বার অধিবেশনে আদেশ দেবে।\n\nএমন কোনো ব্যক্তির স্বার্থে ব্যবস্থা নেওয়ার আগে ট্রাইব্যুনালের পক্ষে অভিভাবকত্ববিষয়ক বিচারকের মতামত শোনা আবশ্যক হলে আবেদনকারীকে আবেদনপত্রের সঙ্গেই সেই মতামত জমা দিতে হবে।\n\nতা জমা না পড়লে সভাপতি নিজ উদ্যোগে মতামতটি চেয়ে পাঠাবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "733",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/99/elementi/1",
+   "title_it": "Vendita di beni",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 733. \n (Vendita di beni). \n \n Se, nell'autorizzare la vendita di beni di minori, interdetti o inabilitati, il tribunale stabilisce che essa deve farsi ai pubblici incanti, designa per procedervi un ufficiale giudiziario della pretura del luogo in cui si trovano i beni mobili, oppure un cancelliere della stessa pretura o un notaio del luogo in cui si trovano i beni immobili. \n \n L'ufficiale designato per la vendita procede all'incanto con l'osservanza delle norme degli articoli 534 e seguenti, in quanto applicabili, e premesse le forme di pubblicita' ordinate dal tribunale.",
+   "text_bn": "ধারা ৭৩৩। সম্পত্তি বিক্রয়\n\nঅপ্রাপ্তবয়স্ক বা দেওয়ানি কাজ সম্পাদনের সক্ষমতা হরণ বা সীমিত করা হয়েছে এমন ব্যক্তির সম্পত্তি বিক্রির অনুমতি দেওয়ার সময় ট্রাইব্যুনাল প্রকাশ্য নিলামের নির্দেশ দিলে, অস্থাবর সম্পত্তির জন্য সম্পত্তি যেখানে অবস্থিত সেখানকার প্রেতুরার একজন বিচারিক নির্বাহী কর্মকর্তা এবং স্থাবর সম্পত্তির জন্য সংশ্লিষ্ট প্রেতুরার একজন রেজিস্ট্রার বা সম্পত্তির অবস্থানস্থলের একজন নোটারিকে নিলাম পরিচালনার জন্য মনোনীত করবে।\n\nমনোনীত কর্মকর্তা প্রথমে ট্রাইব্যুনালের নির্দেশিত প্রচারের আনুষ্ঠানিকতা সম্পন্ন করবেন এবং প্রযোজ্য পরিসরে ৫৩৪ ও পরবর্তী ধারাগুলির বিধান অনুসরণ করে নিলাম পরিচালনা করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "734",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/99/elementi/2",
+   "title_it": "Esito negativo dell'incanto",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 734. \n (Esito negativo dell'incanto). \n \n Se al primo incanto non e' fatta offerta superiore o uguale al prezzo fissato dal tribunale a norma dell'articolo 374 del libro primo del codice civile, l'ufficiale designato ne da' atto nel processo verbale e trasmette copia di questo al tribunale che ha autorizzato la vendita. \n \n Il tribunale, se non crede di revocare l'autorizzazione o disporre una nuova vendita su prezzo base inferiore, autorizza la vendita a trattative private.",
+   "text_bn": "ধারা ৭৩৪। নিলাম ব্যর্থ হলে\n\nদেওয়ানি সংহিতার প্রথম পুস্তকের ৩৭৪ ধারা অনুযায়ী ট্রাইব্যুনাল যে মূল্য স্থির করেছে প্রথম নিলামে তার সমান বা বেশি দর না উঠলে মনোনীত কর্মকর্তা বিষয়টি কার্যবিবরণীতে লিপিবদ্ধ করবেন এবং তার অনুলিপি বিক্রির অনুমতিদাতা ট্রাইব্যুনালে পাঠাবেন।\n\nট্রাইব্যুনাল অনুমতি প্রত্যাহার বা আরও কম ভিত্তিমূল্যে নতুন বিক্রয়ের নির্দেশ দেওয়া সমীচীন মনে না করলে সরাসরি দরকষাকষির মাধ্যমে বিক্রির অনুমতি দেবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "735",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/100/elementi/0",
+   "title_it": "Sostituzione dell'amministratore del patrimonio familiare",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 735. \n (Sostituzione dell'amministratore del patrimonio familiare). \n \n La sostituzione dell'amministratore del patrimonio familiare puo' essere chiesta, nel caso previsto nell'articolo 172 del libro primo del codice civile, dall'altro coniuge o da uno dei prossimi congiunti, o dal pubblico ministero, e, nel caso previsto nell'articolo 174 secondo comma, da uno dei figli maggiorenni o emancipati, da un prossimo congiunto o dal pubblico ministero.",
+   "text_bn": "ধারা ৭৩৫। পারিবারিক সম্পত্তির ব্যবস্থাপক পরিবর্তন\n\nদেওয়ানি সংহিতার প্রথম পুস্তকের ১৭২ ধারায় নির্ধারিত ক্ষেত্রে অন্য স্বামী বা স্ত্রী, নিকটাত্মীয়দের একজন অথবা সরকারি কৌঁসুলি পারিবারিক সম্পত্তির ব্যবস্থাপক পরিবর্তনের আবেদন করতে পারেন। ১৭৪ ধারার দ্বিতীয় অনুচ্ছেদে নির্ধারিত ক্ষেত্রে প্রাপ্তবয়স্ক বা অপ্রাপ্তবয়স্ক অবস্থায় আইনত স্বনির্ভর মর্যাদাপ্রাপ্ত সন্তানদের একজন, কোনো নিকটাত্মীয় অথবা সরকারি কৌঁসুলি আবেদন করতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "736",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/100/elementi/1",
+   "title_it": "Procedimento",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197))",
+   "text_it_original": "Art. 736. \n (Procedimento). \n \n La domanda per i provvedimenti previsti nell'articolo precedente si propone con ricorso. \n \n Il presidente del tribunale fissa con decreto un giorno per la comparizione degli interessati davanti a se' o a un giudice da lui designato e stabilisce il termine per la notificazione del ricorso e del decreto. \n \n Dopo l'audizione delle parti, il presidente o il giudice designato assume le informazioni che crede opportune e quindi riferisce sulla domanda al tribunale, che decide in camera di consiglio con ordinanza non impugnabile.",
+   "text_bn": "ধারা ৭৩৬। কার্যপদ্ধতি\n\nপূর্ববর্তী ধারায় নির্ধারিত ব্যবস্থা চেয়ে আবেদনপত্র দাখিল করতে হবে।\n\nট্রাইব্যুনালের সভাপতি ডিক্রির মাধ্যমে নিজের বা তাঁর মনোনীত বিচারকের সামনে স্বার্থসংশ্লিষ্ট ব্যক্তিদের হাজিরার দিন এবং আবেদনপত্র ও ডিক্রি আনুষ্ঠানিকভাবে জানানোর সময়সীমা নির্ধারণ করবেন।\n\nপক্ষদের বক্তব্য শোনার পর সভাপতি বা মনোনীত বিচারক উপযুক্ত মনে করা তথ্য সংগ্রহ করে ট্রাইব্যুনালের কাছে আবেদন সম্পর্কে প্রতিবেদন দেবেন। ট্রাইব্যুনাল রুদ্ধদ্বার অধিবেশনে এমন আদেশের মাধ্যমে সিদ্ধান্ত দেবে যা চ্যালেঞ্জ করা যায় না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "737",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/101/elementi/0",
+   "title_it": "Forma della domanda e del provvedimento",
+   "text_it_current": "I provvedimenti, che debbono essere pronunciati in camera di consiglio, si chiedono con ricorso al giudice competente e hanno forma di decreto motivato, salvo che la legge disponga altrimenti.",
+   "text_it_original": "Art. 737. \n (Forma della domanda e del provvedimento). \n \n I provvedimenti, che debbono essere pronunciati in camera di consiglio, si chiedono con ricorso al giudice competente e hanno forma di decreto motivato, salvo che la legge disponga altrimenti.",
+   "text_bn": "ধারা ৭৩৭। আবেদন ও সিদ্ধান্তের রূপ\n\nআইনে ভিন্ন বিধান না থাকলে, রুদ্ধদ্বার অধিবেশনে যেসব ব্যবস্থা গ্রহণের সিদ্ধান্ত দিতে হয় সেগুলির জন্য এখতিয়ারসম্পন্ন বিচারকের কাছে আবেদনপত্র দাখিল করতে হবে এবং সিদ্ধান্ত কারণসংবলিত ডিক্রির আকারে দিতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "738",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/101/elementi/1",
+   "title_it": "Procedimento",
+   "text_it_current": "Il presidente nomina tra i componenti del collegio un relatore, che riferisce in camera di consiglio.\nSe deve essere sentito il pubblico ministero, gli atti sono a lui previamente comunicati ed egli ((deposita le sue conclusioni)). ((178))\nIl giudice puo' assumere informazioni.",
+   "text_it_original": "Art. 738. \n (Procedimento). \n \n Il presidente nomina tra i componenti del collegio un relatore, che riferisce in camera di consiglio. \n \n Se deve essere sentito il pubblico ministero, gli atti sono a lui previamente comunicati ed egli stende le sue conclusioni in calce al provvedimento del presidente. \n \n Il giudice puo' assumere informazioni.",
+   "text_bn": "ধারা ৭৩৮। কার্যপদ্ধতি\n\nসভাপতি বিচারকমণ্ডলীর সদস্যদের মধ্য থেকে একজন প্রতিবেদক বিচারক নিয়োগ করবেন। তিনি রুদ্ধদ্বার অধিবেশনে প্রতিবেদন দেবেন।\n\nসরকারি কৌঁসুলির বক্তব্য শোনা আবশ্যক হলে তাঁকে আগে মামলার নথিপত্র জানাতে হবে এবং তিনি সভাপতির আদেশের নিচে নিজের অভিমত লিখবেন।\n\nবিচারক তথ্য সংগ্রহ করতে পারেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "739",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/101/elementi/2",
+   "title_it": "Reclami delle parti",
+   "text_it_current": "Contro i decreti del giudice tutelare si puo' proporre reclamo al tribunale, che pronuncia in camera di consiglio in composizione monocratica quando il provvedimento ha contenuto patrimoniale o gestorio, e in composizione collegiale in tutti gli altri casi. Del collegio non puo' fare parte il giudice che ha emesso il provvedimento reclamato. Contro i decreti pronunciati dal tribunale in camera di consiglio in primo grado si puo' proporre reclamo con ricorso alla corte di appello, che pronuncia anch'essa in camera di consiglio. (171) ((173))\nIl reclamo deve essere proposto nel termine perentorio di dieci giorni dalla comunicazione del decreto, se e' dato in confronto di una sola parte, o dalla notificazione se e' dato in confronto di piu' parti.\nSalvo che la legge disponga altrimenti, non e' ammesso reclamo contro i decreti della corte d'appello e contro quelli del tribunale pronunciati in sede di reclamo. (45)",
+   "text_it_original": "Art. 739. \n (Reclami delle parti). \n \n Contro i decreti del giudice tutelare si puo' proporre reclamo con ricorso al tribunale, che pronuncia in camera di consiglio. Contro i decreti pronunciati dal tribunale in camera di consiglio in primo grado si puo' proporre reclamo con ricorso alla corte d'appello, che pronuncia anch'essa in camera di consiglio. \n \n Il reclamo deve essere proposto nel termine perentorio di dieci giorni dalla pronuncia del decreto, se e' dato in confronto di una sola parte, o dalla notificazione se e' dato in confronto di piu' parti. \n \n Salvo che la legge disponga altrimenti, non e' ammesso reclamo contro i decreti della corte d'appello e contro quelli del tribunale pronunciati in sede di reclamo.",
+   "text_bn": "ধারা ৭৩৯। পক্ষদের প্রতিকার আবেদন\n\nঅভিভাবকত্ববিষয়ক বিচারকের ডিক্রির বিরুদ্ধে ট্রাইব্যুনালে প্রতিকার আবেদন করা যায়। ট্রাইব্যুনাল রুদ্ধদ্বার অধিবেশনে সিদ্ধান্ত দেবে। প্রথম বিচারস্তরে ট্রাইব্যুনাল রুদ্ধদ্বার অধিবেশনে যে ডিক্রি দেয় তার বিরুদ্ধে আপিল আদালতে প্রতিকার আবেদন করা যায়। সেই আদালতও রুদ্ধদ্বার অধিবেশনে সিদ্ধান্ত দেবে।\n\nএক পক্ষের বিষয়ে ডিক্রি হলে তা ঘোষণার দিন থেকে, আর একাধিক পক্ষের বিষয়ে হলে আনুষ্ঠানিকভাবে জানানোর দিন থেকে দশ দিনের বাধ্যতামূলক সময়সীমার মধ্যে আবেদন করতে হবে।\n\nআইনে ভিন্ন বিধান না থাকলে আপিল আদালতের ডিক্রি এবং প্রতিকার আবেদন নিষ্পত্তি করে ট্রাইব্যুনালের দেওয়া ডিক্রির বিরুদ্ধে এ ধরনের আবেদন গ্রহণযোগ্য নয়।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (45)\nLa Corte Costituzionale con sentenza 24-27 giugno 1986, n. 156 (in G.U. 1a s.s. 2/7/1986, n. 31) ha dichiarato \"l'illegittimita' costituzionale degli artt. 739 e 741 c.p.c., nella parte in cui, disciplinando il reclamo avverso i decreti del giudice delegato di cui sub a), fanno decorrere il termine per il reclamo dal deposito del decreto in cancelleria, anziche' dalla comunicazione eseguita con il rispetto delle vigenti disposizioni procedurali\".\n---------------\nAGGIORNAMENTO (171)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (173)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "740",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/101/elementi/3",
+   "title_it": "Reclamo del pubblico ministero",
+   "text_it_current": "Il pubblico ministero, entro dieci giorni dalla comunicazione, puo' proporre reclamo contro i decreti del giudice tutelare e contro quelli del tribunale per i quali e' necessario il suo parere.",
+   "text_it_original": "Art. 740. \n (Reclamo del pubblico ministero). \n \n Il pubblico ministero, entro dieci giorni dalla comunicazione, puo' proporre reclamo contro i decreti del giudice tutelare e contro quelli del tribunale per i quali e' necessario il suo parere.",
+   "text_bn": "ধারা ৭৪০। সরকারি কৌঁসুলির প্রতিকার আবেদন\n\nসরকারি কৌঁসুলি তাঁকে জানানোর দিন থেকে দশ দিনের মধ্যে অভিভাবকত্ববিষয়ক বিচারকের ডিক্রির বিরুদ্ধে এবং ট্রাইব্যুনালের যেসব ডিক্রির জন্য তাঁর মতামত আবশ্যক সেগুলির বিরুদ্ধে প্রতিকার আবেদন করতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "741",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/101/elementi/4",
+   "title_it": "Efficacia dei provvedimenti",
+   "text_it_current": "I decreti acquistano efficacia quando sono decorsi i termini di cui agli articoli precedenti senza che sia stato proposto reclamo.\nSe vi sono ragioni d'urgenza, il giudice puo' tuttavia disporre che il decreto abbia efficacia immediata. ((45))",
+   "text_it_original": "Art. 741. \n (Efficacia dei provvedimenti). \n \n I decreti acquistano efficacia quando sono decorsi i termini di cui agli articoli precedenti senza che sia stato proposto reclamo. \n \n Se vi sono ragioni d'urgenza, il giudice puo' tuttavia disporre che il decreto abbia efficacia immediata.",
+   "text_bn": "ধারা ৭৪১। আদেশের কার্যকারিতা\n\nপূর্ববর্তী ধারাগুলিতে নির্ধারিত সময়ের মধ্যে কোনো প্রতিকার আবেদন দাখিল না হলে সেই সময় পেরিয়ে যাওয়ার সঙ্গে সঙ্গে ডিক্রিগুলি কার্যকর হয়।\n\nতবে জরুরি কারণ থাকলে বিচারক ডিক্রি অবিলম্বে কার্যকর করার নির্দেশ দিতে পারেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (45)\nLa Corte Costituzionale con sentenza 24-27 giugno 1986, n. 156 (in G.U. 1a s.s. 2/7/1986, n. 31) ha dichiarato \"l'illegittimita' costituzionale degli artt. 739 e 741 c.p.c., nella parte in cui, disciplinando il reclamo avverso i decreti del giudice delegato di cui sub a), fanno decorrere il termine per il reclamo dal deposito del decreto in cancelleria, anziche' dalla comunicazione eseguita con il rispetto delle vigenti disposizioni procedurali\".",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

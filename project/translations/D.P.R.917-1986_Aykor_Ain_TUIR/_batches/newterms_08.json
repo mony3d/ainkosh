@@ -1,0 +1,47 @@
+[
+ {
+  "it": "nucleo familiare",
+  "bn": "পরিবার (নুক্লেও ফামিলিয়ারে)",
+  "note": "একসাথে গণ্য পরিবার-ইউনিট"
+ },
+ {
+  "it": "importo base",
+  "bn": "মূল পরিমাণ",
+  "note": "১৬-ter ধারার কর-ছাড় সীমার ভিত্তি অঙ্ক"
+ },
+ {
+  "it": "coefficiente",
+  "bn": "গুণক",
+  "note": ""
+ },
+ {
+  "it": "oneri e spese (detraibili)",
+  "bn": "খরচ ও ব্যয় (কর-ছাড়যোগ্য)",
+  "note": ""
+ },
+ {
+  "it": "erogazioni liberali",
+  "bn": "দান (অনুদান)",
+  "note": ""
+ },
+ {
+  "it": "mutuo",
+  "bn": "গৃহঋণ (মুতুও)",
+  "note": "সাধারণভাবে ঋণ চুক্তি; prestito = ঋণ"
+ },
+ {
+  "it": "start-up innovative",
+  "bn": "উদ্ভাবনী স্টার্ট-আপ",
+  "note": ""
+ },
+ {
+  "it": "pertinenze",
+  "bn": "আনুষঙ্গিক অংশ (গ্যারেজ, সেলার ইত্যাদি)",
+  "note": ""
+ },
+ {
+  "it": "disabilità accertata (L. 104/1992)",
+  "bn": "প্রত্যয়িত প্রতিবন্ধিতা",
+  "note": ""
+ }
+]

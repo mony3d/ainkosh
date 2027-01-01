@@ -1,0 +1,92 @@
+[
+ {
+  "it": "ordine con obbligo di pagare",
+  "bn": "টাকা দেওয়ার দায়িত্বসহ অর্ডার",
+  "note": "অর্ডার বোতামের বাধ্যতামূলক লেখা"
+ },
+ {
+  "it": "commercio elettronico (siti di)",
+  "bn": "ই-কমার্স (ওয়েবসাইট)",
+  "note": ""
+ },
+ {
+  "it": "firma elettronica",
+  "bn": "ইলেকট্রনিক স্বাক্ষর",
+  "note": "D.Lgs. 82/2005"
+ },
+ {
+  "it": "documento informatico",
+  "bn": "ইলেকট্রনিক দলিল",
+  "note": ""
+ },
+ {
+  "it": "clienti finali domestici",
+  "bn": "গৃহস্থালি শেষ গ্রাহক",
+  "note": ""
+ },
+ {
+  "it": "sollecitazioni commerciali (telefoniche)",
+  "bn": "(ফোনে) বাণিজ্যিক প্রচার-যোগাযোগ (টেলিমার্কেটিং)",
+  "note": ""
+ },
+ {
+  "it": "Garante per la protezione dei dati personali",
+  "bn": "ব্যক্তিগত তথ্য সুরক্ষা কর্তৃপক্ষ (গারান্তে প্রাইভেসি)",
+  "note": ""
+ },
+ {
+  "it": "Autorità per le garanzie nelle comunicazioni (AGCOM)",
+  "bn": "যোগাযোগ নিশ্চয়তা কর্তৃপক্ষ (AGCOM)",
+  "note": ""
+ },
+ {
+  "it": "Autorità di regolazione per energia, reti e ambiente (ARERA)",
+  "bn": "জ্বালানি, নেটওয়ার্ক ও পরিবেশ নিয়ন্ত্রক কর্তৃপক্ষ (ARERA)",
+  "note": ""
+ },
+ {
+  "it": "servizio di conciliazione",
+  "bn": "কনচিলিয়াৎসিওনে (আপস-মীমাংসা) সেবা",
+  "note": ""
+ },
+ {
+  "it": "gestore telefonico",
+  "bn": "টেলিফোন অপারেটর",
+  "note": ""
+ },
+ {
+  "it": "nulli (contratti)",
+  "bn": "অকার্যকর (শুরু থেকেই অকার্যকর)",
+  "note": "nullità-র বিশেষণ রূপ"
+ },
+ {
+  "it": "visite non richieste (presso l'abitazione)",
+  "bn": "অনাহূত (না-ডাকা) বাসা-ভিজিট",
+  "note": ""
+ },
+ {
+  "it": "escursioni organizzate (promozionali)",
+  "bn": "ব্যবসায়ী-আয়োজিত (প্রচার/বিক্রয়) ভ্রমণ",
+  "note": ""
+ },
+ {
+  "it": "possesso fisico (dei beni)",
+  "bn": "শারীরিক দখল",
+  "note": ""
+ },
+ {
+  "it": "effetti cambiari / cambiale",
+  "bn": "বিনিময় দলিল (কাম্বিয়ালে)",
+  "note": "কিস্তি পরিশোধের লিখিত প্রতিশ্রুতি-দলিল"
+ },
+ {
+  "it": "presentare allo sconto",
+  "bn": "ডিসকাউন্টে ভাঙানো",
+  "note": "মেয়াদের আগে ব্যাংকে দিয়ে আগাম টাকা নেওয়া"
+ },
+ {
+  "it": "contratto di servizi / contratto di vendita",
+  "bn": "সেবা চুক্তি / বিক্রয় চুক্তি",
+  "note": ""
+ }
+]

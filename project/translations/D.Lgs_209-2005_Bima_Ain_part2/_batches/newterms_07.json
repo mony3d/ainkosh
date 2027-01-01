@@ -1,0 +1,82 @@
+[
+ {
+  "it": "provvedimento di risanamento / misura di risanamento",
+  "bn": "পুনরুদ্ধার ব্যবস্থা (রিসানামেন্তো)",
+  "note": "সংকটে পড়া বীমা প্রতিষ্ঠানকে বাঁচানোর সরকারি ব্যবস্থা"
+ },
+ {
+  "it": "procedura di liquidazione",
+  "bn": "অবসায়ন প্রক্রিয়া",
+  "note": "কোম্পানি বন্ধ করে সম্পদ বিক্রি করে পাওনা মেটানোর প্রক্রিয়া"
+ },
+ {
+  "it": "liquidatore (commissari e liquidatori esteri)",
+  "bn": "অবসায়ক",
+  "note": "বিদেশি কর্তৃপক্ষ নিযুক্ত; ইতালীয় commissario liquidatore = অবসায়ক কমিশনার"
+ },
+ {
+  "it": "diritto reale",
+  "bn": "সম্পত্তিগত অধিকার",
+  "note": "জিনিসের ওপর সরাসরি অধিকার: বন্ধক, জামানত, ভোগদখল ইত্যাদি"
+ },
+ {
+  "it": "riserva di proprietà / patto di riservato dominio",
+  "bn": "মালিকানা সংরক্ষণ শর্ত",
+  "note": "পুরো টাকা না দেওয়া পর্যন্ত বিক্রেতাই মালিক"
+ },
+ {
+  "it": "compensazione (crediti/debiti)",
+  "bn": "দায়-পাওনা কাটাকাটি (কম্পেনসাৎসিওনে)",
+  "note": "২৭১ ধারায় বাজারের অর্থে 'ক্লিয়ারিং'"
+ },
+ {
+  "it": "massa dei creditori",
+  "bn": "পাওনাদারদের সমষ্টি",
+  "note": ""
+ },
+ {
+  "it": "atti pregiudizievoli",
+  "bn": "(পাওনাদারদের জন্য) ক্ষতিকর কাজ",
+  "note": ""
+ },
+ {
+  "it": "azione di nullità / annullamento / inopponibilità",
+  "bn": "বাতিলতা / রদকরণ / অকার্যকারিতার মামলা",
+  "note": "inopponibilità = কাজটি পাওনাদারদের বিরুদ্ধে খাটে না"
+ },
+ {
+  "it": "sanzioni interdittive",
+  "bn": "নিষেধাজ্ঞামূলক শাস্তি",
+  "note": "D.Lgs. 231/2001: কাজ নিষিদ্ধ, লাইসেন্স স্থগিত/বাতিল ইত্যাদি"
+ },
+ {
+  "it": "pubblico ministero",
+  "bn": "সরকারি কৌঁসুলি (পাবলিক প্রসিকিউটর)",
+  "note": ""
+ },
+ {
+  "it": "sede secondaria",
+  "bn": "দ্বিতীয় অফিস (sede secondaria)",
+  "note": "বিদেশি প্রতিষ্ঠানের ইতালীয় অফিস; 'শাখা' শব্দ ramo-র জন্য সংরক্ষিত"
+ },
+ {
+  "it": "mercati regolamentati",
+  "bn": "নিয়ন্ত্রিত বাজার",
+  "note": "সরকারি অনুমোদনে চলা শেয়ার/বন্ড বাজার"
+ },
+ {
+  "it": "strumenti finanziari",
+  "bn": "আর্থিক উপকরণ",
+  "note": "শেয়ার, বন্ড ইত্যাদি"
+ },
+ {
+  "it": "sistema di deposito accentrato",
+  "bn": "কেন্দ্রীয় ডিপোজিটরি ব্যবস্থা",
+  "note": ""
+ },
+ {
+  "it": "codice della crisi e dell'insolvenza",
+  "bn": "সংকট ও দেউলিয়াত্ব বিধি",
+  "note": "D.Lgs. 14/2019"
+ }
+]

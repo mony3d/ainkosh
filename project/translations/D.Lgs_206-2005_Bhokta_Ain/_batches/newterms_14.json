@@ -1,0 +1,107 @@
+[
+ {
+  "it": "asta pubblica",
+  "bn": "প্রকাশ্য নিলাম",
+  "note": ""
+ },
+ {
+  "it": "casa d'aste",
+  "bn": "নিলাম প্রতিষ্ঠান",
+  "note": ""
+ },
+ {
+  "it": "teleriscaldamento",
+  "bn": "কেন্দ্রীয় তাপ সরবরাহ (টেলেরিস্কালদামেন্তো)",
+  "note": "পাইপে কেন্দ্র থেকে গরম পানি/তাপ"
+ },
+ {
+  "it": "codice di condotta",
+  "bn": "আচরণবিধি",
+  "note": ""
+ },
+ {
+  "it": "onere della prova",
+  "bn": "প্রমাণের দায়",
+  "note": ""
+ },
+ {
+  "it": "processo decisionale automatizzato",
+  "bn": "স্বয়ংক্রিয় সিদ্ধান্ত প্রক্রিয়া",
+  "note": "অ্যালগরিদম দিয়ে ব্যক্তিভিত্তিক দাম"
+ },
+ {
+  "it": "modulo tipo di recesso",
+  "bn": "প্রত্যাহারের নমুনা ফর্ম",
+  "note": "পরিশিষ্ট I, অংশ B"
+ },
+ {
+  "it": "istruzioni tipo sul recesso",
+  "bn": "প্রত্যাহারের নমুনা নির্দেশনা",
+  "note": "পরিশিষ্ট I, অংশ A"
+ },
+ {
+  "it": "funzione di recesso",
+  "bn": "প্রত্যাহারের ফাংশন (বোতাম)",
+  "note": "৫৪-bis ধারা"
+ },
+ {
+  "it": "garanzia commerciale di durabilità",
+  "bn": "টেকসইতার বাণিজ্যিক গ্যারান্টি",
+  "note": ""
+ },
+ {
+  "it": "avviso armonizzato / etichetta armonizzata",
+  "bn": "সমন্বিত (ইইউ-মানের) নোটিশ / সমন্বিত লেবেল",
+  "note": "৬৫-ter ধারা"
+ },
+ {
+  "it": "operatore economico",
+  "bn": "অর্থনৈতিক অপারেটর",
+  "note": ""
+ },
+ {
+  "it": "aggiornamenti del software",
+  "bn": "সফটওয়্যার আপডেট",
+  "note": ""
+ },
+ {
+  "it": "assistenza postvendita / servizi postvendita",
+  "bn": "বিক্রয়োত্তর সহায়তা / বিক্রয়োত্তর সেবা",
+  "note": ""
+ },
+ {
+  "it": "deposito (garanzia finanziaria)",
+  "bn": "জামানত",
+  "note": ""
+ },
+ {
+  "it": "misure di protezione tecnica",
+  "bn": "কারিগরি সুরক্ষা ব্যবস্থা",
+  "note": ""
+ },
+ {
+  "it": "interoperabilità",
+  "bn": "আন্তঃকার্যক্ষমতা",
+  "note": ""
+ },
+ {
+  "it": "meccanismo extragiudiziale di reclamo e ricorso",
+  "bn": "আদালত-বহির্ভূত অভিযোগ ও প্রতিকার ব্যবস্থা",
+  "note": ""
+ },
+ {
+  "it": "indice di riparabilità",
+  "bn": "মেরামতযোগ্যতা সূচক",
+  "note": ""
+ },
+ {
+  "it": "pezzi di ricambio",
+  "bn": "খুচরা যন্ত্রাংশ",
+  "note": ""
+ },
+ {
+  "it": "conformità (del bene)",
+  "bn": "চুক্তি-অনুযায়ী অবস্থা (কনফরমিটি)",
+  "note": ""
+ }
+]

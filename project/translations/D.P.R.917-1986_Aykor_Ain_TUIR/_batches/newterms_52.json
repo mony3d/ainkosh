@@ -1,0 +1,62 @@
+[
+ {
+  "it": "immobilizzazioni",
+  "bn": "স্থায়ী সম্পদ",
+  "note": "দীর্ঘদিন ব্যবহারের সম্পদ"
+ },
+ {
+  "it": "ammortamenti",
+  "bn": "অবচয়",
+  "note": ""
+ },
+ {
+  "it": "entrate istituzionali",
+  "bn": "প্রতিষ্ঠানগত প্রাপ্তি",
+  "note": "অনুদান, ভর্তুকি, দান, সদস্য-চাঁদা"
+ },
+ {
+  "it": "inventario",
+  "bn": "সম্পদ-তালিকা (ইনভেন্টরি)",
+  "note": ""
+ },
+ {
+  "it": "enti ecclesiastici civilmente riconosciuti",
+  "bn": "দেওয়ানি আইনে স্বীকৃত ধর্মীয় (গির্জা-সংশ্লিষ্ট) প্রতিষ্ঠান",
+  "note": ""
+ },
+ {
+  "it": "fondo di dotazione",
+  "bn": "মূলধন-তহবিল (ফোন্দো দি দোতাৎসিওনে)",
+  "note": "শাখার জন্য বরাদ্দ মূলধন"
+ },
+ {
+  "it": "data certa / marcatura temporale",
+  "bn": "নির্দিষ্ট তারিখ (দাতা চের্তা) / টাইমস্ট্যাম্প",
+  "note": ""
+ },
+ {
+  "it": "rendiconto economico e patrimoniale",
+  "bn": "অর্থনৈতিক ও সম্পদ-হিসাববিবরণী",
+  "note": ""
+ },
+ {
+  "it": "OCSE",
+  "bn": "OECD (অর্থনৈতিক সহযোগিতা ও উন্নয়ন সংস্থা)",
+  "note": ""
+ },
+ {
+  "it": "immobili vincolati",
+  "bn": "সংরক্ষিত (নিষেধাজ্ঞাধীন) স্থাবর সম্পত্তি",
+  "note": ""
+ },
+ {
+  "it": "vincolo di inedificabilità",
+  "bn": "নির্মাণ-নিষেধাজ্ঞা",
+  "note": ""
+ },
+ {
+  "it": "accertamento con adesione",
+  "bn": "রাজস্ব সংস্থার সাথে আপস-নিষ্পত্তি",
+  "note": ""
+ }
+]

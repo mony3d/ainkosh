@@ -1,0 +1,226 @@
+{
+ "833": {
+  "article": "833",
+  "title_it": "Atti d'emulazione",
+  "title_bn_old": "অন্যের ক্ষতিসাধনের উদ্দেশ্যে কার্য",
+  "repealed": false,
+  "text_it_vigente": "Il proprietario non puo' fare atti i quali non abbiano altro scopo che quello di nuocere o recare molestia ad altri.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Atti d'emulazione). \n \n Il proprietario non puo' fare atti i quali non abbiano altro scopo che quello di nuocere o recare molestia ad altri."
+ },
+ "834": {
+  "article": "834",
+  "title_it": "Espropriazione per pubblico interesse",
+  "title_bn_old": "জনস্বার্থে সম্পত্তি অধিগ্রহণ",
+  "repealed": false,
+  "text_it_vigente": "Nessuno puo' essere privato in tutto o in parte dei beni di sua proprieta', se non per causa di pubblico interesse, legalmente dichiarata, e contro il pagamento di una giusta indennita'. \n Le norme relative all'espropriazione per causa di pubblico interesse sono determinate da leggi speciali.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Espropriazione per pubblico interesse). \n \n Nessuno puo' essere privato in tutto o in parte dei beni di sua proprieta', se non per causa di pubblico interesse, legalmente dichiarata, e contro il pagamento di una giusta indennita'. \n \n Le norme relative all'espropriazione per causa di pubblico interesse sono determinate da leggi speciali."
+ },
+ "835": {
+  "article": "835",
+  "title_it": "Requisizioni",
+  "title_bn_old": "বাধ্যতামূলক সম্পত্তি গ্রহণ",
+  "repealed": false,
+  "text_it_vigente": "Quando ricorrono gravi e urgenti necessita' pubbliche, militari o civili, puo' essere disposta la requisizione dei beni mobili o immobili. Al proprietario e' dovuta una giusta indennita'. \n Le norme relative alle requisizioni sono determinate da leggi speciali.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Requisizioni). \n \n Quando ricorrono gravi e urgenti necessita' pubbliche, militari o civili, puo' essere disposta la requisizione dei beni mobili o immobili. Al proprietario e' dovuta una giusta indennita'. \n \n Le norme relative alle requisizioni sono determinate da leggi speciali."
+ },
+ "836": {
+  "article": "836",
+  "title_it": "Vincoli e obblighi temporanei",
+  "title_bn_old": "সাময়িক বিধিনিষেধ ও বাধ্যবাধকতা",
+  "repealed": false,
+  "text_it_vigente": "Per le cause indicate dall'articolo precedente l'autorita' amministrativa, nei limiti e con le forme stabiliti da leggi speciali, puo' sottoporre a particolari vincoli od obblighi di carattere temporaneo le aziende commerciali e agricole.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Vincoli e obblighi temporanei). \n \n Per le cause indicate dall'articolo precedente l'autorita' amministrativa, nei limiti e con le forme stabiliti da leggi speciali, puo' sottoporre a particolari vincoli od obblighi di carattere temporaneo le aziende commerciali e agricole."
+ },
+ "837": {
+  "article": "837",
+  "title_it": "Ammassi",
+  "title_bn_old": "কেন্দ্রীয় মজুতব্যবস্থা",
+  "repealed": false,
+  "text_it_vigente": "Allo scopo di regolare la distribuzione di determinati prodotti agricoli o industriali nell'interesse della produzione nazionale sono costituiti gli ammassi. \n Le norme per il conferimento dei prodotti negli ammassi sono contenute in leggi speciali.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Ammassi). \n \n Allo scopo di regolare la distribuzione di determinati prodotti agricoli o industriali nell'interesse della produzione nazionale sono costituiti gli ammassi. \n \n Le norme per il conferimento dei prodotti negli ammassi sono contenute in leggi speciali."
+ },
+ "838": {
+  "article": "838",
+  "title_it": "Espropriazione di beni che interessano la produzione nazionale o di prevalente interesse pubblico",
+  "title_bn_old": "জাতীয় উৎপাদনের সঙ্গে সংশ্লিষ্ট বা প্রধান জনস্বার্থসম্পন্ন সম্পত্তির অধিগ্রহণ",
+  "repealed": false,
+  "text_it_vigente": "(Espropriazione di beni che interessano la produzione nazionale o di prevalente interesse pubblico). \n Salve le disposizioni delle leggi penali e di polizia, nonche' le norme dell'ordinamento corporativo e le disposizioni particolari concernenti beni determinati, quando il proprietario abbandona la conservazione, la coltivazione o l'esercizio di beni che interessano la produzione nazionale, in modo da nuocere gravemente alle esigenze della produzione stessa, puo' farsi luogo all'espropriazione dei beni da parte dell'autorita' amministrativa, premesso il pagamento di una giusta indennita'. \n La stessa disposizione si applica se il deperimento dei beni ha per effetto di nuocere gravemente al decoro delle citta' o alle ragioni dell'arte, della storia o della sanita' pubblica.",
+  "changed_since_1942": false
+ },
+ "839": {
+  "article": "839",
+  "title_it": "Beni d'interesse storico e artistico",
+  "title_bn_old": "ঐতিহাসিক ও শিল্পকলাগত গুরুত্বসম্পন্ন সম্পত্তি",
+  "repealed": false,
+  "text_it_vigente": "Le cose di proprieta' privata, immobili e mobili, che presentano interesse artistico, storico, archeologico o etnografico, sono sottoposte alle disposizioni delle leggi speciali.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Beni d'interesse storico e artistico). \n \n Le cose di proprieta' privata, immobili e mobili, che presentano interesse artistico, storico, archeologico o etnografico, sono sottoposte alle disposizioni delle leggi speciali."
+ },
+ "840": {
+  "article": "840",
+  "title_it": "Sottosuolo e spazio sovrastante al suolo",
+  "title_bn_old": "ভূগর্ভ ও ভূমির ওপরের আকাশসীমা",
+  "repealed": false,
+  "text_it_vigente": "La proprieta' del suolo si estende al sottosuolo, con tutto cio' che vi si contiene, e il proprietario puo' fare qualsiasi escavazione od opera che non rechi danno al vicino. Questa disposizione non si applica a quanto forma oggetto delle leggi sulle miniere, cave e torbiere. Sono del pari salve le limitazioni derivanti dalle leggi sulle antichita' e belle arti, sulle acque, sulle opere idrauliche e da altre leggi speciali. \n Il proprietario del suolo non puo' opporsi ad attivita' di terzi che si svolgano a tale profondita' nel sottosuolo o a tale altezza nello spazio sovrastante, che egli non abbia interesse ad escluderle.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Sottosuolo e spazio sovrastante al suolo). \n \n La proprieta' del suolo si estende al sottosuolo, con tutto cio' che vi si contiene, e il proprietario puo' fare qualsiasi escavazione od opera che non rechi danno al vicino. Questa disposizione non si applica a quanto forma oggetto delle leggi sulle miniere, cave e torbiere. Sono del pari salve le limitazioni derivanti dalle leggi sulle antichita' e belle arti, sulle acque, sulle opere idrauliche e da altre leggi speciali. \n \n Il proprietario del suolo non puo' opporsi ad attivita' di terzi che si svolgano a tale profondita' nel sottosuolo o a tale altezza nello spazio sovrastante, che egli non abbia interesse ad escluderle."
+ },
+ "841": {
+  "article": "841",
+  "title_it": "Chiusura del fondo",
+  "title_bn_old": "ভূমি ঘেরাও করা",
+  "repealed": false,
+  "text_it_vigente": "Il proprietario puo' chiudere in qualunque tempo il fondo.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Chiusura del fondo). \n \n Il proprietario puo' chiudere in qualunque tempo il fondo."
+ },
+ "842": {
+  "article": "842",
+  "title_it": "Caccia e pesca",
+  "title_bn_old": "শিকার ও মাছ ধরা",
+  "repealed": false,
+  "text_it_vigente": "Il proprietario di un fondo non puo' impedire che vi si entri per l'esercizio della caccia, a meno che il fondo sia chiuso nei modi stabiliti dalla legge sulla caccia o vi siano colture in atto suscettibili di danno. \n Egli puo' sempre opporsi a chi non e' munito della licenza rilasciata dall'autorita'. \n Per l'esercizio della pesca occorre il consenso del proprietario del fondo.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Caccia e pesca). \n \n Il proprietario di un fondo non puo' impedire che vi si entri per l'esercizio della caccia, a meno che il fondo sia chiuso nei modi stabiliti dalla legge sulla caccia o vi siano colture in atto suscettibili di danno. \n \n Egli puo' sempre opporsi a chi non e' munito della licenza rilasciata dall'autorita'. \n \n Per l'esercizio della pesca occorre il consenso del proprietario del fondo."
+ },
+ "843": {
+  "article": "843",
+  "title_it": "Accesso al fondo",
+  "title_bn_old": "ভূমিতে প্রবেশ",
+  "repealed": false,
+  "text_it_vigente": "Il proprietario deve permettere l'accesso e il passaggio nel suo fondo, sempre che ne venga riconosciuta la necessita', al fine di costruire o riparare un muro o altra opera propria del vicino oppure comune. \n Se l'accesso cagiona danno, e' dovuta un'adeguata indennita'. \n Il proprietario deve parimenti permettere l'accesso a chi vuole riprendere la cosa sua che vi si trovi accidentalmente o l'animale che vi si sia riparato sfuggendo alla custodia. Il proprietario puo' impedire l'accesso consegnando la cosa o l'animale.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Accesso al fondo). \n \n Il proprietario deve permettere l'accesso e il passaggio nel suo fondo, sempre che ne venga riconosciuta la necessita', al fine di costruire o riparare un muro o altra opera propria del vicino oppure comune. \n \n Se l'accesso cagiona danno, e' dovuta un'adeguata indennita'. \n \n Il proprietario deve parimenti permettere l'accesso a chi vuole riprendere la cosa sua che vi si trovi accidentalmente o l'animale che vi si sia riparato sfuggendo alla custodia. Il proprietario puo' impedire l'accesso consegnando la cosa o l'animale."
+ },
+ "844": {
+  "article": "844",
+  "title_it": "Immissioni",
+  "title_bn_old": "প্রতিবেশী সম্পত্তি থেকে নির্গমন ও বিস্তার",
+  "repealed": false,
+  "text_it_vigente": "Il proprietario di un fondo non puo' impedire le immissioni di fumo o di calore, le esalazioni, i rumori, gli scuotimenti e simili propagazioni derivanti dal fondo del vicino, se non superano la normale tollerabilita', avuto anche riguardo alla condizione dei luoghi. \n Nell'applicare questa norma l'autorita' giudiziaria deve contemperare le esigenze della produzione con le ragioni della proprieta'. Puo' tener conto della priorita' di un determinato uso.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Immissioni). \n \n Il proprietario di un fondo non puo' impedire le immissioni di fumo o di calore, le esalazioni, i rumori, gli scuotimenti e simili propagazioni derivanti dal fondo del vicino, se non superano la normale tollerabilita', avuto anche riguardo alla condizione dei luoghi. \n \n Nell'applicare questa norma l'autorita' giudiziaria deve contemperare le esigenze della produzione con le ragioni della proprieta'. Puo' tener conto della priorita' di un determinato uso."
+ },
+ "845": {
+  "article": "845",
+  "title_it": "Regole particolari per scopi di pubblico interesse",
+  "title_bn_old": "জনস্বার্থের উদ্দেশ্যে বিশেষ বিধান",
+  "repealed": false,
+  "text_it_vigente": "La proprieta' fondiaria e' soggetta a regole particolari per il conseguimento di scopi di pubblico interesse nei casi previsti dalle leggi speciali e dalle disposizioni contenute nelle sezioni seguenti.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Regole particolari per scopi di pubblico interesse). \n \n La proprieta' fondiaria e' soggetta a regole particolari per il conseguimento di scopi di pubblico interesse nei casi previsti dalle leggi speciali e dalle disposizioni contenute nelle sezioni seguenti."
+ },
+ "846": {
+  "article": "846",
+  "title_it": "Minima unita' colturale",
+  "title_bn_old": "ন্যূনতম চাষযোগ্য একক",
+  "repealed": true,
+  "text_it_vigente": "((ARTICOLO ABROGATO DAL D.LGS. 18 MAGGIO 2001, N. 228, COME MODIFICATO DAL D. LGS. 29 MARZO 2004, N. 99))",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Minima unita' colturale). \n \n Nei trasferimenti di proprieta', nelle divisioni e nelle assegnazioni a qualunque titolo, aventi per oggetto terreni destinati a coltura o suscettibili di coltura, e nella costituzione o nei trasferimenti di diritti reali sui terreni stessi non deve farsi luogo a frazionamenti che non rispettino la minima unita' colturale. \n \n S'intende per minima unita' colturale l'estensione di terreno necessaria e sufficiente per il lavoro di una famiglia agricola e, se non si tratta di terreno appoderato, per esercitare una conveniente coltivazione secondo le regole della buona tecnica agraria."
+ },
+ "847": {
+  "article": "847",
+  "title_it": "Determinazione della minima unita' colturale",
+  "title_bn_old": "ন্যূনতম চাষযোগ্য একক নির্ধারণ",
+  "repealed": true,
+  "text_it_vigente": "((ARTICOLO ABROGATO DAL D.LGS. 18 MAGGIO 2001, N. 228, COME MODIFICATO DAL D. LGS. 29 MARZO 2004, N. 99))",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Determinazione della minima unita' colturale). \n \n L'estensione della minima unita' colturale sara' determinata distintamente per zone, avuto riguardo all'ordinamento produttivo e alla situazione demografica locale, con provvedimento dell'autorita' amministrativa, da adottarsi sentite le associazioni professionali."
+ },
+ "848": {
+  "article": "848",
+  "title_it": "Sanzione dell'inosservanza",
+  "title_bn_old": "বিধান অমান্যের পরিণতি",
+  "repealed": true,
+  "text_it_vigente": "((ARTICOLO ABROGATO DAL D.LGS. 18 MAGGIO 2001, N. 228, COME MODIFICATO DAL D. LGS. 29 MARZO 2004, N. 99))",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Sanzione dell'inosservanza). \n \n Gli atti compiuti contro il divieto dell'art. 846 possono essere annullati dall'autorita' giudiziaria, su istanza del pubblico ministero. L'azione si prescrive in tre anni dalla data della trascrizione dell'atto."
+ },
+ "849": {
+  "article": "849",
+  "title_it": "Fondi compresi entro maggiori unita' fondiarie",
+  "title_bn_old": "বৃহত্তর ভূমি এককের মধ্যে অন্তর্ভুক্ত জমি",
+  "repealed": false,
+  "text_it_vigente": "Indipendentemente dalla formazione del consorzio previsto dall'articolo seguente, il proprietario di terreni entro i quali sono compresi appezzamenti appartenenti ad altri, di estensione inferiore alla minima unita' colturale, puo' domandare che gli sia trasferita la proprieta' di questi ultimi, pagandone il prezzo, allo scopo di attuare una migliore sistemazione delle unita' fondiarie. In caso di contrasto decide l'autorita' giudiziaria, sentite le associazioni professionali circa la sussistenza delle condizioni che giustificano la richiesta di trasferimento.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Fondi compresi entro maggiori unita' fondiarie). \n \n Indipendentemente dalla formazione del consorzio previsto dall'articolo seguente, il proprietario di terreni entro i quali sono compresi appezzamenti appartenenti ad altri, di estensione inferiore alla minima unita' colturale, puo' domandare che gli sia trasferita la proprieta' di questi ultimi, pagandone il prezzo, allo scopo di attuare una migliore sistemazione delle unita' fondiarie. In caso di contrasto decide l'autorita' giudiziaria, sentite le associazioni professionali circa la sussistenza delle condizioni che giustificano la richiesta di trasferimento."
+ },
+ "850": {
+  "article": "850",
+  "title_it": "Consorzi a scopo di ricomposizione fondiaria",
+  "title_bn_old": "ভূমি পুনর্বিন্যাসের উদ্দেশ্যে সংঘ",
+  "repealed": false,
+  "text_it_vigente": "Quando piu' terreni contigui e inferiori alla minima unita' colturale appartengono a diversi proprietari, puo', su istanza di alcuno degli interessati o per iniziativa dell'autorita' amministrativa, essere costituito un consorzio tra gli stessi proprietari, allo scopo di provvedere a una ricomposizione fondiaria idonea alla migliore utilizzazione dei terreni stessi. \n Per la costituzione del consorzio si applicano le norme stabilite per i consorzi di bonifica.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Consorzi a scopo di ricomposizione fondiaria). \n \n Quando piu' terreni contigui e inferiori alla minima unita' colturale appartengono a diversi proprietari, puo', su istanza di alcuno degli interessati o per iniziativa dell'autorita' amministrativa, essere costituito un consorzio tra gli stessi proprietari, allo scopo di provvedere a una ricomposizione fondiaria idonea alla migliore utilizzazione dei terreni stessi. \n \n Per la costituzione del consorzio si applicano le norme stabilite per i consorzi di bonifica."
+ },
+ "851": {
+  "article": "851",
+  "title_it": "Trasferimenti coattivi",
+  "title_bn_old": "বাধ্যতামূলক হস্তান্তর",
+  "repealed": false,
+  "text_it_vigente": "Il consorzio indicato dall'articolo precedente puo' predisporre il piano di riordinamento. \n Per la migliore sistemazione delle unita' fondiarie puo' procedersi a espropriazioni e a trasferimenti coattivi; puo' anche procedersi a rettificazioni di confini e ad arrotondamento di fondi.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Trasferimenti coattivi). \n \n Il consorzio indicato dall'articolo precedente puo' predisporre il piano di riordinamento. \n \n Per la migliore sistemazione delle unita' fondiarie puo' procedersi a espropriazioni e a trasferimenti coattivi; puo' anche procedersi a rettificazioni di confini e ad arrotondamento di fondi."
+ },
+ "852": {
+  "article": "852",
+  "title_it": "Terreni esclusi dai trasferimenti",
+  "title_bn_old": "হস্তান্তর থেকে বাদ দেওয়া জমি",
+  "repealed": false,
+  "text_it_vigente": "Dai trasferimenti coattivi previsti dall'articolo precedente sono esclusi: \n 1) gli appezzamenti forniti di casa di abitazione civile o colonica; \n 2) i terreni adiacenti ai fabbricati e costituenti di pendenze dei medesimi; \n 3) le aree fabbricabili; \n 4) gli orti, i giardini, i parchi; \n 5) i terreni necessari per piazzali o luoghi di deposito di stabilimenti industriali o commerciali; \n 6) i terreni soggetti a inondazioni, a scoscendimenti o ad altri gravi rischi; \n 7) i terreni che per la loro speciale destinazione, ubicazione o singolarita' di coltura presentano caratteristiche di spiccata individualita'.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Terreni esclusi dai trasferimenti). \n \n Dai trasferimenti coattivi previsti dall'articolo precedente sono esclusi: \n 1) gli appezzamenti forniti di casa di abitazione civile o colonica; \n 2) i terreni adiacenti ai fabbricati e costituenti di pendenze dei medesimi; \n 3) le aree fabbricabili; \n 4) gli orti, i giardini, i parchi; \n 5) i terreni necessari per piazzali o luoghi di deposito di stabilimenti industriali o commerciali; \n 6) i terreni soggetti a inondazioni, a scoscendimenti o ad altri gravi rischi; \n 7) i terreni che per la loro speciale destinazione, ubicazione o singolarita' di coltura presentano caratteristiche di spiccata individualita'."
+ },
+ "853": {
+  "article": "853",
+  "title_it": "Trasferimento dei diritti reali",
+  "title_bn_old": "প্রত্যক্ষ সম্পত্তিগত অধিকার হস্তান্তর",
+  "repealed": false,
+  "text_it_vigente": "Nei trasferimenti coattivi le servitu' prediali sono abolite, conservate o create in relazione alle esigenze della nuova sistemazione. \n Gli altri diritti reali di godimento sono trasferiti sui terreni assegnati in cambio e, qualora non siano costituiti su tutti i terreni dello stesso proprietario, sono trasferiti soltanto su una parte determinata del fondo assegnato in cambio, che corrisponda in valore ai terreni su cui esistevano. \n Le ipoteche che non siano costituite su tutti i terreni dello stesso proprietario sono trasferite sul fondo di nuova assegnazione per una quota corrispondente in valore ai terreni su cui erano costituite. In caso di espropriazione forzata dell'immobile gravato da ipoteca su una quota, l'immobile e' espropriato per intero e il credito e' collocato, secondo il grado dell'ipoteca, sulla parte del prezzo corrispondente alla quota soggetta all'ipoteca medesima.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Trasferimento dei diritti reali). \n \n Nei trasferimenti coattivi le servitu' prediali sono abolite, conservate o create in relazione alle esigenze della nuova sistemazione. \n \n Gli altri diritti reali di godimento sono trasferiti sui terreni assegnati in cambio e, qualora non siano costituiti su tutti i terreni dello stesso proprietario, sono trasferiti soltanto su una parte determinata del fondo assegnato in cambio, che corrisponda in valore ai terreni su cui esistevano. \n \n Le ipoteche che non siano costituite su tutti i terreni dello stesso proprietario sono trasferite sul fondo di nuova assegnazione per una quota corrispondente in valore ai terreni su cui erano costituite. In caso di espropriazione forzata dell'immobile gravato da ipoteca su una quota, l'immobile e' espropriato per intero e il credito e' collocato, secondo il grado dell'ipoteca, sulla parte del prezzo corrispondente alla quota soggetta all'ipoteca medesima."
+ },
+ "854": {
+  "article": "854",
+  "title_it": "Notifica e trascrizione del piano di riordinamento",
+  "title_bn_old": "ভূমি পুনর্বিন্যাস পরিকল্পনার বিজ্ঞপ্তি ও নিবন্ধন",
+  "repealed": false,
+  "text_it_vigente": "Il piano di riordinamento dev'essere preventivamente portato a cognizione degli interessati, e contro di esso e' ammesso reclamo in via amministrativa, nelle forme e nei termini stabiliti da leggi speciali. \n Il provvedimento amministrativo di approvazione definitiva del piano dev'essere trascritto presso l'ufficio dei registri immobiliari nella cui circoscrizione sono situati i beni.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Notifica e trascrizione del piano di riordinamento). \n \n Il piano di riordinamento dev'essere preventivamente portato a cognizione degli interessati, e contro di esso e' ammesso reclamo in via amministrativa, nelle forme e nei termini stabiliti da leggi speciali. \n \n Il provvedimento amministrativo di approvazione definitiva del piano dev'essere trascritto presso l'ufficio dei registri immobiliari nella cui circoscrizione sono situati i beni."
+ },
+ "855": {
+  "article": "855",
+  "title_it": "Effetti dell'approvazione del piano di riordinamento",
+  "title_bn_old": "ভূমি পুনর্বিন্যাস পরিকল্পনা অনুমোদনের প্রভাব",
+  "repealed": false,
+  "text_it_vigente": "Con l'approvazione del piano di riordinamento si operano i trasferimenti di proprieta' e degli altri diritti reali; sono anche costituite le servitu' imposte nel piano stesso.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Effetti dell'approvazione del piano di riordinamento). \n \n Con l'approvazione del piano di riordinamento si operano i trasferimenti di proprieta' e degli altri diritti reali; sono anche costituite le servitu' imposte nel piano stesso."
+ },
+ "856": {
+  "article": "856",
+  "title_it": "Competenza dell'autorita' giudiziaria",
+  "title_bn_old": "বিচারিক কর্তৃপক্ষের এখতিয়ার",
+  "repealed": false,
+  "text_it_vigente": "Nelle materie indicate dagli articoli 850 e seguenti e' salva la competenza dell'autorita' giudiziaria ordinaria per la tutela dei diritti degli interessati. L'autorita' giudiziaria non puo' tuttavia con le sue decisioni provocare una revisione del piano di riordinamento, ma puo' procedere alla conversione e liquidazione in danaro dei diritti da essa accertati. \n Il credito relativo e' privilegiato a norma delle leggi speciali.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Competenza dell'autorita' giudiziaria). \n \n Nelle materie indicate dagli articoli 850 e seguenti e' salva la competenza dell'autorita' giudiziaria ordinaria per la tutela dei diritti degli interessati. L'autorita' giudiziaria non puo' tuttavia con le sue decisioni provocare una revisione del piano di riordinamento, ma puo' procedere alla conversione e liquidazione in danaro dei diritti da essa accertati. \n \n Il credito relativo e' privilegiato a norma delle leggi speciali."
+ },
+ "857": {
+  "article": "857",
+  "title_it": "Terreni soggetti a bonifica",
+  "title_bn_old": "ভূমি উন্নয়নের আওতাধীন জমি",
+  "repealed": false,
+  "text_it_vigente": "Per il conseguimento di fini igienici, demografici, economici o di altri fini sociali possono essere dichiarati soggetti a bonifica i terreni che si trovano in un comprensorio, in cui sono laghi, stagni, paludi e terre paludose, ovvero costituito da terreni montani dissestati nei riguardi idrogeologici e forestali, o da terreni estensivamente coltivati per gravi cause d'ordine fisico o sociale, i quali siano suscettibili di una radicale trasformazione dell'ordinamento produttivo.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Terreni soggetti a bonifica). \n \n Per il conseguimento di fini igienici, demografici, economici o di altri fini sociali possono essere dichiarati soggetti a bonifica i terreni che si trovano in un comprensorio, in cui sono laghi, stagni, paludi e terre paludose, ovvero costituito da terreni montani dissestati nei riguardi idrogeologici e forestali, o da terreni estensivamente coltivati per gravi cause d'ordine fisico o sociale, i quali siano suscettibili di una radicale trasformazione dell'ordinamento produttivo."
+ }
+}

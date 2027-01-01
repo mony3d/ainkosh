@@ -1,0 +1,56 @@
+{
+ "id": "IT-DLGS-285-1992-ART-48",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1992-04-30;285",
+ "law_short": "D.Lgs. 285/1992",
+ "law_name_it": "Nuovo codice della strada",
+ "law_name_bn": "সড়ক পরিবহন আইন (নতুন সড়ক বিধি, কোদিচে দেল্লা স্ত্রাদা)",
+ "eId": "art_48",
+ "article": "48",
+ "title_it": "Veicoli a braccia",
+ "title_bn": "হাতে চালানো যান",
+ "text_it": "Veicoli a braccia\n 1.\n I veicoli a braccia sono quelli: \n a)\n spinti o trainati dall'uomo a piedi; \n b)\n azionati dalla forza muscolare dello stesso conducente. \n((4))\n ----------------\n AGGIORNAMENTO (4)\n Il D.Lgs. 28 giugno 1993, n. 214 ha disposto (con l'art. 1, comma 1) che le disposizioni del titolo III del presente D.Lgs. si applicano dal 1° ottobre 1993.",
+ "text_bn": "১. হাতে চালানো যান সেগুলো:\na) হেঁটে চলা মানুষ যা ঠেলে বা টেনে নেয়;\nb) চালকের নিজের পেশিশক্তিতে চলে।",
+ "summary_bn": "ঠেলাগাড়ি, হাতে টানা গাড়ি আর চালকের পেশিশক্তিতে চলা যান — এগুলো 'হাতে চালানো যান'।",
+ "explanation_bn": "কী বলে: মানুষ হেঁটে ঠেলে বা টেনে নেয় এমন গাড়ি (যেমন বাজারের মাল টানার ঠেলাগাড়ি, হকারের ঠেলা) এবং চালকের নিজের শক্তিতে চলা যান — এগুলো এই শ্রেণিতে। (সাইকেল আলাদা শ্রেণি — ধারা ৫০।)\n\nআমাদের জন্য: বাজারে বা পাইকারি দোকানে ঠেলাগাড়ি নিয়ে রাস্তায় নামলে এটাও 'যানবাহন' — রাস্তার ডান পাশ দিয়ে চলতে হয়, রাতে আলো বা প্রতিফলক লাগে (ধারা ১৮২ ও প্রবিধান)।",
+ "problem_bn": "হাতে চালানো যানকে আইনে চিহ্নিত করা।",
+ "applies_to_bn": "ঠেলাগাড়ি ও হাতে চালানো যানের ব্যবহারকারী।",
+ "consequences_bn": "প্রযোজ্য নয় (সংজ্ঞা)",
+ "what_to_do_bn": [
+  "ঠেলাগাড়ি রাস্তায় নিলে ডান পাশ দিয়ে চলুন, রাতে আলো/প্রতিফলক রাখুন।"
+ ],
+ "examples_bn": [
+  "পাইকারি বাজারে মাল টানার ঠেলাগাড়ি নিয়ে মোকাম্মেল ভাই রাস্তা পার হন — তিনি তখন 'হাতে চালানো যানের' চালক।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "veicoli a braccia",
+  "carrello",
+  "forza muscolare"
+ ],
+ "keywords_bn": [
+  "হাতে চালানো যান",
+  "ঠেলাগাড়ি",
+  "পেশিশক্তি"
+ ],
+ "related": [
+  "art_46",
+  "art_47",
+  "art_50"
+ ],
+ "amendments_bn": "১৯৯২ থেকে মূলত অপরিবর্তিত।",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art48",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

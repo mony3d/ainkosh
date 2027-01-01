@@ -1,0 +1,125 @@
+{
+ "code": "DACPC",
+ "records": [
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "120",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/11/elementi/7",
+   "title_it": "Pubblicazione delle sentenze",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 19 FEBBRAIO 1998, N. 51))((19))",
+   "text_it_original": "Art. 120. \n \n (Pubblicazione delle sentenze). \n \n Le sentenze debbono essere depositate, a norma dell'articolo 133 del codice, non oltre il trentesimo giorno da quello della discussione della causa.",
+   "text_bn": "ধারা ১২০। রায় প্রকাশ\n\nসংহিতার ১৩৩ ধারা অনুযায়ী মামলার মৌখিক শুনানির দিন থেকে ত্রিশতম দিনের মধ্যেই রায় জমা দিতে হবে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (19)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "121",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/11/elementi/8",
+   "title_it": "Ordinanza di correzione delle sentenze",
+   "text_it_current": "L'ordinanza di correzione delle sentenze e' notificata alle parti a cura del cancelliere.",
+   "text_it_original": "Art. 121. \n \n (Ordinanza di correzione delle sentenze). \n \n L'ordinanza di correzione delle sentenze e' notificata alle parti a cura del cancelliere.",
+   "text_bn": "ধারা ১২১। রায় সংশোধনের আদেশ\n\nআদালতের নিবন্ধক পক্ষগুলোর কাছে রায় সংশোধনের আদেশ আনুষ্ঠানিকভাবে জারি করার ব্যবস্থা করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "122",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/11/elementi/9",
+   "title_it": "Forma dell'istanza per integrazione dei provvedimenti istruttori",
+   "text_it_current": "L'istanza per l'integrazione di uu provvedimento istruttorio a norma dell'articolo 289 del codice e' fatta con ricorso diretto al giudice istruttore o, in mancanza, al presidente del collegio.",
+   "text_it_original": "Art. 122. \n \n (Forma dell'istanza per integrazione dei provvedimenti istruttori). \n \n L'istanza per l'integrazione di uu provvedimento istruttorio a norma dell'articolo 289 del codice e' fatta con ricorso diretto al giudice istruttore o, in mancanza, al presidente del collegio.",
+   "text_bn": "ধারা ১২২। মামলা প্রস্তুতির আদেশের ঘাটতি পূরণের আবেদনের রূপ\n\nসংহিতার ২৮৯ ধারা অনুযায়ী মামলা প্রস্তুতির কোনো আদেশের ঘাটতি পূরণ করতে হলে প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক বরাবর অথবা তেমন বিচারক না থাকলে বেঞ্চের সভাপতি বরাবর লিখিত আবেদন করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "123",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/11/elementi/10",
+   "title_it": "Avviso d'impugnazione alla cancelleria",
+   "text_it_current": "((L'ufficiale giudiziario che ha notificato un atto d'impugnazione deposita immediatamente copia dell'atto nel fascicolo d'ufficio contenente il provvedimento impugnato.\nIl cancelliere annota nel fascicolo informatico la proposizione dell'impugnazione.))\n((59))",
+   "text_it_original": "Art. 123. \n \n (Avviso d'impugnazione alla cancelleria). \n \n L'ufficiale giudiziario che ha notificato un atto d'impugnazione deve darne immediatamente avviso scritto al cancelliere del giudice che ha pronunciato la sentenza impugnata. \n \n Il cancelliere deve fare annotazione dell'impugnazione sull'originale della sentenza.",
+   "text_bn": "ধারা ১২৩। রায় চ্যালেঞ্জের বিষয়ে আদালতের নিবন্ধন দপ্তরকে অবহিত করা\n\nযে বিচারিক কর্মকর্তা রায় চ্যালেঞ্জের দলিল আনুষ্ঠানিকভাবে জারি করেছেন, তাঁকে অবিলম্বে লিখিতভাবে বিষয়টি সেই আদালতের নিবন্ধককে জানাতে হবে যে আদালত চ্যালেঞ্জকৃত রায় দিয়েছে।\n\nনিবন্ধককে রায়ের মূল কপিতে রায় চ্যালেঞ্জের কথা নথিভুক্ত করতে হবে।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (59)\nIl D.Lgs. 31 ottobre 2024, n. 164, ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "124",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/11/elementi/11",
+   "title_it": "Certificato di passaggio in giudicato della sentenza",
+   "text_it_current": "A prova del passaggio in giudicato della sentenza il cancelliere certifica, in calce alla copia contenente la relazione di notificazione, che non e' stato proposto nei termini di legge appello o ricorso per cassazione, ne' istanza di revocazione per i motivi di cui ai numeri 4 e 5 dell'articolo 395 del codice.\nUgualmente il cancelliere certifica in calce alla copia della sentenza che non e' stata proposta impugnazione nel termine previsto dall'articolo 327 del codice.",
+   "text_it_original": "Art. 124. \n \n (Certificato di passaggio in giudicato della sentenza). \n \n A prova del passaggio in giudicato della sentenza il cancelliere certifica, in calce alla copia contenente la relazione di notificazione, che non e' stato proposto nei termini di legge appello o ricorso per cassazione, ne' istanza di revocazione per i motivi di cui ai numeri 4 e 5 dell'articolo 395 del codice. \n \n Ugualmente il cancelliere certifica in calce alla copia della sentenza che non e' stata proposta impugnazione nel termine previsto dall'articolo 327 del codice.",
+   "text_bn": "ধারা ১২৪। রায় চূড়ান্ত হওয়ার সনদ\n\nরায় চূড়ান্ত হওয়ার প্রমাণ হিসেবে জারির প্রতিবেদনসহ রায়ের কপির শেষে নিবন্ধক প্রত্যয়ন করবেন যে আইননির্ধারিত সময়ের মধ্যে আপিল বা কাসেশন আদালতে আবেদন করা হয়নি এবং সংহিতার ৩৯৫ ধারার ৪ ও ৫ নম্বর দফায় উল্লিখিত কারণেও রায় প্রত্যাহারের আবেদন করা হয়নি।\n\nএকইভাবে নিবন্ধক রায়ের কপির শেষে প্রত্যয়ন করবেন যে সংহিতার ৩২৭ ধারায় নির্ধারিত সময়ের মধ্যে রায় চ্যালেঞ্জ করা হয়নি।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "125",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/11/elementi/12",
+   "title_it": "Riassunzione della causa",
+   "text_it_current": "((Salvo che dalla legge sia disposto altrimenti, la riassunzione della causa e' fatta con comparsa, che deve contenere:\n1) l'indicazione del giudice davanti al quale si deve comparire;\n2) il nome delle parti e dei loro difensori con procura;\n3) il richiamo dell'atto introduttivo del giudizio;\n4) l'indicazione dell'udienza in cui le parti debbono comparire, osservati i termini stabiliti dall'articolo 163-bis del Codice;\n5) l'invito a costituirsi nei termini stabiliti dall'articolo 166 del Codice;\n6) l'indicazione del provvedimento del giudice in base al quale e' fatta la riassunzione, e, nel caso dell'art. 307 primo comma del Codice, l'indicazione della data della notificazione della citazione non seguita dalla costituzione delle parti, ovvero del provvedimento che ha ordinato la cancellazione della causa dal ruolo.\nSe, prima della riassunzione, il giudice istruttore abbia tenuto l'udienza di prima comparizione, e la causa debba essere riassunta davanti allo stesso giudice, le parti debbono essere citate a comparire in una udienza d'istruzione. Se il giudice istruttore gia' designato non fa piu' parte del tribunale o della sezione, la Parte che provvede alla riassunzione deve preliminarmente chiedere la sostituzione con ricorso al presidente del tribunale o della sezione.\nLa comparsa e' notificata a norma dell'art. 170 del Codice, ed alle parti non costituite deve essere notificata personalmente)).",
+   "text_it_original": "Art. 125. \n \n (Riassunzione della causa). \n \n Salvo che dalla legge sia disposto altrimenti, la riassunzione della causa e' fatta con comparsa, che deve contenere; \n \n 1) l'indicazione del giudice davanti al quale si deve comparire; \n \n 2) il nome delle parti e dei loro difensori con procura; \n \n 3) il richiamo dell'atto introduttivo del giudizio; \n \n 4) l'invito a costituirsi nei termini stabiliti dall'articolo 166 del codice; \n \n 5) l'indicazione del provvedimento del giudice in base al quale e' fatta la riassunzione. \n \n La comparsa e' notificata alle altre parti a norma dell'articolo 170 del codice.",
+   "text_bn": "ধারা ১২৫। মামলা পুনরায় চালু করা\n\nআইনে ভিন্ন বিধান না থাকলে লিখিত হাজিরাপত্রের মাধ্যমে মামলা পুনরায় চালু করতে হবে। তাতে নিম্নলিখিত বিষয়গুলো থাকতে হবে।\n\n১) যে আদালতে হাজির হতে হবে তার পরিচয়।\n\n২) পক্ষগুলোর এবং তাদের ক্ষমতাপ্রাপ্ত আইনজীবীদের নাম।\n\n৩) যে দলিল দিয়ে বিচারপ্রক্রিয়া শুরু হয়েছিল তার উল্লেখ।\n\n৪) সংহিতার ১৬৬ ধারায় নির্ধারিত সময়ের মধ্যে আনুষ্ঠানিকভাবে মামলায় হাজির হওয়ার আহ্বান।\n\n৫) আদালতের যে আদেশের ভিত্তিতে মামলা পুনরায় চালু করা হচ্ছে তার উল্লেখ।\n\nসংহিতার ১৭০ ধারা অনুযায়ী অন্য পক্ষগুলোর কাছে হাজিরাপত্র আনুষ্ঠানিকভাবে জারি করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "126",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/11/elementi/13",
+   "title_it": "Fascicolo della causa riassunta",
+   "text_it_current": "Il cancelliere del giudice davanti al quale la causa e' riassunta deve immediatamente richiedere il fascicolo d'ufficio al cancelliere del giudice che ha precedentemente conosciuto della causa.",
+   "text_it_original": "Art. 126. \n \n (Fascicolo della causa riassunta). \n \n Il cancelliere del giudice davanti al quale la causa e' riassunta deve immediatamente richiedere il fascicolo d'ufficio al cancelliere del giudice che ha precedentemente conosciuto della causa.",
+   "text_bn": "ধারা ১২৬। পুনরায় চালু করা মামলার নথি\n\nযে আদালতে মামলা পুনরায় চালু হয়েছে তার নিবন্ধককে অবিলম্বে পূর্বে মামলাটি যে আদালত বিবেচনা করেছিল তার নিবন্ধকের কাছে মামলার দাপ্তরিক নথিপত্র চেয়ে পাঠাতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "127",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/11/elementi/14",
+   "title_it": "Riscossione della pena pecuniaria a carico dell'opponente",
+   "text_it_current": "La riscossione della pena pecuniaria, alla quale sia stato condannato il terzo opponente a norma dell'articolo 408 del codice, e' fatta dal cancelliere.",
+   "text_it_original": "Art. 127. \n \n (Riscossione della pena pecuniaria a carico dell'opponente). \n \n La riscossione della pena pecuniaria, alla quale sia stato condannato il terzo opponente a norma dell'articolo 408 del codice, e' fatta dal cancelliere.",
+   "text_bn": "ধারা ১২৭। আপত্তিকারীর ওপর আরোপিত অর্থদণ্ড আদায়\n\nসংহিতার ৪০৮ ধারা অনুসারে আপত্তি উত্থাপনকারী তৃতীয় পক্ষকে যে অর্থদণ্ড দেওয়া হয়েছে তা আদালতের নিবন্ধক আদায় করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "128",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/12/elementi/0",
+   "title_it": "Determinazione dei giorni d'udienza",
+   "text_it_current": "Il decreto del primo presidente della corte d'appello, che stabilisce, a norma dell'art. 1633 secondo comma del Codice, i giorni della settimana e le ore delle udienze (destinate esclusivamente alla prima comparizione delle parti, deve essere affisso in tutte le sale d'udienza della corte d'appello entro il 30 novembre di ogni anno, e rimanervi durante il successivo anno giudiziario cui si riferisce.\nIl primo presidente della Corte d'appello stabilisce con decreto, al principio e alla meta' dell'anno giudiziario, i giorni della settimana e le ore in cui debbono tenersi le udienze destinate esclusivamente alla prima comparizione delle parti, e le udienze d'istruzione. Il decreto deve rimanere affisso in tutte le sale di udienza della Corte d'appello durante il periodo al quale si riferisce.(14)((17))\nSe nel corso dell'anno uno o piu' istruttori cessano di fare parte della corte d'appello o della sezione, debbono di volta in volta essere apportate al decreto le necessarie modificazioni.",
+   "text_it_original": "Art. 128. \n \n (Determinazione dei giorni d'udienza). \n \n Il primo presidente della corte d'appello stabilisce con decreto, al principio e alla meta' dell'anno giudiziario, i giorni della settimana e le ore in cui ciascun cousigliere deve tenere udienza per l'istruzione delle cause. \n \n All'inizio di ciascun anno giudiziario il primo presidente della corte d'appello stabilisce con decreto i giorni della settimana e le ore in cui la corte o le sezioni tengono le udienze di discussione delle cause. \n \n I decreti di cui ai due commi precedenti debbono restare affissi in ciascuna sala d'udienza della corte per tutta la durata della loro validita'.",
+   "text_bn": "ধারা ১২৮। শুনানির দিন নির্ধারণ\n\nআপিল আদালতের প্রথম সভাপতি বিচারবর্ষের শুরুতে ও মাঝামাঝি সময়ে ডিক্রি দিয়ে নির্ধারণ করবেন, সপ্তাহের কোন দিনগুলোতে ও কোন সময়ে প্রত্যেক আপিল বিচারককে মামলা প্রস্তুতির শুনানি নিতে হবে।\n\nপ্রতি বিচারবর্ষের শুরুতে আপিল আদালতের প্রথম সভাপতি ডিক্রি দিয়ে নির্ধারণ করবেন, সপ্তাহের কোন দিনগুলোতে ও কোন সময়ে আদালত বা তার বিভাগগুলো মামলার মৌখিক শুনানি নেবে।\n\nআগের দুই অনুচ্ছেদে উল্লিখিত ডিক্রিগুলো যত দিন কার্যকর থাকবে তত দিন আদালতের প্রতিটি শুনানিকক্ষে টাঙিয়ে রাখতে হবে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (14)\nLa L. 26 novembre 1990, n. 353, come modificata dalla L. 4 dicembre 1992, n. 477, ha disposto:\n- (con l'art. 92, comma 1) che \"Fatta eccezione per la disposizione di cui all'articolo 1, la presente legge entra in vigore il 1 gennaio 1993. Ai giudizi pendenti a tale data si applicano, fino al 2 gennaio 1994, le disposizioni anteriormente vigenti.\";\n- (con l'art. 92, comma 2) che \"Le disposizioni di cui agli articoli 3; 4; da 7 a 15; da 17 a 19; da 22 a 32; da 36 a 47; da 50 a 58; 70; 73; da 78 a 83 e 88 hanno efficacia a partire dal 2 gennaio 1994.\"\n--------------\nAGGIORNAMENTO (17)\nLa L. 26 novembre 1990, n. 353, come modificata dal D.L. 7 ottobre 1994, n. 571, convertito con modificazioni dalla L. 6 dicembre 1994, n. 673, ha disposto:\n- (con l'art. 92, comma 1) che \"Fatta eccezione per la disposizione di cui all'articolo 1, la presente legge entra in vigore il 1 gennaio 1993. Ai giudizi pendenti a tale data si applicano, fino al 30 aprile 1995, le disposizioni anteriormente vigenti.\";\n- (con l'art. 92, comma 2) che \"Le disposizioni di cui agli articoli 3; 4; da 7 a 15; da 17 a 19; da 22 a 32; da 36 a 47; da 50 a 58; 70; 73; da 78 a 83 e 88 hanno efficacia a partire dal 30 aprile 1995.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "129",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/12/elementi/1",
+   "title_it": "Riserva d'appello. Estinzione del processo",
+   "text_it_current": "((La riserva d'appello contro le sentenze previste nell'art. 278 e nel n. 4 del secondo comma dell'articolo 279 del Codice, puo' essere fatta, nell'udienza del giudice istruttore con dichiarazione orale da inserirsi nel processo verbale, o con dichiarazione scritta su foglio a parte da allegarsi ad esso.\nLa riserva puo' essere fatta anche con atto notificato ai procuratori delle altre parti costituite, a norma dell'art. 170 primo e terzo comma, del Codice, o personalmente alla parte, se questa non e' costituita.\nSe il processo si estingue in primo grado, la sentenza di merito contro la quale fu fatta la riserva acquista efficacia di sentenza definitiva dal giorno in cui diventa irrevocabile l'ordinanza, o passa in giudicato la sentenza, che pronuncia l'estinzione del processo.\nDa questa data decorrono i termini stabiliti dall'articolo 325 del Codice per impugnare la sentenza gia' notificata, e, se questa non e' stata notificata, decorre il termine di decadenza stabilito dall'art. 327 del Codice stesso)).",
+   "text_it_original": "Art. 129. \n \n (Appello delle sentenze parziali). \n \n La riserva d'appello contro le sentenze parziali prevista dall'articolo 340 del codice, quando non e' proposta col ricorso di cui all'articolo 284 del codice, e' fatta all'udienza con dichiarazione orale da inserirsi nel processo verbale o con dichiarazione scritta su foglio a parte da allegarsi ad esso. \n \n Se il processo si estingue in primo grado, le sentenze parziali di merito acquistano efficacia di sentenze definitive dal momento in cui si verifica la non impugnabilita' dell'ordinanza che pronuncia l'estinzione del processo.",
+   "text_bn": "ধারা ১২৯। আংশিক রায়ের বিরুদ্ধে আপিল\n\nসংহিতার ৩৪০ ধারায় বর্ণিত আংশিক রায়ের বিরুদ্ধে পরে আপিল করার অধিকার সংরক্ষণের ঘোষণা সংহিতার ২৮৪ ধারায় উল্লিখিত আবেদনের মাধ্যমে দেওয়া না হলে শুনানিতে দিতে হবে। মৌখিক ঘোষণা দিলে তা কার্যবিবরণীতে লিপিবদ্ধ করতে হবে। লিখিত ঘোষণা দিলে তা আলাদা কাগজে লিখে কার্যবিবরণীর সঙ্গে যুক্ত করতে হবে।\n\nপ্রথম বিচারস্তরে কার্যধারার অবসান হলে, অবসান ঘোষণার আদেশটি যে মুহূর্ত থেকে আর চ্যালেঞ্জ করা যায় না, সেই মুহূর্ত থেকে মামলার মূল বিষয়ের ওপর দেওয়া আংশিক রায়গুলো চূড়ান্ত রায়ের কার্যকারিতা পাবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

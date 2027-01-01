@@ -1,0 +1,117 @@
+[
+ {
+  "it": "beni",
+  "bn": "পণ্য",
+  "note": "এই অধ্যায়ে অস্থাবর বস্তুগত জিনিস"
+ },
+ {
+  "it": "beni con elementi digitali",
+  "bn": "ডিজিটাল উপাদানযুক্ত পণ্য",
+  "note": "স্মার্টফোন, স্মার্ট টিভি ইত্যাদি"
+ },
+ {
+  "it": "beni prodotti secondo le indicazioni del consumatore",
+  "bn": "ভোক্তার নির্দেশনা অনুযায়ী তৈরি পণ্য",
+  "note": ""
+ },
+ {
+  "it": "contratto di vendita",
+  "bn": "বিক্রয় চুক্তি",
+  "note": ""
+ },
+ {
+  "it": "contratto di servizi",
+  "bn": "সেবা চুক্তি",
+  "note": ""
+ },
+ {
+  "it": "locali commerciali",
+  "bn": "ব্যবসায়িক স্থাপনা",
+  "note": "দোকান, নিয়মিত বাজারের স্টল"
+ },
+ {
+  "it": "mezzo di comunicazione a distanza",
+  "bn": "দূরযোগাযোগ মাধ্যম",
+  "note": ""
+ },
+ {
+  "it": "viaggio promozionale",
+  "bn": "প্রচারমূলক ভ্রমণ",
+  "note": ""
+ },
+ {
+  "it": "asta pubblica",
+  "bn": "প্রকাশ্য নিলাম",
+  "note": ""
+ },
+ {
+  "it": "garanzia (art. 45 p) / garante",
+  "bn": "গ্যারান্টি / গ্যারান্টিদাতা",
+  "note": "বাণিজ্যিক গ্যারান্টির সংজ্ঞা"
+ },
+ {
+  "it": "garanzia commerciale di durabilità",
+  "bn": "স্থায়িত্বের বাণিজ্যিক গ্যারান্টি",
+  "note": "উৎপাদক সরাসরি দায়ী"
+ },
+ {
+  "it": "durabilità",
+  "bn": "স্থায়িত্ব",
+  "note": ""
+ },
+ {
+  "it": "indice di riparabilità",
+  "bn": "মেরামতযোগ্যতা সূচক",
+  "note": ""
+ },
+ {
+  "it": "aggiornamento del software",
+  "bn": "সফটওয়্যার আপডেট",
+  "note": ""
+ },
+ {
+  "it": "contratto accessorio",
+  "bn": "আনুষঙ্গিক চুক্তি",
+  "note": ""
+ },
+ {
+  "it": "mercato online",
+  "bn": "অনলাইন মার্কেটপ্লেস",
+  "note": ""
+ },
+ {
+  "it": "fornitore di mercato online",
+  "bn": "অনলাইন মার্কেটপ্লেস পরিচালনাকারী",
+  "note": ""
+ },
+ {
+  "it": "compatibilità",
+  "bn": "সামঞ্জস্যতা (কম্প্যাটিবিলিটি)",
+  "note": ""
+ },
+ {
+  "it": "funzionalità",
+  "bn": "কার্যক্ষমতা",
+  "note": ""
+ },
+ {
+  "it": "interoperabilità",
+  "bn": "আন্তঃকার্যক্ষমতা (ইন্টারঅপারেবিলিটি)",
+  "note": ""
+ },
+ {
+  "it": "dati (digitali)",
+  "bn": "তথ্য-উপাত্ত",
+  "note": "ডিজিটাল ডেটা; dati personali = ব্যক্তিগত তথ্য"
+ },
+ {
+  "it": "teleriscaldamento",
+  "bn": "কেন্দ্রীয় তাপ সরবরাহ (টেলেরিস্কাল্দামেন্তো)",
+  "note": ""
+ },
+ {
+  "it": "supporto non materiale / materiale",
+  "bn": "অবস্তুগত মাধ্যম / বস্তুগত মাধ্যম",
+  "note": "supporto durevole (টেকসই মাধ্যম) থেকে আলাদা"
+ }
+]

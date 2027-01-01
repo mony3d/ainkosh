@@ -1,0 +1,113 @@
+{
+ "code": "CAP",
+ "records": [
+  {
+   "code": "CAP",
+   "kind": "code",
+   "article": "80",
+   "record_id": "urn:nir:stato:decreto.legislativo:2005-09-07;209#articolato/elementi/19/elementi/1",
+   "title_it": "Obblighi di comunicazione",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 74))",
+   "text_it_original": "Art. 80. \n \n Obblighi di comunicazione \n \n 1. L'impresa di assicurazione o di riassicurazione comunica tempestivamente all'ISVAP l'intenzione di assumere una partecipazione in altra societa', qualora la partecipazione stessa, da sola od unitamente ad altra gia' posseduta, comporti il controllo della societa' partecipata. \n 2. E' altresi' preventivamente comunicata l'intenzione di assumere ogni altra partecipazione, quando la stessa, da sola o unitamente ad altra gia' posseduta, risulti consistente in base al patrimonio netto o al totale degli investimenti dell'impresa di assicurazione o di riassicurazione ovvero rispetto all'entita' dei diritti di voto o alla rilevanza degli altri diritti che consentono di influire sulla societa' partecipata. \n 3. L'ISVAP, tenuto conto dell'esigenza di verificare la concentrazione degli investimenti e la loro influenza sulla struttura patrimoniale dell'impresa di assicurazione o di riassicurazione, stabilisce con regolamento presupposti, modalita' e termini delle comunicazioni previste dai commi 1 e 2, anche con riguardo alle ipotesi nelle quali il diritto di voto spetta o e' attribuito ad un soggetto diverso dal titolare della partecipazione.",
+   "text_bn": "ধারা ৮০। অবহিতকরণের বাধ্যবাধকতা।\n১. কোনো বীমা বা পুনর্বীমা প্রতিষ্ঠান অন্য কোম্পানিতে অংশীদারিত্ব অর্জন করতে চাইলে, সেই অংশীদারিত্ব এককভাবে বা আগে থেকেই থাকা অংশীদারিত্বের সঙ্গে মিলিয়ে সংশ্লিষ্ট কোম্পানির নিয়ন্ত্রণ লাভের কারণ হলে, প্রতিষ্ঠানটি অবিলম্বে ISVAP-কে সেই অভিপ্রায় জানাবে।\n২. অন্য যেকোনো অংশীদারিত্ব অর্জনের অভিপ্রায়ও আগাম জানাতে হবে, যদি তা এককভাবে বা পূর্ববর্তী অংশীদারিত্বের সঙ্গে মিলিয়ে বীমা বা পুনর্বীমা প্রতিষ্ঠানের নিট সম্পদ বা মোট বিনিয়োগের ভিত্তিতে, অথবা ভোটাধিকারের পরিমাণ বা সংশ্লিষ্ট কোম্পানির ওপর প্রভাব বিস্তারের সুযোগদাতা অন্যান্য অধিকারের গুরুত্বের বিচারে উল্লেখযোগ্য হয়।\n৩. বিনিয়োগের কেন্দ্রীভবন ও বীমা বা পুনর্বীমা প্রতিষ্ঠানের সম্পদ কাঠামোর ওপর তার প্রভাব যাচাইয়ের প্রয়োজন বিবেচনায় ISVAP বিধিমালার মাধ্যমে ১ ও ২ অনুচ্ছেদের অবহিতকরণের শর্ত, পদ্ধতি ও সময়সীমা নির্ধারণ করবে; অংশীদারিত্বের মালিক ছাড়া অন্য ব্যক্তির ভোটাধিকার থাকা বা তাকে ভোটাধিকার দেওয়ার ক্ষেত্রও এর অন্তর্ভুক্ত।",
+   "update_notes_it": "",
+   "old_translation_status": "COMPLETE"
+  },
+  {
+   "code": "CAP",
+   "kind": "code",
+   "article": "81",
+   "record_id": "urn:nir:stato:decreto.legislativo:2005-09-07;209#articolato/elementi/19/elementi/2",
+   "title_it": "Vigilanza prudenziale",
+   "text_it_current": "L'((IVASS)), al fine di verificare l'osservanza degli obblighi ((indicati nell'articolo 79)), puo' chiedere informazioni ai soggetti comunque interessati.\nQualora dalla partecipazione derivi un pericolo alla stabilita' dell'impresa, avuto riguardo alla natura ed all'andamento dell'attivita' svolta dalla societa' partecipata, alla dimensione dell'investimento ((...)) dell'impresa, l'((IVASS)) ordina che la stessa sia alienata ovvero opportunamente ridotta, anche al di sotto del controllo, assegnando a tal fine un termine compatibile con l'esigenza che l'operazione possa aver luogo senza pregiudizio per la stabilita' dell'impresa di assicurazione o di riassicurazione.\nNel caso in cui l'impresa non ottemperi all'ordine, l'((IVASS)) nomina un commissario con i compiti previsti dall'articolo 229 o, se ricorrono i presupposti di cui all'articolo 230, un commissario per la gestione provvisoria col compito di provvedervi ovvero propone al ((Ministro dello sviluppo economico)) l'adozione del provvedimento di amministrazione straordinaria oppure la revoca dell'autorizzazione all'esercizio dell'attivita'.\n((\nLa mancata ottemperanza all'ordine di cui al comma 2 comporta, in ogni caso, la decurtazione di pari importo dai fondi propri a copertura del Requisito Patrimoniale di Solvibilita' dell'impresa di assicurazione o di riassicurazione.\n))",
+   "text_it_original": "Art. 81. \n \n Vigilanza prudenziale \n \n 1. L'ISVAP, al fine di verificare l'osservanza degli obblighi indicati negli articoli 79 e 80, puo' chiedere informazioni ai soggetti comunque interessati. \n 2. Qualora dalla partecipazione derivi un pericolo alla stabilita' dell'impresa, avuto riguardo alla natura ed all'andamento dell'attivita' svolta dalla societa' partecipata, alla dimensione dell'investimento in relazione al patrimonio libero dell'impresa, l'ISVAP ordina che la stessa sia alienata ovvero opportunamente ridotta, anche al di sotto del controllo, assegnando a tal fine un termine compatibile con l'esigenza che l'operazione possa aver luogo senza pregiudizio per la stabilita' dell'impresa di assicurazione o di riassicurazione. \n 3. Nel caso in cui l'impresa non ottemperi all'ordine, l'ISVAP nomina un commissario con i compiti previsti dall'articolo 229 o, se ricorrono i presupposti di cui all'articolo 230, un commissario per la gestione provvisoria col compito di provvedervi ovvero propone al Ministro delle attivita' produttive l'adozione del provvedimento di amministrazione straordinaria oppure la revoca dell'autorizzazione all'esercizio dell'attivita'. \n 4. La mancata ottemperanza all'ordine di cui al comma 2 comporta, in ogni caso, l'esclusione dell'investimento dagli elementi costitutivi del margine di solvibilita' dell'impresa di assicurazione o di riassicurazione.",
+   "text_bn": "ধারা ৮১। বিচক্ষণতামূলক তত্ত্বাবধান।\n১. ৭৯ ও ৮০ ধারায় উল্লিখিত বাধ্যবাধকতা পালন যাচাই করতে ISVAP সংশ্লিষ্ট যেকোনো পক্ষের কাছে তথ্য চাইতে পারে।\n২. অংশীদারিত্বের ফলে প্রতিষ্ঠানের স্থিতিশীলতা বিপন্ন হলে, সংশ্লিষ্ট কোম্পানির কার্যক্রমের প্রকৃতি ও গতিপ্রকৃতি এবং প্রতিষ্ঠানের অবাধ সম্পদের তুলনায় বিনিয়োগের আকার বিবেচনায় ISVAP অংশীদারিত্ব বিক্রি বা যথাযথভাবে কমানোর নির্দেশ দেবে, প্রয়োজনে নিয়ন্ত্রণের সীমার নিচেও। এজন্য এমন সময়সীমা নির্ধারণ করবে যাতে বীমা বা পুনর্বীমা প্রতিষ্ঠানের স্থিতিশীলতা ক্ষুণ্ণ না করে লেনদেন সম্পন্ন করা যায়।\n৩. প্রতিষ্ঠান নির্দেশ না মানলে ISVAP ২২৯ ধারায় নির্ধারিত দায়িত্বসহ একজন কমিশনার নিয়োগ করবে অথবা ২৩০ ধারার শর্ত পূরণ হলে নির্দেশ বাস্তবায়নের দায়িত্বসহ অস্থায়ী ব্যবস্থাপনার কমিশনার নিয়োগ করবে, কিংবা উৎপাদন কার্যক্রমবিষয়ক মন্ত্রীর কাছে বিশেষ প্রশাসন ব্যবস্থা গ্রহণ অথবা কার্যক্রম পরিচালনার অনুমোদন প্রত্যাহারের প্রস্তাব দেবে।\n৪. ২ অনুচ্ছেদের নির্দেশ অমান্য করলে যেকোনো ক্ষেত্রে সংশ্লিষ্ট বিনিয়োগ বীমা বা পুনর্বীমা প্রতিষ্ঠানের সচ্ছলতার মার্জিন গঠনকারী উপাদান থেকে বাদ যাবে।",
+   "update_notes_it": "",
+   "old_translation_status": "COMPLETE"
+  },
+  {
+   "code": "CAP",
+   "kind": "code",
+   "article": "82",
+   "record_id": "urn:nir:stato:decreto.legislativo:2005-09-07;209#articolato/elementi/20/elementi/0",
+   "title_it": "Gruppo assicurativo",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 74))",
+   "text_it_original": "Art. 82. \n \n Gruppo assicurativo \n \n 1. A fini di vigilanza, il gruppo assicurativo e' alternativamente composto: \n a) dall'impresa di assicurazione o di riassicurazione italiana capogruppo e dalle imprese assicurative, riassicurative e dalle societa' strumentali da questa controllate; \n b) dall'impresa italiana di partecipazione assicurativa o riassicurativa capogruppo e dalle imprese assicurative, riassicurative e dalle societa' strumentali da questa controllate. \n 2. Sono escluse dal gruppo assicurativo le societa' che esercitano l'attivita' bancaria e le altre societa' che sono sottoposte a vigilanza consolidata in conformita' al testo unico bancario. Sono parimenti escluse le societa' che esercitano attivita' di intermediazione finanziaria e le altre societa' che sono sottoposte a vigilanza sul gruppo della societa' di intermediazione mobiliare o di gestione collettiva del risparmio in conformita' al testo unico dell'intermediazione finanziaria.",
+   "text_bn": "ধারা ৮২। বীমা গোষ্ঠী।\n১. তত্ত্বাবধানের উদ্দেশ্যে বীমা গোষ্ঠী বিকল্পভাবে গঠিত হয়: ক) ইতালীয় মূল বীমা বা পুনর্বীমা প্রতিষ্ঠান এবং তার নিয়ন্ত্রিত বীমা, পুনর্বীমা প্রতিষ্ঠান ও সহায়ক কোম্পানি নিয়ে; খ) ইতালীয় মূল বীমা বা পুনর্বীমা হোল্ডিং প্রতিষ্ঠান এবং তার নিয়ন্ত্রিত বীমা, পুনর্বীমা প্রতিষ্ঠান ও সহায়ক কোম্পানি নিয়ে।\n২. ব্যাংকিং কার্যক্রম পরিচালনাকারী কোম্পানি এবং ব্যাংকিংয়ের সমন্বিত আইন অনুযায়ী সমন্বিত তত্ত্বাবধানাধীন অন্যান্য কোম্পানি বীমা গোষ্ঠী থেকে বাদ থাকবে। একইভাবে আর্থিক মধ্যস্থতা কার্যক্রম পরিচালনাকারী কোম্পানি এবং আর্থিক মধ্যস্থতার সমন্বিত আইন অনুযায়ী সিকিউরিটিজ মধ্যস্থতাকারী কোম্পানি বা যৌথ সঞ্চয় ব্যবস্থাপনা কোম্পানির গোষ্ঠীগত তত্ত্বাবধানাধীন অন্যান্য কোম্পানিও বাদ থাকবে।",
+   "update_notes_it": "",
+   "old_translation_status": "COMPLETE"
+  },
+  {
+   "code": "CAP",
+   "kind": "code",
+   "article": "83",
+   "record_id": "urn:nir:stato:decreto.legislativo:2005-09-07;209#articolato/elementi/20/elementi/1",
+   "title_it": "Impresa capogruppo",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 74))",
+   "text_it_original": "Art. 83. \n \n Impresa capogruppo \n \n 1. Capogruppo e' l'impresa di assicurazione o di riassicurazione italiana ovvero l'impresa di partecipazione assicurativa con sede legale in Italia, che controlla, direttamente o indirettamente, le societa' componenti il gruppo assicurativo e che non e', a sua volta, controllata da un'altra impresa di assicurazione o di riassicurazione italiana o da un'altra impresa di partecipazione assicurativa o riassicurativa con sede legale in Italia, che possa essere considerata capogruppo. \n 2. L'ISVAP accerta che lo statuto della capogruppo non contrasti con la sana e prudente gestione del gruppo.",
+   "text_bn": "ধারা ৮৩। গোষ্ঠীর মূল প্রতিষ্ঠান।\n১. গোষ্ঠীর মূল প্রতিষ্ঠান হলো ইতালীয় বীমা বা পুনর্বীমা প্রতিষ্ঠান অথবা ইতালিতে নিবন্ধিত কার্যালয়বিশিষ্ট বীমা হোল্ডিং প্রতিষ্ঠান, যা বীমা গোষ্ঠীর অন্তর্ভুক্ত কোম্পানিগুলোকে প্রত্যক্ষ বা পরোক্ষভাবে নিয়ন্ত্রণ করে এবং নিজে এমন অন্য কোনো ইতালীয় বীমা বা পুনর্বীমা প্রতিষ্ঠান কিংবা ইতালিতে নিবন্ধিত কার্যালয়বিশিষ্ট অন্য কোনো বীমা বা পুনর্বীমা হোল্ডিং প্রতিষ্ঠানের নিয়ন্ত্রণাধীন নয়, যাকে গোষ্ঠীর মূল প্রতিষ্ঠান হিসেবে গণ্য করা যেতে পারে।\n২. ISVAP নিশ্চিত করবে যে মূল প্রতিষ্ঠানের সংঘবিধি গোষ্ঠীর সুষ্ঠু ও বিচক্ষণ ব্যবস্থাপনার পরিপন্থী নয়।",
+   "update_notes_it": "",
+   "old_translation_status": "COMPLETE"
+  },
+  {
+   "code": "CAP",
+   "kind": "code",
+   "article": "84",
+   "record_id": "urn:nir:stato:decreto.legislativo:2005-09-07;209#articolato/elementi/20/elementi/2",
+   "title_it": "Impresa di partecipazione capogruppo",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 74))",
+   "text_it_original": "Art. 84. \n \n Impresa di partecipazione capogruppo \n \n 1. Ai soggetti che svolgono funzioni di amministrazione, direzione e controllo presso la societa' di partecipazione assicurativa o riassicurativa capogruppo si applicano le disposizioni in materia di requisiti di professionalita', di onorabilita' e di indipendenza previste per i soggetti che esercitano le medesime funzioni presso le imprese di assicurazione e di riassicurazione. \n 2. Alla societa' di partecipazione assicurativa o riassicurativa capogruppo si applicano gli obblighi di comunicazione di cui all'articolo 190, commi 3, 4 e 5. \n 3. Alle imprese di partecipazione capogruppo si applicano le disposizioni di cui ai capi I e II del presente titolo.",
+   "text_bn": "ধারা ৮৪। গোষ্ঠীর মূল হোল্ডিং প্রতিষ্ঠান।\n১. গোষ্ঠীর মূল বীমা বা পুনর্বীমা হোল্ডিং কোম্পানিতে প্রশাসন, পরিচালনা ও নিয়ন্ত্রণের দায়িত্ব পালনকারী ব্যক্তিদের ক্ষেত্রে বীমা ও পুনর্বীমা প্রতিষ্ঠানে একই দায়িত্ব পালনকারী ব্যক্তিদের জন্য নির্ধারিত পেশাগত যোগ্যতা, সুনাম ও স্বাধীনতার শর্তসংক্রান্ত বিধান প্রযোজ্য হবে।\n২. গোষ্ঠীর মূল বীমা বা পুনর্বীমা হোল্ডিং কোম্পানির ক্ষেত্রে ধারা ১৯০-এর ৩, ৪ ও ৫ অনুচ্ছেদে নির্ধারিত তথ্য জানানোর বাধ্যবাধকতা প্রযোজ্য হবে।\n৩. গোষ্ঠীর মূল হোল্ডিং প্রতিষ্ঠানগুলোর ক্ষেত্রে এই শিরোনামের প্রথম ও দ্বিতীয় অধ্যায়ের বিধান প্রযোজ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "COMPLETE"
+  },
+  {
+   "code": "CAP",
+   "kind": "code",
+   "article": "85",
+   "record_id": "urn:nir:stato:decreto.legislativo:2005-09-07;209#articolato/elementi/20/elementi/3",
+   "title_it": "Albo delle imprese capogruppo",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 74))",
+   "text_it_original": "Art. 85. \n \n Albo delle imprese capogruppo \n \n 1. L'impresa capogruppo e' iscritta in un apposito albo tenuto dall'ISVAP. \n 2. La capogruppo comunica all'ISVAP l'esistenza del gruppo assicurativo e la sua composizione aggiornata. \n 3. L'ISVAP puo' procedere d'ufficio all'accertamento dell'esistenza di un gruppo assicurativo e alla sua iscrizione nell'albo e puo' richiedere alla capogruppo la rideterminazione della composizione del gruppo assicurativo. \n 4. Le societa' appartenenti al gruppo indicano negli atti e nella corrispondenza l'iscrizione nell'albo dei gruppi assicurativi. \n 5. L'ISVAP determina, con regolamento, gli adempimenti connessi alla tenuta e all'aggiornamento dell'albo.",
+   "text_bn": "ধারা ৮৫। গোষ্ঠীর মূল প্রতিষ্ঠানগুলোর নিবন্ধনবহি।\n১. গোষ্ঠীর মূল প্রতিষ্ঠান ISVAP কর্তৃক রক্ষিত একটি বিশেষ নিবন্ধনবহিতে নিবন্ধিত হবে।\n২. মূল প্রতিষ্ঠান বীমা গোষ্ঠীর অস্তিত্ব ও তার হালনাগাদ গঠন ISVAP-কে জানাবে।\n৩. ISVAP স্বপ্রণোদিত হয়ে কোনো বীমা গোষ্ঠীর অস্তিত্ব নিরূপণ ও নিবন্ধনবহিতে তার নিবন্ধন করতে পারে এবং মূল প্রতিষ্ঠানকে বীমা গোষ্ঠীর গঠন পুনর্নির্ধারণের নির্দেশ দিতে পারে।\n৪. গোষ্ঠীর অন্তর্ভুক্ত কোম্পানিগুলো তাদের দলিলপত্র ও চিঠিপত্রে বীমা গোষ্ঠীর নিবন্ধনবহিতে নিবন্ধিত থাকার কথা উল্লেখ করবে।\n৫. নিবন্ধনবহি রক্ষণাবেক্ষণ ও হালনাগাদের সঙ্গে সংশ্লিষ্ট করণীয় ISVAP বিধিমালার মাধ্যমে নির্ধারণ করবে।",
+   "update_notes_it": "",
+   "old_translation_status": "COMPLETE"
+  },
+  {
+   "code": "CAP",
+   "kind": "code",
+   "article": "86",
+   "record_id": "urn:nir:stato:decreto.legislativo:2005-09-07;209#articolato/elementi/20/elementi/4",
+   "title_it": "Poteri di indagine",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 74))",
+   "text_it_original": "Art. 86. \n \n Poteri di indagine \n \n 1. Ai fini della verifica dei dati e delle informazioni sulla vigilanza di cui al presente capo, l'ISVAP puo' effettuare ispezioni, direttamente o tramite soggetti incaricati, presso la capogruppo e presso le societa', con sede legale nel territorio della Repubblica, appartenenti al gruppo assicurativo. \n 2. Gli accertamenti ispettivi nei confronti di societa' diverse da quelle di assicurazione e riassicurazione sono limitati alla verifica dell'esattezza dei dati e delle informazioni utili per l'esercizio della vigilanza sul gruppo assicurativo. \n 3. Nei confronti delle societa' appartenenti al gruppo assicurativo e dei titolari di partecipazioni nelle medesime societa', sono attribuiti all'ISVAP i poteri previsti dall'articolo 71.",
+   "text_bn": "ধারা ৮৬। অনুসন্ধানের ক্ষমতা।\n১. এই অধ্যায়ে উল্লিখিত তত্ত্বাবধানসংক্রান্ত উপাত্ত ও তথ্য যাচাইয়ের উদ্দেশ্যে ISVAP সরাসরি অথবা নিযুক্ত ব্যক্তিদের মাধ্যমে গোষ্ঠীর মূল প্রতিষ্ঠানে এবং প্রজাতন্ত্রের ভূখণ্ডে নিবন্ধিত কার্যালয়বিশিষ্ট বীমা গোষ্ঠীর অন্তর্ভুক্ত কোম্পানিগুলোতে পরিদর্শন করতে পারে।\n২. বীমা ও পুনর্বীমা কোম্পানি ব্যতীত অন্যান্য কোম্পানির ক্ষেত্রে পরিদর্শনমূলক যাচাই বীমা গোষ্ঠীর তত্ত্বাবধান পরিচালনার জন্য উপযোগী উপাত্ত ও তথ্যের যথার্থতা যাচাইয়ের মধ্যে সীমাবদ্ধ থাকবে।\n৩. বীমা গোষ্ঠীর অন্তর্ভুক্ত কোম্পানি এবং সেসব কোম্পানিতে অংশীদারিত্বের অধিকারীদের ক্ষেত্রে ISVAP-কে ধারা ৭১-এ নির্ধারিত ক্ষমতা প্রদান করা হয়েছে।",
+   "update_notes_it": "",
+   "old_translation_status": "COMPLETE"
+  },
+  {
+   "code": "CAP",
+   "kind": "code",
+   "article": "87",
+   "record_id": "urn:nir:stato:decreto.legislativo:2005-09-07;209#articolato/elementi/20/elementi/5",
+   "title_it": "Disposizioni di carattere generale o particolare",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 74))",
+   "text_it_original": "Art. 87. \n \n Disposizioni di carattere generale o particolare \n \n 1. L'ISVAP, al fine di assicurare una stabile ed efficiente gestione del gruppo, puo' impartire alla capogruppo, con regolamento o con provvedimenti di carattere particolare, disposizioni concernenti il gruppo assicurativo complessivamente considerato o suoi componenti, aventi ad oggetto adeguate procedure di gestione del rischio, ivi comprese efficaci procedure amministrative e contabili, ed appropriati meccanismi di controllo interno. \n 2. Le procedure di gestione del rischio includono: \n a) un governo societario del gruppo e delle sue componenti efficace e idoneo alla definizione ed alla revisione periodica delle strategie da parte degli organi con funzione di amministrazione, direzione e controllo delle imprese del gruppo, in particolare per quanto concerne i rischi assunti; \n b) procedure atte a far si che i sistemi di monitoraggio dei rischi siano correttamente integrati nell'organizzazione aziendale e che siano prese tutte le misure necessarie a garantire la coerenza dei sistemi posti in essere nelle imprese di cui all'articolo 82 al fine di consentire la quantificazione e il controllo dei rischi a livello del gruppo assicurativo. \n 3. I meccanismi di controllo interno includono procedure adeguate per quanto concerne la verifica e la quantificazione dei rischi assunti e la loro correlazione con il patrimonio netto delle singole imprese del gruppo. La capogruppo adotta i provvedimenti di attuazione delle disposizioni impartite dall'ISVAP e ne fa osservare l'applicazione nei confronti delle imprese del gruppo, informandone periodicamente l'ISVAP. \n 4. Gli amministratori delle societa' controllate sono tenuti a fornire alla capogruppo la necessaria collaborazione per il rispetto delle norme sulla vigilanza assicurativa.",
+   "text_bn": "ধারা ৮৭। সাধারণ বা বিশেষ প্রকৃতির বিধান।\n১. গোষ্ঠীর স্থিতিশীল ও দক্ষ ব্যবস্থাপনা নিশ্চিত করার উদ্দেশ্যে ISVAP বিধিমালা বা বিশেষ প্রকৃতির আদেশের মাধ্যমে মূল প্রতিষ্ঠানকে সমগ্র বীমা গোষ্ঠী বা তার কোনো অংশসংক্রান্ত নির্দেশ দিতে পারে, যার বিষয় হবে কার্যকর প্রশাসনিক ও হিসাবরক্ষণ পদ্ধতিসহ যথাযথ ঝুঁকি ব্যবস্থাপনা পদ্ধতি এবং উপযুক্ত অভ্যন্তরীণ নিয়ন্ত্রণব্যবস্থা।\n২. ঝুঁকি ব্যবস্থাপনা পদ্ধতির অন্তর্ভুক্ত থাকবে:\nক) গোষ্ঠী ও তার অংশগুলোর এমন কার্যকর কর্পোরেট শাসনব্যবস্থা, যা গোষ্ঠীর প্রতিষ্ঠানগুলোর প্রশাসন, পরিচালনা ও নিয়ন্ত্রণের দায়িত্বপ্রাপ্ত অঙ্গগুলোর মাধ্যমে কৌশল নির্ধারণ ও পর্যায়ক্রমিক পর্যালোচনার উপযোগী, বিশেষত গৃহীত ঝুঁকির ক্ষেত্রে;\nখ) এমন পদ্ধতি, যাতে ঝুঁকি পর্যবেক্ষণব্যবস্থা প্রতিষ্ঠানের সাংগঠনিক কাঠামোর সঙ্গে যথাযথভাবে একীভূত হয় এবং বীমা গোষ্ঠীর স্তরে ঝুঁকি পরিমাপ ও নিয়ন্ত্রণ সম্ভব করার জন্য ধারা ৮২-এ উল্লিখিত প্রতিষ্ঠানগুলোতে প্রতিষ্ঠিত ব্যবস্থাগুলোর সামঞ্জস্য নিশ্চিত করতে প্রয়োজনীয় সব ব্যবস্থা নেওয়া হয়।\n৩. অভ্যন্তরীণ নিয়ন্ত্রণব্যবস্থায় গৃহীত ঝুঁকি যাচাই ও পরিমাপ এবং গোষ্ঠীর পৃথক প্রতিষ্ঠানগুলোর নিট সম্পদের সঙ্গে সেই ঝুঁকির সম্পর্ক নিরূপণের উপযুক্ত পদ্ধতি অন্তর্ভুক্ত থাকবে। মূল প্রতিষ্ঠান ISVAP প্রদত্ত নির্দেশ বাস্তবায়নের ব্যবস্থা গ্রহণ করবে, গোষ্ঠীর প্রতিষ্ঠানগুলোকে তা মেনে চলতে বাধ্য করবে এবং পর্যায়ক্রমে ISVAP-কে এ বিষয়ে অবহিত করবে।\n৪. নিয়ন্ত্রিত কোম্পানিগুলোর প্রশাসকেরা বীমা তত্ত্বাবধানসংক্রান্ত বিধান মেনে চলার জন্য মূল প্রতিষ্ঠানকে প্রয়োজনীয় সহযোগিতা দিতে বাধ্য।",
+   "update_notes_it": "",
+   "old_translation_status": "COMPLETE"
+  },
+  {
+   "code": "CAP",
+   "kind": "code",
+   "article": "88",
+   "record_id": "urn:nir:stato:decreto.legislativo:2005-09-07;209#articolato/elementi/21/elementi/0",
+   "title_it": "Disposizioni applicabili",
+   "text_it_current": "Le imprese di assicurazione e di riassicurazione che hanno sede legale nel territorio della Repubblica redigono il bilancio secondo la disciplina prevista nei capi I, II e III del presente titolo.\n((COMMA ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 74)).\nLe disposizioni relative ai rami vita si applicano anche alle imprese di assicurazione che esercitano solo l'attivita' nei ramo malattia esclusivamente o principalmente secondo i metodi dell'assicurazione dei rami vita.",
+   "text_it_original": "Art. 88. \n Disposizioni applicabili \n \n 1. Le imprese di assicurazione e di riassicurazione che hanno sede legale nel territorio della Repubblica redigono il bilancio secondo la disciplina prevista nei capi I, II e III del presente titolo. \n 2. Le disposizioni sul bilancio delle imprese di assicurazione e di riassicurazione si applicano anche alle sedi secondarie di imprese aventi sede legale in uno Stato terzo autorizzate ad esercitare nel territorio della Repubblica le assicurazioni nei rami vita o nei rami danni ovvero la riassicurazione ed alle sedi secondarie di imprese aventi sede legale in uno Stato membro autorizzate ad esercitare nel territorio della Repubblica la sola riassicurazione. \n 3. Le disposizioni relative ai rami vita si applicano anche alle imprese di assicurazione che esercitano solo l'attivita' nei ramo malattia esclusivamente o principalmente secondo i metodi dell'assicurazione dei rami vita.",
+   "text_bn": "ধারা ৮৮। প্রযোজ্য বিধান।\n১. প্রজাতন্ত্রের ভূখণ্ডে নিবন্ধিত কার্যালয়বিশিষ্ট বীমা ও পুনর্বীমা প্রতিষ্ঠানগুলো এই শিরোনামের প্রথম, দ্বিতীয় ও তৃতীয় অধ্যায়ে নির্ধারিত বিধান অনুসারে আর্থিক বিবরণী প্রস্তুত করবে।\n২. বীমা ও পুনর্বীমা প্রতিষ্ঠানের আর্থিক বিবরণীসংক্রান্ত বিধান তৃতীয় কোনো রাষ্ট্রে নিবন্ধিত কার্যালয়বিশিষ্ট এবং প্রজাতন্ত্রের ভূখণ্ডে জীবনবীমা বা ক্ষতিবীমা অথবা পুনর্বীমা কার্যক্রম পরিচালনার অনুমতিপ্রাপ্ত প্রতিষ্ঠানের শাখা কার্যালয়গুলোর ক্ষেত্রেও প্রযোজ্য হবে; একইভাবে কোনো সদস্যরাষ্ট্রে নিবন্ধিত কার্যালয়বিশিষ্ট এবং প্রজাতন্ত্রের ভূখণ্ডে শুধু পুনর্বীমা কার্যক্রম পরিচালনার অনুমতিপ্রাপ্ত প্রতিষ্ঠানের শাখা কার্যালয়গুলোর ক্ষেত্রেও তা প্রযোজ্য হবে।\n৩. জীবনবীমা শাখাসংক্রান্ত বিধান এমন বীমা প্রতিষ্ঠানের ক্ষেত্রেও প্রযোজ্য হবে, যা শুধু অসুস্থতাবীমা শাখায় একচেটিয়াভাবে বা প্রধানত জীবনবীমা শাখার বীমাপদ্ধতি অনুসারে কার্যক্রম পরিচালনা করে।",
+   "update_notes_it": "",
+   "old_translation_status": "COMPLETE"
+  }
+ ]
+}

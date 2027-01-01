@@ -1,0 +1,232 @@
+{
+ "149": {
+  "article": "149",
+  "title_it": "Scioglimento del matrimonio",
+  "title_bn_old": "বিবাহের অবসান",
+  "repealed": false,
+  "text_it_vigente": "((Il matrimonio si scioglie con la morte di uno dei coniugi e negli altri casi previsti dalla legge. \n Gli effetti civili del matrimonio celebrato con rito religioso, ai sensi dell'articolo 82 o dell'articolo 83, e regolarmente trascritto, cessano alla morte di uno dei coniugi e negli altri casi previsti dalla legge)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Scioglimento del matrimonio). \n \n Il matrimonio non si scioglie che con la morte di uno dei coniugi. \n \n La moglie, durante lo stato vedovile, conserva il cognome del marito."
+ },
+ "150": {
+  "article": "150",
+  "title_it": "Separazione personale",
+  "title_bn_old": "ব্যক্তিগত পৃথকবাস",
+  "repealed": false,
+  "text_it_vigente": "((E' ammessa la separazione personale dei coniugi. \n La separazione puo' essere giudiziale o consensuale. \n Il diritto di chiedere la separazione giudiziale o la omologazione di quella consensuale spetta esclusivamente ai coniugi)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Separazione personale). \n \n E' ammessa la separazione personale dei coniugi. Il diritto di chiederla spetta ai coniugi nei soli casi determinati dalla legge."
+ },
+ "151": {
+  "article": "151",
+  "title_it": "Separazione giudiziale",
+  "title_bn_old": "ব্যক্তিগত পৃথকবাসের কারণ",
+  "repealed": false,
+  "text_it_vigente": "((La separazione puo' essere chiesta quando si verificano, anche indipendentemente dalla volonta' di uno o di entrambi i coniugi, fatti tali da rendere intollerabile la prosecuzione della convivenza o da recare grave pregiudizio alla educazione della prole. \n Il giudice, pronunziando la separazione, dichiara, ove ne ricorrano le circostanze e ne sia richiesto, a quale dei coniugi sia addebitabile la separazione, in considerazione del suo comportamento contrario ai doveri che derivano dal matrimonio)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Cause di separazione personale). \n \n La separazione puo' essere chiesta per causa di adulterio, di volontario abbandono, eccessi, sevizie, minacce o ingiurie gravi. \n \n Non e' ammessa l'azione di separazione per adulterio del marito, se non quando concorrono circostanze tali che il fatto costituisca un'ingiuria grave alla moglie.",
+  "update_notes_it": " AGGIORNAMENTO (12a)\n La Corte Costituzionale con sentenza 16-19 dicembre 1968 n. 127 (in G.U. 1a s.s. 28/12/1968 n. 329) ha dichiarato l'illegittimita' costituzionale dell'art. 151, secondo comma, del Codice civile."
+ },
+ "152": {
+  "article": "152",
+  "title_it": "Separazione per condanna penale",
+  "title_bn_old": "ফৌজদারি দণ্ডের কারণে পৃথকবাস",
+  "repealed": true,
+  "text_it_vigente": "((ARTICOLO ABROGATO DALLA L. 19 MAGGIO 1975, N. 151))",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Separazione per condanna penale). \n \n La separazione puo' essere anche chiesta contro il coniuge che e' stato condannato alla pena dell'ergastolo o della reclusione per un tempo superiore ai cinque anni, ovvero e' stato sottoposto all'interdizione perpetua dai pubblici uffici, tranne il caso in cui la condanna o l'interdizione e' anteriore al matrimonio e l'altro coniuge ne e' consapevole."
+ },
+ "153": {
+  "article": "153",
+  "title_it": "Separazione per non fissata residenza",
+  "title_bn_old": "বাসস্থান নির্ধারণ না করার কারণে পৃথকবাস",
+  "repealed": true,
+  "text_it_vigente": "((ARTICOLO ABROGATO DALLA L. 19 MAGGIO 1975, N. 151))",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Separazione per non fissata residenza). \n \n La moglie puo' chiedere la separazione quando il marito, senza giusto motivo, non fissa una residenza, o, avendone i mezzi, ricusa di fissarla in modo conveniente alla sua condizione."
+ },
+ "154": {
+  "article": "154",
+  "title_it": "Riconciliazione",
+  "title_bn_old": "পুনর্মিলন",
+  "repealed": false,
+  "text_it_vigente": "((La riconciliazione tra i coniugi comporta l'abbandono della domanda di separazione personale gia' proposta)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Riconciliazione). \n \n La riconciliazione estingue il diritto di chiedere la separazione; essa importa anche l'abbandono della domanda che sia stata proposta."
+ },
+ "155": {
+  "article": "155",
+  "title_it": "Provvedimenti riguardo ai figli",
+  "title_bn_old": "সন্তানদের বিষয়ে ব্যবস্থা",
+  "repealed": false,
+  "text_it_vigente": "((In caso di separazione, riguardo ai figli, si applicano le disposizioni contenute nel Capo II del titolo IX.))",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Provvedimenti riguardo ai figli). \n \n Il tribunale che pronunzia la separazione dichiara quale dei coniugi deve tenere presso di se' i figli e provvedere al loro mantenimento, alla loro educazione e istruzione. \n \n Se uno dei coniugi e' di razza non ariana, il tribunale dispone, salvo gravi motivi, che i figli considerati di razza ariana siano affidati al coniuge di razza ariana. \n \n In ogni caso il tribunale puo' per gravi motivi ordinare che la prole sia collocata in un istituto di educazione o presso una terza persona. \n \n Qualunque sia la persona a cui i figli sono affidati, il padre e la madre conservano il diritto di vigilare la loro educazione.",
+  "update_notes_it": " AGGIORNAMENTO (72)\n La Corte Costituzionale, con sentenza 19 - 27 luglio 1989, n. 454 (in G.U. 1a s.s. 2/8/1989, n. 31), ha dichiarato \"la illegittimita' costituzionale dell'art. 155, quarto comma, del codice civile, nella parte in cui non prevede la trascrizione del provvedimento giudiziale di assegnazione della abitazione nella casa familiare al coniuge affidatario della prole, ai fini della opponibilita' ai terzi\"."
+ },
+ "156": {
+  "article": "156",
+  "title_it": "Effetti della separazione sui rapporti patrimoniali tra i coniugi",
+  "title_bn_old": "পৃথকবাসের ফলাফল",
+  "repealed": false,
+  "text_it_vigente": "Il giudice, pronunziando la separazione, stabilisce a vantaggio del coniuge cui non sia addebitabile la separazione il diritto di ricevere dall'altro coniuge quanto e' necessario al suo mantenimento, qualora egli non abbia adeguati redditi propri. \n L'entita' di tale somministrazione e' determinata in relazione alle circostanze e ai redditi dell'obbligato. \n Resta fermo l'obbligo di prestare gli alimenti di cui agli articoli 433 e seguenti. \n ((COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197)). \n ((COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197)). \n ((COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197)). \n Qualora sopravvengano giustificati motivi il giudice, su istanza di parte, puo' disporre la revoca o la modifica dei provvedimenti di cui ai commi precedenti.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Effetti della separazione). \n \n Il coniuge, che non ha colpa nella separazione personale, conserva i diritti inerenti alla sua qualita' di coniuge che non sono incompatibili con lo stato di separazione. \n \n Il coniuge, per colpa del quale e' stata pronunziata la separazione, non ha diritto che agli alimenti. Egli incorre nella perdita di tutti gli utili che l'altro coniuge gli ha concessi col contratto di matrimonio, anche se sono stati stipulati con reciprocita'. \n \n Il tribunale puo' altresi' privarlo, in tutto o in parte, dell'usufrutto legale che ad esso spetti sui beni dei figli minori. \n \n Se la sentenza di separazione e' pronunziata per colpa di ambedue i coniugi, ciascuno di essi incorre nella perdita indicata nel secondo comma, e il tribunale, secondo le circostanze, da' le disposizioni opportune per l'usufrutto legale. \n \n Il tribunale, secondo le circostanze, puo' anche vietare alla moglie l'uso del cognome del marito.",
+  "update_notes_it": " AGGIORNAMENTO (8)\n La Corte Costituzionale, con sentenza 4 - 23 maggio 1966, n. 46 (in G.U. 1a s.s. 28/5/1966, n. 131), ha dichiarato \"l'illegittimita' costituzionale dell'art. 156, primo comma, del Codice civile, nella parte in cui pone a carico del marito, in regime di separazione consensuale senza colpa di nessuno dei coniugi, l'obbligo di somministrare alla moglie tutto cio' che e' necessario ai bisogni della vita, indipendentemente dalle condizioni economiche di costei\". \n -------------\n AGGIORNAMENTO (18)\n La Corte Costituzionale, con sentenza 24 giugno-13 luglio 1970, n. 128 (in G.U. 1a s.s. 15/7/1970, n. 177), ha dichiarato \"illegittimita' costituzionale dell'art. 156, quinto comma, del codice civile, nella parte in cui esclude la pretesa della moglie a non usare il cognome del marito, in regime di separazione per colpa di quest'ultimo, nel caso che da quell'uso possa derivarle un pregiudizio\". \n -------------\n AGGIORNAMENTO (36)\n La Corte Costituzionale, con sentenza 4 - 18 aprile 1974, n. 99 (in G.U. 1a s.s. 24/4/1974, n. 107), ha dichiarato \"l'illegittimita' costituzionale dell'art. 156, primo comma, del codice civile nella parte in cui, disponendo che per i coniugi consensualmente separati perduri l'obbligo reciproco di fedelta', non limita quest'ultimo al dovere di astenersi da quei comportamenti che, per il concorso di determinate circostanze, siano idonei a costituire ingiuria grave all'altro coniuge\"."
+ },
+ "157": {
+  "article": "157",
+  "title_it": "Cessazione degli effetti della separazione",
+  "title_bn_old": "পৃথকবাসের ফলাফলের অবসান",
+  "repealed": false,
+  "text_it_vigente": "((I coniugi possono di comune accordo far cessare gli effetti della sentenza di separazione, senza che sia necessario l'intervento del giudice, con una espressa dichiarazione o con un comportamento non equivoco che sia incompatibile con lo stato di separazione. \n La separazione puo' essere pronunziata nuovamente soltanto in relazione a fatti e comportamenti intervenuti dopo la riconciliazione)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Cessazione degli effetti della separazione). \n \n I coniugi possono di comune accordo far cessare gli effetti della sentenza di separazione con un'espressa dichiarazione o col fatto della coabitazione, senza che sia necessario l'intervento dell'autorita' giudiziaria."
+ },
+ "158": {
+  "article": "158",
+  "title_it": "Separazione consensuale",
+  "title_bn_old": "সম্মতিভিত্তিক পৃথকবাস",
+  "repealed": false,
+  "text_it_vigente": "La separazione per il solo consenso dei coniugi non ha effetto senza l'omologazione del giudice. \n ((COMMA ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197)). \n (70)",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Separazione consensuale). \n \n La separazione per il solo consenso dei coniugi non ha effetto senza l'omologazione del tribunale.",
+  "update_notes_it": " AGGIORNAMENTO (70)\n La Corte Costituzionale, con sentenza 10 - 18 febbraio 1988, n. 186 (in G.U. 1a s.s. 24/2/1988, n. 8) ha dichiarato \"la illegittimita' costituzionale dell'art. 158 del codice civile, nella parte in cui non prevede che il decreto di omologazione della separazione consensuale costituisce titolo per l'iscrizione dell'ipoteca giudiziale ai sensi dell'art. 2818 del codice civile\"."
+ },
+ "159": {
+  "article": "159",
+  "title_it": "Del regime patrimoniale legale tra i coniugi",
+  "title_bn_old": "জীবনসঙ্গীদের সম্পত্তিসংক্রান্ত সম্পর্ক",
+  "repealed": false,
+  "text_it_vigente": "((Il regime patrimoniale legale della famiglia, in mancanza di diversa convenzione stipulata a norma dell'articolo 162, e' costituito dalla comunione dei beni regolata dalla sezione III del presente capo)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Rapporti patrimoniali tra coniugi). \n \n I rapporti patrimoniali tra coniugi sono regolati dalle convenzioni delle parti e dalla legge."
+ },
+ "160": {
+  "article": "160",
+  "title_it": "Diritti inderogabili",
+  "title_bn_old": "চুক্তির মাধ্যমে পরিবর্তন অযোগ্য অধিকার",
+  "repealed": false,
+  "text_it_vigente": "((Gli sposi non possono derogare ne' ai diritti ne' ai doveri previsti dalla legge per effetto del matrimonio)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Diritti inderogabili). \n \n Gli sposi non possono derogare ne' ai diritti che spettano al capo della famiglia, ne' a quelli che la legge attribuisce all'uno o all'altro coniuge."
+ },
+ "161": {
+  "article": "161",
+  "title_it": "Riferimento generico a leggi o agli usi",
+  "title_bn_old": "আইন বা প্রচলিত রীতির সাধারণ উল্লেখ",
+  "repealed": false,
+  "text_it_vigente": "Gli sposi non possono pattuire in modo generico che i loro rapporti patrimoniali siano in tutto o in parte regolati da leggi alle quali non sono sottoposti o dagli usi, ma devono enunciare in modo concreto il contenuto dei patti con i quali intendono regolare questi loro rapporti.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Riferimento generico a leggi o agli usi). \n \n Gli sposi non possono pattuire in modo generico che i loro rapporti patrimoniali siano in tutto o in parte regolati da leggi alle quali non sono sottoposti o dagli usi, ma devono enunciare in modo concreto il contenuto dei patti con i quali intendono regolare questi loro rapporti."
+ },
+ "162": {
+  "article": "162",
+  "title_it": "Forma delle convenzioni matrimoniali",
+  "title_bn_old": "বৈবাহিক চুক্তির রূপ ও অপরিবর্তনীয়তা",
+  "repealed": false,
+  "text_it_vigente": "Le convenzioni matrimoniali debbono essere stipulate per atto pubblico sotto pena di nullita'. \n La scelta del regime di separazione puo' anche essere dichiarata nell'atto di celebrazione del matrimonio. \n ((Le convenzioni possono essere stipulate in ogni tempo, ferme restando le disposizioni dell'articolo 194)). \n Le convenzioni matrimoniali non possono essere opposte ai terzi quando a margine dell'atto di matrimonio non risultano annotati la data del contratto, il notaio rogante e le generalita' dei contraenti, ovvero la scelta di cui al secondo comma.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Forma delle convenzioni matrimoniali e loro immutabilita'). \n \n Le convenzioni matrimoniali devono essere stipulate per atto pubblico sotto pena di nullita'. \n \n Non possono essere mutate dopo la celebrazione del matrimonio. \n \n Possono essere stipulate dopo la celebrazione del matrimonio nei casi previsti dalla legge, purche' non alterino le convenzioni matrimoniali gia' stabilite."
+ },
+ "163": {
+  "article": "163",
+  "title_it": "Modifica delle convenzioni",
+  "title_bn_old": "বিবাহের আগে বৈবাহিক চুক্তির পরিবর্তন",
+  "repealed": false,
+  "text_it_vigente": "((Le modifiche delle convenzioni matrimoniali, anteriori o successive al matrimonio, non hanno effetto se l'atto pubblico non e' stipulato col consenso di tutte le persone che sono state parti nelle convenzioni medesime, o dei loro eredi. \n Se uno dei coniugi muore dopo aver consentito con atto pubblico alla modifica delle convenzioni, questa produce i suoi effetti se le altre parti esprimono anche successivamente il loro consenso, salva l'omologazione del giudice. L'omologazione puo' essere chiesta da tutte le persone che hanno partecipato alla modificazione delle convenzioni o dai loro eredi. \n Le modifiche convenute e la sentenza di omologazione hanno effetto rispetto ai terzi solo se ne e' fatta annotazione in margine all'atto del matrimonio. \n L'annotazione deve inoltre essere fatta a margine della trascrizione delle convenzioni matrimoniali ove questa sia richiesta a norma degli articoli 2643 e seguenti)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Mutazioni delle convenzioni matrimoniali prima del matrimonio). \n \n Le mutazioni delle convenzioni matrimoniali prima del matrimonio non hanno effetto se non sono fatte per atto pubblico, alla presenza e col simultaneo consenso di tutte le persone che sono state parti nel contratto di matrimonio. \n \n Ogni mutazione e' senza effetto rispetto ai terzi, se in margine o in calce dell'originale del contratto di matrimonio non e' stata fatta annotazione indicante l'atto che contiene la mutazione.\nL'annotazione deve inoltre essere fatta sulla copia del contratto di matrimonio rimessa al pubblico archivio a cura del notaio che lo ha ricevuto, e anche su quella presentata per la trascrizione, se il contratto di matrimonio e' stato trascritto."
+ },
+ "164": {
+  "article": "164",
+  "title_it": "Simulazione delle convenzioni matrimoniali",
+  "title_bn_old": "বিপরীত ঘোষণা (controdichiarazioni",
+  "repealed": false,
+  "text_it_vigente": "((E' consentita ai terzi la prova della simulazione delle convenzioni matrimoniali. \n Le controdichiarazioni scritte possono aver effetto nei confronti di coloro tra i quali sono intervenute, solo se fatte con la presenza ed il simultaneo consenso di tutte le persone che sono state parti nelle convenzioni matrimoniali)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Controdichiarazioni). \n \n Non e' ammessa alcuna prova della simulazione delle convenzioni matrimoniali, anche se risulta da controdichiarazioni scritte. \n \n Queste possono avere effetto limitatamente a coloro tra i quali sono intervenute, solo se fatte con la presenza e il simultaneo consenso di tutte le persone che sono state parti nel contratto di matrimonio.",
+  "update_notes_it": " AGGIORNAMENTO (21)\n La Corte Costituzionale, con sentenza 10 - 16 dicembre 1970, n. 188 (in G.U. 1a s.s. 23/12/1970, n. 324), ha dichiarato \"l'illegittimita' costituzionale dell'art. 164, primo comma, del codice civile nella parte in cui non ammette i terzi a provare la simulazione delle convenzioni matrimoniali\"."
+ },
+ "165": {
+  "article": "165",
+  "title_it": "Capacita' del minore",
+  "title_bn_old": "অপ্রাপ্তবয়স্কের সক্ষমতা",
+  "repealed": false,
+  "text_it_vigente": "Il minore ammesso a contrarre matrimonio e' pure capace di prestare il consenso per tutte le relative convenzioni matrimoniali, le quali sono valide se egli e' assistito dai genitori esercenti la ((responsabilita' genitoriale)) su di lui o dal tutore o dal curatore speciale nominato a norma dell'articolo 90.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Capacita' del minore). \n \n Il minore capace di contrarre matrimonio e' pure capace di prestare il consenso per tutte le stipulazioni e le donazioni che possono farsi nel relativo contratto, le quali sono valide se egli e' stato assistito dal genitore esercente la patria potesta', dal tutore, dal curatore, se si tratta di minore emancipato, o dal curatore speciale nominato a norma dell'ultimo comma dell'art. 90. \n \n Il minore emancipato deve essere assistito dal curatore anche nel caso in cui non occorre l'assenso di questo per la validita' del matrimonio."
+ },
+ "166": {
+  "article": "166",
+  "title_it": "Capacita' dell'inabilitato",
+  "title_bn_old": "সীমিত আইনগত সক্ষমতাসম্পন্ন ব্যক্তির সক্ষমতা",
+  "repealed": false,
+  "text_it_vigente": "Per la validita' delle stipulazioni e delle donazioni, fatte nel contratto di matrimonio dall'inabilitato o da colui contro il quale e' stato promosso giudizio di inabilitazione, e' necessaria l'assistenza del curatore gia' nominato. Se questi non e' stato ancora nominato, si provvede alla nomina di un curatore speciale.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Capacita' dell'inabilitato). \n \n Per la validita' delle stipulazioni e delle donazioni, fatte nel contratto di matrimonio dall'inabilitato o da colui contro il quale e' stato promosso giudizio di inabilitazione, e' necessaria l'assistenza del curatore gia' nominato. Se questi non e' stato ancora nominato, si provvede alla nomina di un curatore speciale."
+ },
+ "167": {
+  "article": "167",
+  "title_it": "Costituzione del fondo patrimoniale",
+  "title_bn_old": "পারিবারিক সম্পত্তি তহবিল গঠন",
+  "repealed": false,
+  "text_it_vigente": "((Ciascuno o ambedue i coniugi, per atto pubblico, o un terzo, anche per testamento, possono costituire un fondo patrimoniale, destinando determinati beni, immobili o mobili iscritti in pubblici registri, o titoli di credito, a far fronte ai bisogni della famiglia. \n La costituzione del fondo patrimoniale per atto tra vivi, effettuata dal terzo, si perfeziona con l'accettazione dei coniugi.\nL'accettazione puo' essere fatta con atto pubblico posteriore. \n La costituzione puo' essere fatta anche durante il matrimonio. \n I titoli di credito devono essere vincolati rendendoli nominativi con annotazione del vincolo o in altro modo idoneo)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Costituzione del patrimonio familiare). \n \n Possono essere costituiti in patrimonio familiare determinati beni immobili o titoli di credito. \n \n La costituzione del patrimonio familiare importa la inalienabilita' dei beni e la destinazione dei frutti a vantaggio della famiglia. \n \n La costituzione puo' essere fatta, anche durante il matrimonio, da uno o da entrambi i coniugi per atto pubblico, ovvero da un terzo per atto pubblico o per testamento."
+ },
+ "168": {
+  "article": "168",
+  "title_it": "Impiego ed amministrazione del fondo",
+  "title_bn_old": "তৃতীয় ব্যক্তির গঠিত পারিবারিক সম্পত্তি তহবিল",
+  "repealed": false,
+  "text_it_vigente": "((La proprieta' dei beni costituenti il fondo patrimoniale spetta ad entrambi i coniugi, salvo che sia diversamente stabilito nell'atto di costituzione. \n I frutti dei beni costituenti il fondo patrimoniale sono impiegati per i bisogni della famiglia. \n L'amministrazione dei beni costituenti il fondo patrimoniale e' regolata dalle norme relative all'amministrazione della comunione legale)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Patrimonio familiare costituito da un terzo). \n \n Se la costituzione e' fatta da un terzo, che non si e' riservata la proprieta' dei beni immobili o dei titoli, questa proprieta' spetta al coniuge al quale e' stata attribuita e, in mancanza di attribuzione, ad entrambi i coniugi. \n \n Coloro che costituiscono il patrimonio familiare sono tenuti a garantire i beni assegnati. \n \n Salvo patto speciale, la garanzia non si estende ai vizi della cosa, a meno che il costituente li abbia in mala fede taciuti."
+ },
+ "169": {
+  "article": "169",
+  "title_it": "Alienazione dei beni del fondo",
+  "title_bn_old": "সম্পত্তির ওপর বিধিনিষেধের কার্যকারিতা",
+  "repealed": false,
+  "text_it_vigente": "((Se non e' stato espressamente consentito nell'atto di costituzione, non si possono alienare, ipotecare, dare in pegno o comunque vincolare beni del fondo patrimoniale se non con il consenso di entrambi i coniugi e, se vi sono figli minori, con l'autorizzazione concessa dal giudice, con provvedimento emesso in camera di consiglio, nei soli casi di necessita' od utilita' evidente)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Efficacia del vincolo). \n \n L'atto di costituzione del patrimonio familiare deve essere trascritto se riguarda beni immobili. \n \n I titoli di credito devono essere vincolati rendendoli nominativi con annotazione del vincolo o in altro modo idoneo. \n \n L'inalienabilita' dei beni costituenti il patrimonio familiare non e' opponibile ai creditori, il cui diritto e' sorto anteriormente alla trascrizione dell'atto o alla costituzione del vincolo sui titoli di credito. \n \n Se la costituzione e' fatta da un terzo, l'inalienabilita' e' opponibile ai creditori del coniuge al quale e' attribuita la proprieta' dei beni."
+ },
+ "170": {
+  "article": "170",
+  "title_it": "Esecuzione sui beni e sui frutti",
+  "title_bn_old": "সম্পত্তি হস্তান্তর ও ফল-আয়ের ওপর নির্বাহ",
+  "repealed": false,
+  "text_it_vigente": "((La esecuzione sui beni del fondo e sui frutti di essi non puo' aver luogo per debiti che il creditore conosceva essere stati contratti per scopi estranei ai bisogni della famiglia)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Alienazione dei beni ed esecuzione sui frutti). \n \n Il tribunale puo' autorizzare in caso di necessita' l'alienazione dei beni costituenti il patrimonio familiare, la cui proprieta' appartenga a uno dei coniugi o ad entrambi. Puo' altresi' autorizzare l'alienazione in caso di utilita' evidente, determinando le modalita' per il reimpiego del prezzo. \n \n L'esecuzione sui frutti dei beni costituenti il patrimonio familiare non puo' aver luogo per debiti che il creditore conosceva essere stati contratti per scopi estranei ai bisogni della famiglia."
+ },
+ "171": {
+  "article": "171",
+  "title_it": "Cessazione del fondo",
+  "title_bn_old": "তৃতীয় ব্যক্তির গঠিত পারিবারিক সম্পত্তি তহবিল গ্রহণ",
+  "repealed": false,
+  "text_it_vigente": "((La destinazione del fondo termina a seguito dell'annullamento o dello scioglimento o della cessazione degli effetti civili del matrimonio. \n Se vi sono figli minori il fondo dura fino al compimento della maggiore eta' dell'ultimo figlio. In tale caso il giudice puo' dettare, su istanza di chi vi abbia interesse, norme per l'amministrazione del fondo. \n Considerate le condizioni economiche dei genitori e dei figli ed ogni altra circostanza, il giudice puo' altresi' attribuire ai figli, in godimento o in proprieta', una quota dei beni del fondo. \n Se non vi sono figli, si applicano le disposizioni sullo scioglimento della comunione legale)).",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Accettazione del patrimonio familiare costituito da un terzo). \n \n La costituzione del patrimonio familiare per atto tra vivi, quando non e' fatta da uno dei coniugi, e' perfetta con l'accettazione del coniuge o dei coniugi contemplati nell'atto costitutivo. \n \n L'accettazione puo' essere fatta con atto pubblico posteriore. In questo caso la costituzione non e' perfetta se non nel momento in cui l'atto di accettazione e' notificato al costituente."
+ },
+ "172": {
+  "article": "172",
+  "title_it": "Riduzione",
+  "title_bn_old": "হ্রাস",
+  "repealed": true,
+  "text_it_vigente": "((ARTICOLO ABROGATO DALLA L. 19 MAGGIO 1975, N. 151))",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Riduzione). \n \n La costituzione dei beni in patrimonio familiare, fatta da un terzo, e' soggetta a riduzione se al tempo della morte del costituente si riconosce che i beni eccedono la porzione di cui il costituente poteva disporre secondo le norme stabilite in materia di successioni."
+ },
+ "173": {
+  "article": "173",
+  "title_it": "Amministrazione",
+  "title_bn_old": "ব্যবস্থাপনা",
+  "repealed": true,
+  "text_it_vigente": "((ARTICOLO ABROGATO DALLA L. 19 MAGGIO 1975, N. 151))",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Amministrazione). \n \n L'amministrazione dei beni che costituiscono il patrimonio familiare spetta al coniuge che ne ha la proprieta'. \n \n Se la proprieta' appartiene ad entrambi i coniugi ovvero a persona diversa da questi, l'amministrazione spetta al coniuge designato dal costituente o, in mancanza di designazione, al marito. \n \n Il coniuge, che amministra i beni di cui la proprieta' spetta ad altri, e' tenuto alle obbligazioni che sono a carico dell'usufruttuario."
+ }
+}

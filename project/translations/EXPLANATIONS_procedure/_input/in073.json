@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "692",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/93/elementi/0",
+   "title_it": "Assunzione di testimoni",
+   "text_it_current": "Chi ha fondato motivo di temere che siano per mancare uno o piu' testimoni, le cui deposizioni possono essere necessarie in una causa da proporre, puo' chiedere che ne sia ordinata l'audizione a futura memoria.",
+   "text_it_original": "Art. 692. \n (Assunzione di testimoni). \n \n Chi ha fondato motivo di temere che siano per mancare uno o piu' testimoni, le cui deposizioni possono essere necessarie in una causa da proporre, puo' chiedere che ne sia ordinata l'audizione a futura memoria.",
+   "text_bn": "ধারা ৬৯২। সাক্ষীদের আগাম সাক্ষ্যগ্রহণ\n\nভবিষ্যতে দায়ের করা হবে এমন মামলায় এক বা একাধিক সাক্ষীর জবানবন্দি প্রয়োজন হতে পারে এবং তাঁদের পরে আর পাওয়া যাবে না বলে আশঙ্কার যথার্থ কারণ থাকলে, সংশ্লিষ্ট ব্যক্তি ভবিষ্যতে ব্যবহারের জন্য এখনই তাঁদের সাক্ষ্যগ্রহণের আদেশ চাইতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "693",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/93/elementi/1",
+   "title_it": "Istanza",
+   "text_it_current": "L'istanza si propone con ricorso al giudice che sarebbe competente per la causa di merito.\nIn caso d'eccezionale urgenza, l'istanza puo' anche proporsi al tribunale del luogo in cui la prova deve essere assunta. (88) ((90))\nIl ricorso deve contenere l'indicazione dei motivi dell'urgenza e dei fatti sui quali debbono essere interrogati i testimoni, e l'esposizione sommaria delle domande o eccezioni alle quali la prova e' preordinata.",
+   "text_it_original": "Art. 693. \n (Istanza). \n \n L'istanza si propone con ricorso al giudice che sarebbe competente per la causa di merito. \n \n In caso d'eccezionale urgenza, l'istanza puo' anche proporsi al pretore del luogo in cui la prova deve essere assunta. \n \n Il ricorso deve contenere l'indicazione dei motivi dell'urgenza e dei fatti sui quali debbono essere interrogati i testimoni, e l'esposizione sommaria delle domande o eccezioni alle quali la prova e' preordinata.",
+   "text_bn": "ধারা ৬৯৩। আবেদন\n\nমূল বিরোধের বিচার যে বিচারকের এখতিয়ারে পড়ত, তাঁর কাছে আবেদনপত্র দাখিল করতে হবে।\n\nব্যতিক্রমী জরুরি পরিস্থিতিতে যে স্থানে প্রমাণ গ্রহণ করতে হবে সেখানকার প্রেতোরে বিচারকের কাছেও আবেদন করা যায়।\n\nআবেদনপত্রে জরুরি অবস্থার কারণ, যেসব ঘটনা সম্পর্কে সাক্ষীদের প্রশ্ন করা হবে সেগুলির বিবরণ এবং যে দাবি বা আপত্তির সমর্থনে প্রমাণ গ্রহণ চাওয়া হচ্ছে তার সংক্ষিপ্ত বিবরণ থাকতে হবে।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "694",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/93/elementi/2",
+   "title_it": "Ordine di comparizione",
+   "text_it_current": "Il presidente del tribunale o il conciliatore fissa, con decreto, l'udienza di comparizione e stabilisce il termine perentorio per la notificazione del decreto. (88) ((90))",
+   "text_it_original": "Art. 694. \n (Ordine di comparizione). \n \n Il presidente del tribunale, il pretore o il conciliatore fissa, con decreto, l'udienza di comparizione e stabilisce il termine perentorio per la notificazione del decreto.",
+   "text_bn": "ধারা ৬৯৪। হাজিরার আদেশ\n\nট্রাইব্যুনালের সভাপতি, প্রেতোরে বিচারক বা মীমাংসা বিচারক ডিক্রির মাধ্যমে হাজিরার দিন ধার্য করবেন এবং ডিক্রিটি আনুষ্ঠানিকভাবে জানানোর বাধ্যতামূলক সময়সীমা নির্ধারণ করবেন।",
+   "update_notes_it": "-----------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "695",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/93/elementi/3",
+   "title_it": "Ammissione del mezzo di prova",
+   "text_it_current": "Il presidente del tribunale o il conciliatore, assunte, quando occorre, sommarie informazioni, provvede con ordinanza non impugnabile e, se ammette l'esame testimoniale, fissa l'udienza per l'assunzione e designa il giudice che deve procedervi. (88) (90) (123) ((175))",
+   "text_it_original": "Art. 695. \n (Ammissione del mezzo di prova). \n \n Il presidente del tribunale, il pretore o il conciliatore, assunte, quando occorre, sommarie informazioni, provvede con ordinanza non impugnabile e, se ammette l'esame testimoniale, fissa l'udienza per l'assunzione e designa il giudice che deve procedervi.",
+   "text_bn": "ধারা ৬৯৫। প্রমাণ গ্রহণের অনুমোদন\n\nট্রাইব্যুনালের সভাপতি, প্রেতোরে বিচারক বা মীমাংসা বিচারক প্রয়োজনে সংক্ষিপ্তভাবে তথ্য সংগ্রহ করে এমন আদেশ দেবেন যা চ্যালেঞ্জ করা যায় না। সাক্ষীদের জিজ্ঞাসাবাদের অনুমতি দিলে তিনি সাক্ষ্যগ্রহণের দিন ধার্য করবেন এবং যে বিচারক সাক্ষ্য নেবেন তাঁকে নির্দিষ্ট করবেন।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n-------------\nAGGIORNAMENTO (123)\nLa Corte Costituzionale, con sentenza 7-16 maggio 2008, n. 144 (in G.U. 1a s.s. 21/5/2008, n. 22), ha dichiarato \"l'illegittimita' costituzionale degli articoli 669-quaterdecies e 695 del codice di procedura civile, nella parte in cui non prevedono la reclamabilita' del provvedimento di rigetto dell'istanza per l'assunzione preventiva dei mezzi di prova di cui agli articoli 692 e 696 dello stesso codice.\"\n---------------\nAGGIORNAMENTO (175)\nLa Corte Costituzionale, con sentenza 24 ottobre - 10 novembre 2023 n. 202 (in G.U. 1a s.s. 15/11/2023, n. 46), ha dichiarato \"l'illegittimita' costituzionale degli artt. 669-quaterdecies e 695 del codice di procedura civile, nella parte in cui non consentono di proporre il reclamo, previsto dall'art. 669-terdecies cod. proc. civ., avverso il provvedimento che rigetta il ricorso per la nomina del consulente tecnico preventivo ai fini della composizione della lite, di cui all'art. 696-bis del medesimo codice\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "696",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/93/elementi/4",
+   "title_it": "Accertamento tecnico e ispezione giudiziale",
+   "text_it_current": "Chi ha urgenza di far verificare, prima del giudizio, lo stato di luoghi o la qualita' o la condizione di cose, puo' chiedere, a norma degli articoli 692 e seguenti, che sia disposto un accertamento tecnico o un'ispezione giudiziale. L'accertamento tecnico e l'ispezione giudiziale, se ne ricorre l'urgenza, possono essere disposti anche sulla persona dell'istante e, se questa vi consente, sulla persona nei cui confronti l'istanza e' proposta. (56) (81) (113a) (115) (116)\nL'accertamento tecnico di cui al primo comma puo' comprendere anche valutazioni in ordine alle cause e ai danni relativi all'oggetto della verifica. (113a) (115) (116)\nIl presidente del tribunale o il conciliatore provvede nelle forme stabilite negli articoli 694 e 695, in quanto applicabili, nomina il consulente tecnico e fissa la data dell'inizio delle operazioni. (88) (90)\n((Il conferimento dell'incarico al consulente o, se successivo, il giuramento di quest'ultimo determina la sospensione del procedimento fino al deposito della consulenza tecnica di ufficio e, comunque, per un periodo non superiore a sei mesi. La sospensione non impedisce l'espletamento della consulenza.))\n((182)).\n((Il procedimento e' definito con il deposito della consulenza tecnica di ufficio e il giudice provvede successivamente alla liquidazione dell'onorario e delle spese dell'ausiliario.))\n((182)).",
+   "text_it_original": "Art. 696. \n (Accertamento tecnico e ispezione giudiziale). \n \n Chi ha urgenza di far verificare, prima del giudizio, lo stato di luoghi o la qualita' o la condizione di cose, puo' chiedere, a norma degli articoli 692 e seguenti, che sia disposto un accertamento tecnico o un'ispezione giudiziale. \n \n Il presidente del tribunale, il pretore o il conciliatore provvede nelle forme stabilite negli articoli 694 e 695, in quanto applicabili, nomina il consulente tecnico e fissa la data dell'inizio delle operazioni.",
+   "text_bn": "ধারা ৬৯৬। কারিগরি পরীক্ষা ও বিচারিক পরিদর্শন\n\nবিচার শুরুর আগে কোনো স্থানের অবস্থা বা সামগ্রীর গুণ বা অবস্থা জরুরিভাবে যাচাই করানো প্রয়োজন হলে সংশ্লিষ্ট ব্যক্তি ৬৯২ ও পরবর্তী ধারাগুলি অনুযায়ী কারিগরি পরীক্ষা বা বিচারিক পরিদর্শনের আদেশ চাইতে পারেন।\n\nট্রাইব্যুনালের সভাপতি, প্রেতোরে বিচারক বা মীমাংসা বিচারক প্রযোজ্য পরিসরে ৬৯৪ ও ৬৯৫ ধারার পদ্ধতিতে সিদ্ধান্ত দেবেন, কারিগরি বিশেষজ্ঞ নিয়োগ করবেন এবং কাজ শুরুর তারিখ নির্ধারণ করবেন।",
+   "update_notes_it": "nte\".\n--------------\nAGGIORNAMENTO (81)\nLa Corte Costituzionale con sentenza 10-19 luglio 1996, n. 257 (in G.U. 1a s.s. 24/7/1996, n. 30) ha dichiarato \"l'illegittimita' costituzionale dell'art. 696, primo comma, del codice di procedura civile, nella parte in cui non prevede che il giudice possa disporre accertamento tecnico o ispezione giudiziale anche sulla persona nei cui confronti l'istanza e' proposta, dopo averne acquisito il consenso\".\n-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n----------------\nAGGIORNAMENTO (113a)\nIl D.L. 14 marzo 2005, n. 35 convertito con modificazioni dalla L. 14 maggio 2005, n. 80 come modificato dal D.L. 30 giugno 2005, n. 115 convertito con modificazioni dalla L. 17 agosto 2005, n. 168 ha disposto (con l'art. 2, comma 3-quater) che le presenti modifiche decorrono dal 1° gennaio 2006.\nHa inoltre disposto (con l'art. 2, comma 3-quinquies) che \"Le disposizioni di cui ai commi 3, lettere b-bis), b-ter), c-bis), c-ter), e-bis) ed e-ter), 3-bis e 3-ter non si applicano ai giudizi civili pendenti alla data del 1° gennaio 2006.\"\n----------------\nAGGIORNAMENTO (115)\nIl D.L. 14 marzo 2005, n. 35 convertito con modificazioni dalla L. 14 maggio 2005, n. 80 come modificato dalla L. 28 dicembre 2005, n. 263 ha disposto (con l'art. 2, comma 3-quinquies) che \"Le disposizioni di cui ai commi 3, lettere b-bis), b-ter), c-bis), c-ter), c-quater), c-quinquies), e-bis) ed e-ter), 3-bis, e 3-ter, lettera a), entrano in vigore il 1° gennaio 2006 e si applicano ai procedimenti instaurati successivamente a tale data di entrata in vigore.\"\n--------------\nAGGIORNAMENTO (116)\nIl D.L. 14 marzo 2005, n. 35 convertito con modificazioni dalla L. 14 maggio 2005, n. 80 come modificato dal D.L. 30 dicembre 2005, n. 273 convertito con modificazioni dalla L. 23 febbraio 2006, n. 51 ha disposto (con l'art. 2, comma 3-quinquies) che \"Le disposizioni di cui ai commi 3, lettere b-bis), b-ter), c-bis), c-ter), c-quater), c-quinquies), e-bis) ed e-ter), 3-bis, e 3-ter, lettera a), entrano in vigore il 1° marzo 2006 e si applicano ai procedimenti instaurati successivamente a tale data di entrata in vigore.\"\n--------------\nAGGIORNAMENTO (182)\nIl D.L. 19 febbraio 2026, n. 19, ha disposto (con l'art. 17, comma 4) che \"Le disposizioni di cui al comma 3 si applicano anche ai procedimenti pendenti nei quali, alla data di entrata in vigore del presente decreto, non e' stata depositata la consulenza tecnica di ufficio o, nel caso previsto dall'articolo 696-bis, secondo comma, del codice di procedura civile, non e' stato depositato il processo verbale della conciliazione\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "697",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/93/elementi/5",
+   "title_it": "Provvedimenti in caso di eccezionale urgenza",
+   "text_it_current": "In caso d'eccezionale urgenza, il presidente del tribunale o il conciliatore puo' pronunciare i provvedimenti indicati negli articoli 694 e 695 con decreto, dispensando il ricorrente dalla notificazione alle altre parti; in tal caso puo' nominare un procuratore, che intervenga per le parti non presenti all'assunzione della prova. (88) ((90))\nNon oltre il giorno successivo, a cura del cancelliere, deve essere fatta notificazione immediata del decreto alle parti non presenti all'assunzione.",
+   "text_it_original": "Art. 697. \n (Provvedimenti in caso di eccezionale urgenza). \n \n In caso d'eccezionale urgenza, il presidente del tribunale, il pretore o il conciliatore puo' pronunciare i provvedimenti indicati negli articoli 694 e 695 con decreto, dispensando il ricorrente dalla notificazione alle altre parti; in tal caso puo' nominare un procuratore, che intervenga per le parti non presenti all'assunzione della prova. \n \n Non oltre il giorno successivo, a cura del cancelliere, deve essere fatta notificazione immediata del decreto alle parti non presenti all'assunzione.",
+   "text_bn": "ধারা ৬৯৭। ব্যতিক্রমী জরুরি পরিস্থিতিতে ব্যবস্থা\n\nব্যতিক্রমী জরুরি পরিস্থিতিতে ট্রাইব্যুনালের সভাপতি, প্রেতোরে বিচারক বা মীমাংসা বিচারক ডিক্রির মাধ্যমে ৬৯৪ ও ৬৯৫ ধারায় উল্লিখিত ব্যবস্থা নিতে পারেন এবং আবেদনকারীকে অন্য পক্ষদের আনুষ্ঠানিক নোটিশ দেওয়া থেকে অব্যাহতি দিতে পারেন। সে ক্ষেত্রে প্রমাণ গ্রহণের সময় অনুপস্থিত পক্ষদের হয়ে অংশ নেওয়ার জন্য তিনি একজন মামলা-প্রতিনিধি নিয়োগ করতে পারেন।\n\nআদালতের রেজিস্ট্রারের ব্যবস্থাপনায় প্রমাণ গ্রহণের সময় অনুপস্থিত পক্ষদের ডিক্রিটি অবিলম্বে আনুষ্ঠানিকভাবে জানাতে হবে, সর্বোচ্চ পরের দিনের মধ্যে।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "698",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/93/elementi/6",
+   "title_it": "Assunzione ed efficacia delle prove preventive",
+   "text_it_current": "Nell'assunzione preventiva dei mezzi di prova si applicano, in quanto possibile, gli articoli 191 e seguenti.\nL'assunzione preventiva dei mezzi di prova non pregiudica le questioni relative alla loro ammissibilita' e rilevanza, ne' impedisce la loro rinnovazione nel giudizio di merito.\nI processi verbali delle prove non possono essere prodotti, ne' richiamati, ne' riprodotti in copia nel giudizio di merito, prima che i mezzi di prova siano stati dichiarati ammissibili nel giudizio stesso.",
+   "text_it_original": "Art. 698. \n (Assunzione ed efficacia delle prove preventive). \n \n Nell'assunzione preventiva dei mezzi di prova si applicano, in quanto possibile, gli articoli 191 e seguenti. \n \n L'assunzione preventiva dei mezzi di prova non pregiudica le questioni relative alla loro ammissibilita' e rilevanza, ne' impedisce la loro rinnovazione nel giudizio di merito. \n \n I processi verbali delle prove non possono essere prodotti, ne' richiamati, ne' riprodotti in copia nel giudizio di merito, prima che i mezzi di prova siano stati dichiarati ammissibili nel giudizio stesso.",
+   "text_bn": "ধারা ৬৯৮। আগাম প্রমাণ গ্রহণ ও তার কার্যকারিতা\n\nআগাম প্রমাণ গ্রহণে যতদূর সম্ভব ১৯১ ও পরবর্তী ধারাগুলি প্রযোজ্য।\n\nআগাম প্রমাণ গ্রহণের ফলে সেই প্রমাণের গ্রহণযোগ্যতা বা প্রাসঙ্গিকতার প্রশ্নের আগাম নিষ্পত্তি হয় না এবং মূল বিরোধের বিচারে পুনরায় সেই প্রমাণ গ্রহণেও বাধা হয় না।\n\nমূল বিরোধের বিচারেই সংশ্লিষ্ট প্রমাণ গ্রহণযোগ্য ঘোষিত হওয়ার আগে সেই প্রমাণ গ্রহণের কার্যবিবরণী সেখানে দাখিল করা, তার উল্লেখ করা বা তার অনুলিপি উপস্থাপন করা যাবে না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "699",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/93/elementi/7",
+   "title_it": "Istruzione preventiva in corso di causa",
+   "text_it_current": "L'istanza di istruzione preventiva puo' anche essere proposta in corso di causa e durante l'interruzione o la sospensione del giudizio.\nIl giudice provvede con ordinanza.",
+   "text_it_original": "Art. 699. \n (Istruzione preventiva in corso di causa). \n \n L'istanza di istruzione preventiva puo' anche essere proposta in corso di causa e durante l'interruzione o la sospensione del giudizio. \n \n Il giudice provvede con ordinanza.",
+   "text_bn": "ধারা ৬৯৯। মামলা চলাকালে আগাম প্রমাণ গ্রহণ\n\nমামলা চলাকালেও আগাম প্রমাণ গ্রহণের আবেদন করা যায়। বিচারকার্যে ছেদ পড়লে বা তা স্থগিত থাকলেও আবেদন করা যায়।\n\nবিচারক আদেশের মাধ্যমে সিদ্ধান্ত দেবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "700",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/94/elementi/0",
+   "title_it": "Condizioni per la concessione",
+   "text_it_current": "Fuori dei casi regolati nelle precedenti sezioni di questo capo, chi ha fondato motivo di temere che durante il tempo occorrente per far valere il suo diritto in via ordinaria, questo sia minacciato da un pregiudizio imminente e irreparabile, puo' chiedere con ricorso al giudice i provvedimenti d'urgenza, che appaiono, secondo le circostanze, piu' idonei ad assicurare provvisoriamente gli effetti della decisione sul merito.",
+   "text_it_original": "Art. 700. \n (Condizioni per la concessione). \n \n Fuori dei casi regolati nelle precedenti sezioni di questo capo, chi ha fondato motivo di temere che durante il tempo occorrente per far valere il suo diritto in via ordinaria, questo sia minacciato da un pregiudizio imminente e irreparabile, puo' chiedere con ricorso al giudice i provvedimenti d'urgenza, che appaiono, secondo le circostanze, piu' idonei ad assicurare provvisoriamente gli effetti della decisione sul merito.",
+   "text_bn": "ধারা ৭০০। জরুরি প্রতিকার মঞ্জুরের শর্ত\n\nএই অধ্যায়ের পূর্ববর্তী বিভাগগুলিতে নিয়ন্ত্রিত ক্ষেত্রগুলি ছাড়া, সাধারণ বিচারপদ্ধতিতে নিজের অধিকার কার্যকর করতে যতটা সময় লাগবে, সেই সময়ে আসন্ন ও অপূরণীয় ক্ষতির আশঙ্কায় অধিকারটি বিপন্ন হবে বলে আশঙ্কা করার যথার্থ কারণ যাঁর আছে, তিনি বিচারকের কাছে আবেদনপত্র দিয়ে জরুরি ব্যবস্থা চাইতে পারেন। পরিস্থিতি অনুসারে মূল বিরোধের সিদ্ধান্তের ফল সাময়িকভাবে সুরক্ষিত রাখার জন্য যে ব্যবস্থা সবচেয়ে উপযুক্ত বলে প্রতীয়মান হয়, সেই ব্যবস্থা চাওয়া যায়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "701",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/94/elementi/1",
+   "title_it": "Competenza",
+   "text_it_current": "ARTICOLO ABROGATO DALLA L. 26 NOVEMBRE 1990, N. 353 (67) ((72))",
+   "text_it_original": "Art. 701. \n (Competenza). \n E' competente a pronunciare sulla domanda il pretore del luogo in cui l'istante teme che stia per verificarsi il fatto dannoso, oppure il giudice istruttore quando vi e' causa pendente per il merito.",
+   "text_bn": "ধারা ৭০১। এখতিয়ার\n\nআবেদনকারীর আশঙ্কা অনুযায়ী যে স্থানে ক্ষতিকর ঘটনাটি ঘটতে চলেছে, সেখানকার প্রেতোরে বিচারকের আবেদন নিষ্পত্তির এখতিয়ার আছে। মূল বিরোধের মামলা বিচারাধীন থাকলে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের সেই এখতিয়ার আছে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (67)\nLa L. 26 novembre 1990, n. 353, come modificata dalla L. 4 dicembre 1992, n. 477, ha disposto (con l'art. 92, comma 1) che \"Ai giudizi pendenti a tale data si applicano, fino al 2 gennaio 1994, le disposizioni anteriormente vigenti.\"\n---------------\nAGGIORNAMENTO (72)\nLa L. 26 novembre 1990, n. 353, come modificata dal D.L. 7 ottobre 1994, n. 571, convertito con modificazioni dalla L. 6 dicembre 1994, n. 673, ha disposto (con l'art. 92, comma 1) che \"Ai giudizi pendenti a tale data si applicano, fino al 30 aprile 1995, le disposizioni anteriormente vigenti.\"",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

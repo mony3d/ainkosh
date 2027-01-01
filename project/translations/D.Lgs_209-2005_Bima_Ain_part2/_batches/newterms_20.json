@@ -1,0 +1,82 @@
+[
+ {
+  "it": "richiamo",
+  "bn": "সতর্কীকরণ",
+  "note": "লিখিত ভর্ৎসনা, হালকা ত্রুটির শাস্তি"
+ },
+ {
+  "it": "censura",
+  "bn": "তিরস্কার",
+  "note": "গুরুতর ঘটনার শৃঙ্খলামূলক শাস্তি"
+ },
+ {
+  "it": "prodotto di investimento assicurativo (IBIP)",
+  "bn": "বীমাভিত্তিক বিনিয়োগ পণ্য",
+  "note": "যেমন ইউনিট-লিংকড জীবনবীমা"
+ },
+ {
+  "it": "fatturato (complessivo annuo)",
+  "bn": "(মোট বার্ষিক) টার্নওভার",
+  "note": "৩২৫-bis ধারায় সংজ্ঞা"
+ },
+ {
+  "it": "provvedimenti interdittivi e cautelari",
+  "bn": "নিষেধাজ্ঞামূলক ও সতর্কতামূলক ব্যবস্থা",
+  "note": "১৮৪ ধারা"
+ },
+ {
+  "it": "dichiarazione pubblica",
+  "bn": "প্রকাশ্য ঘোষণা",
+  "note": "দায়ীর নাম ও লঙ্ঘন প্রকাশ"
+ },
+ {
+  "it": "interdizione (dallo svolgimento di funzioni)",
+  "bn": "(পদে) কাজের নিষেধাজ্ঞা",
+  "note": "আনুষঙ্গিক শাস্তি"
+ },
+ {
+  "it": "sanzione amministrativa accessoria",
+  "bn": "আনুষঙ্গিক প্রশাসনিক শাস্তি",
+  "note": "নতুন পরিভাষা"
+ },
+ {
+  "it": "fornitori terzi di servizi TIC",
+  "bn": "তৃতীয় পক্ষের আইসিটি সেবাদাতা",
+  "note": "DORA প্রবিধান"
+ },
+ {
+  "it": "società di intermediazione",
+  "bn": "মধ্যস্থতাকারী কোম্পানি",
+  "note": "কোম্পানি আকারে বীমা মধ্যস্থতাকারী"
+ },
+ {
+  "it": "testo unico dell'intermediazione finanziaria (TUF)",
+  "bn": "আর্থিক মধ্যস্থতা সমন্বিত আইন (TUF)",
+  "note": "D.Lgs. 58/1998"
+ },
+ {
+  "it": "mutue assicuratrici",
+  "bn": "পারস্পরিক বীমা সমিতি",
+  "note": "নতুন পরিভাষা"
+ },
+ {
+  "it": "imprese locali",
+  "bn": "স্থানীয় বীমা প্রতিষ্ঠান",
+  "note": "চতুর্থ খণ্ড, প্রথম অধ্যায়"
+ },
+ {
+  "it": "Stati terzi",
+  "bn": "তৃতীয় দেশ",
+  "note": "ইউরোপীয় ইউনিয়নের বাইরের দেশ"
+ },
+ {
+  "it": "rilevanza della violazione",
+  "bn": "লঙ্ঘনের গুরুত্ব (উল্লেখযোগ্যতা)",
+  "note": "নতুন পরিভাষা"
+ },
+ {
+  "it": "aventi diritto a prestazioni assicurative",
+  "bn": "বীমা-সুবিধার অধিকারী",
+  "note": "নির্দেশনায় প্রস্তাবিত"
+ }
+]

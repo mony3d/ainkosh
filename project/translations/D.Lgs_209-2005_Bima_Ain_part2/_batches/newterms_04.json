@@ -1,0 +1,87 @@
+[
+ {
+  "it": "stato di insolvenza / insolvenza",
+  "bn": "অপরিশোধ্যতা (ঋণ শোধে অক্ষমতা)",
+  "note": "'fallimento' = দেউলিয়া থেকে আলাদা রাখতে"
+ },
+ {
+  "it": "codice della crisi e dell'insolvenza (D.Lgs. 14/2019)",
+  "bn": "সংকট ও অপরিশোধ্যতা বিধি",
+  "note": "২০১৯ সালের নতুন দেউলিয়া-আইন"
+ },
+ {
+  "it": "centro degli interessi principali",
+  "bn": "প্রধান স্বার্থকেন্দ্র",
+  "note": "কোম্পানি আসলে যেখান থেকে চলে"
+ },
+ {
+  "it": "pubblico ministero",
+  "bn": "সরকারি কৌঁসুলি (পাবলিক প্রসিকিউটর)",
+  "note": ""
+ },
+ {
+  "it": "camera di consiglio",
+  "bn": "রুদ্ধদ্বার শুনানি",
+  "note": ""
+ },
+ {
+  "it": "esecuzione forzata",
+  "bn": "বলপূর্বক আদায় (জবরদস্তিমূলক কার্যকরকরণ)",
+  "note": "জব্দ ইত্যাদি"
+ },
+ {
+  "it": "atto/misura cautelare",
+  "bn": "সতর্কতামূলক ব্যবস্থা",
+  "note": ""
+ },
+ {
+  "it": "insinuazione al passivo",
+  "bn": "দায়-তালিকায় অন্তর্ভুক্তির আবেদন",
+  "note": ""
+ },
+ {
+  "it": "raccomandata con avviso di ricevimento",
+  "bn": "প্রাপ্তিস্বীকারসহ নিবন্ধিত ডাক (রাক্কোমান্দাতা A/R)",
+  "note": ""
+ },
+ {
+  "it": "cancelleria del tribunale",
+  "bn": "আদালতের রেজিস্ট্রি অফিস (কানচেল্লেরিয়া)",
+  "note": ""
+ },
+ {
+  "it": "privilegio",
+  "bn": "অগ্রাধিকার স্বত্ব",
+  "note": ""
+ },
+ {
+  "it": "ordine di prelazione",
+  "bn": "অগ্রাধিকারের ক্রম",
+  "note": ""
+ },
+ {
+  "it": "Gazzetta Ufficiale",
+  "bn": "সরকারি গেজেট (গাজেত্তা উফিচালে)",
+  "note": ""
+ },
+ {
+  "it": "inventario",
+  "bn": "সম্পদ-তালিকা (ইনভেন্টরি)",
+  "note": ""
+ },
+ {
+  "it": "processo verbale",
+  "bn": "কার্যবিবরণী",
+  "note": ""
+ },
+ {
+  "it": "azione (sociale) di responsabilità",
+  "bn": "(কোম্পানির) দায়বদ্ধতার মামলা",
+  "note": ""
+ },
+ {
+  "it": "direzione e coordinamento",
+  "bn": "পরিচালনা ও সমন্বয়",
+  "note": "গ্রুপের মূল কোম্পানির নিয়ন্ত্রণ"
+ }
+]

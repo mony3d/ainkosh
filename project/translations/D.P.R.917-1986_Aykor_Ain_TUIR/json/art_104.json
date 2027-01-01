@@ -1,0 +1,80 @@
+{
+ "id": "IT-DPR-917-1986-ART-104",
+ "law_urn": "urn:nir:presidente.repubblica:decreto:1986-12-22;917",
+ "law_short": "D.P.R. 917/1986",
+ "law_name_it": "Testo unico delle imposte sui redditi",
+ "law_name_bn": "আয়কর সমন্বিত আইন (TUIR)",
+ "eId": "art_104",
+ "article": "104",
+ "title_it": "Ammortamento finanziario dei beni gratuitamente devolvibili",
+ "title_bn": "বিনামূল্যে ফেরতযোগ্য সম্পদের আর্থিক অবচয়",
+ "text_it": "1.\n Per i beni gratuitamente devolvibili alla scadenza di una concessione e' consentita, in luogo dell'ammortamento di cui agli articoli 102 e 103, la deduzione di quote costanti di ammortamento finanziario.\n2.\n La quota di ammortamento finanziario deducibile e' determinata dividendo il costo dei beni, diminuito degli eventuali contributi del concedente, per il numero degli anni di durata della concessione, considerando tali anche le frazioni. In caso di modifica della durata della concessione, la quota deducibile e' proporzionalmente ridotta o aumentata a partire dall'esercizio in cui la modifica e' stata convenuta.\n3.\n In caso di incremento o di decremento del costo dei beni, per effetto di sostituzione a costi superiori o inferiori, di ampliamenti, ammodernamenti o trasformazioni, di perdite e di ogni altra causa, la quota di ammortamento finanziario deducibile e' rispettivamente aumentata o diminuita, a partire dall'esercizio in cui si e' verificato l'incremento o il decremento, in misura pari al relativo ammontare diviso per il numero dei residui anni di durata della concessione.\n4.\n Per le concessioni relative alla costruzione e all'esercizio di opere pubbliche sono ammesse in deduzione quote di ammortamento finanziario differenziate da calcolare sull'investimento complessivo realizzato. Le quote di ammortamento sono determinate nei singoli casi ((...)) in rapporto proporzionale alle quote previste nel piano economico-finanziario della concessione, includendo nel costo ammortizzabile gli interessi passivi anche in deroga alle disposizioni del comma 1 dell'articolo 110. (115)",
+ "text_bn": "১. ইজারা (কনচেস্সিওনে)-র মেয়াদ শেষে বিনামূল্যে ফেরত দিতে হবে এমন সম্পদের ক্ষেত্রে ১০২ ও ১০৩ ধারার অবচয়ের বদলে আর্থিক অবচয়ের সমান কিস্তি বাদ দেওয়ার অনুমতি আছে।\n২. বাদযোগ্য আর্থিক অবচয়ের কিস্তি নির্ধারিত হয় সম্পদের খরচ থেকে ইজারাদাতার দেওয়া অনুদান (যদি থাকে) বাদ দিয়ে, তাকে ইজারার মেয়াদের বছর-সংখ্যা দিয়ে ভাগ করে — বছরের ভগ্নাংশকেও বছর হিসেবে ধরে। ইজারার মেয়াদ বদলালে, যে হিসাব-বছরে পরিবর্তনে সম্মতি হয়েছে সেই বছর থেকে বাদযোগ্য কিস্তি আনুপাতিক হারে কমে বা বাড়ে।\n৩. বেশি বা কম খরচে প্রতিস্থাপন, সম্প্রসারণ, আধুনিকীকরণ বা রূপান্তর, লোকসান বা অন্য যেকোনো কারণে সম্পদের খরচ বাড়লে বা কমলে, বাদযোগ্য আর্থিক অবচয়ের কিস্তি যথাক্রমে বাড়ে বা কমে — যে হিসাব-বছরে বৃদ্ধি বা হ্রাস ঘটেছে সেই বছর থেকে — সংশ্লিষ্ট পরিমাণকে ইজারার অবশিষ্ট বছর-সংখ্যা দিয়ে ভাগ করে যা আসে তত।\n৪. সরকারি নির্মাণকাজ (opere pubbliche) তৈরি ও পরিচালনার ইজারার ক্ষেত্রে, মোট বিনিয়োগের ওপর হিসাব করা ভিন্ন ভিন্ন আর্থিক অবচয়ের কিস্তি বাদ দেওয়ার অনুমতি আছে। অবচয়ের কিস্তি প্রতিটি ক্ষেত্রে আলাদাভাবে নির্ধারিত হয়, ইজারার অর্থনৈতিক-আর্থিক পরিকল্পনায় নির্ধারিত কিস্তির অনুপাতে, এবং অবচয়যোগ্য খরচের মধ্যে পরিশোধিত সুদও ধরা হয় — ১১০ ধারার ১ উপধারার বিধানের ব্যতিক্রম হিসেবেও।",
+ "summary_bn": "সরকারি ইজারায় পাওয়া কাজে (যেমন হাইওয়ে, পার্কিং, ক্যান্টিন) ব্যবসা যে সম্পদ বানায় আর মেয়াদ শেষে বিনামূল্যে সরকারকে ফেরত দিতে হয়, তার খরচ ইজারার বছর-সংখ্যা দিয়ে সমান ভাগে প্রতি বছর বাদ দেওয়া যায়।",
+ "explanation_bn": "এটা কী?\nকখনো সরকার বা পৌরসভা কোনো কোম্পানিকে কয়েক বছরের জন্য একটা কাজ চালানোর অধিকার দেয় — যেমন হাইওয়ে, পার্কিং, পার্কের ক্যাফে, স্কুল-ক্যান্টিন। এটাকে বলে ইজারা (কনচেস্সিওনে)। অনেক সময় চুক্তি থাকে: কোম্পানি যা বানাবে, মেয়াদ শেষে তা বিনামূল্যে সরকারকে দিয়ে দিতে হবে। তখন কোম্পানি সেই খরচ ইজারার বছর দিয়ে সমান ভাগ করে প্রতি বছর বাদ দিতে পারে — এটাকে বলে আর্থিক অবচয়। যেমন ৯০.০০০ ইউরো খরচ, ইজারা ৯ বছর → বছরে ১০.০০০ ইউরো।\nমেয়াদ বদলালে বা খরচ বাড়লে-কমলে ভাগের অঙ্কও বদলায়। বড় সরকারি নির্মাণের ইজারায় (৪ উপধারা) কিস্তি চুক্তির আর্থিক পরিকল্পনা অনুযায়ী হয়, ঋণের সুদও খরচে ঢোকে।\nকেন এল? কারণ এই সম্পদ কোম্পানি চিরকাল রাখবে না — মেয়াদ শেষে হারাবে; তাই খরচটা মেয়াদের মধ্যেই পুরো উসুল হওয়া ন্যায্য।\nকার জন্য? সত্যি বলতে, সাধারণ চাকরিজীবী বা ছোট দোকানদারের জন্য এটা প্রায় খাটে না। তবে কোনো প্রবাসী যদি পৌরসভার ইজারায় কিওস্ক, বাজারের স্থায়ী দোকান বা পার্কের ক্যাফে চালান এবং চুক্তিতে লেখা থাকে মেয়াদ শেষে সব নির্মাণ পৌরসভার হবে — তখন commercialista-কে চুক্তি দেখিয়ে জিজ্ঞেস করুন এই নিয়ম আপনার জন্য খাটে কিনা। regime forfettario-তে থাকলে খাটে না।",
+ "problem_bn": "মেয়াদ শেষে বিনামূল্যে সরকারকে ফেরত দিতে হবে এমন সম্পদের খরচ ইজারার মেয়াদের মধ্যেই পুরো বাদ দেওয়ার ন্যায্য পদ্ধতি দেয়।",
+ "applies_to_bn": "সরকারি বা পৌর ইজারার (কনচেস্সিওনে) অধীনে কাজ চালানো প্রতিষ্ঠান, যাদের মেয়াদ শেষে সম্পদ বিনামূল্যে ফেরত দিতে হয়; ৪ উপধারা সরকারি নির্মাণকাজের ইজারাদারদের জন্য। সাধারণ মানুষের জন্য খুব কমই খাটে।",
+ "consequences_bn": "সঠিকভাবে হিসাব হলে খরচ ইজারার মেয়াদে সমান ভাগে বাদ যায়। মেয়াদ বা খরচ বদলের পর কিস্তি সমন্বয় না করলে বা বেশি বাদ দিলে অতিরিক্ত অংশ বাতিল হয়ে বাকি কর, সুদ ও জরিমানা আসে।",
+ "what_to_do_bn": [
+  "ইজারা চুক্তিতে মেয়াদ এবং মেয়াদ শেষে সম্পদ বিনামূল্যে ফেরতের শর্ত আছে কিনা দেখুন।",
+  "চুক্তি, ইজারাদাতার অনুদানের কাগজ ও নির্মাণ খরচের চালান commercialista-কে দিন।",
+  "মেয়াদ বাড়ানো/কমানোর লিখিত সম্মতির তারিখ রাখুন — কিস্তি সেই বছর থেকে বদলায়।",
+  "সাবধান: বাজেট আইন (লেজ্জে দি বিলানচো) প্রায় প্রতি বছর ব্যবসার কর-নিয়ম বদলায়; চলতি বছরের নিয়ম commercialista বা CAF-এ যাচাই করুন।"
+ ],
+ "case_against_you_bn": [
+  "চিঠিটা ভালো করে পড়ুন: এটা কি avviso bonario / comunicazione di irregolarità (৩৬-bis/৩৬-ter যাচাই), নাকি avviso di accertamento (কর পুনর্নির্ধারণ নোটিশ), নাকি Agenzia Entrate-Riscossione-এর cartella di pagamento — কোন খরচ বা বাদ (deduzione) বাতিল করেছে আর কত টাকা দাবি করেছে, তা দাগ দিয়ে রাখুন।",
+  "খামের তারিখ (বা PEC পাওয়ার তারিখ) লিখে রাখুন; avviso di accertamento বা cartella-র বিরুদ্ধে Corte di giustizia tributaria di primo grado-তে মামলা (ricorso) করার সাধারণ সময়সীমা নোটিশ পাওয়ার দিন থেকে ৬০ দিন।",
+  "সঙ্গে সঙ্গে আপনার commercialista (হিসাবরক্ষক) বা কর সহায়তা কেন্দ্র (CAF)-এ যান; হিসাবের খাতা, আর্থিক বিবরণী, চালান (fattura), ব্যাংক স্টেটমেন্ট সব নিয়ে যান।",
+  "অফিস আর্থিক অবচয় বাতিল করলে ইজারা চুক্তি, ফেরতের শর্ত, মেয়াদ ও অনুদানের হিসাব দেখিয়ে ভাগের অঙ্ক প্রমাণ করুন।",
+  "ভুল অফিসের দিক থেকে হলে, কাগজ দেখিয়ে autotutela (অফিসকে নিজের ভুল শুধরাতে লিখিত আবেদন) করুন; এতে ৬০ দিনের সময়সীমা থামে না, তাই সময়মতো ricorso-র প্রস্তুতিও রাখুন।",
+  "ভুল আপনার হলে ravvedimento operoso (নিজে থেকে কম জরিমানায় ঠিক করা) বা accertamento con adesione (অফিসের সঙ্গে আলোচনা করে মীমাংসা)-র কথা commercialista-কে জিজ্ঞেস করুন; টাকা একবারে না পারলে rateizzazione (কিস্তি) চাইতে পারেন।",
+  "আয় কম হলে patrocinio a spese dello Stato (সরকারি খরচে আইনজীবী) পাওয়া যায় কিনা কর আদালতের সংশ্লিষ্ট অফিসে জিজ্ঞেস করুন।",
+  "যা করবেন না: চিঠি ফেলে রাখবেন না, পেছনের তারিখ দিয়ে নতুন কাগজ বানাবেন না, অফিসে মুখে মুখে ঝগড়া করবেন না — সবকিছু লিখিত ও প্রমাণসহ দিন।"
+ ],
+ "bring_case_bn": [
+  "ইজারাদাতা (পৌরসভা ইত্যাদি) চুক্তি ভাঙলে বা মেয়াদ একতরফা কমালে এটা প্রশাসনিক/দেওয়ানি বিরোধ — আইনজীবীর মাধ্যমে TAR বা দেওয়ানি আদালতে যেতে হয়; সময়সীমা আইনজীবীর কাছে নিশ্চিত হন।",
+  "নিজের ভুলে বেশি কর দিয়ে ফেললে (যেমন বাদযোগ্য খরচ বাদ দিতে ভুলে গেছেন) commercialista-র মাধ্যমে সংশোধিত রিটার্ন (dichiarazione integrativa) দিন বা রাজস্ব সংস্থা (আজেনৎসিয়া দেল্লে এন্ত্রাতে)-র কাছে ফেরত (রিফান্ড) চান; অফিস না দিলে বা চুপ থাকলে কর আদালতে যাওয়া যায় — সময়সীমা commercialista-র কাছ থেকে নিশ্চিত হন।",
+  "সব আবেদন লিখিতভাবে, PEC বা রাক্কোমান্দাতা A/R দিয়ে পাঠান এবং রসিদ রেখে দিন।"
+ ],
+ "evidence_witness_bn": "প্রমাণ কাগজে: ইজারা চুক্তি (মেয়াদ ও বিনামূল্যে ফেরতের ধারা), মেয়াদ পরিবর্তনের লিখিত সিদ্ধান্ত, ইজারাদাতার অনুদানের কাগজ, নির্মাণ/সম্প্রসারণের চালান ও ব্যাংক পরিশোধ, ৪ উপধারার ক্ষেত্রে অর্থনৈতিক-আর্থিক পরিকল্পনা। তারিখওয়ালা সরকারি নথি সবচেয়ে শক্ত; সাক্ষী এখানে প্রায় কাজে আসে না।",
+ "examples_bn": [
+  "রহিম Roma পৌরসভার ৯ বছরের ইজারায় একটা পার্কে কিওস্ক-ক্যাফে বসালেন, খরচ ৯০.০০০ ইউরো, পৌরসভা দিল ১৮.০০০ ইউরো অনুদান। চুক্তি বলে মেয়াদ শেষে কিওস্ক পৌরসভার। বাদযোগ্য কিস্তি = (৯০.০০০ − ১৮.০০০) ÷ ৯ = ৮.০০০ ইউরো বছরে।",
+  "চতুর্থ বছরে রহিম ১০.০০০ ইউরো দিয়ে কিওস্ক বড় করলেন, তখন ইজারার আরও ৫ বছর বাকি। পরের বছরগুলোর কিস্তি বাড়বে ১০.০০০ ÷ ৫ = ২.০০০ ইউরো, মানে বছরে ১০.০০০ ইউরো।",
+  "বিরোধের গল্প: সুমি Palermo-তে বাজারের ইজারা-দোকানে ৬ বছরের মেয়াদ থাকা সত্ত্বেও ৩ বছরে খরচ উসুল দেখালেন। রাজস্ব সংস্থার avviso di accertamento এল। commercialista দেখালেন ভুল হয়েছে; সুমি accertamento con adesione-এ মীমাংসা করে কম জরিমানা দিলেন এবং বাকি কিস্তি ৬ বছরে ভাগ করলেন।"
+ ],
+ "deadlines": [
+  "কিস্তি = (খরচ − ইজারাদাতার অনুদান) ÷ ইজারার বছর-সংখ্যা (ভগ্নাংশসহ)",
+  "মেয়াদ বদলালে: সম্মতির হিসাব-বছর থেকে আনুপাতিক সমন্বয়",
+  "খরচ বাড়লে/কমলে: পরিবর্তনের পরিমাণ ÷ অবশিষ্ট বছর"
+ ],
+ "keywords_it": [
+  "ammortamento finanziario",
+  "beni gratuitamente devolvibili",
+  "concessione",
+  "opere pubbliche",
+  "piano economico-finanziario",
+  "interessi passivi",
+  "contributi del concedente"
+ ],
+ "keywords_bn": [
+  "আর্থিক অবচয়",
+  "বিনামূল্যে ফেরতযোগ্য সম্পদ",
+  "ইজারা (কনচেস্সিওনে)",
+  "সরকারি নির্মাণকাজ",
+  "অর্থনৈতিক-আর্থিক পরিকল্পনা",
+  "পরিশোধিত সুদ"
+ ],
+ "related": [
+  "D.P.R. 917/1986 art. 102",
+  "D.P.R. 917/1986 art. 103",
+  "D.P.R. 917/1986 art. 107",
+  "D.P.R. 917/1986 art. 110"
+ ],
+ "amendments_bn": "৪ উপধারায় (( ... )) চিহ্নিত অংশে একটি বাক্যাংশ পরে মুছে ফেলা হয়েছে; নির্দিষ্ট সংশোধনী আইন Normattiva-র টীকায় দেখুন। টীকা অনুযায়ী D.Lgs. 344/2003-এর পর অন্য আইনে এই ধারার পুরোনো রেফারেন্স ১১৪ ধারার বলে বোঝায়।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1986-12-22;917~art104",
+  "text_version": "vigente al 15-12-2026 (Normattiva AKN, scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

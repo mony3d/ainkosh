@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "97",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/13/elementi/7",
+   "title_it": "Responsabilita' di piu' soccombenti",
+   "text_it_current": "Se le parti soccombenti sono piu', il giudice condanna ciascuna di esse alle spese e ai danni in proporzione del rispettivo interesse nella causa. Puo' anche pronunciare condanna solidale di tutte o di alcune tra esse, quando hanno interesse comune.\nSe la sentenza non statuisce sulla ripartizione delle spese e dei danni, questa si fa per quote uguali.",
+   "text_it_original": "Art. 97. \n (Responsabilita' di piu' soccombenti). \n \n Se le parti soccombenti sono piu', il giudice condanna ciascuna di esse alle spese e ai danni in proporzione del rispettivo interesse nella causa. Puo' anche pronunciare condanna solidale di tutte o di alcune tra esse, quando hanno interesse comune. \n \n Se la sentenza non statuisce sulla ripartizione delle spese e dei danni, questa si fa per quote uguali.",
+   "text_bn": "ধারা ৯৭ — একাধিক পরাজিত পক্ষের দায়\n\nএকাধিক পক্ষ পরাজিত হলে মামলায় প্রত্যেকের স্বার্থের অনুপাতে বিচারক তাদের খরচ ও ক্ষতিপূরণ পরিশোধের আদেশ দেবেন। সবার বা কয়েকজনের অভিন্ন স্বার্থ থাকলে তিনি তাদের যৌথভাবে পুরো অঙ্কের জন্যও দায়ী করতে পারেন।\n\nরায়ে খরচ ও ক্ষতিপূরণ কীভাবে ভাগ হবে তা নির্ধারণ করা না থাকলে সমান অংশে ভাগ হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "98",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/13/elementi/8",
+   "title_it": "Cauzione per le spese",
+   "text_it_current": "Il giudice istruttore, il pretore o il conciliatore, su istanza del convenuto, puo' disporre con ordinanza che l'attore non ammesso al gratuito patrocinio presti cauzione per il rimborso delle spese, quando vi e' fondato timore che l'eventuale condanna possa restare ineseguita.\nSe la cauzione non e' prestata nel termine stabilito, il processo si estingue.\n((8))",
+   "text_it_original": "Art. 98. \n (Cauzione per le spese). \n \n Il giudice istruttore, il pretore o il conciliatore, su istanza del convenuto, puo' disporre con ordinanza che l'attore non ammesso al gratuito patrocinio presti cauzione per il rimborso delle spese, quando vi e' fondato timore che l'eventuale condanna possa restare ineseguita. \n \n Se la cauzione non e' prestata nel termine stabilito, il processo si estingue.",
+   "text_bn": "ধারা ৯৮ — খরচের জন্য জামানত\n\nবিবাদীর আবেদনে মামলার প্রস্তুতি পরিচালনাকারী বিচারক, প্রেতোরে বা মীমাংসা বিচারক আদেশ দিয়ে বিনামূল্যে আইনি সহায়তা পাননি এমন বাদীকে খরচ ফেরতের জন্য জামানত দিতে বলতে পারেন, যদি খরচ দেওয়ার সম্ভাব্য আদেশ কার্যকর করা যাবে না বলে আশঙ্কার যথার্থ ভিত্তি থাকে।\n\nনির্ধারিত সময়ের মধ্যে জামানত দেওয়া না হলে কার্যধারার অবসান হবে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (8)\nLa Corte Costituzionale con sentenza 23-29 novembre 1960 n. 67 (in G.U. 1a s.s. 3/12/1960 n. 297) ha dichiarato \"illegittimita' costituzionale dell'art. 98 del Codice di procedura civile, in riferimento alle norme contenute negli artt. 24 e 3 della Costituzione.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "99",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/0",
+   "title_it": "Principio della domanda",
+   "text_it_current": "Chi vuole far valere un diritto in giudizio deve proporre domanda al giudice competente.",
+   "text_it_original": "Art. 99. \n (Principio della domanda). \n \n Chi vuole far valere un diritto in giudizio deve proporre domanda al giudice competente.",
+   "text_bn": "ধারা ৯৯ — দাবি উত্থাপনের নীতি\n\nযিনি আদালতে কোনো অধিকার প্রতিষ্ঠা করতে চান তাঁকে এখতিয়ারসম্পন্ন বিচারকের কাছে দাবি উত্থাপন করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "100",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/1",
+   "title_it": "Interesse ad agire",
+   "text_it_current": "Per proporre una domanda o per contradire alla stessa e' necessario avervi interesse.",
+   "text_it_original": "Art. 100. \n (Interesse ad agire). \n \n Per proporre una domanda o per contradire alla stessa e' necessario avervi interesse.",
+   "text_bn": "ধারা ১০০ — মামলায় স্বার্থ থাকার প্রয়োজন\n\nদাবি উত্থাপন করতে বা তার বিরোধিতা করতে হলে তাতে সংশ্লিষ্ট ব্যক্তির স্বার্থ থাকতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "101",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/2",
+   "title_it": "Principio del contraddittorio",
+   "text_it_current": "Il giudice, salvo che la legge disponga altrimenti, non puo' statuire sopra alcuna domanda, se la parte contro la quale e' proposta non e' stata regolarmente citata e non e' comparsa.\nIl giudice assicura il rispetto del contraddittorio e, quando accerta che dalla sua violazione e' derivata una lesione del diritto di difesa, adotta i provvedimenti opportuni. Se ritiene di porre a fondamento della decisione una questione rilevata d'ufficio, il giudice riserva la decisione, assegnando alle parti, a pena di nullita', un termine, non inferiore a venti giorni e non superiore a quaranta giorni dalla comunicazione, per il deposito ((...)) di memorie contenenti osservazioni sulla medesima questione. (171) (173) ((178))",
+   "text_it_original": "Art. 101. \n (Principio del contraddittorio). \n \n Il giudice, salvo che la legge disponga altrimenti, non puo' statuire sopra alcuna domanda, se la parte contro la quale e' proposta non e' stata regolarmente citata e non e' comparsa.",
+   "text_bn": "ধারা ১০১ — অপর পক্ষের বক্তব্য দেওয়ার সুযোগের নীতি\n\nআইনে ভিন্ন বিধান না থাকলে, যে পক্ষের বিরুদ্ধে দাবি আনা হয়েছে তাকে যথানিয়মে সমনও দেওয়া হয়নি এবং সে আদালতে হাজিরও হয়নি—এমন অবস্থায় বিচারক সেই দাবির বিষয়ে সিদ্ধান্ত দিতে পারেন না।",
+   "update_notes_it": "-----------\nAGGIORNAMENTO (171)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n-----------\nAGGIORNAMENTO (173)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".\n--------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "102",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/3",
+   "title_it": "Litisconsorzio necessario",
+   "text_it_current": "Se la decisione non puo' pronunciarsi che in confronto di piu' parti, queste debbono agire o essere convenute nello stesso processo.\nSe questo e' promosso da alcune o contro alcune soltanto di esse, il giudice ordina l'integrazione del contradittorio in un termine perentorio da lui stabilito.\n((118))\n----------------\nAGGGIORNAMENTO (118)\nLa Corte Costituzionale con sentenza 25 gennaio - 8 febbraio 2006 n. 41 (in G.U. 1a s.s. 15/02/2006 n. 7) ha dichiarato \"l'illegittimita' costituzionale del combinato disposto degli articoli 38 e 102 del codice di procedura civile, nella parte in cui, in ipotesi di litisconsorzio necessario, consente di ritenere improduttiva di effetti l'eccezione di incompetenza territoriale derogabile proposta non da tutti i litisconsorti convenuti.\".",
+   "text_it_original": "Art. 102. \n (Litisconsorzio necessario). \n \n Se la decisione non puo' pronunciarsi che in confronto di piu' parti, queste debbono agire o essere convenute nello stesso processo. \n \n Se questo e' promosso da alcune o contro alcune soltanto di esse, il giudice ordina l'integrazione del contradittorio in un termine perentorio da lui stabilito.",
+   "text_bn": "ধারা ১০২ — একাধিক পক্ষের বাধ্যতামূলক অন্তর্ভুক্তি\n\nকয়েকজনকে একসঙ্গে পক্ষ করেই যদি সিদ্ধান্ত দিতে হয়, তবে তাঁদের একই মামলায় বাদী হতে হবে অথবা বিবাদী হিসেবে তাঁদের অন্তর্ভুক্ত করতে হবে।\n\nকেবল তাঁদের কয়েকজন মামলা করলে বা কেবল কয়েকজনের বিরুদ্ধে মামলা হলে, বিচারক বাকি আবশ্যক পক্ষদের মামলায় অন্তর্ভুক্ত করার নির্দেশ দেবেন এবং তার জন্য একটি বাধ্যতামূলক সময়সীমা নির্ধারণ করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "103",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/4",
+   "title_it": "Litisconsorzio facoltativo",
+   "text_it_current": "((Piu' parti possono agire o essere convenute nello stesso processo, quando tra le cause che si propongono esiste connessione per l'oggetto o per il titolo dal quale dipendono, oppure quando la decisione dipende, totalmente o parzialmente, dalla risoluzione di identiche questioni.\nIl giudice puo' disporre, nel corso della istruzione o nella decisione, la separazione delle cause, se vi e' istanza di tutte le parti, ovvero quando la continuazione della loro riunione ritarderebbe o renderebbe piu' gravoso il processo, e puo' rimettere al giudice inferiore le cause di sua competenza)).",
+   "text_it_original": "Art. 103. \n (Litisconsorzio facoltativo). \n \n Piu' parti possono agire o essere convenute nello stesso processo, quando tra le cause che si propongono esiste connessione per l'oggetto o per il titolo dal quale dipendono, oppure quando la decisione dipende, totalmente o parzialmente, dalla risoluzione di identiche questioni.",
+   "text_bn": "ধারা ১০৩ — একাধিক পক্ষের ঐচ্ছিক অন্তর্ভুক্তি\n\nএকাধিক ব্যক্তি একই মামলায় বাদী বা বিবাদী হতে পারেন, যদি দাবিগুলির বিষয়বস্তু বা যে ভিত্তি থেকে সেগুলির উদ্ভব তার মধ্যে যোগসূত্র থাকে, অথবা দাবিগুলির নিষ্পত্তি সম্পূর্ণ বা আংশিকভাবে অভিন্ন প্রশ্নের সমাধানের ওপর নির্ভর করে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "104",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/5",
+   "title_it": "Pluralita' di domande contro la stessa parte",
+   "text_it_current": "((Contro la stessa parte possono proporsi nel medesimo processo piu' domande anche non altrimenti connesse, purche' sia osservata la norma dell'art. 10 secondo comma.\nE' applicabile la disposizione del secondo comma dell'articolo precedente)).",
+   "text_it_original": "Art. 104. \n (Pluralita' di domande contro la stessa parte). \n \n Contro la stessa parte possono proporsi nel medesimo processo piu' domande anche non altrimenti connesse, purche' sia osservata la norma dell'articolo 10 secondo comma. \n \n Il giudice puo' ordinare la separazione delle cause quando la loro riunione ritarderebbe o renderebbe piu' gravoso il processo, e puo' rimettere al giudice inferiore le cause di sua competenza.",
+   "text_bn": "ধারা ১০৪ — একই পক্ষের বিরুদ্ধে একাধিক দাবি\n\n১০ ধারার দ্বিতীয় অনুচ্ছেদের নিয়ম পালন করা হলে একই পক্ষের বিরুদ্ধে একই কার্যধারায় একাধিক দাবি আনা যায়, এমনকি দাবিগুলির মধ্যে অন্য কোনো যোগসূত্র না থাকলেও।\n\nএকসঙ্গে বিচার করলে কার্যধারা বিলম্বিত হবে বা তা পরিচালনা বেশি কষ্টসাধ্য হবে মনে করলে বিচারক মামলাগুলি পৃথক করার নির্দেশ দিতে পারেন। যে মামলাগুলি নিম্নতর বিচারকের এখতিয়ারে পড়ে সেগুলি তিনি সেই বিচারকের কাছেও পাঠাতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "105",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/6",
+   "title_it": "Intervento volontario",
+   "text_it_current": "Ciascuno puo' intervenire in un processo tra altre persone per far valere, in confronto di tutte le parti o di alcune di esse, un diritto relativo all'oggetto o dipendente dal titolo dedotto nel processo medesimo.\nPuo' altresi' intervenire per sostenere le ragioni di alcuna delle parti, quando vi ha un proprio interesse.",
+   "text_it_original": "Art. 105. \n (Intervento volontario). \n \n Ciascuno puo' intervenire in un processo tra altre persone per far valere, in confronto di tutte le parti o di alcune di esse, un diritto relativo all'oggetto o dipendente dal titolo dedotto nel processo medesimo. \n \n Puo' altresi' intervenire per sostenere le ragioni di alcuna delle parti, quando vi ha un proprio interesse.",
+   "text_bn": "ধারা ১০৫ — স্বেচ্ছায় মামলায় যোগদান\n\nঅন্য ব্যক্তিদের মধ্যকার মামলায় যে কেউ যোগ দিতে পারেন, যদি তিনি সব পক্ষের বা তাদের কয়েকজনের বিরুদ্ধে এমন কোনো অধিকার দাবি করেন যা ওই মামলার বিষয়বস্তুর সঙ্গে সম্পর্কিত অথবা মামলায় উত্থাপিত ভিত্তি থেকে উদ্ভূত।\n\nকোনো পক্ষের বক্তব্য সমর্থনেও তিনি যোগ দিতে পারেন, যদি তাতে তাঁর নিজের স্বার্থ থাকে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "106",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/7",
+   "title_it": "Intervento su istanza di parte",
+   "text_it_current": "Ciascuna parte puo' chiamare nel processo un terzo al quale ritiene comune la causa o dal quale pretende essere garantita.",
+   "text_it_original": "Art. 106. \n (Intervento su istanza di parte). \n \n Ciascuna parte puo' chiamare nel processo un terzo al quale ritiene comune la causa o dal quale pretende essere garantita.",
+   "text_bn": "ধারা ১০৬ — পক্ষের আবেদনে তৃতীয় ব্যক্তিকে মামলায় ডাকা\n\nপ্রত্যেক পক্ষ এমন কোনো তৃতীয় ব্যক্তিকে মামলায় ডাকতে পারে যাঁর সঙ্গেও বিরোধটি অভিন্ন বলে ওই পক্ষ মনে করে, অথবা যাঁর কাছে ওই পক্ষ দায়ভার বহনের নিশ্চয়তা দাবি করে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

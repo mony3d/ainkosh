@@ -1,0 +1,200 @@
+{
+ "1239": {
+  "article": "1239",
+  "title_it": "Fideiussori",
+  "title_bn_old": "জামিনদারগণ",
+  "repealed": false,
+  "text_it_vigente": "La remissione accordata al debitore principale libera i fideiussori. \n La remissione accordata a uno dei fideiussori non libera gli altri che per la parte del fideiussore liberato. Tuttavia se gli altri fideiussori hanno consentito la liberazione, essi rimangono obbligati per l'intero.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Fideiussori). \n \n La remissione accordata al debitore principale libera i fideiussori. \n \n La remissione accordata a uno dei fideiussori non libera gli altri che per la parte del fideiussore liberato. Tuttavia se gli altri fideiussori hanno consentito la liberazione, essi rimangono obbligati per l'intero."
+ },
+ "1240": {
+  "article": "1240",
+  "title_it": "Rinunzia a una garanzia verso corrispettivo",
+  "title_bn_old": "প্রতিদানের বিনিময়ে জামানত পরিত্যাগ",
+  "repealed": false,
+  "text_it_vigente": "Il creditore che ha rinunziato, verso corrispettivo, alla garanzia prestata da un terzo deve imputare al debito principale quanto ha ricevuto, a beneficio del debitore e di coloro che hanno prestato garanzia per l'adempimento dell'obbligazione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Rinunzia a una garanzia verso corrispettivo). \n \n Il creditore che ha rinunziato, verso corrispettivo, alla garanzia prestata da un terzo deve imputare al debito principale quanto ha ricevuto, a beneficio del debitore e di coloro che hanno prestato garanzia per l'adempimento dell'obbligazione."
+ },
+ "1241": {
+  "article": "1241",
+  "title_it": "Estinzione per compensazione",
+  "title_bn_old": "পারস্পরিক দেনা সমন্বয়ের মাধ্যমে অবসান",
+  "repealed": false,
+  "text_it_vigente": "Quando due persone sono obbligate l'una verso l'altra, i due debiti si estinguono per le quantita' corrispondenti, secondo le norme degli articoli che seguono.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Estinzione per compensazione). \n \n Quando due persone sono obbligate l'una verso l'altra, i due debiti si estinguono per le quantita' corrispondenti, secondo le norme degli articoli che seguono."
+ },
+ "1242": {
+  "article": "1242",
+  "title_it": "Effetti della compensazione",
+  "title_bn_old": "দেনা সমন্বয়ের প্রভাব",
+  "repealed": false,
+  "text_it_vigente": "La compensazione estingue i due debiti dal giorno della loro coesistenza. Il giudice non puo' rilevarla d'ufficio. \n La prescrizione non impedisce la compensazione, se non era compiuta quando si e' verificata la coesistenza dei due debiti.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Effetti della compensazione). \n \n La compensazione estingue i due debiti dal giorno della loro coesistenza. Il giudice non puo' rilevarla d'ufficio. \n \n La prescrizione non impedisce la compensazione, se non era compiuta quando si e' verificata la coesistenza dei due debiti."
+ },
+ "1243": {
+  "article": "1243",
+  "title_it": "Compensazione legale e giudiziale",
+  "title_bn_old": "আইনগত ও বিচারিক দেনা সমন্বয়",
+  "repealed": false,
+  "text_it_vigente": "La compensazione si verifica solo tra due debiti che hanno per oggetto una somma di danaro o una quantita' di cose fungibili dello stesso genere e che sono ugualmente liquidi ed esigibili. \n Se il debito opposto in compensazione non e' liquido ma e' di facile e pronta liquidazione, il giudice puo' dichiarare la compensazione per la parte del debito che riconosce esistente, e puo' anche sospendere la condanna per il credito liquido fino all'accertamento del credito opposto in compensazione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Compensazione legale e giudiziale). \n \n La compensazione si verifica solo tra due debiti che hanno per oggetto una somma di danaro o una quantita' di cose fungibili dello stesso genere e che sono ugualmente liquidi ed esigibili. \n \n Se il debito opposto in compensazione non e' liquido ma e' di facile e pronta liquidazione, il giudice puo' dichiarare la compensazione per la parte del debito che riconosce esistente, e puo' anche sospendere la condanna per il credito liquido fino all'accertamento del credito opposto in compensazione."
+ },
+ "1244": {
+  "article": "1244",
+  "title_it": "Dilazione",
+  "title_bn_old": "সময় বৃদ্ধি",
+  "repealed": false,
+  "text_it_vigente": "La dilazione concessa gratuitamente dal creditore non e' di ostacolo alla compensazione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Dilazione). \n \n La dilazione concessa gratuitamente dal creditore non e' di ostacolo alla compensazione."
+ },
+ "1245": {
+  "article": "1245",
+  "title_it": "Debiti non pagabili nello stesso luogo",
+  "title_bn_old": "একই স্থানে পরিশোধযোগ্য নয় এমন দেনা",
+  "repealed": false,
+  "text_it_vigente": "Quando i due debiti non sono pagabili nello stesso luogo, si devono computare le spese del trasporto al luogo del pagamento.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Debiti non pagabili nello stesso luogo). \n \n Quando i due debiti non sono pagabili nello stesso luogo, si devono computare le spese del trasporto al luogo del pagamento."
+ },
+ "1246": {
+  "article": "1246",
+  "title_it": "Casi in cui la compensazione non si verifica",
+  "title_bn_old": "যেসব ক্ষেত্রে দেনা সমন্বয় ঘটে না",
+  "repealed": false,
+  "text_it_vigente": "La compensazione si verifica qualunque sia il titolo dell'uno o dell'altro debito, eccettuati i casi: \n 1) di credito per la restituzione di cose di cui il proprietario sia stato ingiustamente spogliato; \n 2) di credito per la restituzione di cose depositate o date in comodato; \n 3) di credito dichiarato impignorabile; \n 4) di rinunzia alla compensazione fatta preventivamente dal debitore; \n 5) di divieto stabilito dalla legge.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Casi in cui la compensazione non si verifica). \n \n La compensazione si verifica qualunque sia il titolo dell'uno o dell'altro debito, eccettuati i casi: \n 1) di credito per la restituzione di cose di cui il proprietario sia stato ingiustamente spogliato; \n 2) di credito per la restituzione di cose depositate o date in comodato; \n 3) di credito dichiarato impignorabile; \n 4) di rinunzia alla compensazione fatta preventivamente dal debitore; \n 5) di divieto stabilito dalla legge."
+ },
+ "1247": {
+  "article": "1247",
+  "title_it": "Compensazione opposta da terzi garanti",
+  "title_bn_old": "তৃতীয় পক্ষের জামিনদার কর্তৃক উত্থাপিত সমন্বয়",
+  "repealed": false,
+  "text_it_vigente": "Il fideiussore puo' opporre in compensazione il debito che il creditore ha verso il debitore principale. \n Lo stesso diritto spetta al terzo che ha costituito un'ipoteca o un pegno.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Compensazione opposta da terzi garanti). \n \n Il fideiussore puo' opporre in compensazione il debito che il creditore ha verso il debitore principale. \n \n Lo stesso diritto spetta al terzo che ha costituito un'ipoteca o un pegno."
+ },
+ "1248": {
+  "article": "1248",
+  "title_it": "Inopponibilita' della compensazione",
+  "title_bn_old": "সমন্বয় উত্থাপনের অযোগ্যতা",
+  "repealed": false,
+  "text_it_vigente": "Il debitore, se ha accettato puramente e semplicemente la cessione che il creditore ha fatta delle sue ragioni a un terzo, non puo' opporre al cessionario la compensazione che avrebbe potuto opporre al cedente. \n La cessione non accettata dal debitore, ma a questo notificata, impedisce la compensazione dei crediti sorti posteriormente alla notificazione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Inopponibilita' della compensazione). \n \n Il debitore, se ha accettato puramente e semplicemente la cessione che il creditore ha fatta delle sue ragioni a un terzo, non puo' opporre al cessionario la compensazione che avrebbe potuto opporre al cedente. \n \n La cessione non accettata dal debitore, ma a questo notificata, impedisce la compensazione dei crediti sorti posteriormente alla notificazione."
+ },
+ "1249": {
+  "article": "1249",
+  "title_it": "Compensazione di piu' debiti",
+  "title_bn_old": "একাধিক দেনার সমন্বয়",
+  "repealed": false,
+  "text_it_vigente": "Quando una persona ha verso un'altra piu' debiti compensabili, si osservano per la compensazione le disposizioni del secondo comma dell'art. 1193.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Compensazione di piu' debiti). \n \n Quando una persona ha verso un'altra piu' debiti compensabili, si osservano per la compensazione le disposizioni del secondo comma dell'art. 1193."
+ },
+ "1250": {
+  "article": "1250",
+  "title_it": "Compensazione rispetto ai terzi",
+  "title_bn_old": "তৃতীয় পক্ষের ক্ষেত্রে সমন্বয়",
+  "repealed": false,
+  "text_it_vigente": "La compensazione non si verifica in pregiudizio dei terzi che hanno acquistato diritti di usufrutto o di pegno su uno dei crediti.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Compensazione rispetto ai terzi). \n \n La compensazione non si verifica in pregiudizio dei terzi che hanno acquistato diritti di usufrutto o di pegno su uno dei crediti."
+ },
+ "1251": {
+  "article": "1251",
+  "title_it": "Garanzie annesse al credito",
+  "title_bn_old": "পাওনার সঙ্গে সংযুক্ত জামানত",
+  "repealed": false,
+  "text_it_vigente": "Chi ha pagato un debito mentre poteva invocare la compensazione non puo' piu' valersi, in pregiudizio dei terzi, dei privilegi e delle garanzie a favore del suo credito, salvo che abbia ignorato l'esistenza di questo per giusti motivi.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Garanzie annesse al credito). \n \n Chi ha pagato un debito mentre poteva invocare la compensazione non puo' piu' valersi, in pregiudizio dei terzi, dei privilegi e delle garanzie a favore del suo credito, salvo che abbia ignorato l'esistenza di questo per giusti motivi."
+ },
+ "1252": {
+  "article": "1252",
+  "title_it": "Compensazione volontaria",
+  "title_bn_old": "স্বেচ্ছামূলক সমন্বয়",
+  "repealed": false,
+  "text_it_vigente": "Per volonta' delle parti puo' aver luogo compensazione anche se non ricorrono le condizioni previste dagli articoli precedenti. \n Le parti possono anche stabilire preventivamente le condizioni di tale compensazione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Compensazione volontaria). \n \n Per volonta' delle parti puo' aver luogo compensazione anche se non ricorrono le condizioni previste dagli articoli precedenti. \n \n Le parti possono anche stabilire preventivamente le condizioni di tale compensazione."
+ },
+ "1253": {
+  "article": "1253",
+  "title_it": "Effetti della confusione",
+  "title_bn_old": "পাওনাদার ও দেনাদারের পরিচয় একীভূত হওয়ার প্রভাব",
+  "repealed": false,
+  "text_it_vigente": "Quando le qualita' di creditore e di debitore si riuniscono nella stessa persona, l'obbligazione si estingue, e i terzi che hanno prestato garanzia per il debitore sono liberati.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Effetti della confusione). \n \n Quando le qualita' di creditore e di debitore si riuniscono nella stessa persona, l'obbligazione si estingue, e i terzi che hanno prestato garanzia per il debitore sono liberati."
+ },
+ "1254": {
+  "article": "1254",
+  "title_it": "Confusione rispetto ai terzi",
+  "title_bn_old": "তৃতীয় পক্ষের ক্ষেত্রে একীভবন",
+  "repealed": false,
+  "text_it_vigente": "La confusione non opera in pregiudizio dei terzi che hanno acquistato diritti di usufrutto o di pegno sul credito.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Confusione rispetto ai terzi). \n \n La confusione non opera in pregiudizio dei terzi che hanno acquistato diritti di usufrutto o di pegno sul credito."
+ },
+ "1255": {
+  "article": "1255",
+  "title_it": "Riunione delle qualita' di fideiussore e di debitore",
+  "title_bn_old": "জামিনদার ও দেনাদারের অবস্থানের একীভবন",
+  "repealed": false,
+  "text_it_vigente": "Se nella medesima persona si riuniscono le qualita' di fideiussore e di debitore principale, la fideiussione resta in vita, purche' il creditore vi abbia interesse.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Riunione delle qualita' di fideiussore e di debitore). \n \n Se nella medesima persona si riuniscono le qualita' di fideiussore e di debitore principale, la fideiussione resta in vita, purche' il creditore vi abbia interesse."
+ },
+ "1256": {
+  "article": "1256",
+  "title_it": "Impossibilita' definitiva e impossibilita' temporanea",
+  "title_bn_old": "স্থায়ী অসম্ভবতা ও সাময়িক অসম্ভবতা",
+  "repealed": false,
+  "text_it_vigente": "L'obbligazione si estingue quando, per una causa non imputabile al debitore, la prestazione diventa impossibile. \n Se l'impossibilita' e' solo temporanea, il debitore, finche' essa perdura, non e' responsabile del ritardo nell'adempimento. Tuttavia l'obbligazione si estingue se l'impossibilita' perdura fino a quando, in relazione al titolo dell'obbligazione o alla natura dell'oggetto, il debitore non puo' piu' essere ritenuto obbligato a eseguire la prestazione ovvero il creditore non ha piu' interesse a conseguirla.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Impossibilita' definitiva e impossibilita' temporanea). \n \n L'obbligazione si estingue quando, per una causa non imputabile al debitore, la prestazione diventa impossibile. \n \n Se l'impossibilita' e' solo temporanea, il debitore, finche' essa perdura, non e' responsabile del ritardo nell'adempimento. Tuttavia l'obbligazione si estingue se l'impossibilita' perdura fino a quando, in relazione al titolo dell'obbligazione o alla natura dell'oggetto, il debitore non puo' piu' essere ritenuto obbligato a eseguire la prestazione ovvero il creditore non ha piu' interesse a conseguirla."
+ },
+ "1257": {
+  "article": "1257",
+  "title_it": "Smarrimento di cosa determinata",
+  "title_bn_old": "নির্দিষ্ট বস্তু হারিয়ে যাওয়া",
+  "repealed": false,
+  "text_it_vigente": "La prestazione che ha per oggetto una cosa determinata si considera divenuta impossibile anche quando la cosa e' smarrita senza che possa esserne provato il perimento. \n In caso di successivo ritrovamento della cosa, si applicano le disposizioni del secondo comma dell'articolo precedente.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Smarrimento di cosa determinata). \n \n La prestazione che ha per oggetto una cosa determinata si considera divenuta impossibile anche quando la cosa e' smarrita senza che possa esserne provato il perimento. \n \n In caso di successivo ritrovamento della cosa, si applicano le disposizioni del secondo comma dell'articolo precedente."
+ },
+ "1258": {
+  "article": "1258",
+  "title_it": "Impossibilita' parziale",
+  "title_bn_old": "আংশিক অসম্ভবতা",
+  "repealed": false,
+  "text_it_vigente": "Se la prestazione e' divenuta impossibile solo in parte, il debitore si libera dall'obbligazione eseguendo la prestazione per la parte che e' rimasta possibile. \n La stessa disposizione si applica quando, essendo dovuta una cosa determinata, questa ha subito un deterioramento, o quando residua alcunche' dal perimento totale della cosa.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Impossibilita' parziale). \n \n Se la prestazione e' divenuta impossibile solo in parte, il debitore si libera dall'obbligazione eseguendo la prestazione per la parte che e' rimasta possibile. \n \n La stessa disposizione si applica quando, essendo dovuta una cosa determinata, questa ha subito un deterioramento, o quando residua alcunche' dal perimento totale della cosa."
+ },
+ "1259": {
+  "article": "1259",
+  "title_it": "Subingresso del creditore nei diritti del debitore",
+  "title_bn_old": "দেনাদারের অধিকারসমূহে পাওনাদারের স্থলাভিষিক্ত হওয়া",
+  "repealed": false,
+  "text_it_vigente": "Se la prestazione che ha per oggetto una cosa determinata e' divenuta impossibile, in tutto o in parte, il creditore subentra nei diritti spettanti al debitore in dipendenza del fatto che ha causato l'impossibilita', e puo' esigere dal debitore la prestazione di quanto questi abbia conseguito a titolo di risarcimento.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Subingresso del creditore nei diritti del debitore). \n \n Se la prestazione che ha per oggetto una cosa determinata e' divenuta impossibile, in tutto o in parte, il creditore subentra nei diritti spettanti al debitore in dipendenza del fatto che ha causato l'impossibilita', e puo' esigere dal debitore la prestazione di quanto questi abbia conseguito a titolo di risarcimento."
+ },
+ "1260": {
+  "article": "1260",
+  "title_it": "Cedibilita' dei crediti",
+  "title_bn_old": "পাওনা হস্তান্তরযোগ্যতা",
+  "repealed": false,
+  "text_it_vigente": "Il creditore puo' trasferire a titolo oneroso o gratuito il suo credito, anche senza il consenso del debitore, purche' il credito non abbia carattere strettamente personale o il trasferimento non sia vietato dalla legge. \n Le parti possono escludere la cedibilita' del credito; ma il patto non e' opponibile al cessionario, se non si prova che egli lo conosceva al tempo della cessione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Cedibilita' dei crediti). \n \n Il creditore puo' trasferire a titolo oneroso o gratuito il suo credito, anche senza il consenso del debitore, purche' il credito non abbia carattere strettamente personale o il trasferimento non sia vietato dalla legge. \n \n Le parti possono escludere la cedibilita' del credito; ma il patto non e' opponibile al cessionario, se non si prova che egli lo conosceva al tempo della cessione."
+ }
+}

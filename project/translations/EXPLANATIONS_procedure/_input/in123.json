@@ -1,0 +1,149 @@
+{
+ "code": "CPMP",
+ "records": [
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "134",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/17/elementi/9",
+   "title_it": "Abuso nelle requisizioni",
+   "text_it_current": "Il militare incaricato di requisizioni di cose o di opere, che rifiuta di rilasciare ricevuta della prestazione eseguita, ovvero in qualunque modo abusa delle facolta' conferite dalle leggi o dai regolamenti, e' punito, se il fatto non costituisce un piu' grave reato, con la reclusione militare fino a tre anni.\nOve l'abuso sia commesso con violenza, si applica la reclusione militare fino a dieci anni.\nSe trattasi di alloggio militare, il militare, che costringe colui che e' tenuto all'alloggio a dargli piu' di cio' che e' dovuto, ovvero a tollerare che egli se ne impossessi o, comunque, ne usufruisca, e' punito, per cio' solo, con la reclusione militare fino a tre anni.",
+   "text_it_original": "Art. 134. \n \n (Abuso nelle requisizioni). \n \n Il militare incaricato di requisizioni di cose o di opere, che rifiuta di rilasciare ricevuta della prestazione eseguita, ovvero in qualunque modo abusa delle facolta' conferite dalle leggi o dai regolamenti, e' punito, se il fatto non costituisce un piu' grave reato, con la reclusione militare fino a tre anni. \n \n Ove l'abuso sia commesso con violenza, si applica la reclusione militare fino a dieci anni. \n \n Se trattasi di alloggio militare, il militare, che costringe colui che e' tenuto all'alloggio a dargli piu' di cio' che e' dovuto, ovvero a tollerare che egli se ne impossessi o, comunque, ne usufruisca, e' punito, per cio' solo, con la reclusione militare fino a tre anni.",
+   "text_bn": "ধারা ১৩৪। হুকুমদখলের ক্ষমতার অপব্যবহার\n\nকোনো সামরিক সদস্য বস্তু বা সেবা বাধ্যতামূলকভাবে গ্রহণের দায়িত্ব পেয়ে সরবরাহ করা বস্তু বা সম্পাদিত কাজের রসিদ দিতে অস্বীকার করলে অথবা আইন বা বিধিমালায় দেওয়া ক্ষমতার যেকোনোভাবে অপব্যবহার করলে, কাজটি আরও গুরুতর কোনো অপরাধ না হলে, তাঁর তিন বছর পর্যন্ত সামরিক কারাদণ্ড হবে।\n\nবলপ্রয়োগ করে ক্ষমতার অপব্যবহার করলে দশ বছর পর্যন্ত সামরিক কারাদণ্ড প্রযোজ্য হবে।\n\nসামরিক আবাসনের ক্ষেত্রে কোনো সামরিক সদস্য আবাসন দিতে বাধ্য ব্যক্তিকে প্রাপ্যের অতিরিক্ত কিছু দিতে বাধ্য করলে অথবা সেই সামরিক সদস্যের অতিরিক্ত কিছু দখল বা যেকোনোভাবে ভোগ করা মেনে নিতে বাধ্য করলে, শুধু ওই কাজের জন্যই তাঁর তিন বছর পর্যন্ত সামরিক কারাদণ্ড হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "135",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/17/elementi/10",
+   "title_it": "Abuso nell'imbarco di merci o passeggeri",
+   "text_it_current": "Il militare, che arbitrariamente imbarca o permette che s'imbarchino merci o passeggeri a bordo di navi o aeromobili militari, e' punito con la reclusione militare fino a due anni.",
+   "text_it_original": "Art. 135. \n \n (Abuso nell'imbarco di merci o passeggeri). \n \n Il militare, che arbitrariamente imbarca o permette che s'imbarchino merci o passeggeri a bordo di navi o aeromobili militari, e' punito con la reclusione militare fino a due anni.",
+   "text_bn": "ধারা ১৩৫। পণ্য বা যাত্রী তোলার ক্ষেত্রে ক্ষমতার অপব্যবহার\n\nকোনো সামরিক সদস্য স্বেচ্ছাচারীভাবে সামরিক জাহাজ বা আকাশযানে পণ্য বা যাত্রী তুললে অথবা তোলার অনুমতি দিলে তাঁর দুই বছর পর্যন্ত সামরিক কারাদণ্ড হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "136",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/17/elementi/11",
+   "title_it": "Abuso nel lavoro delle officine o di altri laboratori militari",
+   "text_it_current": "Il militare addetto alle officine o ad altri laboratori militari, che, contro le disposizioni dei regolamenti, o gli ordini dei superiori o dirigenti, vi lavora o vi fa lavorare per conto proprio o di altri, e' punito con la reclusione militare fino a due anni.",
+   "text_it_original": "Art. 136. \n \n (Abuso nel lavoro delle officine o di altri laboratori militari). \n \n Il militare addetto alle officine o ad altri laboratori militari, che, contro le disposizioni dei regolamenti, o gli ordini dei superiori o dirigenti, vi lavora o vi fa lavorare per conto proprio o di altri, e' punito con la reclusione militare fino a due anni.",
+   "text_bn": "ধারা ১৩৬। সামরিক কর্মশালা বা অন্যান্য কারখানার কাজের অপব্যবহার\n\nসামরিক কর্মশালা বা অন্য কোনো সামরিক কারখানায় নিয়োজিত সামরিক সদস্য বিধিমালার বিধান কিংবা ঊর্ধ্বতন বা পরিচালকদের আদেশ অমান্য করে সেখানে নিজের বা অন্যের জন্য কাজ করলে বা করালে তাঁর দুই বছর পর্যন্ত সামরিক কারাদণ্ড হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "137",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/18/elementi/0",
+   "title_it": "Manifestazioni di codardia",
+   "text_it_current": "Il militare, che, in caso di tempesta, naufragio, incendio o altra circostanza di grave pericolo, compie atti che possono incutere lo spavento o provocare il disordine, e' punito, se lo spavento o il disordine si produce e il fatto e' tale da compromettere la sicurezza di un posto militare, con la reclusione militare da sei mesi a cinque anni.\nLa condanna importa la rimozione.",
+   "text_it_original": "Art. 137. \n \n (Manifestazioni di codardia). \n \n Il militare, che, in caso di tempesta, naufragio, incendio o altra circostanza di grave pericolo, compie atti che possono incutere lo spavento o provocare il disordine, e' punito, se lo spavento o il disordine si produce e il fatto e' tale da compromettere la sicurezza di un posto militare, con la reclusione militare da sei mesi a cinque anni. \n \n La condanna importa la rimozione.",
+   "text_bn": "ধারা ১৩৭। ভীরুতার প্রকাশ\n\nঝড়, জাহাজডুবি, অগ্নিকাণ্ড বা গুরুতর বিপদের অন্য কোনো পরিস্থিতিতে কোনো সামরিক সদস্য আতঙ্ক বা বিশৃঙ্খলা সৃষ্টি করতে পারে এমন কাজ করলে, বাস্তবে আতঙ্ক বা বিশৃঙ্খলা দেখা দিলে এবং কাজটি কোনো সামরিক চৌকির নিরাপত্তা বিপন্ন করার মতো হলে তাঁর ছয় মাস থেকে পাঁচ বছরের সামরিক কারাদণ্ড হবে। দোষী সাব্যস্ত হলে তাঁকে পদ থেকেও অপসারণ করা হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "138",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/18/elementi/1",
+   "title_it": "Omesso impedimento di reati militari",
+   "text_it_current": "Ferma in ogni altro caso la disposizione del secondo comma dell'articolo 40 del codice penale, il militare, che, per timore di un pericolo o altro inescusabile motivo, non usa ogni mezzo possibile per impedire la esecuzione di alcuno dei reati contro la fedelta' o la difesa militare, o di rivolta o di ammutinamento, che si commette in sua presenza, e' punito:\n1° con la reclusione non inferiore a dieci anni, se per il reato e' stabilita la pena di morte con degradazione o quella dell'ergastolo;\n2° negli altri casi, con la pena stabilita per il reato, diminuita dalla meta' a due terzi.\nSe il colpevole e' il piu' elevato in grado, o, a parita' di grado, superiore in comando o piu' anziano, si applica la pena stabilita per il reato. Nondimeno, il giudice puo' diminuire la pena.\nAgli effetti delle disposizioni dei commi precedenti, per la determinazione della pena stabilita per i reati in essi indicati, non si ha riguardo a quella che la legge stabilisce per i capi, promotori od organizzatori del reato o per coloro che ne hanno diretto la esecuzione.",
+   "text_it_original": "Art. 138. \n \n (Omesso impedimento di reati militari). \n \n Ferma in ogni altro caso la disposizione del secondo comma dell'articolo 40 del codice penale, il militare, che, per timore di un pericolo o altro inescusabile motivo, non usa ogni mezzo possibile per impedire la esecuzione di alcuno dei reati contro la fedelta' o la difesa militare, o di rivolta o di ammutinamento, che si commette in sua presenza, e' punito: \n \n 1° con la reclusione non inferiore a dieci anni, se per il reato e' stabilita la pena di morte con degradazione o quella dell'ergastolo;  \n 2° negli altri casi, con la pena stabilita per il reato, diminuita dalla meta' a due terzi. \n \n Se il colpevole e' il piu' elevato in grado, o, a parita' di grado, superiore in comando o piu' anziano, si applica la pena stabilita per il reato. Nondimeno, il giudice puo' diminuire la pena. \n \n Agli effetti delle disposizioni dei commi precedenti, per la determinazione della pena stabilita per i reati in essi indicati, non si ha riguardo a quella che la legge stabilisce per i capi, promotori od organizzatori del reato o per coloro che ne hanno diretto la esecuzione.",
+   "text_bn": "ধারা ১৩৮। সামরিক অপরাধ প্রতিরোধে ব্যর্থতা\n\nঅন্য সব ক্ষেত্রে দণ্ডবিধির ৪০ ধারার দ্বিতীয় অনুচ্ছেদের বিধান বহাল থাকবে। কোনো সামরিক সদস্যের উপস্থিতিতে সামরিক আনুগত্য বা সামরিক প্রতিরক্ষার বিরুদ্ধে কোনো অপরাধ, বিদ্রোহ বা দলবদ্ধ অবাধ্যতার অপরাধ সংঘটিত হতে থাকলে তিনি বিপদের ভয়ে বা অন্য কোনো অমার্জনীয় কারণে তা ঠেকাতে সম্ভাব্য সব উপায় অবলম্বন না করলে তাঁর নিম্নরূপ দণ্ড হবে।\n\n১° সংশ্লিষ্ট অপরাধের নির্ধারিত দণ্ড পদমর্যাদা হরণসহ মৃত্যুদণ্ড বা যাবজ্জীবন কারাদণ্ড হলে অন্তত দশ বছরের কারাদণ্ড।\n\n২° অন্য ক্ষেত্রে সংশ্লিষ্ট অপরাধের নির্ধারিত দণ্ড অর্ধেক থেকে দুই-তৃতীয়াংশ পর্যন্ত কমিয়ে যে দণ্ড হয়, তা।\n\nঅপরাধী পদমর্যাদায় সর্বোচ্চ হলে অথবা পদমর্যাদা সমান হলে নেতৃত্বে ঊর্ধ্বতন বা জ্যেষ্ঠ হলে সংশ্লিষ্ট অপরাধের নির্ধারিত দণ্ড প্রযোজ্য হবে। তবে বিচারক দণ্ড কমাতে পারবেন।\n\nআগের অনুচ্ছেদগুলোর প্রয়োগের জন্য সেখানে উল্লিখিত অপরাধের নির্ধারিত দণ্ড নিরূপণের সময় অপরাধের নেতা, উদ্যোগী ব্যক্তি বা সংগঠক কিংবা যাঁরা অপরাধ সংঘটন পরিচালনা করেছেন তাঁদের জন্য আইনে নির্ধারিত দণ্ড বিবেচনায় নেওয়া হবে না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "139",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/19/elementi/0",
+   "title_it": "Nozione del reato e circostanze aggravanti",
+   "text_it_current": "Il militare, che, in servizio, ovvero dopo di essere stato comandato per il servizio, e' colto in stato di ubriachezza, volontaria o colposa, tale da escludere o menomare la sua capacita' di prestarlo, e' punito con la reclusione militare fino a sei mesi.\nSe il fatto e' commesso dal comandante del reparto o da un militare preposto al servizio o capo di posto, la pena e' della reclusione militare fino a un anno.\nLe stesse disposizioni si applicano, quando la capacita' di prestare il servizio sia esclusa o menomata dall'azione di sostanze stupefacenti.",
+   "text_it_original": "Art. 139. \n \n (Nozione del reato e circostanze aggravanti). \n \n Il militare, che, in servizio, ovvero dopo di essere stato comandato per il servizio, e' colto in stato di ubriachezza, volontaria o colposa, tale da escludere o menomare la sua capacita' di prestarlo, e' punito con la reclusione militare fino a sei mesi. \n \n Se il fatto e' commesso dal comandante del reparto o da un militare preposto al servizio o capo di posto, la pena e' della reclusione militare fino a un anno. \n \n Le stesse disposizioni si applicano, quando la capacita' di prestare il servizio sia esclusa o menomata dall'azione di sostanze stupefacenti.",
+   "text_bn": "ধারা ১৩৯। অপরাধের সংজ্ঞা ও দণ্ডবৃদ্ধির পরিস্থিতি\n\nকোনো সামরিক সদস্য কর্তব্যরত অবস্থায় বা কর্তব্য পালনের আদেশ পাওয়ার পর স্বেচ্ছায় বা অবহেলায় এমন মদ্যপ অবস্থায় ধরা পড়লে যাতে তাঁর কর্তব্য পালনের সামর্থ্য লোপ পায় বা কমে যায়, তাঁর ছয় মাস পর্যন্ত সামরিক কারাদণ্ড হবে।\n\nইউনিটের কমান্ডার, সংশ্লিষ্ট সেবার ভারপ্রাপ্ত সামরিক সদস্য বা চৌকির প্রধান কাজটি করলে দণ্ড হবে এক বছর পর্যন্ত সামরিক কারাদণ্ড।\n\nমাদকদ্রব্যের প্রভাবে কর্তব্য পালনের সামর্থ্য লোপ পেলে বা কমে গেলেও একই বিধানগুলো প্রযোজ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "140",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/20/elementi/0",
+   "title_it": "Forzata consegna",
+   "text_it_current": "Il militare, che in qualsiasi modo forza una consegna, e' punito con la reclusione militare da sei mesi a due anni.\nSe il fatto e' commesso in alcuna delle circostanze indicate nel secondo comma dell'articolo 118, la pena e' della reclusione militare da due a sette anni.\nSe il fatto e' commesso con armi, ovvero da tre o piu' persone riunite, o se ne e' derivato grave danno, la pena e' aumentata.",
+   "text_it_original": "Art. 140. \n \n (Forzata consegna). \n \n Il militare, che in qualsiasi modo forza una consegna, e' punito con la reclusione militare da sei mesi a due anni. \n \n Se il fatto e' commesso in alcuna delle circostanze indicate nel secondo comma dell'articolo 118, la pena e' della reclusione militare da due a sette anni. \n \n Se il fatto e' commesso con armi, ovvero da tre o piu' persone riunite, o se ne e' derivato grave danno, la pena e' aumentata.",
+   "text_bn": "ধারা ১৪০। জোর করে কর্তব্যসংক্রান্ত নির্দেশ অগ্রাহ্য করা\n\nকোনো সামরিক সদস্য যেকোনো উপায়ে জোর করে কর্তব্যসংক্রান্ত নির্দেশ অগ্রাহ্য করলে তাঁর ছয় মাস থেকে দুই বছরের সামরিক কারাদণ্ড হবে।\n\nধারা ১১৮-এর দ্বিতীয় অনুচ্ছেদে বর্ণিত যেকোনো পরিস্থিতিতে কাজটি করলে দণ্ড হবে দুই থেকে সাত বছরের সামরিক কারাদণ্ড।\n\nঅস্ত্রসহ কাজটি করা হলে, তিন বা ততোধিক ব্যক্তি একত্রে তা করলে অথবা এর ফলে গুরুতর ক্ষতি হলে দণ্ড বাড়বে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "141",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/20/elementi/1",
+   "title_it": "Resistenza, minaccia o ingiuria a sentinella, vedetta o scolta",
+   "text_it_current": "Il militare, che non ottempera all'ingiunzione fatta da una sentinella, vedetta o scolta, nella esecuzione di una consegna ricevuta, e' punito con la reclusione militare fino a un anno.\nIl militare, che minaccia o ingiuria una sentinella, vedetta o scolta, e' punito con la reclusione militare da uno a tre anni.",
+   "text_it_original": "Art. 141. \n \n (Resistenza, minaccia o ingiuria a sentinella, vedetta o scolta). \n \n Il militare, che non ottempera all'ingiunzione fatta da una sentinella, vedetta o scolta, nella esecuzione di una consegna ricevuta, e' punito con la reclusione militare fino a un anno. \n \n Il militare, che minaccia o ingiuria una sentinella, vedetta o scolta, e' punito con la reclusione militare da uno a tre anni.",
+   "text_bn": "ধারা ১৪১। প্রহরী, পর্যবেক্ষক বা পাহারাদারকে বাধা, হুমকি বা অপমান\n\nপ্রহরী, পর্যবেক্ষক বা পাহারাদার তাঁকে দেওয়া নির্দেশ পালনকালে কোনো আদেশ দিলে কোনো সামরিক সদস্য তা না মানলে তাঁর এক বছর পর্যন্ত সামরিক কারাদণ্ড হবে।\n\nকোনো সামরিক সদস্য প্রহরী, পর্যবেক্ষক বা পাহারাদারকে হুমকি দিলে বা অপমান করলে তাঁর এক থেকে তিন বছরের সামরিক কারাদণ্ড হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "142",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/20/elementi/2",
+   "title_it": "Violenza a sentinella, vedetta o scolta",
+   "text_it_current": "Il militare, che usa violenza a una sentinella, vedetta o scolta, e' punito con la reclusione militare da uno a cinque anni.\nSe la violenza e' commessa con armi o da piu' persone riunite, si applica la reclusione militare da tre a sette anni.",
+   "text_it_original": "Art. 142. \n \n (Violenza a sentinella, vedetta o scolta). \n \n Il militare, che usa violenza a una sentinella, vedetta o scolta, e' punito con la reclusione militare da uno a cinque anni. \n \n Se la violenza e' commessa con armi o da piu' persone riunite, si applica la reclusione militare da tre a sette anni.",
+   "text_bn": "ধারা ১৪২। প্রহরী, পর্যবেক্ষক বা পাহারাদারের বিরুদ্ধে বলপ্রয়োগ\n\nকোনো সামরিক সদস্য প্রহরী, পর্যবেক্ষক বা পাহারাদারের বিরুদ্ধে বলপ্রয়োগ করলে তাঁর এক থেকে পাঁচ বছরের সামরিক কারাদণ্ড হবে।\n\nঅস্ত্রসহ বলপ্রয়োগ করা হলে বা একাধিক ব্যক্তি একত্রে বলপ্রয়োগ করলে তিন থেকে সাত বছরের সামরিক কারাদণ্ড প্রযোজ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "143",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/20/elementi/3",
+   "title_it": "Resistenza alla forza armata",
+   "text_it_current": "Il militare, che usa violenza o minaccia per opporsi alla forza armata militare, mentre questa adempie i suoi doveri, e' punito con la reclusione militare da sei mesi a cinque anni.\nSe la violenza o la minaccia e' commessa con armi o da piu' persone riunite, la pena e' aumentata.\nSe la violenza o minaccia e' commessa da piu' di cinque persone riunite, mediante uso di armi anche da parte soltanto di una di esse, ovvero da piu' di dieci persone, ancorche' senza uso di armi, la pena e' della reclusione militare da tre a sette anni.",
+   "text_it_original": "Art. 143. \n \n (Resistenza alla forza armata). \n \n Il militare, che usa violenza o minaccia per opporsi alla forza armata militare, mentre questa adempie i suoi doveri, e' punito con la reclusione militare da sei mesi a cinque anni. \n \n Se la violenza o la minaccia e' commessa con armi o da piu' persone riunite, la pena e' aumentata. \n \n Se la violenza o minaccia e' commessa da piu' di cinque persone riunite, mediante uso di armi anche da parte soltanto di una di esse, ovvero da piu' di dieci persone, ancorche' senza uso di armi, la pena e' della reclusione militare da tre a sette anni.",
+   "text_bn": "ধারা ১৪৩। সশস্ত্র বাহিনীকে বাধা দেওয়া\n\nসশস্ত্র সামরিক বাহিনী কর্তব্য পালনকালে তাকে বাধা দিতে কোনো সামরিক সদস্য বলপ্রয়োগ করলে বা হুমকি দিলে তাঁর ছয় মাস থেকে পাঁচ বছরের সামরিক কারাদণ্ড হবে।\n\nঅস্ত্রসহ বলপ্রয়োগ বা হুমকি দেওয়া হলে কিংবা একাধিক ব্যক্তি একত্রে তা করলে দণ্ড বাড়বে।\n\nপাঁচজনের বেশি ব্যক্তি একত্রে বলপ্রয়োগ বা হুমকি দেওয়ার সময় তাঁদের মধ্যে এমনকি একজনও অস্ত্র ব্যবহার করলে অথবা দশজনের বেশি ব্যক্তি অস্ত্র ব্যবহার না করেও বলপ্রয়োগ বা হুমকি দিলে দণ্ড হবে তিন থেকে সাত বছরের সামরিক কারাদণ্ড।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "144",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/20/elementi/4",
+   "title_it": "Circostanze aggravanti",
+   "text_it_current": "Nei casi preveduti dagli articoli 142 e 143, se la violenza consiste nell'omicidio, ancorche' tentato o preterintenzionale, o in una lesione personale gravissima o grave, si applicano le corrispondenti pene, stabilite dal codice penale. Tuttavia, la pena detentiva temporanea e' aumentata.",
+   "text_it_original": "Art. 144. \n \n (Circostanze aggravanti). \n \n Nei casi preveduti dagli articoli 142 e 143, se la violenza consiste nell'omicidio, ancorche' tentato o preterintenzionale, o in una lesione personale gravissima o grave, si applicano le corrispondenti pene, stabilite dal codice penale. Tuttavia, la pena detentiva temporanea e' aumentata.",
+   "text_bn": "ধারা ১৪৪। দণ্ডবৃদ্ধির পরিস্থিতি\n\nধারা ১৪২ ও ১৪৩-এ বর্ণিত ক্ষেত্রে সহিংসতা যদি নরহত্যা, এমনকি নরহত্যার চেষ্টা বা অভিপ্রায়ের অতিরিক্ত ফল হিসেবে সংঘটিত নরহত্যা, কিংবা অতি গুরুতর বা গুরুতর শারীরিক আঘাতের রূপ নেয়, তাহলে দণ্ডবিধিতে সংশ্লিষ্ট অপরাধের জন্য নির্ধারিত দণ্ড প্রযোজ্য হবে। তবে নির্দিষ্ট মেয়াদের স্বাধীনতাহরণমূলক দণ্ড বাড়বে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "145",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/20/elementi/5",
+   "title_it": "Impedimento a portatori di ordini militari",
+   "text_it_current": "Il militare, che, con violenza o inganno, ferma o trattiene militari o altre persone, imbarcazioni, aeromobili o, in generale, veicoli, spediti con ordini o dispacci riflettenti il servizio militare, ovvero sottrae i dispacci o ne impedisce altrimenti la trasmissione, e' punito con la reclusione militare da due a sette anni.",
+   "text_it_original": "Art. 145. \n \n (Impedimento a portatori di ordini militari). \n \n Il militare, che, con violenza o inganno, ferma o trattiene militari o altre persone, imbarcazioni, aeromobili o, in generale, veicoli, spediti con ordini o dispacci riflettenti il servizio militare, ovvero sottrae i dispacci o ne impedisce altrimenti la trasmissione, e' punito con la reclusione militare da due a sette anni.",
+   "text_bn": "ধারা ১৪৫। সামরিক আদেশবাহককে বাধা দেওয়া\n\nকোনো সামরিক সদস্য বলপ্রয়োগ বা প্রতারণার মাধ্যমে সামরিক দায়িত্বসংক্রান্ত আদেশ বা বার্তা নিয়ে প্রেরিত সামরিক সদস্য বা অন্য ব্যক্তি, নৌযান, আকাশযান বা সাধারণভাবে যেকোনো যানবাহন থামালে বা আটকে রাখলে, কিংবা বার্তা সরিয়ে নিলে বা অন্য কোনোভাবে তা পৌঁছাতে বাধা দিলে, তাঁর দুই থেকে সাত বছরের সামরিক কারাদণ্ড হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

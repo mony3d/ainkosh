@@ -1,0 +1,57 @@
+{
+ "id": "IT-DPR-917-1986-ART-127-bis",
+ "law_urn": "urn:nir:presidente.repubblica:decreto:1986-12-22;917",
+ "law_short": "D.P.R. 917/1986",
+ "law_name_it": "Testo unico delle imposte sui redditi",
+ "law_name_bn": "আয়কর সমন্বিত আইন (TUIR)",
+ "eId": "art_127-bis",
+ "article": "127-bis",
+ "title_it": "Articolo abrogato",
+ "title_bn": "বাতিল ধারা",
+ "text_it": "((IL D.LGS. 12 DICEMBRE 2003, N.344 HA DISPOSTO LA TOTALE MODIFICA DEL PRESENTE PROVVEDIMENTO RIDEFINENDONE LA STRUTTURA DI TITOLI, CAPI ED ARTICOLI)) ((115))",
+ "text_bn": "[এই ধারা বাতিল — D.Lgs. 344/2003 (১২ ডিসেম্বর ২০০৩) পুরো আইনটির শিরোনাম, অধ্যায় ও ধারার কাঠামো সম্পূর্ণ নতুন করে সাজিয়েছে]",
+ "summary_bn": "এই ধারা আর চালু নেই; D.Lgs. 344/2003-এর পুনর্বিন্যাসে উঠে গেছে। পুরোনো আইনে এর উল্লেখ এখন ১৬৭ ধারাকে (বিদেশি নিয়ন্ত্রিত কোম্পানি বা CFC) বোঝায়।",
+ "explanation_bn": "এটা কী: এই ধারাটা এখন বাতিল। Normattiva-তে শুধু লেখা আছে যে D.Lgs. 344/2003 পুরো আইনের কাঠামো বদলে দিয়েছে।\nকেন এমন হলো: ২০০৩ সালের শেষে পুরো আয়কর আইন (TUIR) নতুন করে সাজানো হয় (কর্পোরেট আয়কর বা IRES চালু ১ জানুয়ারি ২০০৪ থেকে)। আগের ১২৭-bis ধারার বিষয় (কম করের দেশে থাকা বিদেশি নিয়ন্ত্রিত কোম্পানির আয় ইতালিতে করারোপ, যাকে CFC নিয়ম বলে) এখন ১৬৭ ধারায় আছে।\nআপনার জন্য মানে: সাধারণ মানুষের কিছু করার নেই। পুরোনো কাগজে «art. 127-bis» দেখলে বুঝবেন এখন ১৬৭ ধারা খাটে।",
+ "problem_bn": "প্রযোজ্য নয়",
+ "applies_to_bn": "কারো জন্য নয় — ধারাটি বাতিল। পুরোনো আইনে এই নম্বর থাকলে তা এখন ১৬৭ ধারা বোঝায়।",
+ "consequences_bn": "প্রযোজ্য নয়",
+ "what_to_do_bn": [
+  "কিছু করার নেই; পুরোনো কাগজে এর উল্লেখ দেখলে ১৬৭ ধারা দেখুন বা commercialista-কে জিজ্ঞেস করুন।"
+ ],
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "examples_bn": [
+  "রহিম একটা পুরোনো কর-বইয়ে «art. 127-bis» পড়লেন; commercialista বললেন, এখন সেই নিয়ম ১৬৭ ধারায়।",
+  "সুমি Normattiva-তে ১২৭-bis খুলে দেখলেন «abrogato» — বাতিল।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "articolo abrogato",
+  "D.Lgs. 344/2003",
+  "art. 167",
+  "CFC"
+ ],
+ "keywords_bn": [
+  "বাতিল ধারা",
+  "IRES সংস্কার",
+  "১৬৭ ধারা"
+ ],
+ "related": [
+  "D.P.R. 917/1986 art. 167",
+  "D.Lgs. 344/2003 art. 2"
+ ],
+ "amendments_bn": "D.Lgs. 344/2003 (১২ ডিসেম্বর ২০০৩) পুরো TUIR-এর কাঠামো নতুন করে সাজিয়েছে (IRES সংস্কার, ১ জানুয়ারি ২০০৪ থেকে কার্যকর); এই ধারার (( )) অংশ সেই সংস্কারে এসেছে। টীকা (115) অনুযায়ী, পুরোনো আইনগুলোতে এই ধারার নম্বর উল্লেখ থাকলে তা এখন পুরোনো পাঠের সংশ্লিষ্ট নতুন ধারাকে বোঝায় — ১৬৭ ধারাকে।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1986-12-22;917~art127bis",
+  "text_version": "vigente al 15-12-2026 (Normattiva AKN, scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

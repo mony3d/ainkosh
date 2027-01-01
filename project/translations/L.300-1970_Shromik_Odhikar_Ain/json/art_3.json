@@ -1,0 +1,58 @@
+{
+ "id": "IT-L-300-1970-ART-3",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_3",
+ "article": "3",
+ "title_it": "(Personale di vigilanza)",
+ "title_bn": "তদারকি কর্মী",
+ "text_it": "(Personale di vigilanza)\n I nominativi e le mansioni specifiche del personale addetto alla vigilanza dell'attivita' lavorativa debbono essere comunicati ai lavoratori interessati.",
+ "text_bn": "কাজের তদারকিতে নিযুক্ত কর্মীদের নাম ও নির্দিষ্ট দায়িত্ব সংশ্লিষ্ট শ্রমিকদের জানাতে হবে।",
+ "summary_bn": "কে আপনার কাজ তদারক করবে, তার নাম আর দায়িত্ব আপনাকে জানাতে হবে; গোপন তদারকি চলবে না।",
+ "explanation_bn": "মালিক সুপারভাইজার, ফোরম্যান, ক্যাপোরেপার্তো রাখতে পারেন যারা দেখবেন কাজ ঠিকমতো হচ্ছে কিনা। কিন্তু শর্ত: শ্রমিকদের জানাতে হবে কে কে তদারকি করবে আর তাদের কাজ কী। গোপনে কাউকে লাগিয়ে রাখা যাবে না।\n\nকেন: আপনি যেন জানেন কে আপনাকে দেখছে, যাতে ভয় আর সন্দেহের পরিবেশ না হয়।\n\nগোপন গোয়েন্দা (যেমন প্রাইভেট ডিটেকটিভ)? আদালত বলেছে কাজ কেমন হচ্ছে তা দেখতে গোপন গোয়েন্দা লাগানো যাবে না। তবে আপনি যদি ভুয়া অসুস্থতার ছুটি নিয়ে অন্য জায়গায় কাজ করেন, বা চুরি বা প্রতারণা করেন, তা প্রমাণ করতে গোয়েন্দা লাগানো বৈধ।",
+ "problem_bn": "গোপন নজরদারি ও ভয়ের পরিবেশ ঠেকানো।",
+ "applies_to_bn": "সব মালিক ও শ্রমিক।",
+ "consequences_bn": "না জানিয়ে করা তদারকির ভিত্তিতে শাস্তি দিলে আদালতে তা চ্যালেঞ্জ করা যায়।",
+ "what_to_do_bn": [
+  "আপনার সুপারভাইজার কে, লিখিতভাবে জানতে চাইতে পারেন।",
+  "অচেনা কেউ নজর রেখে রিপোর্ট দিচ্ছে মনে হলে ইউনিয়নকে জানান।"
+ ],
+ "examples_bn": [
+  "কারখানায় নতুন একজন 'সহকর্মী' আসলে মালিকের লোক হয়ে সবার কাজের রিপোর্ট দিচ্ছিল, কেউ জানত না। এটা এই ধারার লঙ্ঘন।",
+  "জাহিদ অসুস্থতার ছুটিতে থেকে অন্য রেস্টুরেন্টে কাজ করছিলেন; মালিক ডিটেকটিভ লাগিয়ে প্রমাণ নিল। এটা বৈধ, কারণ এটা প্রতারণা যাচাই।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "personale di vigilanza",
+  "controllo dell'attività lavorativa",
+  "investigatori privati"
+ ],
+ "keywords_bn": [
+  "তদারকি কর্মী",
+  "সুপারভাইজার",
+  "গোপন নজরদারি",
+  "ডিটেকটিভ"
+ ],
+ "related": [
+  "L. 300/1970 art. 2",
+  "L. 300/1970 art. 4"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "গোপন তদারকির রিপোর্ট দিয়ে শাস্তির চিঠি এলে জবাবে জিজ্ঞেস করুন কে তদারক করেছে এবং তাকে কি আগে জানানো হয়েছিল।"
+ ],
+ "bring_case_bn": [
+  "ইউনিয়নকে জানান; শাস্তি হলে আদালতে চ্যালেঞ্জ।"
+ ],
+ "evidence_witness_bn": "তদারকি কর্মীদের তালিকা আপনাকে জানানো হয়েছিল কিনা (নোটিশ বোর্ড, চিঠি)। না জানানো লোকের রিপোর্ট আদালত সন্দেহের চোখে দেখে।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art3",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

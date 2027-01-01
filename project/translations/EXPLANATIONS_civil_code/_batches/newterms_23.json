@@ -1,0 +1,67 @@
+[
+ {
+  "it": "imputazione del pagamento",
+  "bn": "পরিশোধের বরাদ্দ (কোন দেনায় টাকা গণ্য হবে)",
+  "note": "arts. 1193-1194"
+ },
+ {
+  "it": "capitale",
+  "bn": "মূলধন (আসল)",
+  "note": "loan principal"
+ },
+ {
+  "it": "debito scaduto",
+  "bn": "মেয়াদ-পেরোনো দেনা",
+  "note": "art. 1193"
+ },
+ {
+  "it": "debito più oneroso",
+  "bn": "বেশি ভারী দেনা",
+  "note": "art. 1193"
+ },
+ {
+  "it": "anatocismo",
+  "bn": "সুদের উপর সুদ",
+  "note": "art. 1283"
+ },
+ {
+  "it": "piano di ammortamento",
+  "bn": "কিস্তির তালিকা",
+  "note": ""
+ },
+ {
+  "it": "estratto conto",
+  "bn": "হিসাব বিবরণী",
+  "note": ""
+ },
+ {
+  "it": "causale (del bonifico)",
+  "bn": "টাকা পাঠানোর কারণ",
+  "note": ""
+ },
+ {
+  "it": "diligenza",
+  "bn": "যত্ন (দিলিজেন্সা)",
+  "note": "art. 1176"
+ },
+ {
+  "it": "correttezza",
+  "bn": "সততা ও ন্যায্য আচরণ (কোরেত্তেৎসা)",
+  "note": "art. 1175"
+ },
+ {
+  "it": "prestazione",
+  "bn": "করণীয় (প্রেস্তাৎসিওনে)",
+  "note": "art. 1174"
+ },
+ {
+  "it": "creditore apparente",
+  "bn": "দৃশ্যমান পাওনাদার",
+  "note": "art. 1189"
+ },
+ {
+  "it": "decadenza dal termine",
+  "bn": "মেয়াদের সুবিধা হারানো",
+  "note": "art. 1186"
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "it": "equità (considerazioni di)",
+  "bn": "ন্যায্যতার বিবেচনা",
+  "note": "ADR-এ আইন ছাড়াও ন্যায্যতার ভিত্তিতে মীমাংসা"
+ },
+ {
+  "it": "codici di condotta",
+  "bn": "আচরণবিধি",
+  "note": ""
+ },
+ {
+  "it": "composizione amichevole",
+  "bn": "আপসে মীমাংসা",
+  "note": ""
+ },
+ {
+  "it": "periodo di riflessione",
+  "bn": "ভাবার (চিন্তা করার) সময়",
+  "note": ""
+ },
+ {
+  "it": "esecutività (della decisione)",
+  "bn": "বলবৎযোগ্যতা",
+  "note": "সিদ্ধান্ত জোর করে কার্যকর করা যায় কি না"
+ },
+ {
+  "it": "relazione annuale d'attività",
+  "bn": "বার্ষিক কার্যক্রম প্রতিবেদন",
+  "note": ""
+ },
+ {
+  "it": "controversie transfrontaliere",
+  "bn": "আন্তঃসীমান্ত বিরোধ",
+  "note": "transfrontaliero = আন্তঃসীমান্ত (আগের ব্যাচের মতো)"
+ },
+ {
+  "it": "prescrizione",
+  "bn": "তামাদি (মেয়াদ পার হয়ে দাবি নষ্ট হওয়া)",
+  "note": "decadenza = অধিকার হারানো (দেকাদেনৎসা) থেকে আলাদা"
+ },
+ {
+  "it": "domanda giudiziale",
+  "bn": "আদালতে দায়ের করা মামলা",
+  "note": ""
+ },
+ {
+  "it": "conoscenza legale",
+  "bn": "আইনগতভাবে জানানো",
+  "note": "PEC/রেজিস্টার্ড চিঠির মতো আনুষ্ঠানিক উপায়"
+ }
+]

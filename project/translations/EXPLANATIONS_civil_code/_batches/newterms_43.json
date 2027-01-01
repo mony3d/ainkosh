@@ -1,0 +1,72 @@
+[
+ {
+  "it": "fondo servente",
+  "bn": "ভারবাহী জমি",
+  "note": "servitù-তে যে জমির ওপর অধিকার চাপানো"
+ },
+ {
+  "it": "fondo dominante",
+  "bn": "সুবিধাভোগী জমি",
+  "note": "servitù-র লাভ যে জমি পায়"
+ },
+ {
+  "it": "concedente (dell'acqua)",
+  "bn": "পানিদাতা (কনচেদেন্তে)",
+  "note": "যে নিজের উৎস/খাল থেকে অন্যকে পানি দেয়"
+ },
+ {
+  "it": "utenti",
+  "bn": "ব্যবহারকারী",
+  "note": "খাল/পানির ব্যবহারকারী"
+ },
+ {
+  "it": "scoli / acque colaticce",
+  "bn": "চুইয়ে আসা পানি (স্কোলি)",
+  "note": "ওপরের জমি থেকে গড়িয়ে আসা বাড়তি পানি"
+ },
+ {
+  "it": "avanzi d'acqua",
+  "bn": "বাড়তি পানি",
+  "note": "নির্দিষ্ট ব্যবহারের পর বেঁচে যাওয়া পানি"
+ },
+ {
+  "it": "acqua viva",
+  "bn": "প্রবাহমান পানি",
+  "note": ""
+ },
+ {
+  "it": "titolo",
+  "bn": "চুক্তি বা দলিল (titolo)",
+  "note": "অধিকারের ভিত্তি-দলিল"
+ },
+ {
+  "it": "partecipante (alla comunione)",
+  "bn": "যৌথ মালিক / অংশীদার",
+  "note": ""
+ },
+ {
+  "it": "quota",
+  "bn": "অংশ (কোটা)",
+  "note": "যৌথ মালিকানার ভাগ"
+ },
+ {
+  "it": "destinazione (della cosa)",
+  "bn": "উদ্দেশ্য (জিনিসের কাজের ধরন)",
+  "note": "art. 1102"
+ },
+ {
+  "it": "mutare il titolo del possesso",
+  "bn": "দখলের ধরন বদল",
+  "note": "interversione del possesso, art. 1141"
+ },
+ {
+  "it": "camera di consiglio",
+  "bn": "রুদ্ধদ্বার শুনানি",
+  "note": "glossary অনুযায়ী"
+ },
+ {
+  "it": "congrua indennità",
+  "bn": "উপযুক্ত ক্ষতিপূরণ",
+  "note": ""
+ }
+]

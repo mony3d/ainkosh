@@ -1,0 +1,147 @@
+[
+ {
+  "it": "assegno vitalizio",
+  "bn": "আজীবন ভাতা",
+  "note": "নির্বাচিত পদধারীদের অবসর-পরবর্তী ভাতা"
+ },
+ {
+  "it": "rendita (vitalizia / temporanea)",
+  "bn": "বার্ষিক ভাতা (রেন্দিতা)",
+  "note": "rendita catastale (কাতাস্তো মূল্য) থেকে আলাদা"
+ },
+ {
+  "it": "attività libero-professionale intramuraria",
+  "bn": "প্রতিষ্ঠান-অভ্যন্তরীণ স্বাধীন পেশাগত কাজ (ইন্ত্রামেনিয়া)",
+  "note": "SSN ডাক্তারের অনুমোদিত বেসরকারি প্র্যাকটিস"
+ },
+ {
+  "it": "prestazioni pensionistiche complementari / fondo pensione",
+  "bn": "সম্পূরক পেনশন সুবিধা / পেনশন তহবিল",
+  "note": "D.Lgs. 252/2005"
+ },
+ {
+  "it": "pensione di vecchiaia",
+  "bn": "বার্ধক্য পেনশন",
+  "note": ""
+ },
+ {
+  "it": "arti e professioni",
+  "bn": "শিল্পকলা ও পেশা",
+  "note": "স্বনিযুক্ত কাজের আয়ের উৎস"
+ },
+ {
+  "it": "opere dell'ingegno",
+  "bn": "মেধাকর্ম",
+  "note": "বই, গান, সফটওয়্যার ইত্যাদি"
+ },
+ {
+  "it": "brevetto industriale",
+  "bn": "শিল্প পেটেন্ট",
+  "note": ""
+ },
+ {
+  "it": "committente",
+  "bn": "কাজদাতা (কমিত্তেন্তে)",
+  "note": "স্বনিযুক্ত কর্মীর ক্লায়েন্ট; datore di lavoro (মালিক) থেকে আলাদা"
+ },
+ {
+  "it": "compenso",
+  "bn": "পারিশ্রমিক",
+  "note": ""
+ },
+ {
+  "it": "rapporto di agenzia",
+  "bn": "এজেন্সি চুক্তি",
+  "note": "বিক্রয়-এজেন্টের চুক্তি"
+ },
+ {
+  "it": "levata dei protesti",
+  "bn": "প্রোটেস্ট তোলা (অপরিশোধিত চেক/বিলের আনুষ্ঠানিক প্রত্যয়ন)",
+  "note": ""
+ },
+ {
+  "it": "segretario comunale",
+  "bn": "পৌর সচিব",
+  "note": ""
+ },
+ {
+  "it": "giudici onorari di pace / vice procuratori onorari",
+  "bn": "অনারারি শান্তি-বিচারক / অনারারি সহকারী সরকারি কৌঁসুলি",
+  "note": ""
+ },
+ {
+  "it": "contributi previdenziali e assistenziali",
+  "bn": "সামাজিক নিরাপত্তা ও কল্যাণ চাঁদা",
+  "note": ""
+ },
+ {
+  "it": "principio di cassa",
+  "bn": "নগদ নীতি",
+  "note": "টাকা হাতে আসা/খরচের দিনের বছরে হিসাব"
+ },
+ {
+  "it": "pagamenti tracciabili (versamento bancario o postale)",
+  "bn": "ট্রেসযোগ্য পরিশোধ (ব্যাংক বা ডাক মারফত)",
+  "note": ""
+ },
+ {
+  "it": "autoservizi pubblici non di linea",
+  "bn": "লাইনবিহীন গণ-পরিবহন (ট্যাক্সি, ড্রাইভারসহ ভাড়া গাড়ি)",
+  "note": "L. 21/1992"
+ },
+ {
+  "it": "compensazione (di crediti d'imposta)",
+  "bn": "সমন্বয় (কম্পেনসাৎসিওনে)",
+  "note": "F24-এ কর-ক্রেডিট দিয়ে কর পরিশোধ"
+ },
+ {
+  "it": "differenziale positivo",
+  "bn": "ধনাত্মক পার্থক্য (লাভ)",
+  "note": ""
+ },
+ {
+  "it": "minusvalenza",
+  "bn": "মূলধনী ক্ষতি",
+  "note": "plusvalenza (মূলধনী লাভ)-এর বিপরীত"
+ },
+ {
+  "it": "cessione a titolo oneroso",
+  "bn": "মূল্যের বিনিময়ে হস্তান্তর",
+  "note": "বিক্রি ইত্যাদি"
+ },
+ {
+  "it": "società tra professionisti",
+  "bn": "পেশাজীবী কোম্পানি (STP)",
+  "note": ""
+ },
+ {
+  "it": "impresa commerciale",
+  "bn": "বাণিজ্যিক ব্যবসা",
+  "note": ""
+ },
+ {
+  "it": "ditta individuale",
+  "bn": "একক মালিকানা ব্যবসা (দিত্তা ইন্দিভিদুয়ালে)",
+  "note": ""
+ },
+ {
+  "it": "società in nome collettivo (snc) / in accomandita semplice (sas)",
+  "bn": "যৌথ নামের অংশীদারি কোম্পানি (snc) / সীমিত অংশীদারি কোম্পানি (sas)",
+  "note": ""
+ },
+ {
+  "it": "stabile organizzazione",
+  "bn": "স্থায়ী প্রতিষ্ঠান (স্থায়ী শাখা)",
+  "note": ""
+ },
+ {
+  "it": "accertamento",
+  "bn": "কর নির্ধারণ (আক্কের্তামেন্তো)",
+  "note": ""
+ },
+ {
+  "it": "regime forfettario",
+  "bn": "ফোরফেত্তারিও (সরল স্থির-হার পদ্ধতি)",
+  "note": "L. 190/2014"
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "it": "immobilizzazioni finanziarie",
+  "bn": "আর্থিক স্থায়ী সম্পদ (ইম্মোবিলিৎসাৎসিওনি ফিনান্ৎসিয়ারিয়ে)",
+  "note": "দীর্ঘমেয়াদি বিনিয়োগ, যেমন অন্য কোম্পানির শেয়ার"
+ },
+ {
+  "it": "elementi certi e precisi",
+  "bn": "নিশ্চিত ও সুনির্দিষ্ট তথ্য-প্রমাণ",
+  "note": "অনাদায়ী পাওনার ক্ষতি বাদ দেওয়ার শর্ত"
+ },
+ {
+  "it": "crediti di modesta entità",
+  "bn": "অল্প পরিমাণের পাওনা",
+  "note": "art. 101 c.5"
+ },
+ {
+  "it": "accordo di ristrutturazione dei debiti",
+  "bn": "ঋণ পুনর্গঠন চুক্তি",
+  "note": ""
+ },
+ {
+  "it": "piano attestato (di risanamento)",
+  "bn": "প্রত্যয়িত (পুনরুদ্ধার) পরিকল্পনা",
+  "note": ""
+ },
+ {
+  "it": "imprese collegate",
+  "bn": "সহযোগী প্রতিষ্ঠান",
+  "note": "glossary-র 'নিয়ন্ত্রিত প্রতিষ্ঠান'-এর পাশাপাশি"
+ },
+ {
+  "it": "per trasparenza (imputazione)",
+  "bn": "স্বচ্ছতা-পদ্ধতিতে (ত্রাসপারেনৎসা — অংশীদারের নামে সরাসরি)",
+  "note": ""
+ },
+ {
+  "it": "versamenti a fondo perduto",
+  "bn": "ফেরতযোগ্য নয় এমন জমা (ফোন্দো পেরদুতো)",
+  "note": ""
+ },
+ {
+  "it": "rinuncia ai crediti",
+  "bn": "পাওনা ছেড়ে দেওয়া (রিনুনচা)",
+  "note": ""
+ },
+ {
+  "it": "costo non ammortizzato",
+  "bn": "অবচয়-অবশিষ্ট খরচ",
+  "note": ""
+ },
+ {
+  "it": "quote di ammortamento",
+  "bn": "অবচয়ের কিস্তি (কোতা দি আম্মোর্তামেন্তো)",
+  "note": ""
+ },
+ {
+  "it": "conto economico",
+  "bn": "লাভ-ক্ষতির হিসাব (কন্তো একোনোমিকো)",
+  "note": ""
+ },
+ {
+  "it": "piano di ammortamento finanziario",
+  "bn": "আর্থিক অবচয় পরিকল্পনা",
+  "note": "লিজিং কিস্তির সূচি"
+ },
+ {
+  "it": "apparecchiature terminali per servizi di comunicazione elettronica",
+  "bn": "ইলেকট্রনিক যোগাযোগ সেবার টার্মিনাল যন্ত্র (যেমন মোবাইল ফোন)",
+  "note": ""
+ },
+ {
+  "it": "noleggio",
+  "bn": "স্বল্পমেয়াদি ভাড়া (নোলেজ্জো)",
+  "note": "স্বল্পমেয়াদি যন্ত্র/গাড়ি ভাড়া; locazione থেকে আলাদা রাখতে"
+ }
+]

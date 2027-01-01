@@ -1,0 +1,74 @@
+{
+ "id": "IT-DPR-917-1986-ART-159",
+ "law_urn": "urn:nir:presidente.repubblica:decreto:1986-12-22;917",
+ "law_short": "D.P.R. 917/1986",
+ "law_name_it": "Testo unico delle imposte sui redditi",
+ "law_name_bn": "আয়কর সমন্বিত আইন (TUIR)",
+ "eId": "art_159",
+ "article": "159",
+ "title_it": "Obblighi contabili",
+ "title_bn": "হিসাবরক্ষণের বাধ্যবাধকতা (টনেজ-কর)",
+ "text_it": "1.\n Il reddito derivante dal contemporaneo svolgimento di attivita' imprenditoriali diverse da quelle indicate nell'articolo 155 non e' ricompreso nell'imponibile determinato ai sensi dell'articolo 156 e deve essere determinato secondo le disposizioni contenute nella sezione I del capo II.\n2.\n Agli effetti del comma 1 le spese e gli altri componenti negativi assumono rilievo se e nella misura in cui si riferiscano ad attivita' o beni da cui derivano ricavi ed altri proventi diversi da quelli ricompresi nella determinazione dell'imponibile, secondo i criteri di cui all'articolo 156; a tal fine e' tenuta una contabilita' separata secondo le modalita' stabilite con il decreto di cui all'articolo 161.\n2-bis.\n ((Agli effetti dell'articolo 155, comma 3, il medesimo obbligo di tenuta della contabilita' separata di cui al comma 2 e' previsto anche al fine di garantire il rispetto del limite di ammissibilita' delle attivita' accessorie rispetto alle attivita' principali.)) ((235))\n3.\n Le spese e gli altri componenti negativi che si riferiscono indistintamente a componenti positivi di reddito ricompresi e non ricompresi nell'imponibile determinato ai sensi dell'articolo 156 sono deducibili per la parte corrispondente al rapporto tra l'ammontare complessivo dei ricavi ed altri proventi non ricompresi nell'imponibile determinato ai sensi dell'articolo 156 e l'ammontare complessivo di tutti i ricavi e proventi.",
+ "text_bn": "১. ১৫৫ ধারায় বলা কাজ ছাড়া অন্য ব্যবসায়িক কাজ একই সাথে করা থেকে উৎপন্ন আয় ১৫৬ ধারা অনুযায়ী নির্ধারিত করযোগ্য আয়ে অন্তর্ভুক্ত হয় না এবং তা দ্বিতীয় অধ্যায়ের প্রথম অনুচ্ছেদের বিধান অনুযায়ী নির্ধারণ করতে হবে।\n২. ১ উপধারার উদ্দেশ্যে, খরচ ও অন্যান্য নেতিবাচক উপাদান গণ্য হয় যদি এবং যে পরিমাণে সেগুলো এমন কাজ বা সম্পদের সাথে সম্পর্কিত যা থেকে ১৫৬ ধারার মানদণ্ড অনুযায়ী করযোগ্য আয় নির্ধারণে অন্তর্ভুক্ত নয় এমন বিক্রয়-আয় ও অন্যান্য প্রাপ্তি আসে; এ জন্য ১৬১ ধারার ডিক্রিতে নির্ধারিত পদ্ধতিতে আলাদা হিসাবরক্ষণ রাখতে হয়।\n২-bis. ১৫৫ ধারার ৩ উপধারার উদ্দেশ্যে, প্রধান কাজের তুলনায় সহায়ক কাজের যোগ্যতার সীমা মানা নিশ্চিত করতেও ২ উপধারার মতো আলাদা হিসাবরক্ষণের একই বাধ্যবাধকতা আছে।\n৩. যে খরচ ও অন্যান্য নেতিবাচক উপাদান ১৫৬ ধারা অনুযায়ী নির্ধারিত করযোগ্য আয়ে অন্তর্ভুক্ত ও অন্তর্ভুক্ত নয় — উভয় ধরনের ধনাত্মক উপাদানের সাথে পার্থক্য ছাড়া সম্পর্কিত, সেগুলো বাদযোগ্য সেই অংশে যা ১৫৬ ধারা অনুযায়ী নির্ধারিত করযোগ্য আয়ে অন্তর্ভুক্ত নয় এমন বিক্রয়-আয় ও প্রাপ্তির মোট অঙ্ক এবং সব বিক্রয়-আয় ও প্রাপ্তির মোট অঙ্কের অনুপাতের সমান।",
+ "summary_bn": "টনেজ-কর নেওয়া কোম্পানির অন্য ব্যবসার আয় সাধারণ নিয়মে আলাদা হিসাব হয়; এ জন্য আলাদা খাতা রাখতে হয়, আর যৌথ খরচ আয়ের অনুপাতে ভাগ করে বাদ দেওয়া হয়।",
+ "explanation_bn": "এটা কী?\nএকটা জাহাজ কোম্পানি টনেজ-কর নিলেও তার অন্য ব্যবসা থাকতে পারে — যেমন গুদাম, ট্রাভেল এজেন্সি। সেই আয় থোক হিসাবে পড়ে না; সাধারণ কোম্পানির নিয়মে (লাভ = আয় − খরচ) কর হয়।\n\nখরচ ভাগাভাগি\n১) যে খরচ শুধু অন্য ব্যবসার — পুরোটা সেখানে বাদ।\n২) যে খরচ দুই দিকেরই (যেমন অফিস ভাড়া, হিসাবরক্ষকের বেতন) — আয়ের অনুপাতে ভাগ: অন্য ব্যবসার আয় ÷ মোট আয়।\n৩) সব ঠিকমতো দেখাতে আলাদা হিসাবরক্ষণ বাধ্যতামূলক; সহায়ক কাজ যেন ৫০% সীমা (১৫৫ ধারার ৩) না ছাড়ায়, তা দেখাতেও আলাদা খাতা লাগে।\n\nকেন এল?\nযাতে কোম্পানি থোক-হিসাবের জাহাজের খরচ অন্য ব্যবসায় দেখিয়ে সেই ব্যবসার লাভ কমিয়ে না ফেলে।\n\nপ্রবাসীর জন্য মানে\nসৎ কথা: এই ধারা শুধু বড় জাহাজ কোম্পানির (শিপিং কোম্পানি) জন্য — সাধারণ চাকরিজীবী, দোকানদার বা রাইডারের সাথে এর সম্পর্ক নেই। আপনি যদি জাহাজে নাবিক বা কর্মী হিসেবে কাজ করেন, আপনার বেতনের কর আলাদা নিয়মে চলে (আন্তর্জাতিক রেজিস্টারের জাহাজের নাবিকদের জন্য বিশেষ সুবিধা থাকতে পারে); আপনার busta paga ও CU ঠিক আছে কি না CAF-এ দেখিয়ে নিন। এই ধারা থেকে সাধারণ মানুষের শেখার বিষয় একটাই: কোম্পানি কোন বিশেষ কর-ব্যবস্থায় আছে, তাতে আপনার বেতনের অধিকার কমে না।",
+ "problem_bn": "টনেজ-কর ও সাধারণ কর-ব্যবস্থার মধ্যে খরচ সরিয়ে কর কমানো ঠেকাতে আলাদা হিসাব ও আনুপাতিক খরচ-ভাগের নিয়ম দেওয়া।",
+ "applies_to_bn": "১৫৫ ধারার বিকল্প নেওয়া জাহাজ কোম্পানি, যারা অন্য ব্যবসায়িক কাজও করে। ২-bis ৩১ ডিসেম্বর ২০২৩-এ চলমান কর-বছরের পরের বছর থেকে।",
+ "consequences_bn": "অন্য ব্যবসার আয় সাধারণ নিয়মে করযোগ্য; আলাদা হিসাব না রাখলে খরচ বাদ অস্বীকার হতে পারে, সহায়ক কাজের সীমা প্রমাণ করা যায় না — বাড়তি কর, জরিমানা, এমনকি বিকল্প নিয়ে প্রশ্ন।",
+ "what_to_do_bn": [
+  "জাহাজ-কাজ, সহায়ক কাজ ও অন্য ব্যবসার জন্য আলাদা হিসাব (খাতা/কস্ট সেন্টার) রাখুন।",
+  "যৌথ খরচ বছরের শেষে আয়ের অনুপাতে ভাগ করুন এবং হিসাব নথিভুক্ত রাখুন।",
+  "প্রতি জাহাজের সহায়ক কাজের আয় ৫০%-এর নিচে কি না পর্যবেক্ষণ করুন।"
+ ],
+ "case_against_you_bn": [
+  "কোম্পানির নামে নোটিশ এলে প্রাপ্তির তারিখ লিখে রাখুন এবং সাথে সাথে কর-আইনজীবী বা commercialista-কে দিন।",
+  "বিকল্পের নথি (রিটার্নে বেছে নেওয়ার প্রমাণ), জাহাজের রেজিস্ট্রেশন, টনেজ সনদ, নৌ-চলাচলের দিনের হিসাব ও আলাদা হিসাবরক্ষণের খাতা জমা দিন।",
+  "ভুল নোটিশে autotutela; আংশিক দোষে accertamento con adesione বা ravvedimento operoso।",
+  "না মিটলে সাধারণ নিয়মে নোটিশ পাওয়ার ৬০ দিনের মধ্যে Corte di giustizia tributaria di primo grado-তে আপিল।"
+ ],
+ "bring_case_bn": [
+  "কোম্পানি বেশি কর দিয়ে থাকলে ফেরত (রিফান্ড) আবেদন করুন।",
+  "নাবিক/কর্মী হিসেবে বেতন থেকে কর কেটে CU না দিলে লিখিতভাবে (PEC/raccomandata) CU চান; না পেলে ইউনিয়ন বা শ্রম পরিদর্শক দপ্তরে যান।"
+ ],
+ "evidence_witness_bn": "এই বিরোধে সব প্রমাণ লিখিত: আন্তর্জাতিক রেজিস্টারে নিবন্ধনের সনদ, নিট টনেজের সরকারি সনদ, জাহাজের লগবুক (নৌ-চলাচলের দিন), চার্টার ও খালি-ভাড়ার চুক্তি, আলাদা হিসাবরক্ষণের খাতা, রিটার্নে বিকল্প বেছে নেওয়ার প্রমাণ, ক্যাডেট প্রশিক্ষণের রেকর্ড। নাবিকের নিজের বিরোধে: নিয়োগ চুক্তি, busta paga, ব্যাংকে বেতন জমা, CU। সাক্ষীর (ক্রু-সদস্য) কথা দিন বা কাজের ধরন বোঝাতে কাজে লাগে, কিন্তু লগবুক ও তারিখওয়ালা কাগজই বেশি শক্ত।",
+ "examples_bn": [
+  "এক কোম্পানির মোট আয় ১০ লাখ ইউরো: জাহাজ-কাজ ৮ লাখ (থোক হিসাবে), গুদাম ২ লাখ। অফিস ভাড়া ১,০০,০০০ ইউরো যৌথ খরচ — গুদাম ব্যবসায় বাদ যাবে ১,০০,০০০ × (২ ÷ ১০) = ২০,০০০ ইউরো।",
+  "বিরোধের গল্প: ওই কোম্পানি পুরো ১,০০,০০০ ইউরো গুদামের খরচ দেখিয়েছিল। রাজস্ব সংস্থা ৮০,০০০ ইউরো অস্বীকার করে ২৪% হারে ১৯,২০০ ইউরো বাড়তি কর চাইল; আলাদা খাতায় অনুপাত না থাকায় কোম্পানি আপসে গেল।"
+ ],
+ "deadlines": [
+  "যৌথ খরচ: অন্তর্ভুক্ত-নয় এমন আয় ÷ মোট আয় অনুপাতে বাদ",
+  "টীকা (235): ২-bis ৩১ ডিসেম্বর ২০২৩-এ চলমান কর-বছরের পরের বছর থেকে"
+ ],
+ "keywords_it": [
+  "obblighi contabili",
+  "contabilità separata",
+  "componenti negativi",
+  "spese promiscue",
+  "attività accessorie",
+  "proporzione dei ricavi",
+  "tonnage tax"
+ ],
+ "keywords_bn": [
+  "হিসাবরক্ষণের বাধ্যবাধকতা",
+  "আলাদা হিসাবরক্ষণ",
+  "নেতিবাচক উপাদান (খরচ)",
+  "যৌথ খরচ",
+  "সহায়ক কাজ",
+  "আয়ের অনুপাত",
+  "টনেজ-কর"
+ ],
+ "related": [
+  "D.P.R. 917/1986 art. 155",
+  "D.P.R. 917/1986 art. 156",
+  "D.P.R. 917/1986 art. 157",
+  "D.P.R. 917/1986 art. 161",
+  "D.P.R. 917/1986 art. 83"
+ ],
+ "amendments_bn": "২-bis উপধারা (( )) চিহ্নিত — D.Lgs. 13 ডিসেম্বর ২০২৪ নম্বর ১৯২ দ্বারা যোগ; টীকা (235): ৩১ ডিসেম্বর ২০২৩-এ চলমান কর-বছরের পরের বছর থেকে।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1986-12-22;917~art159",
+  "text_version": "vigente al 15-12-2026 (Normattiva AKN, scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

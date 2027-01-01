@@ -1,0 +1,29 @@
+{
+ "code": "DACPC",
+ "records": [
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "230",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/23/elementi/0",
+   "title_it": "Immutabilita' della competenza gia' fissata",
+   "text_it_current": "Il giudice regolarmente adito secondo le leggi anteriori mantiene la competenza sugli affari di cui e' stato investito anche se le norme sulla competenza sono mutate.\nI giudizi proposti prima dell'entrata in vigore del codice davanti ai collegi tecnici per la decisione delle controversie di cottimo e alle commissioni per gli infortuni agricoli e per le assicurazioni sociali continuano ad essere regolati dalla legge precedente fino alla loro definizione.",
+   "text_it_original": "Art. 230. \n \n (Immutabilita' della competenza gia' fissata). \n \n Il giudice regolarmente adito secondo le leggi anteriori mantiene la competenza sugli affari di cui e' stato investito anche se le norme sulla competenza sono mutate. \n \n I giudizi proposti prima dell'entrata in vigore del codice davanti ai collegi tecnici per la decisione delle controversie di cottimo e alle commissioni per gli infortuni agricoli e per le assicurazioni sociali continuano ad essere regolati dalla legge precedente fino alla loro definizione.",
+   "text_bn": "ধারা ২৩০। ইতিমধ্যে নির্ধারিত এখতিয়ার অপরিবর্তিত থাকা\n\nআগের আইন অনুযায়ী যথাযথভাবে যে বিচারকের কাছে কোনো বিষয় উত্থাপন করা হয়েছে, এখতিয়ারসংক্রান্ত বিধান বদলে গেলেও ওই বিষয়ের ওপর তাঁর এখতিয়ার বহাল থাকবে।\n\nকাজের পরিমাণ অনুযায়ী মজুরিসংক্রান্ত বিরোধ নিষ্পত্তির কারিগরি বোর্ড এবং কৃষিকাজে দুর্ঘটনা ও সামাজিক বিমাবিষয়ক কমিশনগুলোর সামনে সংহিতা কার্যকর হওয়ার আগে যেসব মামলা দায়ের করা হয়েছে, নিষ্পত্তি পর্যন্ত সেগুলো আগের আইন অনুযায়ীই পরিচালিত হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "231",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/23/elementi/1",
+   "title_it": "Albo degli esperti",
+   "text_it_current": "Finche' non siano formati gli albi degli esperti della magistratura del lavoro previsti nell'articolo 4, continuano ad aver vigore quelli formati secondo la legge precedente.\nVisto, d'ordine di Sua Maesta' il Re d'Italia e di Albania\nImperatore d'Etiopia\nIl Ministro per la grazia e giustizia\nGRANDI",
+   "text_it_original": "Art. 231. \n \n (Albo degli esperti). \n \n Finche' non siano formati gli albi degli esperti della magistratura del lavoro previsti nell'articolo 4, continuano ad aver vigore quelli formati secondo la legge precedente. \n \n Visto, d'ordine di Sua Maesta' il Re d'Italia e di Albania \n \n Imperatore d'Etiopia \n \n Il Ministro per la grazia e giustizia \n \n GRANDI",
+   "text_bn": "ধারা ২৩১। বিশেষজ্ঞদের তালিকা\n\n৪ ধারায় বর্ণিত শ্রম আদালতের বিশেষজ্ঞদের তালিকা প্রস্তুত না হওয়া পর্যন্ত আগের আইন অনুযায়ী প্রস্তুত তালিকাগুলো কার্যকর থাকবে।\n\nইতালি ও আলবেনিয়ার রাজা এবং ইথিওপিয়ার সম্রাট মহামান্যের আদেশে দেখা হলো।\n\nক্ষমা ও বিচারবিষয়ক মন্ত্রী গ্রান্দি।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

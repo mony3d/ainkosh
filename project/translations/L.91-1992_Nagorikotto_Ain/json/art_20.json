@@ -1,0 +1,56 @@
+{
+ "id": "IT-L-91-1992-ART-20",
+ "law_urn": "urn:nir:stato:legge:1992-02-05;91",
+ "law_short": "L. 91/1992",
+ "law_name_it": "Nuove norme sulla cittadinanza",
+ "law_name_bn": "নাগরিকত্ব আইন (নাগরিকত্ব বিষয়ে নতুন বিধান)",
+ "eId": "art_20",
+ "article": "20",
+ "title_it": "Articolo 20 (senza rubrica)",
+ "title_bn": "আগে পাওয়া নাগরিকত্ব বহাল",
+ "text_it": "1.\n Salvo che sia espressamente previsto, lo stato di cittadinanza acquisito anteriormente alla presente legge non si modifica se non per fatti posteriori alla data di entrata in vigore della stessa.",
+ "text_bn": "১. স্পষ্টভাবে অন্য কিছু বলা না থাকলে, এই আইনের আগে পাওয়া নাগরিকত্বের অবস্থা বদলায় না, শুধু এই আইন কার্যকর হওয়ার পরের ঘটনার কারণে ছাড়া।",
+ "summary_bn": "১৯৯২ সালের আগে যে নাগরিক ছিল বা ছিল না, নতুন আইন সেটা পেছন থেকে বদলায় না।",
+ "explanation_bn": "নতুন আইন এলে প্রশ্ন ওঠে: পুরোনো মানুষের কী হবে? এই ধারা বলে, ১৯৯২ সালের ১৬ আগস্টের (আইন কার্যকরের দিন) আগে যার যে নাগরিকত্ব ছিল, তা যেমন ছিল তেমনই থাকবে। শুধু ওই দিনের পরের নতুন ঘটনা (বিয়ে, নতুন নাগরিকত্ব নেওয়া ইত্যাদি) নতুন আইনে বিচার হবে।\n\nব্যতিক্রম: আইন নিজে যেখানে বলেছে (যেমন ধারা ৩-bis, যা ২০২৫ সালে পেছনের ঘটনাতেও প্রযোজ্য করা হয়েছে, বা ধারা ৩ (২) দত্তকের ক্ষেত্রে)।",
+ "problem_bn": "পুরোনো ও নতুন আইনের মধ্যে কোনটা কার ওপর খাটবে তা পরিষ্কার করা।",
+ "applies_to_bn": "১৯৯২ সালের আগে নাগরিকত্বের অবস্থা নির্ধারিত হওয়া ব্যক্তি।",
+ "consequences_bn": "আগের অবস্থা বহাল; নতুন ঘটনা নতুন আইনে।",
+ "what_to_do_bn": [
+  "১৯৯২ সালের আগের ঘটনা হলে পুরোনো আইন (L. 555/1912) দেখে বিচার করতে হবে; আইনজীবীর সাহায্য নিন।"
+ ],
+ "examples_bn": [
+  "এক ইতালীয় ১৯৮০ সালে আমেরিকার নাগরিক হয়ে তখনকার আইনে ইতালির নাগরিকত্ব হারিয়েছিলেন। ১৯৯২ সালের আইন দ্বৈত নাগরিকত্ব মানলেও তার হারানো নাগরিকত্ব আপনা-আপনি ফেরত আসে না; তাকে ধারা ১৩ বা ১৭ অনুযায়ী ফিরে পেতে হবে।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "irretroattività",
+  "stato di cittadinanza anteriore",
+  "disposizione transitoria"
+ ],
+ "keywords_bn": [
+  "পেছন থেকে প্রযোজ্য না",
+  "আগের নাগরিকত্ব",
+  "অন্তর্বর্তী বিধান"
+ ],
+ "related": [
+  "L. 91/1992 art. 3-bis",
+  "L. 91/1992 art. 17",
+  "L. 91/1992 art. 26"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art20",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

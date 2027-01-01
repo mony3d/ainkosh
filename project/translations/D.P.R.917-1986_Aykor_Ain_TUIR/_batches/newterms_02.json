@@ -1,0 +1,47 @@
+[
+ {
+  "it": "valore normale",
+  "bn": "স্বাভাবিক বাজারমূল্য (ভালোরে নরমালে)",
+  "note": ""
+ },
+ {
+  "it": "cambio (valuta estera)",
+  "bn": "বিনিময় হার (কাম্বিও)",
+  "note": ""
+ },
+ {
+  "it": "mercati regolamentati",
+  "bn": "নিয়ন্ত্রিত বাজার (শেয়ারবাজার)",
+  "note": ""
+ },
+ {
+  "it": "patrimonio netto",
+  "bn": "নিট সম্পদ",
+  "note": ""
+ },
+ {
+  "it": "conferimento / apporto",
+  "bn": "মূলধন জমা / অবদান",
+  "note": ""
+ },
+ {
+  "it": "diritti reali di godimento",
+  "bn": "ভোগের স্থাবর অধিকার",
+  "note": "যেমন উজুফ্রুত্তো"
+ },
+ {
+  "it": "cessione a titolo oneroso",
+  "bn": "মূল্যের বিনিময়ে হস্তান্তর",
+  "note": ""
+ },
+ {
+  "it": "camere di commercio",
+  "bn": "বাণিজ্য চেম্বার (কামেরা দি কমার্চো)",
+  "note": ""
+ },
+ {
+  "it": "cespite",
+  "bn": "আয়ের উৎস (সম্পদ)",
+  "note": ""
+ }
+]

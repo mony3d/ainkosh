@@ -1,0 +1,55 @@
+{
+ "id": "IT-L-300-1970-ART-27",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_27",
+ "article": "27",
+ "title_it": "(Locali delle rappresentanze sindacali aziendali)",
+ "title_bn": "ইউনিয়ন প্রতিনিধিদের জন্য ঘর",
+ "text_it": "(Locali delle rappresentanze sindacali aziendali)\n Il datore di lavoro nelle unita' produttive con almeno 200 dipendenti pone permanentemente a disposizione delle rappresentanze sindacali aziendali, per l'esercizio delle loro funzioni, un idoneo locale comune all'interno della unita' produttiva o nelle immediate vicinanze di essa.\n Nelle unita' produttive con un numero inferiore di dipendenti le rappresentanze sindacali aziendali hanno diritto di usufruire, ove ne facciano richiesta, di un locale idoneo per le loro riunioni.",
+ "text_bn": "অন্তত ২০০ কর্মীর উৎপাদন ইউনিটে মালিক প্রতিষ্ঠানের ইউনিয়ন প্রতিনিধিদের কাজের জন্য উৎপাদন ইউনিটের ভেতরে বা খুব কাছে একটি উপযুক্ত সাধারণ ঘর স্থায়ীভাবে দেন।\nকম কর্মীর উৎপাদন ইউনিটে ইউনিয়ন প্রতিনিধিরা অনুরোধ করলে সভার জন্য একটি উপযুক্ত ঘর ব্যবহারের অধিকার রাখেন।",
+ "summary_bn": "২০০ বা বেশি কর্মীর ইউনিটে ইউনিয়নের জন্য স্থায়ী অফিস-ঘর দিতে হয়; ছোট ইউনিটে চাইলে সভার জন্য ঘর দিতে হয়।",
+ "explanation_bn": "বড় কারখানায় (২০০+ কর্মী) ইউনিয়নের একটা স্থায়ী ঘর লাগবে, যেখানে কর্মীরা গিয়ে সমস্যা বলতে পারেন। ছোট ইউনিটে স্থায়ী ঘর না, তবে সভার দরকার হলে চাইলে ঘর দিতে হবে।\nখেয়াল: স্থায়ী ঘরের নিয়ম (প্রথম অনুচ্ছেদ) সব আকারের ইউনিটে প্রযোজ্য, ১৫ জনের সীমা এখানে খাটে না (ধারা ৩৫)।",
+ "problem_bn": "ইউনিয়নের কাজের জন্য জায়গা নিশ্চিত করা।",
+ "applies_to_bn": "২০০+ কর্মীর ইউনিট (স্থায়ী ঘর); ছোট ইউনিট (অনুরোধে সভার ঘর)।",
+ "consequences_bn": "না দিলে ধারা ২৮-এর মামলা।",
+ "what_to_do_bn": [
+  "ইউনিয়নের ঘর কোথায় জেনে নিন; সমস্যা হলে সেখানে যান।"
+ ],
+ "examples_bn": [
+  "৩০০ কর্মীর এক গুদামে ইউনিয়নের ঘর নেই; RSU ধারা ২৮-এর মামলা করে ঘর পেল।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "locali sindacali",
+  "200 dipendenti",
+  "locale idoneo"
+ ],
+ "keywords_bn": [
+  "ইউনিয়নের ঘর",
+  "২০০ কর্মী",
+  "সভার ঘর"
+ ],
+ "related": [
+  "L. 300/1970 art. 28",
+  "L. 300/1970 art. 35"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "ইউনিয়ন ধারা ২৮-এর মামলা করে।"
+ ],
+ "evidence_witness_bn": "কর্মী সংখ্যার প্রমাণ, ঘরের অনুরোধ ও অস্বীকারের চিঠি।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art27",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "IT-DLGS-285-1992-ART-89",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1992-04-30;285",
+ "law_short": "D.Lgs. 285/1992",
+ "law_name_it": "Nuovo codice della strada",
+ "law_name_bn": "সড়ক পরিবহন আইন (নতুন সড়ক বিধি, কোদিচে দেল্লা স্ত্রাদা)",
+ "eId": "art_89",
+ "article": "89",
+ "title_it": "Servizio di linea per trasporto di cose",
+ "title_bn": "মাল পরিবহনের নিয়মিত (লাইন) সেবা",
+ "text_it": "Servizio di linea per trasporto di cose\n 1.\n Il servizio di linea per trasporto di cose e' disciplinato dalle leggi specifiche che regolano la materia. \n((4))\n ----------------\n AGGIORNAMENTO (4)\n Il D.Lgs. 28 giugno 1993, n. 214 ha disposto (con l'art. 1, comma 1) che le disposizioni del titolo III del presente D.Lgs. si applicano dal 1° ottobre 1993.",
+ "text_bn": "১. মাল পরিবহনের নিয়মিত (লাইন) সেবা এই বিষয়ের নির্দিষ্ট আইন দিয়ে নিয়ন্ত্রিত।\n[হালনাগাদ (৪): এই অংশ ১ অক্টোবর ১৯৯৩ থেকে কার্যকর।]",
+ "summary_bn": "নির্দিষ্ট রুট ও সময়সূচিতে নিয়মিত মাল পরিবহন সেবার নিয়ম আলাদা বিশেষ আইনে আছে।",
+ "explanation_bn": "কী বলে: যেমন প্রতিদিন নির্দিষ্ট সময়ে দুই শহরের মধ্যে চলা নিয়মিত মাল-পরিবহন লাইন — এর নিয়ম এই বিধিতে নয়, সড়ক-পরিবহনের বিশেষ আইনে।\n\nআমাদের জন্য: শুধু জানার বিষয়; এমন ব্যবসা করতে চাইলে পরিবহন সমিতি বা হিসাবরক্ষকের কাছে নির্দিষ্ট আইন জেনে নিন।",
+ "problem_bn": "নিয়মিত মাল-পরিবহন লাইনের নিয়ম বিশেষ আইনে পাঠানো।",
+ "applies_to_bn": "নিয়মিত মাল-পরিবহন লাইন পরিচালনাকারী।",
+ "consequences_bn": "প্রযোজ্য নয় (বিশেষ আইনে)।",
+ "what_to_do_bn": [
+  "এমন ব্যবসা শুরুর আগে বিশেষ আইনের শর্ত জেনে নিন।"
+ ],
+ "examples_bn": [
+  "এক পরিবহন কোম্পানি প্রতিদিন মিলান–বোলোনিয়া নির্দিষ্ট সময়ে মাল নেওয়ার লাইন চালু করতে চাইল — এজন্য বিশেষ আইনের অনুমতি লাগবে।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "servizio di linea per trasporto di cose",
+  "leggi specifiche"
+ ],
+ "keywords_bn": [
+  "মাল পরিবহনের লাইন সেবা",
+  "বিশেষ আইন"
+ ],
+ "related": [
+  "art_82",
+  "art_88",
+  "art_90"
+ ],
+ "amendments_bn": "১৯৯২ সালের মূল ধারা, পরিবর্তন নেই।",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয় (নির্দেশক ধারা)।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art89",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

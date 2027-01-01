@@ -1,0 +1,72 @@
+[
+ {
+  "it": "vita utile",
+  "bn": "ব্যবহারযোগ্য আয়ু",
+  "note": "সম্পদ কত বছর কাজে লাগবে"
+ },
+ {
+  "it": "attività regolate",
+  "bn": "নিয়ন্ত্রিত কাজ",
+  "note": "গ্যাস/বিদ্যুৎ নেটওয়ার্ক"
+ },
+ {
+  "it": "beni immateriali / beni materiali",
+  "bn": "অবস্তুগত সম্পদ / বস্তুগত সম্পদ",
+  "note": ""
+ },
+ {
+  "it": "concessione (diritti di concessione)",
+  "bn": "ইজারা (কনচেস্সিওনে) / ইজারা-অধিকার",
+  "note": "সরকারি অনুমতিতে কাজ চালানোর অধিকার"
+ },
+ {
+  "it": "concedente",
+  "bn": "ইজারাদাতা",
+  "note": "art. 104; লিজিং-এর ক্ষেত্রে 'লিজদাতা'"
+ },
+ {
+  "it": "beni gratuitamente devolvibili",
+  "bn": "বিনামূল্যে ফেরতযোগ্য সম্পদ",
+  "note": "ইজারা শেষে সরকারের কাছে যায়"
+ },
+ {
+  "it": "ammortamento finanziario",
+  "bn": "আর্থিক অবচয়",
+  "note": "ইজারার বছর দিয়ে সমান ভাগ"
+ },
+ {
+  "it": "opere pubbliche",
+  "bn": "সরকারি নির্মাণকাজ",
+  "note": ""
+ },
+ {
+  "it": "svalutazione dei crediti",
+  "bn": "পাওনার মূল্য-হ্রাস (স্ভালুতাৎসিওনে)",
+  "note": ""
+ },
+ {
+  "it": "valore nominale",
+  "bn": "অভিহিত মূল্য",
+  "note": ""
+ },
+ {
+  "it": "intermediari finanziari",
+  "bn": "আর্থিক মধ্যস্থতাকারী প্রতিষ্ঠান",
+  "note": ""
+ },
+ {
+  "it": "cessione a titolo oneroso",
+  "bn": "মূল্যের বিনিময়ে বিক্রি",
+  "note": ""
+ },
+ {
+  "it": "cessione d'azienda",
+  "bn": "ব্যবসা-প্রতিষ্ঠান হস্তান্তর (দোকান বিক্রি)",
+  "note": ""
+ },
+ {
+  "it": "metodo dell'acquisto",
+  "bn": "ক্রয়-পদ্ধতি (হিসাবরক্ষণ)",
+  "note": "IFRS 3"
+ }
+]

@@ -1,0 +1,55 @@
+{
+ "id": "IT-L-300-1970-ART-40",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_40",
+ "article": "40",
+ "title_it": "(Abrogazione delle disposizioni contrastanti)",
+ "title_bn": "বিরোধী বিধান বাতিল; শ্রমিকের জন্য ভালো চুক্তি বহাল",
+ "text_it": "(Abrogazione delle disposizioni contrastanti)\n Ogni disposizione in contrasto con le norme contenute nella presente legge e' abrogata.\n Restano salve le condizioni dei contratti collettivi e degli accordi sindacali piu' favorevoli ai lavoratori.",
+ "text_bn": "এই আইনের নিয়মের বিরোধী সব বিধান বাতিল।\nশ্রমিকদের জন্য বেশি অনুকূল সমষ্টিগত চুক্তি ও ইউনিয়ন সমঝোতার শর্ত বহাল থাকে।",
+ "summary_bn": "এই আইনের বিরোধী পুরোনো নিয়ম বাতিল; কিন্তু কোনো চুক্তিতে শ্রমিকের জন্য আরও ভালো শর্ত থাকলে সেটাই চলবে।",
+ "explanation_bn": "দুটো কথা:\n১) পুরোনো যেসব নিয়ম এই আইনের সাথে মেলে না, সেগুলো আর চলবে না।\n২) এই আইন হলো ন্যূনতম। আপনার CCNL বা কোম্পানির চুক্তিতে যদি আরও বেশি সুবিধা থাকে (যেমন সভার জন্য বছরে ১০ ঘণ্টার বদলে ১২ ঘণ্টা), সেটাই পাবেন। কিন্তু কোনো চুক্তি এই আইনের চেয়ে কম সুবিধা দিতে পারে না।",
+ "problem_bn": "নতুন আইন আর পুরোনো নিয়মের সংঘাত দূর করা, আর ভালো চুক্তিকে রক্ষা করা।",
+ "applies_to_bn": "সবার জন্য।",
+ "consequences_bn": "প্রযোজ্য নয়",
+ "what_to_do_bn": [
+  "আপনার CCNL-এ আইনের চেয়ে বেশি সুবিধা আছে কিনা ইউনিয়নে জিজ্ঞেস করুন।"
+ ],
+ "examples_bn": [
+  "ধাতুশিল্পের CCNL-এ পরীক্ষার জন্য আইনের চেয়ে বেশি ছুটি আছে; কারখানা কর্মী হাবিব সেই বেশি ছুটি পান।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "abrogazione",
+  "condizioni più favorevoli",
+  "contratti collettivi"
+ ],
+ "keywords_bn": [
+  "বিরোধী বিধান বাতিল",
+  "বেশি অনুকূল শর্ত",
+  "CCNL"
+ ],
+ "related": [
+  "L. 300/1970 art. 10",
+  "L. 300/1970 art. 20"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art40",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

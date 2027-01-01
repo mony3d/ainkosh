@@ -1,0 +1,66 @@
+{
+ "id": "IT-L-91-1992-ART-23",
+ "law_urn": "urn:nir:stato:legge:1992-02-05;91",
+ "law_short": "L. 91/1992",
+ "law_name_it": "Nuove norme sulla cittadinanza",
+ "law_name_bn": "নাগরিকত্ব আইন (নাগরিকত্ব বিষয়ে নতুন বিধান)",
+ "eId": "art_23",
+ "article": "23",
+ "title_it": "Articolo 23 (senza rubrica)",
+ "title_bn": "ঘোষণা ও শপথ কোথায় দিতে হয় এবং নিবন্ধন",
+ "text_it": "1.\n Le dichiarazioni per l'acquisto, la conservazione, il riacquisto e la rinunzia alla cittadinanza e la prestazione del giuramento previste dalla presente legge sono rese all'ufficiale dello stato civile del comune dove il dichiarante risiede o intende stabilire la propria residenza, ovvero, in caso di residenza all'estero, davanti all'autorita' diplomatica o consolare del luogo di residenza. \n 2.\n Le dichiarazioni di cui al comma 1, nonche' gli atti o i provvedimenti attinenti alla perdita, alla conservazione e al riacquisto della cittadinanza italiana vengono trascritti nei registri di cittadinanza e di essi viene effettuata annotazione a margine dell'atto di nascita.",
+ "text_bn": "১. এই আইনে বলা নাগরিকত্ব অর্জন, রাখা, ফিরে পাওয়া ও ত্যাগের ঘোষণা এবং শপথ দেওয়া হয় সেই কমুনের সিভিল রেজিস্ট্রি কর্মকর্তার (ufficiale dello stato civile) সামনে, যেখানে ঘোষণাকারী থাকেন বা থাকতে চান; বিদেশে থাকলে বসবাসের এলাকার দূতাবাস বা কনস্যুলেটের সামনে।\n২. উপধারা ১-এর ঘোষণা, এবং নাগরিকত্ব হারানো, রাখা ও ফিরে পাওয়া সংক্রান্ত কাগজ বা আদেশ নাগরিকত্ব রেজিস্টারে লেখা হয় এবং জন্ম নিবন্ধনের পাশে টীকা দেওয়া হয়।",
+ "summary_bn": "নাগরিকত্বের ঘোষণা আর শপথ দিতে হয় কমুনের সিভিল রেজিস্ট্রি অফিসে, বিদেশে থাকলে দূতাবাস/কনস্যুলেটে; সব নিবন্ধিত হয়।",
+ "explanation_bn": "কোথায় যাবেন? আপনার কমুনের 'Ufficio di Stato Civile' (জন্ম-মৃত্যু-বিয়ে-নাগরিকত্ব নিবন্ধনের অফিস)। এখানে:\n• ১৮ বছরে ইতালিতে জন্মানোর ঘোষণা (ধারা ৪-২),\n• নাগরিকত্ব ছেড়ে দেওয়ার ঘোষণা,\n• নাগরিকত্ব ফিরে পাওয়ার ঘোষণা,\n• নাগরিকত্বের শপথ (ধারা ১০)।\nবিদেশে থাকলে সেখানকার ইতালীয় দূতাবাস/কনস্যুলেট।\n\nতারপর সব কিছু নাগরিকত্বের রেজিস্টারে লেখা হয়, আর আপনার জন্ম নিবন্ধনের পাশে টীকা দেওয়া হয়। বিদেশে জন্মানো হলে আপনার জন্ম সনদ ইতালির রেজিস্টারে তোলা (trascrizione) হয়। পরে দরকার হলে কমুন থেকে 'estratto dell'atto di nascita' বা 'certificato di cittadinanza' তুলতে পারবেন।",
+ "problem_bn": "নাগরিকত্বের সব ঘটনা এক জায়গায় সরকারি রেকর্ডে রাখা।",
+ "applies_to_bn": "নাগরিকত্ব নিয়ে ঘোষণা বা শপথ দেওয়া সবাই।",
+ "consequences_bn": "উপযুক্ত অফিসে না দিলে ঘোষণা বৈধ হয় না।",
+ "what_to_do_bn": [
+  "কমুনের Ufficio di Stato Civile-এ অ্যাপয়েন্টমেন্ট নিন।",
+  "শপথের পর বিদেশি জন্ম সনদ ইতালির রেজিস্টারে উঠেছে কিনা দেখুন; না উঠলে পাসপোর্ট আটকে যেতে পারে।"
+ ],
+ "examples_bn": [
+  "রিয়াজ ১৮ বছর পূর্ণ করে ফ্লোরেন্সের কমুনের স্তাতো চিভিলে গিয়ে নাগরিকত্বের ঘোষণা দিলেন।",
+  "লন্ডনে থাকা এক ইতালীয়-বাংলাদেশি লন্ডনের ইতালীয় কনস্যুলেটে গিয়ে ইতালির নাগরিকত্ব ছেড়ে দেওয়ার ঘোষণা দিলেন।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "ufficiale dello stato civile",
+  "dichiarazione",
+  "giuramento",
+  "registri di cittadinanza",
+  "annotazione",
+  "atto di nascita",
+  "trascrizione"
+ ],
+ "keywords_bn": [
+  "সিভিল রেজিস্ট্রি অফিস",
+  "স্তাতো চিভিলে",
+  "নাগরিকত্বের ঘোষণা",
+  "নাগরিকত্বের রেজিস্টার",
+  "জন্ম নিবন্ধনে টীকা"
+ ],
+ "related": [
+  "L. 91/1992 art. 4",
+  "L. 91/1992 art. 10",
+  "L. 91/1992 art. 11",
+  "L. 91/1992 art. 13",
+  "D.P.R. 396/2000"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "কমুন নিবন্ধনে ভুল করলে (নাম বা তারিখ ভুল) স্তাতো চিভিলেতে সংশোধনের আবেদন দিন; না হলে ত্রিবুনালে সংশোধনের মামলা (rettificazione)।"
+ ],
+ "evidence_witness_bn": "সঠিক তথ্যের সরকারি কাগজ (জন্ম সনদ, পাসপোর্ট)।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art23",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

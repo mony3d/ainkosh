@@ -1,0 +1,62 @@
+{
+ "id": "IT-DLGS-285-1992-ART-5",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1992-04-30;285",
+ "law_short": "D.Lgs. 285/1992",
+ "law_name_it": "Nuovo codice della strada",
+ "law_name_bn": "সড়ক পরিবহন আইন (নতুন সড়ক বিধি, কোদিচে দেল্লা স্ত্রাদা)",
+ "eId": "art_5",
+ "article": "5",
+ "title_it": "Regolamentazione della circolazione in generale",
+ "title_bn": "চলাচল নিয়ন্ত্রণের সাধারণ নিয়ম",
+ "text_it": "Regolamentazione della circolazione in generale\n 1.\n Il Ministro delle infrastrutture e dei trasporti puo' impartire ai prefetti e agli enti proprietari delle strade le direttive per l'applicazione delle norme concernenti la regolamentazione della circolazione sulle strade di cui all'art. 2 . PERIODO SOPPRESSO DAL D.LGS. 10 SETTEMBRE 1993, N. 360. PERIODO SOPPRESSO DAL D.LGS. 10 SETTEMBRE 1993, N. 360. \n 2.\n In caso di inosservanza di norme giuridiche, il Ministro delle infrastrutture e dei trasporti puo' diffidare gli enti proprietari ad emettere i relativi provvedimenti. Nel caso in cui gli enti proprietari non ottemperino nel termine indicato, il Ministro delle infrastrutture e dei trasporti dispone, in ogni caso di grave pericolo per la sicurezza, l'esecuzione delle opere necessarie, con diritto di rivalsa nei confronti degli enti medesimi. \n 3.\n I provvedimenti per la regolamentazione della circolazione sono emessi dagli enti proprietari, attraverso gli organi competenti a norma degli articoli 6 e 7, con ordinanze motivate e rese note al pubblico mediante i prescritti segnali. ((PERIODO ABROGATO DAL D.LGS. 15 MARZO 2010, N. 66)).",
+ "text_bn": "১. অবকাঠামো ও পরিবহন মন্ত্রী ধারা ২-এর সড়কে চলাচল নিয়ন্ত্রণের নিয়ম প্রয়োগের জন্য প্রিফেক্ট ও সড়কের মালিক সংস্থাগুলোকে নির্দেশনা দিতে পারেন। [দুটি বাক্য বাদ — D.Lgs. ১০ সেপ্টেম্বর ১৯৯৩, n. ৩৬০ দ্বারা]\n২. আইনের নিয়ম না মানলে মন্ত্রী মালিক সংস্থাগুলোকে প্রয়োজনীয় আদেশ জারি করতে সতর্ক করতে পারেন। নির্ধারিত সময়ে তারা না মানলে, নিরাপত্তার গুরুতর বিপদের যেকোনো ক্ষেত্রে মন্ত্রী প্রয়োজনীয় কাজ করিয়ে নেন এবং খরচ ওই সংস্থার কাছ থেকে আদায়ের অধিকার রাখেন।\n৩. চলাচল নিয়ন্ত্রণের আদেশ জারি করে মালিক সংস্থা, ধারা ৬ ও ৭ অনুযায়ী উপযুক্ত কর্তৃপক্ষের মাধ্যমে, কারণসহ আদেশ (ordinanza) দিয়ে, এবং নির্ধারিত চিহ্ন দিয়ে জনগণকে জানিয়ে। [একটি বাক্য বাতিল — D.Lgs. ১৫ মার্চ ২০১০, n. ৬৬ দ্বারা]",
+ "summary_bn": "রাস্তায় কী নিষেধ বা কী বাধ্যতামূলক, তা রাস্তার মালিক সংস্থা কারণসহ আদেশ দিয়ে ঠিক করে এবং সাইনবোর্ড দিয়ে জানায়; মন্ত্রী তদারক করেন।",
+ "explanation_bn": "এটা কী: কোন রাস্তায় একমুখী, কোথায় পার্কিং নিষেধ, কোথায় গতিসীমা ৩০, এসব সিদ্ধান্ত নেয় রাস্তার মালিক (কমুন, প্রদেশ, ANAS) একটা লিখিত আদেশ (ordinanza) দিয়ে। আর সেই আদেশ মানুষকে জানাতে হয় সাইনবোর্ড দিয়ে।\n\nআপনার জন্য মূল কথা: সাইনবোর্ড না থাকলে সাধারণত নিয়মটা আপনার ওপর খাটে না। যেমন, কমুন পার্কিং নিষেধের আদেশ দিয়েছে কিন্তু সাইনবোর্ড বসায়নি, তাহলে জরিমানা চ্যালেঞ্জ করা যায়।\n\nমন্ত্রীর ক্ষমতা: কোনো সংস্থা নিরাপত্তার নিয়ম না মানলে মন্ত্রী সতর্ক করেন, আর গুরুতর বিপদে নিজে কাজ করিয়ে খরচ আদায় করেন।",
+ "problem_bn": "রাস্তার নিয়ম যেন খেয়ালখুশিমতো না হয়, লিখিত ও কারণসহ হয় এবং মানুষকে জানানো হয়।",
+ "applies_to_bn": "সড়কের মালিক সংস্থা, প্রিফেক্ট, মন্ত্রণালয়; পরোক্ষে সব চালক।",
+ "consequences_bn": "এই ধারায় জরিমানা নেই; চিহ্ন ছাড়া আদেশের ভিত্তিতে জরিমানা চ্যালেঞ্জযোগ্য।",
+ "what_to_do_bn": [
+  "সবসময় সাইনবোর্ড দেখে চলুন।",
+  "জরিমানা পেলে দেখুন জায়গায় চিহ্ন ছিল কিনা; না থাকলে ছবি তুলে আপত্তি করুন।"
+ ],
+ "examples_bn": [
+  "কমুন একটা রাস্তা রাতারাতি একমুখী করল, কিন্তু শুরুতে কোনো সাইনবোর্ড বসায়নি। জাহিদ উল্টো দিকে ঢুকে জরিমানা পেলেন; সাইনবোর্ড না থাকার ছবি দিয়ে শান্তি-বিচারকের কাছে আপত্তি করে জিতলেন।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "regolamentazione della circolazione",
+  "ordinanza",
+  "ente proprietario",
+  "segnaletica",
+  "direttive del Ministro"
+ ],
+ "keywords_bn": [
+  "চলাচল নিয়ন্ত্রণ",
+  "আদেশ (অর্দিনান্সা)",
+  "রাস্তার মালিক",
+  "সাইনবোর্ড"
+ ],
+ "related": [
+  "D.Lgs. 285/1992 art. 6",
+  "D.Lgs. 285/1992 art. 7",
+  "D.Lgs. 285/1992 art. 37",
+  "D.Lgs. 285/1992 art. 38"
+ ],
+ "amendments_bn": "উপধারা ১-এর দুই বাক্য বাদ D.Lgs. 360/1993; উপধারা ৩-এর একটি বাক্য বাতিল D.Lgs. 66/2010।",
+ "case_against_you_bn": [
+  "চিহ্ন ছাড়া নিয়মের জরিমানা হলে ৩০ দিনের মধ্যে শান্তি-বিচারক বা ৬০ দিনের মধ্যে প্রিফেক্টের কাছে আপত্তি; ছবি সংযুক্ত করুন।",
+  "চিহ্ন ছিল কিন্তু আদেশ (ordinanza) না থাকলে বা ভুল হলে, আইনজীবীর মাধ্যমে কমুনের আদেশের কপি চেয়ে চ্যালেঞ্জ করা যায়।"
+ ],
+ "bring_case_bn": [
+  "বিপজ্জনক রাস্তা নিয়ে কমুন ব্যবস্থা না নিলে প্রিফেকচার বা মন্ত্রণালয়ে লিখিত অভিযোগ দেওয়া যায়।"
+ ],
+ "evidence_witness_bn": "জায়গার ছবি (চিহ্ন নেই বা দেখা যায় না), তারিখ-সময়সহ; কমুনের আদেশের কপি (accesso agli atti দিয়ে চাওয়া যায়)।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art5",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

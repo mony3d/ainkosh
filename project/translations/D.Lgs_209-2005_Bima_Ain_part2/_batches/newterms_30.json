@@ -1,0 +1,82 @@
+[
+ {
+  "it": "adeguamento transitorio dei tassi d'interesse privi di rischio",
+  "bn": "ঝুঁকিমুক্ত সুদহারের অন্তর্বর্তী সমন্বয়",
+  "note": ""
+ },
+ {
+  "it": "impegni di assicurazione ammissibili",
+  "bn": "যোগ্য বীমা দায় (প্রতিশ্রুতি)",
+  "note": ""
+ },
+ {
+  "it": "migliore stima (best estimate)",
+  "bn": "সর্বোত্তম অনুমান (best estimate)",
+  "note": ""
+ },
+ {
+  "it": "aggiustamento per la volatilità (volatility adjustment)",
+  "bn": "অস্থিরতা সমন্বয় (volatility adjustment)",
+  "note": ""
+ },
+ {
+  "it": "tasso di attualizzazione",
+  "bn": "বাট্টা হার (ডিসকাউন্ট রেট)",
+  "note": ""
+ },
+ {
+  "it": "deduzione transitoria (sulle riserve tecniche)",
+  "bn": "অন্তর্বর্তী কর্তন (কারিগরি সংরক্ষিত তহবিলে)",
+  "note": ""
+ },
+ {
+  "it": "gruppi di rischi omogenei",
+  "bn": "সমজাতীয় ঝুঁকিগোষ্ঠী",
+  "note": ""
+ },
+ {
+  "it": "importi recuperabili da contratti di riassicurazione",
+  "bn": "পুনর্বীমা চুক্তি থেকে আদায়যোগ্য অর্থ",
+  "note": ""
+ },
+ {
+  "it": "piano di transizione",
+  "bn": "রূপান্তর পরিকল্পনা",
+  "note": ""
+ },
+ {
+  "it": "periodo di transizione",
+  "bn": "রূপান্তরকাল",
+  "note": ""
+ },
+ {
+  "it": "AEAP / EIOPA",
+  "bn": "ইউরোপীয় বীমা ও পেশাগত পেনশন কর্তৃপক্ষ (EIOPA)",
+  "note": "নির্দেশিকার প্রস্তাবিত শব্দ"
+ },
+ {
+  "it": "garanzie a lungo termine",
+  "bn": "দীর্ঘমেয়াদি গ্যারান্টি",
+  "note": ""
+ },
+ {
+  "it": "aggiustamento simmetrico (equity risk charge)",
+  "bn": "প্রতিসম সমন্বয় (equity risk charge)",
+  "note": ""
+ },
+ {
+  "it": "Requisito Patrimoniale Minimo (MCR)",
+  "bn": "ন্যূনতম মূলধন চাহিদা (MCR)",
+  "note": "নির্দেশিকার প্রস্তাবিত শব্দ"
+ },
+ {
+  "it": "revoca dell'autorizzazione",
+  "bn": "অনুমোদন প্রত্যাহার",
+  "note": ""
+ },
+ {
+  "it": "maggiorazione di capitale (capital add-on)",
+  "bn": "অতিরিক্ত মূলধন চাপানো (ক্যাপিটাল অ্যাড-অন)",
+  "note": ""
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "id": "IT-DLGS-285-1992-ART-55",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1992-04-30;285",
+ "law_short": "D.Lgs. 285/1992",
+ "law_name_it": "Nuovo codice della strada",
+ "law_name_bn": "সড়ক পরিবহন আইন (নতুন সড়ক বিধি, কোদিচে দেল্লা স্ত্রাদা)",
+ "eId": "art_55",
+ "article": "55",
+ "title_it": "Filoveicoli",
+ "title_bn": "ট্রলিবাস (filoveicoli)",
+ "text_it": "Filoveicoli\n 1.\n I filoveicoli sono veicoli a motore elettrico non vincolati da rotaie e collegati a una linea aerea di contatto per l'alimentazione; \nsono consentite la installazione a bordo di un motore ausiliario di trazione, non necessariamente elettrico, e l'alimentazione dei motori da una sorgente ausiliaria di energia elettrica. \n 2.\n I filoveicoli possono essere distinti, compatibilmente con le loro caratteristiche, nelle categorie previste dall'art. 54 per gli autoveicoli. \n((4))\n ----------------\n AGGIORNAMENTO (4)\n Il D.Lgs. 28 giugno 1993, n. 214 ha disposto (con l'art. 1, comma 1) che le disposizioni del titolo III del presente D.Lgs. si applicano dal 1° ottobre 1993.",
+ "text_bn": "১. ট্রলিবাস (filoveicoli) হলো বৈদ্যুতিক মোটরের যান, যা রেললাইনে বাঁধা নয় এবং বিদ্যুৎ পেতে উপরের ঝুলন্ত তারের লাইনের সাথে যুক্ত থাকে; এতে একটি সহায়ক চালনা-মোটর (বৈদ্যুতিক হতেই হবে এমন নয়) বসানো যায়, এবং মোটরে সহায়ক বিদ্যুৎ-উৎস থেকেও বিদ্যুৎ দেওয়া যায়।\n২. বৈশিষ্ট্য অনুযায়ী ট্রলিবাসকে ধারা ৫৪-এ মোটরগাড়ির জন্য বলা শ্রেণিগুলোতে ভাগ করা যায়।\n[হালনাগাদ (৪): এই অংশ ১ অক্টোবর ১৯৯৩ থেকে কার্যকর।]",
+ "summary_bn": "ট্রলিবাস = উপরের বিদ্যুতের তার থেকে চলা বাস, রেললাইন লাগে না। ব্যাটারি বা আলাদা মোটরও থাকতে পারে।",
+ "explanation_bn": "কী বলে: কিছু শহরে (যেমন মিলান, বোলোনিয়া, রোম, নাপোলি, পারমা) এমন বাস চলে যার ছাদে দুটো লম্বা ডাণ্ডা উপরের বিদ্যুতের তারে লাগানো থাকে — এটাই ট্রলিবাস (filobus)। ট্রামের মতো রেললাইন লাগে না।\n\nকেন: শহরে ধোঁয়া কমাতে বৈদ্যুতিক গণপরিবহন।\n\nকার জন্য: সাধারণ যাত্রীদের জন্য শুধু জানার বিষয়; ট্রলিবাসের চালকের জন্য বাসের লাইসেন্স (D) লাগে।\n\nআমাদের জন্য: ট্রলিবাস রাস্তায় হঠাৎ বেশি সরতে পারে না, কারণ তারে বাঁধা। গাড়ি বা সাইকেল চালানোর সময় এদের লেনে বা পথে বাধা দেবেন না; বাস-লেনে গাড়ি চালালে জরিমানা।",
+ "problem_bn": "ঝুলন্ত তারে চলা বৈদ্যুতিক বাসকে আইনে সংজ্ঞায়িত করা ও মোটরগাড়ির শ্রেণির সাথে মেলানো।",
+ "applies_to_bn": "ট্রলিবাস পরিচালনাকারী সংস্থা ও চালক; অন্য চালকদের জানা দরকার।",
+ "consequences_bn": "প্রযোজ্য নয় (সংজ্ঞা)।",
+ "what_to_do_bn": [
+  "শহরে ট্রলিবাস-লেন বা বাস-লেনে গাড়ি চালাবেন বা থামাবেন না।",
+  "ট্রলিবাস ঘুরতে বা সরতে কম জায়গা পায় — পাশ দিয়ে ওভারটেক করতে সাবধান।"
+ ],
+ "examples_bn": [
+  "মিলানে উবার-ভাড়ার গাড়ি চালানো হাসান ভাই ভুল করে ট্রলিবাস-লেনে ঢুকে পড়লেন; ক্যামেরায় ধরা পড়লে জরিমানা আসবে (লেনের নিয়ম অন্য ধারায়)।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "filoveicoli",
+  "filobus",
+  "linea aerea di contatto",
+  "motore ausiliario"
+ ],
+ "keywords_bn": [
+  "ট্রলিবাস",
+  "ঝুলন্ত বিদ্যুৎ-তার",
+  "সহায়ক মোটর"
+ ],
+ "related": [
+  "art_47",
+  "art_54",
+  "art_56"
+ ],
+ "amendments_bn": "১৯৯২ সালের মূল ধারা, বড় পরিবর্তন নেই।",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয় (সংজ্ঞার ধারা)।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art55",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "IT-DLGS-285-1992-ART-52",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1992-04-30;285",
+ "law_short": "D.Lgs. 285/1992",
+ "law_name_it": "Nuovo codice della strada",
+ "law_name_bn": "সড়ক পরিবহন আইন (নতুন সড়ক বিধি, কোদিচে দেল্লা স্ত্রাদা)",
+ "eId": "art_52",
+ "article": "52",
+ "title_it": "Ciclomotori",
+ "title_bn": "মোপেড (ciclomotori)",
+ "text_it": "Ciclomotori\n 1.\n I ciclomotori sono veicoli a motore a due o tre ruote aventi le seguenti caratteristiche: \n a)\n motore di cilindrata non superiore a 50 cm, se termico ((, o avente potenza non superiore a 4.000 watt, se ad alimentazione elettrica)); \n b)\n capacita' di sviluppare su strada orizzontale una velocita' fino a 45 Km/h; \n c)\n LETTERA SOPPRESSA DAL D.LGS. 10 SETTEMBRE 1993, N. 360. \n 2.\n I ciclomotori a tre ruote possono, per costruzione, essere destinati al trasporto di merci. La massa e le dimensioni sono stabilite in adempimento delle direttive comunitarie a riguardo, con decreto del Ministro dei trasporti, o, in alternativa, in applicazione delle corrispondenti prescrizioni tecniche contenute nelle raccomandazioni o nei regolamenti emanati dall'ufficio europeo per le Nazioni Unite - Commissione economica per l'Europa, recepiti dal Ministero dei trasporti, ove a cio' non osti il diritto comunitario. \n 3.\n Le caratteristiche dei veicoli di cui ai commi 1 e 2 devono risultare per costruzione. Nel regolamento sono stabiliti i criteri per la determinazione delle caratteristiche suindicate e le modalita' per il controllo delle medesime, nonche' le prescrizioni tecniche atte ad evitare l'agevole manomissione degli organi di propulsione. \n 4.\n Detti veicoli, qualora superino il limite stabilito per una delle caratteristiche indicate nei commi 1 e 2, sono considerati motoveicoli. \n(4) \n --------------\n AGGIORNAMENTO (4)\n Il D.Lgs. 28 giugno 1993, n. 214 ha disposto (con l'art. 1, comma 1) che le disposizioni del titolo III del presente D.Lgs. si applicano dal 1° ottobre 1993.",
+ "text_bn": "১. মোপেড (ciclomotori) হলো দুই বা তিন চাকার মোটরযান, যার বৈশিষ্ট্য:\na) জ্বালানি-ইঞ্জিন হলে ইঞ্জিন ৫০ সিসির বেশি নয়, বা বৈদ্যুতিক হলে শক্তি ৪,০০০ ওয়াটের বেশি নয়;\nb) সমতল রাস্তায় সর্বোচ্চ ঘণ্টায় ৪৫ কিমি গতি তুলতে পারে;\nc) [বাতিল — D.Lgs. ১০ সেপ্টেম্বর ১৯৯৩, n. ৩৬০]\n২. তিন চাকার মোপেড নির্মাণগতভাবে মাল পরিবহনের জন্য হতে পারে। এর ওজন ও মাপ ইউরোপীয় নির্দেশিকা মেনে পরিবহনমন্ত্রীর ডিক্রি দিয়ে, অথবা জাতিসংঘের ইউরোপীয় অর্থনৈতিক কমিশনের সুপারিশ বা বিধিমালার কারিগরি নিয়ম (পরিবহন মন্ত্রণালয় গ্রহণ করলে) দিয়ে ঠিক হয়, যদি ইউরোপীয় আইনে বাধা না থাকে।\n৩. উপধারা ১ ও ২-এর বৈশিষ্ট্য নির্মাণ থেকেই (কারখানা থেকে) থাকতে হবে। বাস্তবায়ন-বিধিমালায় (regolamento) এই বৈশিষ্ট্য নির্ধারণের মানদণ্ড, যাচাইয়ের পদ্ধতি এবং চালনা-যন্ত্র যেন সহজে কারসাজি (manomissione) করা না যায় সেই কারিগরি নিয়ম থাকে।\n৪. এই যান উপধারা ১ ও ২-এর কোনো একটি সীমা ছাড়ালে তা মোটরসাইকেল-শ্রেণির যান (motoveicoli) হিসেবে গণ্য।\n[হালনাগাদ (৪): এই অংশ ১ অক্টোবর ১৯৯৩ থেকে কার্যকর।]",
+ "summary_bn": "মোপেড = ৫০ সিসি পর্যন্ত (বা বৈদ্যুতিক ৪ কিলোওয়াট পর্যন্ত), সর্বোচ্চ ৪৫ কিমি/ঘণ্টা, দুই বা তিন চাকা। লাইসেন্স AM লাগে, বিমা ও প্লেট লাগে। ইঞ্জিন বাড়ালে বা 'আনলক' করলে আইনে এটা মোটরসাইকেল হয়ে যায়।",
+ "explanation_bn": "কী বলে: ছোট স্কুটার (৫০ সিসি) আর ছোট বৈদ্যুতিক স্কুটার (৪ কিলোওয়াট পর্যন্ত), যা সর্বোচ্চ ৪৫ কিমি/ঘণ্টায় চলে — এগুলো আইনে 'মোপেড'।\n\nকেন: এগুলো ছোট ও ধীর, তাই এদের নিয়ম সহজ (লাইসেন্স AM, ১৪ বছর বয়স থেকে)। কিন্তু কেউ যেন কারসাজি করে বেশি গতি তুলে বিপদ না ঘটায়, তাই বৈশিষ্ট্য কারখানা থেকেই থাকতে হবে।\n\nকার জন্য ও কখন: ডেলিভারির কাজে স্কুটার চালানো ভাই, ছাত্রছাত্রী, যারা গাড়ির লাইসেন্স ছাড়া ছোট স্কুটার চালাতে চান।\n\nফল: মোপেডেও লাইসেন্স (AM বা এর উপরের যেকোনো, যেমন B), বিমা (assicurazione), নম্বরপ্লেট (targa) আর হেলমেট লাগে। কেউ ইঞ্জিন বড় করলে বা গতি-সীমা খুলে দিলে (যেমন কন্ট্রোলার বদল) আইনের চোখে সেটা মোটরসাইকেল — তখন A1/A2/A লাইসেন্স, আলাদা নিবন্ধন লাগে; না থাকলে বিনা-লাইসেন্সে চালানোর মতো বড় শাস্তি (ধারা ৯৭, ১১৬)।\n\nধাপ: স্কুটার কেনার সময় লিব্রেত্তো/সামঞ্জস্য সনদে L1e শ্রেণি আর ৪৫ কিমি/ঘণ্টা লেখা আছে কিনা দেখুন; বিমা করুন; মেকানিককে দিয়ে 'স্পিড আনলক' করাবেন না।",
+ "problem_bn": "ছোট ও ধীর মোটরযানকে আলাদা শ্রেণিতে রেখে সহজ নিয়ম দেওয়া, আর কারসাজি করে বেশি গতি তোলা ঠেকানো।",
+ "applies_to_bn": "মোপেডের মালিক, চালক, বিক্রেতা ও মেকানিক।",
+ "consequences_bn": "সীমা ছাড়ালে যানটি মোটরসাইকেল-শ্রেণির ধরা হয়; কারসাজি করা মোপেড চালানো বা বিক্রির শাস্তি ধারা ৯৭-এ; ভুল লাইসেন্সের শাস্তি ধারা ১১৬-এ।",
+ "what_to_do_bn": [
+  "কেনার আগে কাগজে শ্রেণি (L1e/L2e), ইঞ্জিন (৫০ সিসি বা ৪ kW) ও গতি (৪৫ কিমি/ঘণ্টা) মিলিয়ে নিন।",
+  "অন্তত AM লাইসেন্স রাখুন (B লাইসেন্সেও মোপেড চালানো যায়)।",
+  "বিমা ও নম্বরপ্লেট ছাড়া রাস্তায় নামবেন না।",
+  "ইঞ্জিন বা কন্ট্রোলারে কারসাজি করাবেন না।"
+ ],
+ "examples_bn": [
+  "নাঈম ভাই মিলানে ডেলিভারির জন্য পুরনো ৫০ সিসি স্কুটার কিনলেন; বিক্রেতা বলল 'এটা ৭০ কিমি চলে, কিট লাগানো'। পুলিশ পরীক্ষায় ধরলে স্কুটার আটক ও বড় জরিমানা — কারণ এটা আর মোপেড নয়।",
+  "তানিয়া আপা B লাইসেন্স দিয়ে ছোট বৈদ্যুতিক স্কুটার (৩ kW, ৪৫ কিমি/ঘণ্টা) চালান — এটা বৈধ, তবে বিমা ও হেলমেট বাধ্যতামূলক।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয় (সংজ্ঞা); কারসাজির জরিমানায় ধারা ৯৭ ও ২০২–২০৪-bis-এর সময়সীমা।"
+ ],
+ "keywords_it": [
+  "ciclomotori",
+  "cilindrata 50 cm3",
+  "4.000 watt",
+  "45 km/h",
+  "manomissione",
+  "motoveicoli",
+  "patente AM"
+ ],
+ "keywords_bn": [
+  "মোপেড",
+  "৫০ সিসি",
+  "৪ কিলোওয়াট",
+  "৪৫ কিমি/ঘণ্টা",
+  "কারসাজি",
+  "মোটরসাইকেল-শ্রেণির যান",
+  "AM লাইসেন্স"
+ ],
+ "related": [
+  "art_47",
+  "art_50",
+  "art_53",
+  "art_97",
+  "art_116",
+  "art_171"
+ ],
+ "amendments_bn": "১৯৯৩ সালে D.Lgs. ৩৬০/১৯৯৩ অক্ষর c) বাতিল করে; পরে বৈদ্যুতিক মোপেডের ৪,০০০ ওয়াট সীমা যোগ হয় (Normattiva-তে নতুন অংশ হিসেবে চিহ্নিত, সংশোধনী আইনের নম্বর যাচাই বাকি)।",
+ "case_against_you_bn": [
+  "পুলিশ বললে মোপেডে কারসাজি আছে, verbale-তে কোন পরীক্ষায় (রোলার-বেঞ্চ/গতি পরীক্ষা) তা ধরা হয়েছে দেখুন।",
+  "কারখানার কাগজ (certificato di conformità) ও কেনার রসিদ জোগাড় করুন — বিক্রেতা কারসাজি করে বিক্রি করলে তার দায় প্রমাণে কাজে লাগবে।",
+  "অন্যায় মনে হলে ৩০ দিনে শান্তি-বিচারক (Giudice di pace) বা ৬০ দিনে প্রিফেক্টের কাছে আপত্তি (ricorso) করুন।",
+  "কারসাজি করা স্কুটার বিক্রেতার বিরুদ্ধে ক্ষতিপূরণ চাইতে পারেন (ভোক্তা অধিকার)।"
+ ],
+ "bring_case_bn": [
+  "কেউ কারসাজি করা মোপেড বিক্রি করলে রসিদ ও কথোপকথনের প্রমাণ নিয়ে পুলিশে অভিযোগ দিন।",
+  "ভোক্তা সংগঠন বা উকিলের মাধ্যমে বিক্রেতার কাছে টাকা ফেরত বা ক্ষতিপূরণ চাইতে পারেন।"
+ ],
+ "evidence_witness_bn": "পুলিশের কারিগরি পরীক্ষা (রোলার-বেঞ্চে গতি মাপা) সবচেয়ে বড় প্রমাণ। আপনার পক্ষে: সামঞ্জস্য সনদ, লিব্রেত্তো, মেকানিকের রসিদ, বিক্রেতার বিজ্ঞাপন বা মেসেজ। শান্তি-বিচারক কাগজ ও কারিগরি রিপোর্ট মিলিয়ে দেখেন।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art52",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

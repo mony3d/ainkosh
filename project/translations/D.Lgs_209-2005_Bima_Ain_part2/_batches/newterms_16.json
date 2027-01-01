@@ -1,0 +1,62 @@
+[
+ {
+  "it": "sanzione amministrativa pecuniaria",
+  "bn": "প্রশাসনিক জরিমানা (আর্থিক)",
+  "note": "glossary-র sanzione amministrativa-র আর্থিক রূপ; একই শব্দ ব্যবহার"
+ },
+ {
+  "it": "fatturato",
+  "bn": "বার্ষিক টার্নওভার",
+  "note": "এক বছরের মোট ব্যবসা/আয়"
+ },
+ {
+  "it": "persona fisica / persona giuridica",
+  "bn": "ব্যক্তি (প্রাকৃতিক ব্যক্তি) / আইনি সত্তা (প্রতিষ্ঠান)",
+  "note": ""
+ },
+ {
+  "it": "obbligo a contrarre",
+  "bn": "চুক্তি করার বাধ্যবাধকতা",
+  "note": "RC auto-তে কোম্পানি প্রস্তাব গ্রহণে বাধ্য"
+ },
+ {
+  "it": "scatola nera",
+  "bn": "ব্ল্যাক বক্স",
+  "note": "গাড়ির ইলেকট্রনিক রেকর্ডার"
+ },
+ {
+  "it": "provider di telematica assicurativa",
+  "bn": "বীমা টেলিমেটিক্স সেবাদাতা",
+  "note": ""
+ },
+ {
+  "it": "banca dati",
+  "bn": "তথ্যভান্ডার (ডেটাবেস)",
+  "note": ""
+ },
+ {
+  "it": "attestato di rischio",
+  "bn": "ঝুঁকি-সনদ",
+  "note": "bonus-malus ক্লাস ও দুর্ঘটনার ইতিহাস"
+ },
+ {
+  "it": "certificato di assicurazione",
+  "bn": "বীমা সনদ",
+  "note": ""
+ },
+ {
+  "it": "contestazione degli addebiti",
+  "bn": "অভিযোগনামা জারি",
+  "note": ""
+ },
+ {
+  "it": "fornitore terzo di servizi TIC",
+  "bn": "তৃতীয় পক্ষের ICT সেবাদাতা",
+  "note": "DORA, Reg. (UE) 2022/2554"
+ },
+ {
+  "it": "massimo edittale",
+  "bn": "আইনি সর্বোচ্চ সীমা",
+  "note": ""
+ }
+]

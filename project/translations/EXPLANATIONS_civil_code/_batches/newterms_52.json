@@ -1,0 +1,92 @@
+[
+ {
+  "it": "emancipazione / minore emancipato",
+  "bn": "আইনগত মুক্তি (এমানচিপাৎসিওনে) / মুক্তিপ্রাপ্ত অপ্রাপ্তবয়স্ক",
+  "note": "এখন শুধু বিয়ের মাধ্যমে (ধারা ৩৯০)"
+ },
+ {
+  "it": "giudice tutelare",
+  "bn": "অভিভাবকত্ব বিষয়ক বিচারক",
+  "note": "আদালতের যে বিচারক অভিভাবকত্ব ও সহায়ক প্রশাসক দেখেন"
+ },
+ {
+  "it": "curatore speciale",
+  "bn": "বিশেষ তত্ত্বাবধায়ক",
+  "note": ""
+ },
+ {
+  "it": "beneficiario (dell'amministrazione di sostegno)",
+  "bn": "সুবিধাভোগী",
+  "note": "যার জন্য সহায়ক প্রশাসক নিয়োগ হয়"
+ },
+ {
+  "it": "servizi sociali",
+  "bn": "সমাজসেবা দপ্তর (সেরভিৎসি সোচালি)",
+  "note": ""
+ },
+ {
+  "it": "istituto di pubblica assistenza",
+  "bn": "সরকারি সহায়তা প্রতিষ্ঠান",
+  "note": ""
+ },
+ {
+  "it": "stato di abbandono materiale o morale",
+  "bn": "শারীরিক বা নৈতিক পরিত্যাগ",
+  "note": ""
+ },
+ {
+  "it": "comunità di tipo familiare",
+  "bn": "পারিবারিক ধাঁচের আশ্রয়কেন্দ্র",
+  "note": ""
+ },
+ {
+  "it": "affidamento familiare",
+  "bn": "অন্য পরিবারে দেখাশোনায় দেওয়া",
+  "note": ""
+ },
+ {
+  "it": "impresa commerciale",
+  "bn": "ব্যবসা প্রতিষ্ঠান",
+  "note": ""
+ },
+ {
+  "it": "ordinaria amministrazione",
+  "bn": "সাধারণ দৈনন্দিন ব্যবস্থাপনা",
+  "note": ""
+ },
+ {
+  "it": "capacità di agire",
+  "bn": "কাজের আইনগত ক্ষমতা",
+  "note": ""
+ },
+ {
+  "it": "aventi causa",
+  "bn": "অধিকার পাওয়া লোক",
+  "note": "যে কারও কাছ থেকে অধিকার পেয়েছে"
+ },
+ {
+  "it": "decreto motivato",
+  "bn": "কারণসহ আদেশ",
+  "note": ""
+ },
+ {
+  "it": "convalida",
+  "bn": "বৈধতা অনুমোদন",
+  "note": "শেয়ার্ড গ্লসারির মতো"
+ },
+ {
+  "it": "reclamo",
+  "bn": "অভিযোগ (reclamo)",
+  "note": "আদেশের বিরুদ্ধে উচ্চ আদালতে; শেয়ার্ড গ্লসারির মতো"
+ },
+ {
+  "it": "Tribunale per i minorenni",
+  "bn": "নাবালকদের আদালত",
+  "note": "শেয়ার্ড গ্লসারির মতো"
+ },
+ {
+  "it": "interdetto / inabilitato",
+  "bn": "সম্পূর্ণ অক্ষম ঘোষিত / আংশিক অক্ষম ঘোষিত",
+  "note": ""
+ }
+]

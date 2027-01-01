@@ -1,0 +1,62 @@
+[
+ {
+  "it": "decadenza dall'autorizzazione",
+  "bn": "অনুমোদন লোপ",
+  "note": "লাইসেন্স নিজে নিজে শেষ হওয়া; 'revoca' = প্রত্যাহার থেকে আলাদা"
+ },
+ {
+  "it": "liquidazione ordinaria",
+  "bn": "সাধারণ অবসায়ন",
+  "note": "স্বেচ্ছায়/দেওয়ানি বিধি অনুযায়ী অবসায়ন"
+ },
+ {
+  "it": "liquidatore / liquidatori",
+  "bn": "অবসায়ক (লিকুইডেটর)",
+  "note": "সাধারণ অবসায়নে; বাধ্যতামূলক অবসায়নে 'commissario liquidatore' = অবসায়ক কমিশনার"
+ },
+ {
+  "it": "liquidazione coatta amministrativa",
+  "bn": "বাধ্যতামূলক প্রশাসনিক অবসায়ন (লিকুইডেশন)",
+  "note": "নির্দেশনায় প্রস্তাবিত শব্দ"
+ },
+ {
+  "it": "tacito rinnovo",
+  "bn": "স্বয়ংক্রিয় নবায়ন",
+  "note": "প্রযোজ্য নয়"
+ },
+ {
+  "it": "albo delle imprese di assicurazione e di riassicurazione",
+  "bn": "বীমা ও পুনর্বীমা প্রতিষ্ঠানের তালিকা (আলবো)",
+  "note": "প্রযোজ্য নয়"
+ },
+ {
+  "it": "Stato terzo",
+  "bn": "তৃতীয় দেশ (ইইউ-র বাইরের দেশ)",
+  "note": "প্রযোজ্য নয়"
+ },
+ {
+  "it": "codice della crisi e dell'insolvenza",
+  "bn": "সংকট ও দেউলিয়াত্ব বিধি",
+  "note": "D.Lgs. 14/2019"
+ },
+ {
+  "it": "attività a copertura (delle riserve tecniche)",
+  "bn": "সংরক্ষিত তহবিলের বিপরীতে রাখা সম্পদ",
+  "note": "প্রযোজ্য নয়"
+ },
+ {
+  "it": "Gazzetta Ufficiale",
+  "bn": "সরকারি গেজেট (Gazzetta Ufficiale)",
+  "note": "প্রযোজ্য নয়"
+ },
+ {
+  "it": "Bollettino (IVASS)",
+  "bn": "IVASS বুলেটিন",
+  "note": "প্রযোজ্য নয়"
+ },
+ {
+  "it": "AEAP / EIOPA",
+  "bn": "ইউরোপীয় বীমা ও পেশাগত পেনশন কর্তৃপক্ষ (EIOPA)",
+  "note": "নির্দেশনায় প্রস্তাবিত শব্দ"
+ }
+]

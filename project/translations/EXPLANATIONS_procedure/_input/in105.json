@@ -1,0 +1,125 @@
+{
+ "code": "DACPC",
+ "records": [
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "160",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/15/elementi/7",
+   "title_it": "Forma degli avvisi",
+   "text_it_current": "Gli avvisi che la legge prescrive siano fatti ai creditori e agli altri intervenuti nel procedimento esecutivo debbono essere sottoscritti dal creditore procedente o dal cancelliere a cura del quale sono notifcati.",
+   "text_it_original": "Art. 160. \n \n (Forma degli avvisi). \n \n Gli avvisi che la legge prescrive siano fatti ai creditori e agli altri intervenuti nel procedimento esecutivo debbono essere sottoscritti dal creditore procedente o dal cancelliere a cura del quale sono notifcati.",
+   "text_bn": "ধারা ১৬০। নোটিশের রূপ\n\nরায় কার্যকর করার প্রক্রিয়ায় পাওনাদারদের ও অন্য যাঁরা হস্তক্ষেপ করেছেন তাঁদের যে নোটিশগুলো দেওয়া আইনত আবশ্যক, তাতে স্বাক্ষর করবেন সেই প্রক্রিয়া চালাচ্ছেন যে পাওনাদার অথবা যে নিবন্ধকের তত্ত্বাবধানে নোটিশগুলো জারি হয়, তিনি।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "161",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/15/elementi/8",
+   "title_it": "Giuramento dell'esperto e dello stimatore",
+   "text_it_current": "L'esperto nominato dal giudice a norma dell'articolo 568 ultimo comma del codice presta giuramento di bene e fedelmente procedere alle operazioni affidategli.\nL'ufficiale giudiziario che per la stima delle cose da pignorare si avvale dell'opera di uno stimatore, prima che questi incominci le sue operazioni, deve raccoglierne il giuramento di bene e fedelmente procedere alla stima.\n((Il compenso dell'esperto o dello stimatore nominato dal giudice o dall'ufficiale giudiziario e' calcolato sulla base del prezzo ricavato dalla vendita. Prima della vendita non possono essere liquidati acconti in misura superiore al cinquanta per cento del compenso calcolato sulla base del valore di stima)).",
+   "text_it_original": "Art. 161. \n \n (Giuramento dell'esperto e dello stimatore). \n \n L'esperto nominato dal giudice a norma dell'articolo 568 ultimo comma del codice presta giuramento di bene e fedelmente procedere alle operazioni affidategli. \n \n L'ufficiale giudiziario che per la stima delle cose da pignorare si avvale dell'opera di uno stimatore, prima che questi incominci le sue operazioni, deve raccoglierne il giuramento di bene e fedelmente procedere alla stima.",
+   "text_bn": "ধারা ১৬১। বিশেষজ্ঞ ও মূল্যনির্ধারকের শপথ\n\nসংহিতার ৫৬৮ ধারার শেষ অনুচ্ছেদ অনুযায়ী বিচারক যে বিশেষজ্ঞ নিয়োগ করেন, তিনি তাঁর ওপর অর্পিত কাজ যথাযথভাবে ও বিশ্বস্ততার সঙ্গে সম্পাদনের শপথ নেবেন।\n\nক্রোক করা হবে এমন জিনিসের মূল্য নির্ধারণে বিচারিক কর্মকর্তা কোনো মূল্যনির্ধারকের সহায়তা নিলে, তাঁর কাজ শুরুর আগেই কর্মকর্তা তাঁকে যথাযথভাবে ও বিশ্বস্ততার সঙ্গে মূল্য নির্ধারণের শপথ করাবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "162",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/15/elementi/9",
+   "title_it": "Deposito del prezzo di assegnazione",
+   "text_it_current": "La parte del valore della cosa assegnata che eccede il credito dell'assegnatario deve essere depositata nelle forme dei depositi giudiziari.",
+   "text_it_original": "Art. 162. \n \n (Deposito del prezzo di assegnazione). \n \n La parte del valore della cosa assegnata che eccede il credito dell'assegnatario deve essere depositata nelle forme dei depositi giudiziari.",
+   "text_bn": "ধারা ১৬২। বরাদ্দমূল্য জমা\n\nবরাদ্দ করা জিনিসের মূল্যের যে অংশ বরাদ্দপ্রাপকের পাওনার চেয়ে বেশি, তা আদালতে অর্থ জমা দেওয়ার নির্ধারিত পদ্ধতিতে জমা দিতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "163",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/15/elementi/10",
+   "title_it": "Ordine di cessazione della vendita forzata",
+   "text_it_current": "La cessazione della vendita forzata prevista dall'articolo 504 del codice e' disposta dal giudice dell'esecuzione se questi presiede alla vendita, o altrimenti dall'ufficiale incaricato della stessa, che ne riferisce immediatamente al giudice che lo ha nominato. In questo caso il giudice, sentite le parti, pronuncia definitivamente sulla cessazione.",
+   "text_it_original": "Art. 163. \n \n (Ordine di cessazione della vendita forzata). \n \n La cessazione della vendita forzata prevista dall'articolo 504 del codice e' disposta dal giudice dell'esecuzione se questi presiede alla vendita, o altrimenti dall'ufficiale incaricato della stessa, che ne riferisce immediatamente al giudice che lo ha nominato. In questo caso il giudice, sentite le parti, pronuncia definitivamente sulla cessazione.",
+   "text_bn": "ধারা ১৬৩। বাধ্যতামূলক বিক্রি বন্ধের নির্দেশ\n\nরায় কার্যকর করার বিচারক নিজে বিক্রি পরিচালনা করলে তিনিই সংহিতার ৫০৪ ধারায় বর্ণিত বাধ্যতামূলক বিক্রি বন্ধের নির্দেশ দেবেন। অন্যথায় বিক্রির দায়িত্বপ্রাপ্ত কর্মকর্তা সেই নির্দেশ দেবেন এবং যে বিচারক তাঁকে নিয়োগ করেছেন তাঁকে অবিলম্বে বিষয়টি জানাবেন। এ ক্ষেত্রে বিচারক পক্ষগুলোর বক্তব্য শুনে বিক্রি বন্ধের বিষয়ে চূড়ান্ত সিদ্ধান্ত দেবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "164",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/15/elementi/11",
+   "title_it": "Atti di trasferimento del bene espropriato",
+   "text_it_current": "Il giudice dell'esecuzione, in seguito all'alienazione del bene espropriato, compie in luogo del debitore tutti gli atti necessari al trasferimento del bene all'acquirente.",
+   "text_it_original": "Art. 164. \n \n (Atti di trasferimento del bene espropriato). \n \n Il giudice dell'esecuzione, in seguito all'alienazione del bene espropriato, compie in luogo del debitore tutti gli atti necessari al trasferimento del bene all'acquirente.",
+   "text_bn": "ধারা ১৬৪। বাধ্যতামূলক আদায়ের আওতাভুক্ত সম্পত্তি হস্তান্তরের কার্যাদি\n\nবাধ্যতামূলক আদায়ের আওতাভুক্ত সম্পত্তি বিক্রির পর ক্রেতার কাছে সম্পত্তি হস্তান্তরের জন্য প্রয়োজনীয় সব কাজ দেনাদারের পরিবর্তে রায় কার্যকর করার বিচারক সম্পাদন করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "165",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/16/elementi/0",
+   "title_it": "Partecipazione del creditore al pignoramento",
+   "text_it_current": "((All'atto della richiesta del pignoramento il creditore puo' dichiarare che intende partecipare personalmente alle operazioni.\nNel caso di cui al primo comma l'ufficiale giudiziario deve comunicare la data e l'ora dell'accesso, da effettuare entro quindici giorni, con un preavviso di tre giorni, riducibile nei casi di urgenza.\nIl creditore, a sue spese, puo' partecipare alle operazioni di pignoramento eseguite a norma degli articoli 513 e 518 del codice, con l'assistenza o a mezzo di difensore e di esperto o di uno di essi)).",
+   "text_it_original": "Art. 165. \n \n (Assistenza del creditore al pignoramento). \n \n Il creditore istante puo' assistere a sue spese alle operazioni di pignoramento eseguite a norma degli articoli 513 e 518 del codice.",
+   "text_bn": "ধারা ১৬৫। ক্রোকের সময় পাওনাদারের উপস্থিতি\n\nযে পাওনাদার ক্রোকের আবেদন করেছেন তিনি নিজ খরচে সংহিতার ৫১৩ ও ৫১৮ ধারা অনুযায়ী পরিচালিত ক্রোকের কার্যক্রমে উপস্থিত থাকতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "166",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/16/elementi/1",
+   "title_it": "Modalita' della custodia",
+   "text_it_current": "Il giudice dell'esecuzione da' con decreto le disposizioni circa i modi di custodire i titoli di credito e gli oggetti preziosi pignorati.(18)((19))",
+   "text_it_original": "Art. 166. \n \n (Modalita' della custodia). \n \n Il pretore da' con decreto le disposizioni circa i modi di custodire i titoli di credito e gli oggetti preziosi pignorati.",
+   "text_bn": "ধারা ১৬৬। হেফাজতের পদ্ধতি\n\nক্রোক করা পাওনার অধিকারবাহী দলিল ও মূল্যবান সামগ্রী কীভাবে হেফাজতে রাখতে হবে তা প্রেতোরে বিচারক ডিক্রি দিয়ে নির্দেশ করবেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (18)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n---------------\nAGGIORNAMENTO (19)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "167",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/16/elementi/2",
+   "title_it": "Processo verbale di consegna al commissionario",
+   "text_it_current": "Il cancelliere redige processo verbale della consegna delle cose pignorate al commissionario per la vendita. In esso debbono essere descritte le cose consegnate. La descrizione puo' farsi con riferimento a quella contenuta nell'atto di pignoramento, del quale il commissionario deve dichiarare di avere presa esatta cognizione.",
+   "text_it_original": "Art. 167. \n \n (Processo verbale di consegna al commissionario). \n \n Il cancelliere redige processo verbale della consegna delle cose pignorate al commissionario per la vendita. In esso debbono essere descritte le cose consegnate. La descrizione puo' farsi con riferimento a quella contenuta nell'atto di pignoramento, del quale il commissionario deve dichiarare di avere presa esatta cognizione.",
+   "text_bn": "ধারা ১৬৭। কমিশনভিত্তিক বিক্রয় প্রতিনিধির কাছে হস্তান্তরের কার্যবিবরণী\n\nআদালতের নিবন্ধক বিক্রির জন্য ক্রোক করা জিনিসগুলো কমিশনভিত্তিক বিক্রয় প্রতিনিধির কাছে হস্তান্তরের কার্যবিবরণী লিখবেন।\n\nতাতে হস্তান্তরিত জিনিসগুলোর বিবরণ দিতে হবে। ক্রোকের দলিলে দেওয়া বিবরণের উল্লেখ করেও তা দেওয়া যায়। সে ক্ষেত্রে বিক্রয় প্রতিনিধিকে ঘোষণা করতে হবে যে তিনি ওই দলিলের বিষয়বস্তু যথাযথভাবে জেনে নিয়েছেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "168",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/16/elementi/3",
+   "title_it": "Reclamo contro l'operato dell'ufficiale incaricato della vendita",
+   "text_it_current": "I reclami contro l'operato dell'ufficiale incaricato della vendita sono proposti dalle parti e dagli interessati con ricorso al giudice dell'esecuzione nel termine perentorio di venti giorni dal compimento dell'atto o dalla sua conoscenza.\nIl ricorso non sospende le operazioni di vendita, salvo che il giudice dell'esecuzione, concorrendo gravi motivi, disponga la sospensione.\nSul ricorso il giudice dell'esecuzione, previa applicazione dell'articolo 485 del codice, provvede con ordinanza opponibile ai sensi dell'articolo 617 del codice.\n(54)((55))",
+   "text_it_original": "Art. 168. \n \n (Reclamo contro l'operato dell'ufficiale incaricato della vendita). \n \n I reclami contro l'operato dell'ufficiale incaricato della vendita sono proposti dagli interessati con ricorso al pretore. \n \n Il ricorso non sospende le operazioni di vendita, salvo che il pretore con decreto disponga la sospensione. \n \n Sul ricorso il pretore pronuncia senza indugio con ordinanza non impugnabile, sentiti il ricorrente e le parti.",
+   "text_bn": "ধারা ১৬৮। বিক্রির দায়িত্বপ্রাপ্ত কর্মকর্তার কাজের বিরুদ্ধে অভিযোগ\n\nস্বার্থসংশ্লিষ্ট ব্যক্তিরা প্রেতোরে বিচারক বরাবর আবেদন করে বিক্রির দায়িত্বপ্রাপ্ত কর্মকর্তার কাজের বিরুদ্ধে অভিযোগ জানাবেন।\n\nপ্রেতোরে বিচারক ডিক্রি দিয়ে স্থগিত রাখার নির্দেশ না দিলে আবেদন দাখিলের ফলে বিক্রির কার্যক্রম স্থগিত হবে না।\n\nআবেদনকারী ও পক্ষগুলোর বক্তব্য শুনে প্রেতোরে বিচারক বিলম্ব না করে এমন আদেশে আবেদন নিষ্পত্তি করবেন যা চ্যালেঞ্জ করা যাবে না।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (18)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n---------------\nAGGIORNAMENTO (19)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n-------------\nAGGIORNAMENTO (54)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (55)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "169",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/16/elementi/4",
+   "title_it": "Registrazione del processo verbale di vendita",
+   "text_it_current": "Il cancelliere della tribunale presso il quale e' depositato il processo verbale di vendita, a norma dell'articolo 537 ultimo comma del codice, cura la registrazione di esso.(18)((19))",
+   "text_it_original": "Art. 169. \n \n (Registrazione del processo verbale di vendita). \n \n Il cancelliere della pretura presso il quale e' depositato il processo verbale di vendita, a norma dell'articolo 537 ultimo comma del codice, cura la registrazione di esso.",
+   "text_bn": "ধারা ১৬৯। বিক্রির কার্যবিবরণী নিবন্ধন\n\nসংহিতার ৫৩৭ ধারার শেষ অনুচ্ছেদ অনুযায়ী প্রেতুরা আদালতের যে নিবন্ধকের কাছে বিক্রির কার্যবিবরণী জমা দেওয়া হয় তিনি তা নিবন্ধনের ব্যবস্থা করবেন।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (18)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n---------------\nAGGIORNAMENTO (19)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

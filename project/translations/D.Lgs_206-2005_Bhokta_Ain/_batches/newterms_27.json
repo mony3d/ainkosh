@@ -1,0 +1,132 @@
+[
+ {
+  "it": "operatore economico",
+  "bn": "অর্থনৈতিক অপারেটর",
+  "note": "প্রস্তুতকারক, আমদানিকারক, পরিবেশক ইত্যাদি সবার সাধারণ নাম"
+ },
+ {
+  "it": "fabbricante",
+  "bn": "প্রস্তুতকারক",
+  "note": "produttore=উৎপাদক থেকে আলাদা রাখতে"
+ },
+ {
+  "it": "importatore",
+  "bn": "আমদানিকারক",
+  "note": ""
+ },
+ {
+  "it": "danneggiato",
+  "bn": "ক্ষতিগ্রস্ত ব্যক্তি",
+  "note": ""
+ },
+ {
+  "it": "convenuto / attore",
+  "bn": "বিবাদী / বাদী",
+  "note": "দেওয়ানি মামলার পক্ষ"
+ },
+ {
+  "it": "nesso di causalita'",
+  "bn": "কার্যকারণ সম্পর্ক",
+  "note": "ত্রুটি আর ক্ষতির মধ্যে সম্পর্ক"
+ },
+ {
+  "it": "onere della prova",
+  "bn": "প্রমাণের দায়",
+  "note": ""
+ },
+ {
+  "it": "presunzione",
+  "bn": "আইনি অনুমান",
+  "note": ""
+ },
+ {
+  "it": "prova contraria",
+  "bn": "বিপরীত প্রমাণ",
+  "note": ""
+ },
+ {
+  "it": "esibizione degli elementi di prova",
+  "bn": "প্রমাণ হাজির করা",
+  "note": ""
+ },
+ {
+  "it": "segreto commerciale",
+  "bn": "ব্যবসায়িক গোপন তথ্য",
+  "note": ""
+ },
+ {
+  "it": "obbligati in solido",
+  "bn": "যৌথভাবে ও পৃথকভাবে দায়ী",
+  "note": "যেকোনো একজনের কাছ থেকে পুরো অঙ্ক চাওয়া যায়"
+ },
+ {
+  "it": "immissione sul mercato / messa in servizio / messa a disposizione sul mercato",
+  "bn": "বাজারে ছাড়া / চালু করা / বাজারে সরবরাহ করা",
+  "note": ""
+ },
+ {
+  "it": "modifica sostanziale",
+  "bn": "মৌলিক পরিবর্তন",
+  "note": ""
+ },
+ {
+  "it": "servizio correlato",
+  "bn": "সংশ্লিষ্ট (সংযুক্ত) সেবা",
+  "note": "পণ্যের সাথে যুক্ত ডিজিটাল সেবা"
+ },
+ {
+  "it": "vendita forzata",
+  "bn": "জোরপূর্বক বিক্রি (আদালতের নিলাম)",
+  "note": ""
+ },
+ {
+  "it": "pignoramento",
+  "bn": "ক্রোক (পিনিওরামেন্তো)",
+  "note": ""
+ },
+ {
+  "it": "ufficiale giudiziario",
+  "bn": "আদালতের বেলিফ",
+  "note": ""
+ },
+ {
+  "it": "giudice dell'esecuzione",
+  "bn": "জারি-আদালতের বিচারক",
+  "note": ""
+ },
+ {
+  "it": "creditore procedente",
+  "bn": "মামলা-চালানো পাওনাদার",
+  "note": ""
+ },
+ {
+  "it": "cibersicurezza",
+  "bn": "সাইবার নিরাপত্তা",
+  "note": ""
+ },
+ {
+  "it": "componente",
+  "bn": "যন্ত্রাংশ (কম্পোনেন্ট)",
+  "note": ""
+ },
+ {
+  "it": "microimpresa / piccola impresa",
+  "bn": "অতিক্ষুদ্র প্রতিষ্ঠান / ক্ষুদ্র প্রতিষ্ঠান",
+  "note": "সুপারিশ 2003/361/CE অনুযায়ী"
+ },
+ {
+  "it": "detentore (della cosa)",
+  "bn": "জিনিসের দখলদার",
+  "note": ""
+ },
+ {
+  "it": "accertamento medico-legale",
+  "bn": "ডাক্তারি-আইনি পরীক্ষা",
+  "note": ""
+ },
+ {
+  "it": "patto (che escluda la responsabilita')",
+  "bn": "চুক্তি বা সমঝোতা",
+  "note": ""
+ }
+]

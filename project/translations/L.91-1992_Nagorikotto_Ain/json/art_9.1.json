@@ -1,0 +1,72 @@
+{
+ "id": "IT-L-91-1992-ART-9.1",
+ "law_urn": "urn:nir:stato:legge:1992-02-05;91",
+ "law_short": "L. 91/1992",
+ "law_name_it": "Nuove norme sulla cittadinanza",
+ "law_name_bn": "নাগরিকত্ব আইন (নাগরিকত্ব বিষয়ে নতুন বিধান)",
+ "eId": "art_9.1",
+ "article": "9.1",
+ "title_it": "Articolo 9.1 (senza rubrica)",
+ "title_bn": "ইতালিয়ান ভাষা জানার শর্ত (B1)",
+ "text_it": "1.\n La concessione della cittadinanza italiana ai sensi degli articoli 5 e 9 e' subordinata al possesso, da parte dell'interessato, di un'adeguata conoscenza della lingua italiana, non inferiore al livello B1 del Quadro comune europeo di riferimento per la conoscenza delle lingue (QCER). A tal fine, i richiedenti, che non abbiano sottoscritto l'accordo di integrazione di cui all'articolo 4-bis del testo unico di cui al decreto legislativo 25 luglio 1998, n. 286, o che non siano titolari di permesso di soggiorno UE per soggiornanti di lungo periodo di cui all'articolo 9 del medesimo testo unico, sono tenuti, all'atto della presentazione dell'istanza, ad attestare il possesso di un titolo di studio rilasciato da un istituto di istruzione pubblico o paritario riconosciuto dal Ministero dell'istruzione, dell'universita' e della ricerca e dal Ministero degli affari esteri e della cooperazione internazionale o dal Ministero dell'istruzione, dell'universita' e della ricerca, ovvero a produrre apposita certificazione rilasciata da un ente certificatore riconosciuto dal Ministero dell'istruzione, dell'universita' e della ricerca e dal Ministero degli affari esteri e della cooperazione internazionale o dal Ministero dell'istruzione, dell'universita' e della ricerca. \n ((15))\n ------------\n AGGIORNAMENTO (15)\n La Corte costituzionale con sentenza 30 gennaio - 7 marzo 2025, n. 25 (in G.U. 1ª s.s. 12/03/2025, n. 11) ha dichiarato \"l'illegittimita' costituzionale dell'art. 9.1 della legge 5 febbraio 1992, n. 91 (Nuove norme sulla cittadinanza), introdotto dall'art. 14, comma 1, lettera a-bis), del decreto-legge 4 ottobre 2018, n. 113 (Disposizioni urgenti in materia di protezione internazionale e immigrazione, sicurezza pubblica, nonche' misure per la funzionalita' del Ministero dell'interno e l'organizzazione e il funzionamento dell'Agenzia nazionale per l'amministrazione e la destinazione dei beni sequestrati e confiscati alla criminalita' organizzata), convertito, con modificazioni, nella legge 1° dicembre 2018, n. 132, nella parte in cui non esonera dalla prova della conoscenza della lingua italiana il richiedente affetto da gravi limitazioni alla capacita' di apprendimento linguistico derivanti dall'eta', da patologie o da disabilita', attestate mediante certificazione rilasciata dalla struttura sanitaria pubblica\".",
+ "text_bn": "১. ধারা ৫ ও ৯ অনুযায়ী ইতালির নাগরিকত্ব মঞ্জুর নির্ভর করে আবেদনকারীর ইতালিয়ান ভাষার যথেষ্ট জ্ঞানের ওপর, যা ভাষা-জ্ঞানের ইউরোপীয় সাধারণ মানদণ্ডের (QCER) B1 স্তরের চেয়ে কম হবে না। এজন্য যেসব আবেদনকারী ১৯৯৮ সালের ২৫ জুলাইয়ের ২৮৬ নম্বর আইনসম্মত ডিক্রির (সমন্বিত আইন) ধারা ৪-bisের সমাজে একীভূত হওয়ার চুক্তিতে সই করেননি, অথবা ওই সমন্বিত আইনের ধারা ৯-এর দীর্ঘমেয়াদি বাসিন্দার ইইউ বসবাস অনুমতিপত্রের অধিকারী নন, তাদের আবেদন জমার সময় দেখাতে হবে: শিক্ষা মন্ত্রণালয় ও পররাষ্ট্র মন্ত্রণালয় (বা শুধু শিক্ষা মন্ত্রণালয়) স্বীকৃত সরকারি বা সমমর্যাদার শিক্ষাপ্রতিষ্ঠানের দেওয়া শিক্ষাগত সনদ; অথবা ওই মন্ত্রণালয়গুলোর স্বীকৃত সনদদাতা প্রতিষ্ঠানের দেওয়া বিশেষ সনদ।\n[হালনাগাদ (১৫): সাংবিধানিক আদালতের রায় নং ২৫/২০২৫ এই ধারাকে অসাংবিধানিক বলেছে ততটুকু, যতটুকু এটা বয়স, রোগ বা প্রতিবন্ধিতার কারণে ভাষা শেখার গুরুতর সীমাবদ্ধতা আছে এমন আবেদনকারীকে (সরকারি স্বাস্থ্যকেন্দ্রের সনদসহ) ভাষার প্রমাণ থেকে ছাড় দেয় না।]",
+ "summary_bn": "বিয়ে বা ১০ বছরের পথে নাগরিকত্বের জন্য অন্তত B1 স্তরের ইতালিয়ান জানার প্রমাণ লাগে; কার্তা দি সজর্নো থাকলে আলাদা সনদ লাগে না।",
+ "explanation_bn": "২০১৮ সালের ডিসেম্বর থেকে নিয়ম: নাগরিক হতে হলে ইতালিয়ান ভাষা জানতে হবে, অন্তত B1 স্তর। B1 মানে মোটামুটি দৈনন্দিন কথা বুঝতে ও বলতে পারা, সহজ চিঠি পড়তে ও লিখতে পারা।\n\nকীভাবে প্রমাণ দেবেন? তিন উপায়:\n১) B1 পরীক্ষার সনদ: স্বীকৃত চারটা প্রতিষ্ঠান: CILS (সিয়েনা বিশ্ববিদ্যালয়), CELI (পেরুজা), PLIDA (দান্তে আলিগিয়েরি সোসাইটি), Cert.it (রোমা ত্রে)। অনেক শহরে পরীক্ষা হয়, ফি মোটামুটি ১০০-১৫০ ইউরো।\n২) ইতালির স্কুলের সনদ: যেমন ইতালিতে মিডল স্কুল (terza media) পাস করে থাকলে। CPIA-তে (বড়দের সরকারি স্কুল) পড়ে লাইসেন্স মিডিয়া পেলেও চলে।\n৩) ছাড়: আপনার যদি কার্তা দি সজর্নো (দীর্ঘমেয়াদি বসবাসের অনুমতিপত্র (পারমেসো)) থাকে, অথবা সমাজে একীভূত হওয়ার চুক্তি (accordo di integrazione) সই করে থাকেন, তাহলে আলাদা B1 সনদ লাগবে না। কারণ কার্তার জন্য A2 পরীক্ষা হয়েছিল ধরা হয়। (বাস্তবে মন্ত্রণালয় এটা মানে।)\n\nনতুন ছাড় (২০২৫ সালের রায়): বয়স বেশি, অসুখ বা প্রতিবন্ধিতার কারণে যে ভাষা শিখতে পারে না, সরকারি হাসপাতাল/ASL-এর সনদ দিলে তাকে ভাষার প্রমাণ দিতে হবে না।\n\nসাবধান: ভুয়া B1 সনদ বিক্রির দালাল আছে। ধরা পড়লে নাগরিকত্ব তো যাবেই, জালিয়াতির মামলাও হবে। মন্ত্রণালয় সনদদাতা প্রতিষ্ঠানের কাছে যাচাই করে।",
+ "problem_bn": "নতুন নাগরিক যেন দেশের ভাষা বুঝে সমাজে চলতে পারে, অফিস-আদালতে কথা বলতে পারে।",
+ "applies_to_bn": "ধারা ৫ (বিয়ে) ও ধারা ৯ (বসবাস) অনুযায়ী আবেদনকারী। ধারা ৪ (২) অনুযায়ী ১৮ বছরে ঘোষণা দেওয়া ইতালিতে জন্মানো তরুণদের লাগে না।",
+ "consequences_bn": "B1 প্রমাণ না থাকলে আবেদন অগ্রহণযোগ্য বা প্রত্যাখ্যাত হয়। ভুয়া সনদ দিলে প্রত্যাখ্যান ও ফৌজদারি মামলা।",
+ "what_to_do_bn": [
+  "কার্তা দি সজর্নো আছে কিনা দেখুন; থাকলে আবেদনে সেটা উল্লেখ করুন।",
+  "না থাকলে স্বীকৃত প্রতিষ্ঠানে B1 পরীক্ষার তারিখ বুক করুন (CILS/CELI/PLIDA/Cert.it)।",
+  "প্রস্তুতির জন্য কাছের CPIA-তে বিনামূল্যে ইতালিয়ান কোর্সে ভর্তি হন।",
+  "বয়স/রোগের কারণে না পারলে ASL বা সরকারি হাসপাতাল থেকে বিশেষ সনদ নিন।",
+  "শুধু স্বীকৃত কেন্দ্রের সনদ নিন, দালালের কাছ থেকে না।"
+ ],
+ "examples_bn": [
+  "রাশেদের কার্তা দি সজর্নো আছে ২০১৯ থেকে। তার আলাদা B1 সনদ লাগবে না।",
+  "জাহানারা বেগমের বয়স ৬৮, স্ট্রোক হয়েছিল, পড়া-লেখা শিখতে পারেন না। ASL-এর সনদ দিয়ে ভাষার শর্ত থেকে ছাড় চাইতে পারবেন।",
+  "এক দালাল ৫০০ ইউরোতে 'নিশ্চিত B1' সনদ বিক্রি করছিল; সনদ ভুয়া প্রমাণ হওয়ায় ক্রেতাদের আবেদন বাতিল ও মামলা হয়েছে।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "conoscenza della lingua italiana",
+  "livello B1",
+  "QCER",
+  "certificazione linguistica",
+  "CILS",
+  "CELI",
+  "PLIDA",
+  "CPIA",
+  "esonero"
+ ],
+ "keywords_bn": [
+  "ইতালিয়ান ভাষার শর্ত",
+  "B1 সনদ",
+  "ভাষা পরীক্ষা",
+  "ভাষা থেকে ছাড়",
+  "কার্তা দি সজর্নো থাকলে B1"
+ ],
+ "related": [
+  "L. 91/1992 art. 5",
+  "L. 91/1992 art. 9",
+  "D.Lgs. 286/1998 art. 4-bis",
+  "D.Lgs. 286/1998 art. 9"
+ ],
+ "amendments_bn": "D.L. 113/2018 (L. 132/2018) দ্বারা যোগ, কার্যকর ৪ ডিসেম্বর ২০১৮ থেকে জমা আবেদনে। সাংবিধানিক আদালতের রায় ২৫/২০২৫ (অক্ষম ব্যক্তির ছাড়)।",
+ "case_against_you_bn": [
+  "B1 সনদ গ্রহণ না করলে (যেমন অস্বীকৃত প্রতিষ্ঠানের সনদ) ১০ দিনের মধ্যে স্বীকৃত সনদ বা কার্তা দি সজর্নোর কপি দিন।",
+  "ভুয়া সনদের অভিযোগে ফৌজদারি মামলা হলে সাথে সাথে আইনজীবী নিন, কোনো বক্তব্য একা দেবেন না।"
+ ],
+ "bring_case_bn": [
+  "যে দালাল বা স্কুল ভুয়া B1 বিক্রি করেছে, তার বিরুদ্ধে পুলিশে অভিযোগ দিন; টাকা দেওয়ার প্রমাণ (রসিদ, মেসেজ, ব্যাংক ট্রান্সফার) সাথে নিন।"
+ ],
+ "evidence_witness_bn": "মন্ত্রণালয় সনদদাতা প্রতিষ্ঠানের কাছে সনদ নম্বর যাচাই করে। আসল পরীক্ষা দিয়ে থাকলে পরীক্ষার রসিদ, পরীক্ষাকেন্দ্রের নাম, ফলাফলের ইমেইল রাখুন। অক্ষমতার ছাড়ের জন্য শুধু সরকারি স্বাস্থ্যকেন্দ্রের সনদ চলে, প্রাইভেট ডাক্তারের না।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art9.1",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

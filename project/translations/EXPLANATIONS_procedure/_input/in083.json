@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "792",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/110/elementi/0",
+   "title_it": "Deposito del prezzo",
+   "text_it_current": "L'acquirente che ha dichiarato al precedente proprietario e ai creditori iscritti di volere liberare l'immobile acquistato dalle ipoteche deve chiedere, con ricorso al presidente del tribunale competente per la espropriazione, la determinazione dei modi per il deposito del prezzo offerto. Il presidente provvede con decreto.\nSe non sono state fatte richieste di espropriazione nei quaranta giorni successivi alla notificazione della dichiarazione al precedente proprietario e ai creditori iscritti, l'acquirente, nel termine perentorio di sessanta giorni dalla notificazione, deve depositare nei modi prescritti dal presidente del tribunale il prezzo offerto ((nonche')) il certificato del deposito, il titolo d'acquisto col certificato di trascrizione, un estratto autentico dello stato ipotecario e l'originale dell'atto notificato al precedente proprietario e ai creditori iscritti. ((178))",
+   "text_it_original": "Art. 792. \n (Deposito del prezzo). \n \n L'acquirente che ha dichiarato al precedente proprietario e ai creditori iscritti di volere liberare l'immobile acquistato dalle ipoteche deve chiedere, con ricorso al presidente del tribunale competente per la espropriazione, la determinazione dei modi per il deposito del prezzo offerto. Il presidente provvede con decreto. \n \n Se non sono state fatte richieste di espropriazione nei quaranta giorni successivi alla notificazione della dichiarazione al precedente proprietario e ai creditori iscritti, l'acquirente, nel termine perentorio di sessanta giorni dalla notificazione, deve depositare nei modi prescritti dal presidente del tribunale il prezzo offerto e presentare nella cancelleria il certificato del deposito, il titolo d'acquisto col certificato di trascrizione, un estratto autentico dello stato ipotecario e l'originale dell'atto notificato al precedente proprietario e ai creditori iscritti.",
+   "text_bn": "ধারা ৭৯২। মূল্য জমা\n\nকেনা স্থাবর সম্পত্তিকে বন্ধকমুক্ত করতে চান বলে যে ক্রেতা পূর্বতন মালিক ও নিবন্ধিত পাওনাদারদের কাছে ঘোষণা দিয়েছেন, তাঁকে প্রস্তাবিত মূল্য জমা দেওয়ার পদ্ধতি নির্ধারণের জন্য বলপূর্বক সম্পত্তি বিক্রির এখতিয়ারসম্পন্ন ট্রাইব্যুনালের সভাপতির কাছে আবেদনপত্র দিতে হবে। সভাপতি ডিক্রির মাধ্যমে সিদ্ধান্ত দেবেন।\n\nপূর্বতন মালিক ও নিবন্ধিত পাওনাদারদের ওই ঘোষণা আনুষ্ঠানিকভাবে জানানোর পরবর্তী চল্লিশ দিনের মধ্যে বলপূর্বক বিক্রির আবেদন না হলে, ক্রেতাকে সেই নোটিশ দেওয়ার দিন থেকে ষাট দিনের বাধ্যতামূলক সময়সীমার মধ্যে সভাপতির নির্ধারিত পদ্ধতিতে প্রস্তাবিত মূল্য জমা দিতে হবে। আদালতের রেজিস্ট্রি দপ্তরে তাঁকে জমার সনদ, নিবন্ধনের সনদসহ ক্রয়ের দলিল, বন্ধক নিবন্ধনের অবস্থার সত্যায়িত উদ্ধৃতাংশ এবং পূর্বতন মালিক ও নিবন্ধিত পাওনাদারদের আনুষ্ঠানিকভাবে জানানো দলিলের মূল কপি দাখিল করতে হবে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "793",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/110/elementi/1",
+   "title_it": "Convocazione dei creditori",
+   "text_it_current": "Su presentazione da parte del cancelliere dei documenti indicati nell'articolo precedente, il presidente designa con decreto un giudice per il procedimento e fissa l'udienza di comparizione dell'acquirente, del precedente proprietario e dei creditori iscritti, e stabilisce il termine perentorio entro il quale il decreto deve essere notificato alle altre parti, a cura dell'acquirente.",
+   "text_it_original": "Art. 793. \n (Convocazione dei creditori). \n \n Su presentazione da parte del cancelliere dei documenti indicati nell'articolo precedente, il presidente designa con decreto un giudice per il procedimento e fissa l'udienza di comparizione dell'acquirente, del precedente proprietario e dei creditori iscritti, e stabilisce il termine perentorio entro il quale il decreto deve essere notificato alle altre parti, a cura dell'acquirente.",
+   "text_bn": "ধারা ৭৯৩। পাওনাদারদের তলব\n\nরেজিস্ট্রার পূর্ববর্তী ধারায় বর্ণিত নথিগুলি পেশ করলে সভাপতি ডিক্রির মাধ্যমে কার্যধারা পরিচালনার জন্য একজন বিচারক মনোনীত করবেন। তিনি ক্রেতা, পূর্বতন মালিক ও নিবন্ধিত পাওনাদারদের হাজিরার দিন নির্ধারণ করবেন এবং ক্রেতাকে কত সময়ের মধ্যে অন্য পক্ষদের ডিক্রিটি আনুষ্ঠানিকভাবে জানাতে হবে তার বাধ্যতামূলক সময়সীমা বেঁধে দেবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "794",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/110/elementi/2",
+   "title_it": "Provvedimenti del giudice",
+   "text_it_current": "All'udienza il giudice, accertata la regolarita' del deposito e degli atti del procedimento, dispone con ordinanza la cancellazione delle ipoteche iscritte anteriormente alla trascrizione del titolo dell'acquirente che ha chiesto la liberazione, e quindi provvede alla distribuzione del prezzo a norma degli articoli 596 e seguenti.",
+   "text_it_original": "Art. 794. \n (Provvedimenti del giudice). \n \n All'udienza il giudice, accertata la regolarita' del deposito e degli atti del procedimento, dispone con ordinanza la cancellazione delle ipoteche iscritte anteriormente alla trascrizione del titolo dell'acquirente che ha chiesto la liberazione, e quindi provvede alla distribuzione del prezzo a norma degli articoli 596 e seguenti.",
+   "text_bn": "ধারা ৭৯৪। বিচারকের ব্যবস্থা\n\nশুনানিতে মূল্য জমা ও কার্যধারার নথিপত্র নিয়মমাফিক হয়েছে বলে নিশ্চিত হয়ে বিচারক আদেশ দেবেন যে, বন্ধকমুক্তির আবেদনকারী ক্রেতার ক্রয়দলিল নিবন্ধনের আগে যেসব বন্ধক নিবন্ধিত হয়েছিল সেগুলির নিবন্ধন মুছে দেওয়া হবে। এরপর তিনি ৫৯৬ ও পরবর্তী ধারাগুলি অনুযায়ী ওই মূল্য বণ্টনের ব্যবস্থা করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "795",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/110/elementi/3",
+   "title_it": "Espropriazione",
+   "text_it_current": "Se e' fatta istanza di espropriazione, il giudice, verificate le condizioni stabilite dalla legge per l'ammissibilita' di essa, dispone con decreto che si proceda a norma degli articoli 567 e seguenti.\nLa vendita non puo' essere fatta che all'incanto a norma degli articoli 576 e seguenti.\nL'incanto si apre sul prezzo offerto dal creditore istante.\nAlla distribuzione della somma ricavata partecipano, oltre ai creditori privilegiati e ipotecari, i creditori dell'acquirente.\nQuest'ultimo ha diritto di essere collocato nella graduazione con privilegio per le spese sopportate per la dichiarazione di liberazione.",
+   "text_it_original": "Art. 795. \n (Espropriazione). \n \n Se e' fatta istanza di espropriazione, il giudice, verificate le condizioni stabilite dalla legge per l'ammissibilita' di essa, dispone con decreto che si proceda a norma degli articoli 567 e seguenti. \n \n La vendita non puo' essere fatta che all'incanto a norma degli articoli 576 e seguenti. \n \n L'incanto si apre sul prezzo offerto dal creditore istante. \n \n Alla distribuzione della somma ricavata partecipano, oltre ai creditori privilegiati e ipotecari, i creditori dell'acquirente. \n \n Quest'ultimo ha diritto di essere collocato nella graduazione con privilegio per le spese sopportate per la dichiarazione di liberazione.",
+   "text_bn": "ধারা ৭৯৫। বলপূর্বক সম্পত্তি বিক্রি\n\nবলপূর্বক বিক্রির আবেদন হলে বিচারক তার গ্রহণযোগ্যতার জন্য আইনে নির্ধারিত শর্তগুলি যাচাই করে ডিক্রির মাধ্যমে ৫৬৭ ও পরবর্তী ধারাগুলি অনুযায়ী কার্যক্রম চালানোর নির্দেশ দেবেন।\n\n৫৭৬ ও পরবর্তী ধারাগুলি অনুযায়ী কেবল নিলামের মাধ্যমেই বিক্রি করা যাবে।\n\nআবেদনকারী পাওনাদারের প্রস্তাবিত মূল্য থেকে নিলামের দর শুরু হবে।\n\nবিক্রয়লব্ধ অর্থের বণ্টনে অগ্রাধিকারপ্রাপ্ত ও বন্ধকী পাওনাদারদের পাশাপাশি ক্রেতার পাওনাদারেরাও অংশ নেবেন।\n\nবন্ধকমুক্তির ঘোষণা দিতে ক্রেতার যে খরচ হয়েছে, তার জন্য পাওনা পরিশোধের ক্রমে অগ্রাধিকার পাওয়ার অধিকার তাঁর থাকবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "796",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/111/elementi/0",
+   "title_it": "Giudice competente",
+   "text_it_current": "ARTICOLO ABROGATO DALLA L. 31 MAGGIO 1995, N. 218 ((83))",
+   "text_it_original": "Art. 796. \n (Giudice competente). \n \n Chi vuol far valere nel Regno una sentenza straniera deve proporre domanda mediante citazione davanti alla corte d'appello del luogo in cui la sentenza deve avere attuazione. \n \n La dichiarazione di efficacia puo' essere chiesta in via diplomatica, quando cio' e' consentito dalle convenzioni internazionali oppure dalla reciprocita'. In questo caso, se la parte interessata non ha costituito un procuratore, il presidente della corte d'appello, su richiesta del pubblico ministero, nomina un curatore speciale per proporre la domanda. \n \n L'intervento del pubblico ministero e' sempre necessario.",
+   "text_bn": "ধারা ৭৯৬। এখতিয়ারসম্পন্ন আদালত\n\nযিনি রাজ্যে কোনো বিদেশি রায় কার্যকর করতে চান, তাঁকে যে স্থানে রায়টি বাস্তবায়িত হবে সেখানকার আপিল আদালতে সমনপত্রের মাধ্যমে দাবি দায়ের করতে হবে।\n\nআন্তর্জাতিক চুক্তি বা পারস্পরিকতার নীতি অনুমোদন করলে কূটনৈতিক পথেও রায়ের কার্যকারিতার ঘোষণা চাওয়া যায়। সে ক্ষেত্রে স্বার্থসংশ্লিষ্ট পক্ষ কোনো মামলা-প্রতিনিধি নিয়োগ না করে থাকলে, সরকারি কৌঁসুলির অনুরোধে আপিল আদালতের সভাপতি আবেদন দায়েরের জন্য একজন বিশেষ প্রতিনিধি নিয়োগ করবেন।\n\nসব ক্ষেত্রেই সরকারি কৌঁসুলির অংশগ্রহণ আবশ্যক।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (83)\nLa L. 31 maggio 1995, n. 218 come modificata dal D.L. 23 ottobre 1996, n. 542 convertito con modificazioni dalla L. 23 dicembre 1996, n. 649 ha disposto (con l'art. 73, comma 1) la proroga dell'entrata in vigore dell'abrogazione del presente articolo dal 1° gennaio 1996 al 31 dicembre 1996.",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "797",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/111/elementi/1",
+   "title_it": "Condizioni per la dichiarazione di efficacia",
+   "text_it_current": "ARTICOLO ABROGATO DALLA L. 31 MAGGIO 1995, N. 218 ((83))",
+   "text_it_original": "Art. 797. \n (Condizioni per la dichiarazione di efficacia). \n \n La corte d'appello dichiara con sentenza l'efficacia nel Regno della sentenza straniera quando accerta: \n 1) che il giudice dello Stato nel quale la sentenza e' stata pronunciata poteva conoscere della causa secondo i principi sulla competenza giurisdizionale vigenti nell'ordinamento italiano; \n 2) che la citazione e' stata notificata in conformita' alla legge del luogo dove si e' svolto il giudizio ed e' stato in essa assegnato un congruo termine a compatire; \n 3) che le parti si sono costituite in giudizio secondo la legge del luogo o la contumacia e' stata accertata e dichiarata validamente in conformita' della stessa legge; \n 4) che la sentenza e' passata in giudicato secondo la legge del luogo in cui e' stata pronunciata; \n 5) che essa non e' contraria ad altra sentenza pronunciata da un giudice italiano; \n 6) che non e' pendente davanti a un giudice italiano un giudizio per il medesimo oggetto e tra le stesse parti, istituito prima del passaggio in giudicato della sentenza straniera; \n 7) che la sentenza non contiene disposizioni contrarie all'ordine pubblico italiano. \n \n Ai fini dell'attuazione il titolo e' costituito dalla sentenza straniera e da quella della corte d'appello che ne dichiara l'efficacia.",
+   "text_bn": "ধারা ৭৯৭। কার্যকারিতা ঘোষণার শর্ত\n\nআপিল আদালত নিম্নলিখিত বিষয়গুলি নিশ্চিত হলে রায়ের মাধ্যমে ঘোষণা করবে যে বিদেশি রায়টি রাজ্যে কার্যকর।\n\n১) ইতালির আইনব্যবস্থায় বলবৎ বিচারিক এখতিয়ারের নীতিগুলি অনুসারে, যে রাষ্ট্রে রায় দেওয়া হয়েছে সেই রাষ্ট্রের বিচারক মামলাটির বিচার করতে পারতেন।\n\n২) যে স্থানে বিচার হয়েছে সেখানকার আইন মেনে সমনপত্র আনুষ্ঠানিকভাবে জানানো হয়েছে এবং তাতে হাজির হওয়ার উপযুক্ত সময় দেওয়া হয়েছে।\n\n৩) পক্ষরা স্থানীয় আইন অনুযায়ী মামলায় আনুষ্ঠানিকভাবে উপস্থিত হয়েছেন, অথবা ওই আইন অনুযায়ী অনুপস্থিতি বৈধভাবে যাচাই ও ঘোষণা করা হয়েছে।\n\n৪) যে স্থানে রায় দেওয়া হয়েছে সেখানকার আইন অনুযায়ী রায়টি চূড়ান্ত হয়েছে।\n\n৫) রায়টি ইতালির কোনো বিচারকের দেওয়া অন্য রায়ের পরিপন্থী নয়।\n\n৬) বিদেশি রায় চূড়ান্ত হওয়ার আগে একই বিষয় নিয়ে একই পক্ষদের মধ্যে শুরু হওয়া কোনো মামলা ইতালির কোনো বিচারকের কাছে বিচারাধীন নেই।\n\n৭) রায়ে ইতালির জনশৃঙ্খলার পরিপন্থী কোনো বিধান নেই।\n\nবাস্তবায়নের জন্য বিদেশি রায় এবং তার কার্যকারিতা ঘোষণাকারী আপিল আদালতের রায় একত্রে কার্যকর করার আইনগত দলিল হিসেবে গণ্য হবে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (83)\nLa L. 31 maggio 1995, n. 218 come modificata dal D.L. 23 ottobre 1996, n. 542 convertito con modificazioni dalla L. 23 dicembre 1996, n. 649 ha disposto (con l'art. 73, comma 1) la proroga dell'entrata in vigore dell'abrogazione del presente articolo dal 1° gennaio 1996 al 31 dicembre 1996.",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "798",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/111/elementi/2",
+   "title_it": "Riesame del merito",
+   "text_it_current": "ARTICOLO ABROGATO DALLA L. 31 MAGGIO 1995, N. 218 ((83))",
+   "text_it_original": "Art. 798. \n (Riesame del merito). \n \n Su domanda del convenuto la corte d'appello procede al riesame del merito della causa, quando la sentenza e' stata pronunciata in contumacia, o quando ricorre alcuno dei casi indicati nei numeri 1, 2, 3, 4 e 6 dell'articolo 395. \n \n In questi casi la corte, secondo i risultati della istruzione e della discussione, decide sul merito, oppure dichiara l'efficacia della sentenza straniera.",
+   "text_bn": "ধারা ৭৯৮। মূল বিরোধের পুনর্বিচার\n\nবিবাদীর আবেদনে আপিল আদালত মূল বিরোধ পুনর্বিচার করবে, যদি কোনো পক্ষের অনুপস্থিতিতে রায় দেওয়া হয়ে থাকে অথবা ৩৯৫ ধারার ১, ২, ৩, ৪ ও ৬ নম্বরে বর্ণিত পরিস্থিতিগুলির কোনোটি ঘটে থাকে।\n\nএসব ক্ষেত্রে সাক্ষ্যপ্রমাণ গ্রহণ ও শুনানির ফল অনুসারে আদালত মূল বিরোধ সম্পর্কে সিদ্ধান্ত দেবে অথবা বিদেশি রায়ের কার্যকারিতা ঘোষণা করবে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (83)\nLa L. 31 maggio 1995, n. 218 come modificata dal D.L. 23 ottobre 1996, n. 542 convertito con modificazioni dalla L. 23 dicembre 1996, n. 649 ha disposto (con l'art. 73, comma 1) la proroga dell'entrata in vigore dell'abrogazione del presente articolo dal 1° gennaio 1996 al 31 dicembre 1996.",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "799",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/111/elementi/3",
+   "title_it": "Dichiarazione di efficacia in giudizio pendente",
+   "text_it_current": "ARTICOLO ABROGATO DALLA L. 31 MAGGIO 1995, N. 218 ((83))",
+   "text_it_original": "Art. 799. \n (Dichiarazione di efficacia in giudizio pendente). \n \n La sentenza straniera puo' esser fatta valere anche in corso di giudizio, quando il giudice di questo accerta che ricorrono le condizioni indicate nell'articolo 797. Tale accertamento produce effetti soltanto nel giudizio in cui la sentenza straniera e' fatta valere. Ma, se vi procede la corte d'appello competente a norma dell'articolo 796, l'efficacia della sentenza puo' essere, su istanza di parte, espressamente dichiarata a tutti gli effetti. \n \n Se la parte contro la quale e' fatta valere la sentenza domanda il riesame del merito a norma dell'articolo precedente, il giudice sospende il procedimento e fissa un termine perentorio per proporre la domanda di riesame davanti alla corte d'appello competente.",
+   "text_bn": "ধারা ৭৯৯। বিচারাধীন মামলায় কার্যকারিতা ঘোষণা\n\nচলমান মামলার বিচারক ৭৯৭ ধারার শর্তগুলি পূরণ হয়েছে বলে নিশ্চিত হলে সেই মামলাতেও বিদেশি রায়ের ওপর নির্ভর করা যায়। এই সিদ্ধান্ত কেবল যে মামলায় বিদেশি রায়টি উত্থাপিত হয়েছে সেখানেই কার্যকর। তবে ৭৯৬ ধারা অনুযায়ী এখতিয়ারসম্পন্ন আপিল আদালত নিজেই এই যাচাই করলে কোনো পক্ষের আবেদনে সে আদালত সব উদ্দেশ্যে রায়টির কার্যকারিতা স্পষ্টভাবে ঘোষণা করতে পারে।\n\nযে পক্ষের বিরুদ্ধে বিদেশি রায়টি উত্থাপন করা হয়েছে, সে পক্ষ পূর্ববর্তী ধারা অনুযায়ী মূল বিরোধের পুনর্বিচার চাইলে বিচারক চলমান কার্যধারা স্থগিত করবেন এবং এখতিয়ারসম্পন্ন আপিল আদালতে পুনর্বিচারের আবেদন দায়েরের বাধ্যতামূলক সময়সীমা নির্ধারণ করবেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (83)\nLa L. 31 maggio 1995, n. 218 come modificata dal D.L. 23 ottobre 1996, n. 542 convertito con modificazioni dalla L. 23 dicembre 1996, n. 649 ha disposto (con l'art. 73, comma 1) la proroga dell'entrata in vigore dell'abrogazione del presente articolo dal 1° gennaio 1996 al 31 dicembre 1996.",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "800",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/111/elementi/4",
+   "title_it": "Sentenze arbitrali straniere",
+   "text_it_current": "LA L. 31 MAGGIO 1995, N. 218 HA CONFERMATO L'ABROGAZIONE DEL PRESENTE ARTICOLO ((83))",
+   "text_it_original": "Art. 800. \n (Sentenze arbitrali straniere). \n \n Le disposizioni degli articoli precedenti si applicano anche alle sentenze arbitrali straniere, pronunciate tra stranieri o tra uno straniero e un cittadino oppure tra cittadini domiciliati o residenti all'estero, purche' non riguardino le controversie che non possono formare oggetto di compromesso a norma dell'articolo 806 e, secondo la legge del luogo in cui sono state pronunciate, abbiano efficacia di una sentenza dell'autorita' giudiziaria.",
+   "text_bn": "ধারা ৮০০। বিদেশি সালিশি রায়\n\nবিদেশিদের মধ্যে, একজন বিদেশি ও একজন নাগরিকের মধ্যে, অথবা বিদেশে আইনগত নিবাস বা বাসস্থান রয়েছে এমন নাগরিকদের মধ্যে প্রদত্ত বিদেশি সালিশি রায়ের ক্ষেত্রেও পূর্ববর্তী ধারাগুলির বিধান প্রযোজ্য। শর্ত এই যে, ৮০৬ ধারা অনুযায়ী সালিশে সোপর্দ করা যায় না এমন কোনো বিরোধ নিয়ে রায়টি দেওয়া হয়নি এবং যে স্থানে রায়টি দেওয়া হয়েছে সেখানকার আইন অনুযায়ী তার কার্যকারিতা বিচারিক কর্তৃপক্ষের রায়ের সমান।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (83)\nLa L. 31 maggio 1995, n. 218 come modificata dal D.L. 23 ottobre 1996, n. 542 convertito con modificazioni dalla L. 23 dicembre 1996, n. 649 ha disposto (con l'art. 73, comma 1) la proroga dell'entrata in vigore della conferma dell'abrogazione del presente articolo dal 1° gennaio 1996 al 31 dicembre 1996.",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "801",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/111/elementi/5",
+   "title_it": "Provvedimenti stranieri di volontaria giurisdizione",
+   "text_it_current": "ARTICOLO ABROGATO DALLA L. 31 MAGGIO 1995, N. 218 ((83))",
+   "text_it_original": "Art. 801. \n (Provvedimenti stranieri di volontaria giurisdizione). \n \n Agli atti di giudici stranieri in materia di volontaria giurisdizione, quando si vuole farli valere in Italia, e' attribuita efficacia nel Regno a norma degli articoli 796 e 797 in quanto applicabili.",
+   "text_bn": "ধারা ৮০১। বিরোধবিহীন বিচারিক বিষয়ে বিদেশি আদালতের আদেশ\n\nবিরোধবিহীন বিচারিক বিষয়ে বিদেশি বিচারকের কোনো সিদ্ধান্ত ইতালিতে কার্যকর করতে চাইলে, যতদূর প্রযোজ্য, ৭৯৬ ও ৭৯৭ ধারা অনুযায়ী রাজ্যে সেই সিদ্ধান্তকে কার্যকারিতা দেওয়া হয়।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (83)\nLa L. 31 maggio 1995, n. 218 come modificata dal D.L. 23 ottobre 1996, n. 542 convertito con modificazioni dalla L. 23 dicembre 1996, n. 649 ha disposto (con l'art. 73, comma 1) la proroga dell'entrata in vigore dell'abrogazione del presente articolo dal 1° gennaio 1996 al 31 dicembre 1996.",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

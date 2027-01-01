@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "195",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/26/elementi/4",
+   "title_it": "Processo verbale e relazione",
+   "text_it_current": "Delle indagini del consulente si forma processo verbale, quando sono compiute con l'intervento del giudice istruttore, ma questi puo' anche disporre che il consulente rediga relazione scritta.\nSe le indagini sono compiute senza l'intervento del giudice, il consulente deve farne relazione, nella quale inserisce anche le osservazioni e le istanze delle parti.\nLa relazione deve essere trasmessa dal consulente alle parti costituite nel termine stabilito dal giudice con ordinanza resa all'udienza di cui all'articolo 193. Con la medesima ordinanza il giudice fissa il termine entro il quale le parti devono trasmettere al consulente le proprie osservazioni sulla relazione e il termine, anteriore alla successiva udienza, entro il quale il consulente deve depositare ((...)) la relazione, le osservazioni delle parti e una sintetica valutazione sulle stesse. ((178))",
+   "text_it_original": "Art. 195. \n (Processo verbale e relazione). \n \n Delle indagini del consulente si forma processo verbale, quando sono compiute con l'intervento del giudice istruttore, ma questi puo' anche disporre che il consulente rediga relazione scritta. \n \n Se le indagini sono compiute senza l'intervento del giudice, il consulente deve farne relazione, nella quale inserisce anche le osservazioni e le istanze delle parti. \n \n La relazione deve essere depositata in cancelleria nel termine che il giudice fissa.",
+   "text_bn": "ধারা ১৯৫ — কার্যবিবরণী ও প্রতিবেদন\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের অংশগ্রহণে বিশেষজ্ঞ অনুসন্ধান করলে তার কার্যবিবরণী তৈরি করা হয়। বিচারক বিশেষজ্ঞকে লিখিত প্রতিবেদন তৈরির নির্দেশও দিতে পারেন।\n\nবিচারকের অংশগ্রহণ ছাড়া অনুসন্ধান হলে বিশেষজ্ঞকে প্রতিবেদন তৈরি করতে হবে এবং তাতে পক্ষগুলির পর্যবেক্ষণ ও অনুরোধও অন্তর্ভুক্ত করতে হবে।\n\nবিচারকের নির্ধারিত সময়ের মধ্যে প্রতিবেদনটি রেজিস্ট্রিতে জমা দিতে হবে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "196",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/26/elementi/5",
+   "title_it": "Rinnovazione delle indagini e sostituzione del consulente",
+   "text_it_current": "Il giudice ha sempre la facolta' di disporre la rinnovazione delle indagini e, per gravi motivi, la sostituzione del consulente tecnico.",
+   "text_it_original": "Art. 196. \n (Rinnovazione delle indagini e sostituzione del consulente). \n \n Il giudice ha sempre la facolta' di disporre la rinnovazione delle indagini e, per gravi motivi, la sostituzione del consulente tecnico.",
+   "text_bn": "ধারা ১৯৬ — পুনরায় অনুসন্ধান ও বিশেষজ্ঞ পরিবর্তন\n\nবিচারক যেকোনো সময় অনুসন্ধান নতুন করে করার নির্দেশ দিতে পারেন। গুরুতর কারণ থাকলে তিনি বিশেষজ্ঞ পরিবর্তনের নির্দেশও দিতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "197",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/26/elementi/6",
+   "title_it": "Assistenza all'udienza e audizione in camera di consiglio",
+   "text_it_current": "Quando lo ritiene opportuno il presidente invita il consulente tecnico ad assistere alla discussione davanti al collegio e ad esprimere il suo parere in camera di consiglio in presenza delle parti, le quali possono chiarire e svolgere le loro ragioni per mezzo dei difensori.",
+   "text_it_original": "Art. 197. \n (Assistenza all'udienza e audizione in camera di consiglio). \n \n Quando lo ritiene opportuno il presidente invita il consulente tecnico ad assistere alla discussione davanti al collegio e ad esprimere il suo parere in camera di consiglio in presenza delle parti, le quali possono chiarire e svolgere le loro ragioni per mezzo dei difensori.",
+   "text_bn": "ধারা ১৯৭ — শুনানিতে বিশেষজ্ঞের উপস্থিতি ও রুদ্ধদ্বার বৈঠকে মতামত গ্রহণ\n\nসমীচীন মনে করলে সভাপতি বিশেষজ্ঞকে বেঞ্চের সামনে যুক্তিতর্কে উপস্থিত থাকতে এবং রুদ্ধদ্বার বৈঠকে পক্ষগুলির উপস্থিতিতে নিজের মতামত দিতে আহ্বান করেন। পক্ষগুলি তাদের আইনজীবীদের মাধ্যমে নিজেদের যুক্তি ব্যাখ্যা ও বিস্তৃতভাবে পেশ করতে পারে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "198",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/26/elementi/7",
+   "title_it": "Esame contabile",
+   "text_it_current": "Quando e' necessario esaminare documenti contabili e registri, il giudice istruttore puo' darne incarico al consulente tecnico, affidandogli il compito di tentare la conciliazione delle parti.\nIl consulente sente le parti e, previo consenso di tutte, puo' esaminare anche documenti e registri non prodotti in causa. Di essi tuttavia senza il consenso di tutte le parti non puo' fare menzione nei processi verbali o nella relazione di cui all'articolo 195.",
+   "text_it_original": "Art. 198. \n (Esame contabile). \n \n Quando e' necessario esaminare documenti contabili e registri, il giudice istruttore puo' darne incarico al consulente tecnico, affidandogli il compito di tentare la conciliazione delle parti. \n \n Il consulente sente le parti e, previo consenso di tutte, puo' esaminare anche documenti e registri non prodotti in causa. Di essi tuttavia senza il consenso di tutte le parti non puo' fare menzione nei processi verbali o nella relazione di cui all'articolo 195.",
+   "text_bn": "ধারা ১৯৮ — হিসাবপত্র পরীক্ষা\n\nহিসাবের দলিল ও খাতাপত্র পরীক্ষা করা প্রয়োজন হলে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক বিশেষজ্ঞকে সেই কাজ দিতে পারেন এবং পক্ষগুলির মধ্যে মীমাংসার চেষ্টা করার দায়িত্বও তাঁকে দিতে পারেন।\n\nবিশেষজ্ঞ পক্ষগুলির বক্তব্য শোনেন। সকলের আগাম সম্মতিতে মামলায় দাখিল করা হয়নি এমন দলিল ও খাতাপত্রও তিনি পরীক্ষা করতে পারেন। তবে সকল পক্ষের সম্মতি ছাড়া কার্যবিবরণীতে বা ১৯৫ ধারার প্রতিবেদনে সেগুলির উল্লেখ করতে পারেন না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "199",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/26/elementi/8",
+   "title_it": "Processo verbale di conciliazione",
+   "text_it_current": "Se le parti si conciliano, si redige processo verbale della conciliazione, che e' sottoscritto dalle parti e dal consulente tecnico e inserito nel fascicolo d'ufficio.\nIl giudice istruttore attribuisce con decreto efficacia di titolo esecutivo al processo verbale.",
+   "text_it_original": "Art. 199. \n (Processo verbale di conciliazione). \n \n Se le parti si conciliano, si redige processo verbale della conciliazione, che e' sottoscritto dalle parti e dal consulente tecnico e inserito nel fascicolo d'ufficio. \n \n Il giudice istruttore attribuisce con decreto efficacia di titolo esecutivo al processo verbale.",
+   "text_bn": "ধারা ১৯৯ — মীমাংসার কার্যবিবরণী\n\nপক্ষগুলি মীমাংসায় পৌঁছালে তার কার্যবিবরণী তৈরি করা হয়। পক্ষগুলি ও বিশেষজ্ঞ এতে স্বাক্ষর করেন এবং তা আদালতের নিজস্ব মামলার নথিতে রাখা হয়।\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক ডিক্রির মাধ্যমে কার্যবিবরণীটিকে বলপূর্বক কার্যকর করার আইনগত দলিলের মর্যাদা দেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "200",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/26/elementi/9",
+   "title_it": "Mancata conciliazione",
+   "text_it_current": "Se la conciliazione delle parti non riesce, il consulente espone i risultati delle indagini compiute e il suo parere in una relazione, che deposita ((...)) nel termine fissato dal giudice istruttore. ((178))\nLe dichiarazioni delle parti, riportate dal consulente nella relazione, possono essere valutate dal giudice a norma dell'articolo 116 secondo comma.",
+   "text_it_original": "Art. 200. \n (Mancata conciliazione). \n \n Se la conciliazione delle parti non riesce, il consulente espone i risultati delle indagini compiute e il suo parere in una relazione, che deposita in cancelleria nel termine fissato dal giudice istruttore. \n \n Le dichiarazioni delle parti, riportate dal consulente nella relazione, possono essere valutate dal giudice a norma dell'articolo 116 secondo comma.",
+   "text_bn": "ধারা ২০০ — মীমাংসা ব্যর্থ হলে\n\nপক্ষগুলির মধ্যে মীমাংসার চেষ্টা সফল না হলে বিশেষজ্ঞ প্রতিবেদনে তাঁর অনুসন্ধানের ফলাফল ও মতামত তুলে ধরেন। মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের নির্ধারিত সময়ের মধ্যে তিনি প্রতিবেদনটি রেজিস্ট্রিতে জমা দেন।\n\nবিশেষজ্ঞ প্রতিবেদনে পক্ষগুলির যেসব বক্তব্য লিপিবদ্ধ করেছেন, বিচারক ১১৬ ধারার দ্বিতীয় অনুচ্ছেদ অনুসারে সেগুলি মূল্যায়ন করতে পারেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "201",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/26/elementi/10",
+   "title_it": "Consulente tecnico di parte",
+   "text_it_current": "Il giudice istruttore, con l'ordinanza di nomina del consulente, assegna alle parti un termine entro il quale ((possono depositare la dichiarazione di nomina di un loro consulente tecnico)). ((178))\nIl consulente della parte, oltre ad assistere a norma dell'articolo 194 alle operazioni del consulente del giudice, partecipa all'udienza e alla camera di consiglio ogni volta che vi interviene il consulente del giudice, per chiarire e svolgere, con l'autorizzazione del presidente, le sue osservazioni sui risultati delle indagini tecniche.",
+   "text_it_original": "Art. 201. \n (Consulente tecnico di parte). \n \n Il giudice istruttore, con l'ordinanza di nomina del consulente, assegna alle parti un termine entro il quale possono nominare, con dichiarazione ricevuta dal cancelliere, un loro consulente tecnico. \n \n Il consulente della parte, oltre ad assistere a norma dell'articolo 194 alle operazioni del consulente del giudice, partecipa all'udienza e alla camera di consiglio ogni volta che vi interviene il consulente del giudice, per chiarire e svolgere, con l'autorizzazione del presidente, le sue osservazioni sui risultati delle indagini tecniche.",
+   "text_bn": "ধারা ২০১ — পক্ষের নিজস্ব কারিগরি বিশেষজ্ঞ\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক নিজের বিশেষজ্ঞ নিয়োগের আদেশে পক্ষগুলির জন্য একটি সময়সীমা নির্ধারণ করেন। এর মধ্যে রেজিস্ট্রারের কাছে ঘোষণা দিয়ে তারা নিজস্ব বিশেষজ্ঞ নিয়োগ করতে পারে।\n\nপক্ষের বিশেষজ্ঞ ১৯৪ ধারা অনুযায়ী আদালতের বিশেষজ্ঞের কাজে উপস্থিত থাকতে পারেন। আদালতের বিশেষজ্ঞ যখনই শুনানি বা রুদ্ধদ্বার বৈঠকে অংশ নেন, তখন পক্ষের বিশেষজ্ঞও সেখানে অংশ নেন, যাতে সভাপতির অনুমতি নিয়ে কারিগরি অনুসন্ধানের ফলাফল সম্পর্কে নিজের পর্যবেক্ষণ ব্যাখ্যা ও বিস্তৃতভাবে পেশ করতে পারেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "202",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/27/elementi/0",
+   "title_it": "Tempo, luogo e modo dell'assunzione",
+   "text_it_current": "Quando dispone mezzi di prova, il giudice istruttore, se non puo' assumerli nella stessa udienza, stabilisce il tempo, il luogo e il modo dell'assunzione.\nSe questa non si esaurisce nell'udienza fissata, il giudice ne differisce la prosecuzione ad un giorno prossimo.",
+   "text_it_original": "Art. 202. \n (Tempo, luogo e modo dell'assunzione). \n \n Quando dispone mezzi di prova, il giudice istruttore, se non puo' assumerli nella stessa udienza, stabilisce il tempo, il luogo e il modo dell'assunzione. \n \n Se questa non si esaurisce nell'udienza fissata, il giudice ne differisce la prosecuzione ad un giorno prossimo.",
+   "text_bn": "ধারা ২০২ — প্রমাণ গ্রহণের সময়, স্থান ও পদ্ধতি\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক প্রমাণ গ্রহণের নির্দেশ দেওয়ার পর একই শুনানিতে তা গ্রহণ করতে না পারলে, কখন, কোথায় ও কীভাবে গ্রহণ করা হবে তা নির্ধারণ করেন।\n\nনির্ধারিত শুনানিতে প্রমাণ গ্রহণ শেষ না হলে তিনি অদূরবর্তী অন্য দিনে বাকি অংশ গ্রহণের জন্য শুনানি মুলতবি করেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "203",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/27/elementi/1",
+   "title_it": "Assunzione fuori della circoscrizione del tribunale",
+   "text_it_current": "Se i mezzi di prova debbono assumersi fuori della circoscrizione del tribunale, il giudice istruttore delega a procedervi il giudice istruttore del luogo, salvo che le parti richiedano concordemente e il presidente del tribunale consenta che vi si trasferisca il giudice stesso.\nNell'ordinanza di delega, il giudice delegante fissa il termine entro il quale la prova deve assumersi e l'udienza di comparizione delle parti per la prosecuzione del giudizio.\nIl giudice delegato, su istanza della parte interessata, procede all'assunzione del mezzo di prova e d'ufficio ne rimette il processo verbale al giudice delegante prima dell'udienza fissata per la prosecuzione del giudizio, anche se l'assunzione non e' esaurita.\nLe parti possono rivolgere al giudice delegante, direttamente o a mezzo del giudice delegato, istanza per la proroga del termine.\n(88) ((90))",
+   "text_it_original": "Art. 203. \n (Assunzione fuori della circoscrizione del tribunale). \n \n Se i mezzi di prova debbono assumersi fuori della circoscrizione del tribunale, il giudice istruttore delega a procedervi il pretore del luogo, salvo che le parti richiedano concordemente e il presidente del tribunale consenta che vi si trasferisca il giudice stesso. \n \n Nell'ordinanza di delega al pretore, il giudice fissa il termine entro il quale la prova deve assumersi e l'udienza di comparizione delle parti per la prosecuzione del giudizio. \n \n Il pretore, su istanza della parte interessata, procede all'assunzione del mezzo di prova e d'ufficio ne rimette il processo verbale al giudice istruttore prima dell'udienza fissata per la prosecuzione del giudizio, anche se l'assunzione non e' esaurita. \n \n Le parti possono rivolgere al giudice istruttore, direttamente o a mezzo del pretore delegato, istanza per la proroga del termine.",
+   "text_bn": "ধারা ২০৩ — ত্রিবুনালের বিচারিক এলাকার বাইরে প্রমাণ গ্রহণ\n\nত্রিবুনালের এলাকার বাইরে প্রমাণ গ্রহণ করতে হলে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক সংশ্লিষ্ট স্থানের প্রেতোরেকে সেই ক্ষমতা অর্পণ করেন। তবে সব পক্ষ একমত হয়ে মূল বিচারককে সেখানে যাওয়ার অনুরোধ করলে এবং ত্রিবুনালের সভাপতি সম্মতি দিলে মূল বিচারক নিজেই যেতে পারেন।\n\nপ্রেতোরেকে ক্ষমতা অর্পণের আদেশে বিচারক প্রমাণ গ্রহণের সময়সীমা এবং পরবর্তী কার্যধারার জন্য পক্ষগুলির হাজিরার শুনানির দিন নির্ধারণ করেন।\n\nআগ্রহী পক্ষের আবেদনে প্রেতোরে প্রমাণ গ্রহণ করেন। পরবর্তী শুনানির আগে তিনি নিজ উদ্যোগে কার্যবিবরণী মূল বিচারকের কাছে পাঠান, এমনকি প্রমাণ গ্রহণ তখনও শেষ না হলেও।\n\nসময়সীমা বাড়ানোর জন্য পক্ষগুলি সরাসরি অথবা ক্ষমতাপ্রাপ্ত প্রেতোরের মাধ্যমে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের কাছে আবেদন করতে পারে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "204",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/27/elementi/2",
+   "title_it": "Rogatorie alle autorita' estere e ai consoli italiani",
+   "text_it_current": "Le rogatorie dei giudici italiani alle autorita' estere per l'esecuzione di provvedimenti istruttori sono trasmesse per via diplomatica.\nQuando la rogatoria riguarda cittadini italiani residenti all'estero, il giudice istruttore delega il console competente, che provvede a norma della legge consolare.\nPer l'assunzione dei mezzi di prova e la prosecuzione del giudizio il giudice pronuncia i provvedimenti previsti negli ultimi tre commi dell'articolo precedente.",
+   "text_it_original": "Art. 204. \n (Rogatorie alle autorita' estere e ai consoli italiani). \n \n Le rogatorie dei giudici italiani alle autorita' estere per l'esecuzione di provvedimenti istruttori sono trasmesse per via diplomatica. \n \n Quando la rogatoria riguarda cittadini italiani residenti all'estero, il giudice istruttore delega il console competente, che provvede a norma della legge consolare. \n \n Per l'assunzione dei mezzi di prova e la prosecuzione del giudizio il giudice pronuncia i provvedimenti previsti negli ultimi tre commi dell'articolo precedente.",
+   "text_bn": "ধারা ২০৪ — বিদেশি কর্তৃপক্ষ ও ইতালীয় কনসুলের কাছে বিচারিক সহায়তার অনুরোধ\n\nমামলার প্রস্তুতিমূলক আদেশ কার্যকর করতে ইতালীয় বিচারকরা বিদেশি কর্তৃপক্ষের কাছে যে বিচারিক সহায়তার অনুরোধ করেন, তা কূটনৈতিক পথে পাঠানো হয়।\n\nঅনুরোধটি বিদেশে বসবাসকারী ইতালীয় নাগরিকদের সংক্রান্ত হলে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক সংশ্লিষ্ট কনসুলকে ক্ষমতা অর্পণ করেন। কনসুল কনসুলার আইন অনুসারে ব্যবস্থা নেন।\n\nপ্রমাণ গ্রহণ ও বিচারকার্য চালিয়ে যাওয়ার জন্য বিচারক পূর্ববর্তী ধারার শেষ তিন অনুচ্ছেদে বর্ণিত সিদ্ধান্তগুলি দেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

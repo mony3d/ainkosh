@@ -1,0 +1,67 @@
+[
+ {
+  "it": "rivalutazione (del TFR)",
+  "bn": "পুনর্মূল্যায়ন (বার্ষিক বৃদ্ধি)",
+  "note": ""
+ },
+ {
+  "it": "aliquota media",
+  "bn": "গড় করহার",
+  "note": ""
+ },
+ {
+  "it": "riliquidare / riliquidazione",
+  "bn": "পুনর্হিসাব",
+  "note": ""
+ },
+ {
+  "it": "forme pensionistiche (complementari)",
+  "bn": "সম্পূরক পেনশন (পেনশন তহবিল)",
+  "note": ""
+ },
+ {
+  "it": "contributi (obbligatori / previdenziali)",
+  "bn": "(বাধ্যতামূলক / সামাজিক বীমা) চাঁদা",
+  "note": "গ্লসারির 'contributo = ফি' প্রশাসনিক ফি প্রসঙ্গে; সামাজিক বীমার ক্ষেত্রে 'চাঁদা'"
+ },
+ {
+  "it": "anticipazione (TFR)",
+  "bn": "আগাম উত্তোলন",
+  "note": "acconto (কর) = অগ্রিম কর থেকে আলাদা"
+ },
+ {
+  "it": "anzianità convenzionale",
+  "bn": "কাল্পনিক (চুক্তিভিত্তিক) চাকরিকাল",
+  "note": ""
+ },
+ {
+  "it": "conguaglio",
+  "bn": "সমন্বয়",
+  "note": ""
+ },
+ {
+  "it": "imposta sulle successioni",
+  "bn": "উত্তরাধিকার কর",
+  "note": ""
+ },
+ {
+  "it": "contratto collettivo nazionale di lavoro (CCNL)",
+  "bn": "জাতীয় যৌথ শ্রমচুক্তি (CCNL)",
+  "note": ""
+ },
+ {
+  "it": "rapporto di lavoro a tempo determinato",
+  "bn": "নির্দিষ্ট মেয়াদের চাকরির সম্পর্ক",
+  "note": ""
+ },
+ {
+  "it": "scomputo",
+  "bn": "বাদ দেওয়া (সমন্বয়)",
+  "note": "আগেই দেওয়া কর চূড়ান্ত কর থেকে বাদ"
+ },
+ {
+  "it": "eccedenza",
+  "bn": "অতিরিক্ত অংশ",
+  "note": ""
+ }
+]

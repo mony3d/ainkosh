@@ -1,0 +1,125 @@
+{
+ "code": "DACPC",
+ "records": [
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "80",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/2",
+   "title_it": "Determinazione delle udienze dei giudici istruttori",
+   "text_it_current": "((Il presidente del tribunale stabilisce con decreto, al principio e alla meta' dell'anno giudiziario, i giorni della settimana e le ore in cui egli stesso, i presidenti di sezione e ciascun giudice istruttore debbono tenere le udienze destinate esclusivamente alla prima comparizione delle parti, e le udienze d'istruzione. Il decreto deve rimanere affisso in tutte le sale d'udienza del tribunale durante il periodo al quale si riferisce. Se nel corso dell'anno uno o piu' giudici istruttori cessano di fare parte del tribunale; o della sezione, debbono di volta in volta essere apportate al decreto le necessarie modificazioni)).",
+   "text_it_original": "Art. 80. \n \n (Determinazione dei giorni d'udienza). \n \n Il presidente del tribunale stabilisce con decreto al principio e alla meta' dell'anno giudiziario i giorni della settimana e le ore in cui ciascun giudice deve tenere udienza per l'istruzione delle cause. \n \n Il decreto deve rimanere affisso in tutte le sale d'udienza del tribunale.",
+   "text_bn": "ধারা ৮০। শুনানির দিন নির্ধারণ\n\nবিচারবর্ষের শুরুতে ও মাঝামাঝি সময়ে ট্রাইব্যুনালের সভাপতি ডিক্রির মাধ্যমে সপ্তাহের কোন কোন দিনে এবং কোন সময়ে প্রত্যেক বিচারক মামলার প্রস্তুতিপর্বের শুনানি নেবেন তা নির্ধারণ করবেন।\n\nডিক্রিটি ট্রাইব্যুনালের সব শুনানিকক্ষে টাঙিয়ে রাখতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "81",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/3",
+   "title_it": "Fissazione delle udienze d'istruzione",
+   "text_it_current": "((Le udienze d'istruzione per ogni causa sono fissate di volta in volta dal giudice istruttore.\nNello stesso processo l'intervallo tra l'udienza destinata esclusivamente alla prima comparizione delle parti e la prima udienza d'istruzione, e quello tra le successive udienze di istruzione, non puo' essere superiore a quindici giorni, salvo che, per speciali circostanze, delle quali dovra' farsi menzione nel provvedimento, sia necessario un intervallo maggiore)).",
+   "text_it_original": "Art. 81. \n \n (Fissazione delle udienze di istruzione). \n \n Le udienze di istruzione per ogni causa sono fissate di volta in volta dal giudice istruttore. \n \n La prosecuzione dell'istruzione per lo stesso processo non puo' essere rimandata oltre la quarta udienza successiva stabilita a norma dell'articolo precedente, salvo che sia necessario fissare un'udienza piu' lontana per speciali circostanze, delle quali dovra' farsi menzione nel provvedimento. \n \n Il giudice istruttore deve dare avviso di ogni fissazione d'udienza fuori del termine normale al presidente del tribunale o della sezione a cui appartiene. Questi appone il suo visto sull'avviso.",
+   "text_bn": "ধারা ৮১। মামলার প্রস্তুতিপর্বের শুনানি ধার্য\n\nপ্রতিটি মামলার প্রস্তুতিপর্বের শুনানি দায়িত্বপ্রাপ্ত বিচারক একবারে একটি করে ধার্য করবেন।\n\nএকই মামলার প্রস্তুতির কাজ পূর্ববর্তী ধারা অনুযায়ী নির্ধারিত পরবর্তী চতুর্থ শুনানির পরে পিছিয়ে দেওয়া যাবে না। তবে বিশেষ পরিস্থিতিতে আরও পরের শুনানি নির্ধারণ করা আবশ্যক হলে তা করা যায়। আদেশে সেই পরিস্থিতির উল্লেখ করতে হবে।\n\nস্বাভাবিক সময়সীমার বাইরে যতবার শুনানি ধার্য করা হবে ততবার দায়িত্বপ্রাপ্ত বিচারককে ট্রাইব্যুনালের সভাপতি বা তাঁর বিভাগের সভাপতিকে জানাতে হবে। সভাপতি সেই বিজ্ঞপ্তিতে দেখে নেওয়ার স্বীকৃতিসূচক স্বাক্ষর দেবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "82",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/4",
+   "title_it": "Rinvio delle udienze di prima comparizione e d'istruzione",
+   "text_it_current": "Qualora il giudice istruttore designato non tenga udienza nel giorno fissato per la prima comparizione delle parti, questa si intende rinviata d'ufficio alla udienza di prima comparizione immediatamente successiva, assegnata allo stesso giudice.(14) ((17))\nLa stessa disposizione si applica anche nel caso che il presidente abbia designato un giudice diverso da quelli che tengono udienze di prima comparizione nel giorno fissato dall'attore.(14)((17))\nSe nel giorno fissato non si tiene udienza d'istruzione per festivita' sopravvenuta o impedimento del giudice istruttore, ovvero per qualsiasi altro motivo, la causa s'intende riavviata d'ufficio alla prima udienza d'istruzione immediatamente successiva.\nIl giudice istruttore puo', su istanza di parte o d'ufficio, fissare altra udienza d'istruzione, ferme le disposizioni dell'articolo precedente. Il decreto e' comunicato dal cancelliere alle parti non presenti alla pronuncia del provvedimento.\nSe le parti alle quali deve essere fatta la comunicazione prevista nel primo e nel terzo comma precedenti, o alcuna di esse, non compariscono nella nuova udienza, il giudice istruttore verifica la regolarita' della comunicazione e ne ordina, quando occorre, la rinnovazione, rinviando la causa, secondo i casi, all'udienza di prima comparizione immediatamente successiva, ovvero ad altra udienza d'istruzione.",
+   "text_it_original": "Art. 82. \n \n (Rinvio dell'udienza per impedimento sopravvenuto). \n \n Se nel giorno fissato dal giudice non si puo' tenere udienza per festivita' sopravvenuta o impedimento del giudice istruttore, le cause si intendono rinviate alla prima udienza immediatamente successiva. \n \n Il giudice pero', su istanza di parte o d'ufficio, puo' fissare con decreto altra udienza, ferme le disposizioni dell'articolo precedente. \n \n Il decreto e' comunicato dal cancelliere alle parti non presenti alla pronuncia del provvedimento.",
+   "text_bn": "ধারা ৮২। পরে দেখা দেওয়া বাধার কারণে শুনানি মুলতবি\n\nবিচারক দিন ধার্য করার পরে সেই দিন ছুটি ঘোষিত হলে বা মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের কোনো বাধার কারণে সেদিন শুনানি নেওয়া না গেলে মামলাগুলি অব্যবহিত পরবর্তী প্রথম শুনানিতে মুলতবি হয়েছে বলে গণ্য হবে।\n\nতবে পূর্ববর্তী ধারার বিধান সাপেক্ষে বিচারক কোনো পক্ষের আবেদনে বা নিজ উদ্যোগে ডিক্রির মাধ্যমে অন্য শুনানি ধার্য করতে পারেন।\n\nআদেশ ঘোষণার সময় যেসব পক্ষ উপস্থিত ছিল না, রেজিস্ট্রার তাদের ডিক্রিটি জানাবেন।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (14)\nLa L. 26 novembre 1990, n. 353, come modificata dalla L. 4 dicembre 1992, n. 477, ha disposto:\n- (con l'art. 92, comma 1) che \"Fatta eccezione per la disposizione di cui all'articolo 1, la presente legge entra in vigore il 1 gennaio 1993. Ai giudizi pendenti a tale data si applicano, fino al 2 gennaio 1994, le disposizioni anteriormente vigenti.\";\n- (con l'art. 92, comma 2) che \"Le disposizioni di cui agli articoli 3; 4; da 7 a 15; da 17 a 19; da 22 a 32; da 36 a 47; da 50 a 58; 70; 73; da 78 a 83 e 88 hanno efficacia a partire dal 2 gennaio 1994.\"\n--------------\nAGGIORNAMENTO (17)\nLa L. 26 novembre 1990, n. 353, come modificata dal D.L. 7 ottobre 1994, n. 571, convertito con modificazioni dalla L. 6 dicembre 1994, n. 673, ha disposto:\n- (con l'art. 92, comma 1) che \"Fatta eccezione per la disposizione di cui all'articolo 1, la presente legge entra in vigore il 1 gennaio 1993. Ai giudizi pendenti a tale data si applicano, fino al 30 aprile 1995, le disposizioni anteriormente vigenti.\";\n- (con l'art. 92, comma 2) che \"Le disposizioni di cui agli articoli 3; 4; da 7 a 15; da 17 a 19; da 22 a 32; da 36 a 47; da 50 a 58; 70; 73; da 78 a 83 e 88 hanno efficacia a partire dal 30 aprile 1995.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "83",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/5",
+   "title_it": "Ordine di trattazione delle cause",
+   "text_it_current": "Il giudice istruttore fissa l'ordine di trattazione delle cause, dando la precedenza a quelle per le quali sono stati abbreviati i termini e a quelle rinviate a norma degli articoli precedenti.",
+   "text_it_original": "Art. 83. \n \n (Ordine di trattazione delle cause). \n \n Il giudice istruttore fissa l'ordine di trattazione delle cause, dando la precedenza a quelle per le quali sono stati abbreviati i termini e a quelle rinviate a norma degli articoli precedenti.",
+   "text_bn": "ধারা ৮৩। মামলা বিবেচনার ক্রম\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক মামলাগুলি বিবেচনার ক্রম নির্ধারণ করবেন। যেসব মামলার সময়সীমা সংক্ষিপ্ত করা হয়েছে এবং পূর্ববর্তী ধারাগুলি অনুযায়ী যেসব মামলা মুলতবি হয়েছে সেগুলি অগ্রাধিকার পাবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "84",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/6",
+   "title_it": "Svolgimento delle udienze",
+   "text_it_current": "Le udienze del giudice istruttore non sono pubbliche.\nPer ciascuna causa sono ammessi davanti al giudice i difensori delle parti e le parti stesse. Queste debbono assistere all'udienza in silenzio, salvo che non ottengano dal giudice, a mezzo del proprio difensore, l'autorizzazione ad interloquire.\nLe parti e i loro difensori non possono dettare le loro deduzioni nel processo verbale se non ne sono autorizzati dal giudice.",
+   "text_it_original": "Art. 84. \n \n (Svolgimento delle udienze). \n \n Le udienze del giudice istruttore non sono pubbliche. \n \n Per ciascuna causa sono ammessi davanti al giudice i difensori delle parti e le parti stesse. Queste debbono assistere all'udienza in silenzio, salvo che non ottengano dal giudice, a mezzo del proprio difensore, l'autorizzazione ad interloquire. \n \n Le parti e i loro difensori non possono dettare le loro deduzioni nel processo verbale se non ne sono autorizzati dal giudice.",
+   "text_bn": "ধারা ৮৪। শুনানি পরিচালনা\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের শুনানি জনসাধারণের জন্য উন্মুক্ত নয়।\n\nপ্রতিটি মামলায় পক্ষদের আইনজীবী ও পক্ষরা নিজেরা বিচারকের সামনে উপস্থিত থাকতে পারবেন। পক্ষরা শুনানিতে নীরব থাকবেন, যদি না তাঁরা নিজ আইনজীবীর মাধ্যমে বিচারকের কাছ থেকে কথা বলার অনুমতি পান।\n\nবিচারকের অনুমতি ছাড়া পক্ষ বা তাঁদের আইনজীবীরা নিজেদের বক্তব্য মুখে বলে কার্যবিবরণীতে লেখাতে পারবেন না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "85",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/7",
+   "title_it": "Istanza per imposizione di cauzione",
+   "text_it_current": "L'istanza del convenuto per l'imposizione di una cauzione all'attore, a norma dell'articolo 98 del codice, deve essere proposta nella prima udienza di trattazione della causa.\nL'istanza puo' essere proposta successivamente quando e' giustificata da fatti sopravvenuti o non conosciuti al tempo della prima udienza.",
+   "text_it_original": "Art. 85. \n \n (Istanza per imposizione di cauzione). \n \n L'istanza del convenuto per l'imposizione di una cauzione all'attore, a norma dell'articolo 98 del codice, deve essere proposta nella prima udienza di trattazione della causa. \n \n L'istanza puo' essere proposta successivamente quando e' giustificata da fatti sopravvenuti o non conosciuti al tempo della prima udienza.",
+   "text_bn": "ধারা ৮৫। জামানত আরোপের আবেদন\n\nকার্যবিধির ৯৮ ধারা অনুযায়ী বাদীর ওপর জামানত দেওয়ার বাধ্যবাধকতা আরোপের জন্য বিবাদীকে মামলার প্রথম শুনানিতে আবেদন করতে হবে।\n\nপরবর্তীকালে ঘটে যাওয়া অথবা প্রথম শুনানির সময় অজানা কোনো ঘটনা আবেদনটির যথার্থ কারণ হলে পরেও তা করা যায়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "86",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/8",
+   "title_it": "Forma della cauzione",
+   "text_it_current": "Salvo che sia diversamente disposto dal giudice a norma dell'articolo 119 del codice, la cauzione deve essere prestata in danaro o in titoli del debito pubblico nei modi stabiliti per i depositi giudiziari.\nIl documento contenente la prova del versamento e' inserito nel fascicolo d'ufficio.",
+   "text_it_original": "Art. 86. \n \n (Forma della cauzione). \n \n Salvo che sia diversamente disposto dal giudice a norma dell'articolo 119 del codice, la cauzione deve essere prestata in danaro o in titoli del debito pubblico nei modi stabiliti per i depositi giudiziari. \n \n Il documento contenente la prova del versamento e' inserito nel fascicolo d'ufficio.",
+   "text_bn": "ধারা ৮৬। জামানতের রূপ\n\nকার্যবিধির ১১৯ ধারা অনুযায়ী বিচারক ভিন্ন নির্দেশ না দিলে বিচারিক জমার জন্য নির্ধারিত পদ্ধতিতে নগদ অর্থ বা সরকারি ঋণপত্র দিয়ে জামানত দিতে হবে।\n\nজমা দেওয়ার প্রমাণপত্রটি দাপ্তরিক নথিতে রাখতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "87",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/9",
+   "title_it": "Produzione dei documenti",
+   "text_it_current": "I documenti offerti in comunicazione dalle parti dopo la costituzione sono prodotti mediante deposito ai sensi dell'articolo 196-quater e il relativo elenco deve essere comunicato alle altre parti nelle forme stabilite dall'articolo 170, quarto comma, del codice. Se nel corso dell'udienza emerge la necessita' di produrre documenti, il giudice, su istanza di parte, puo' assegnare termine per il deposito degli stessi nel fascicolo informatico.\n(54)((55))",
+   "text_it_original": "Art. 87. \n \n (Autorizzazione a produrre nuovi documenti). \n \n Il giudice istruttore, quando autorizza le parti a produrre nuovi documenti a norma dell'articolo 184 del codice, stabilisce il termine entro il quale la parte deve produrli. \n \n I documenti sono prodotti all'udienza oppure mediante deposito in cancelleria.",
+   "text_bn": "ধারা ৮৭। নতুন কাগজপত্র দাখিলের অনুমতি\n\nকার্যবিধির ১৮৪ ধারা অনুযায়ী পক্ষদের নতুন কাগজপত্র দাখিলের অনুমতি দেওয়ার সময় মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক সংশ্লিষ্ট পক্ষকে কত সময়ের মধ্যে তা দাখিল করতে হবে তা নির্ধারণ করবেন।\n\nকাগজপত্র শুনানিতে পেশ করা যায় অথবা রেজিস্ট্রি দপ্তরে জমা দেওয়া যায়।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (54)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (55)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "88",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/10",
+   "title_it": "Processo verbale di avvenuta conciliazione",
+   "text_it_current": "La convenzione conclusa tra le parti per effetto della conciliazioni davanti al giudice istruttore e' raccolta in separato processo verbale, sottoscritto dalle parti stesse, dal giudice e dal cancelliere.\n((Quando il verbale di udienza, contenente gli accordi di cui al primo comma ovvero un verbale di conciliazione ai sensi degli articoli 185 e 420 del codice, e' redatto con strumenti informatici, della sottoscrizione delle parti, del cancelliere e dei difensori tiene luogo apposita dichiarazione del giudice che tali soggetti, resi pienamente edotti del contenuto degli accordi, li hanno accettati. Il verbale di conciliazione recante tale dichiarazione ha valore di titolo esecutivo e gli stessi effetti della conciliazione sottoscritta in udienza)).\nSe la conciliazione avviene tra i procuratori non autorizzati a conciliare, il giudice ne prende atto nel processo verbale d'udienza e fissa un'udienza per la comparizione delle parti e per la formazione del processo verbale indicato nel comma precedente.\nSe le parti non risiedono nella circoscrizione del giudice, questi puo' autorizzarle a ratificare la convenzione conclusa dai procuratori con dichiarazione ricevuta dal cancelliere della pretura della loro residenza o, se il luogo di residenza non e' sede di pretura, da notaio, fissando all'uopo un termine. La dichiarazione di ratifica e' unita al processo verbale d'udienza contenente la convenzione.",
+   "text_it_original": "Art. 88. \n \n (Processo verbale di avvenuta conciliazione). \n \n La convenzione conclusa tra le parti per effetto della conciliazioni davanti al giudice istruttore e' raccolta in separato processo verbale, sottoscritto dalle parti stesse, dal giudice e dal cancelliere. \n \n Se la conciliazione avviene tra i procuratori non autorizzati a conciliare, il giudice ne prende atto nel processo verbale d'udienza e fissa un'udienza per la comparizione delle parti e per la formazione del processo verbale indicato nel comma precedente. \n \n Se le parti non risiedono nella circoscrizione del giudice, questi puo' autorizzarle a ratificare la convenzione conclusa dai procuratori con dichiarazione ricevuta dal cancelliere della pretura della loro residenza o, se il luogo di residenza non e' sede di pretura, da notaio, fissando all'uopo un termine. La dichiarazione di ratifica e' unita al processo verbale d'udienza contenente la convenzione.",
+   "text_bn": "ধারা ৮৮। সম্পন্ন মীমাংসার কার্যবিবরণী\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের সামনে মীমাংসার ফলে পক্ষদের মধ্যে সম্পাদিত চুক্তি একটি পৃথক কার্যবিবরণীতে লিপিবদ্ধ করতে হবে। তাতে পক্ষরা নিজেরা, বিচারক ও রেজিস্ট্রার স্বাক্ষর করবেন।\n\nমীমাংসা করার ক্ষমতা দেওয়া হয়নি এমন মামলা-প্রতিনিধিদের মধ্যে সমঝোতা হলে বিচারক শুনানির কার্যবিবরণীতে তা লিপিবদ্ধ করবেন এবং পক্ষদের হাজিরা ও পূর্ববর্তী অনুচ্ছেদে বর্ণিত কার্যবিবরণী প্রস্তুতের জন্য একটি শুনানি ধার্য করবেন।\n\nপক্ষরা বিচারকের বিচারিক এলাকায় বসবাস না করলে, বিচারক একটি সময়সীমা বেঁধে দিয়ে তাঁদের প্রতিনিধিদের করা চুক্তি ঘোষণার মাধ্যমে অনুসমর্থনের অনুমতি দিতে পারেন। ঘোষণাটি তাঁদের বাসস্থান এলাকার প্রেতুরার রেজিস্ট্রার গ্রহণ করবেন, অথবা বাসস্থানের স্থানে প্রেতুরার আসন না থাকলে একজন নোটারি তা গ্রহণ করবেন। চুক্তি যে শুনানির কার্যবিবরণীতে লিপিবদ্ধ আছে তার সঙ্গে অনুসমর্থনের ঘোষণা যুক্ত করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "89",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/11",
+   "title_it": "Ordinanza sull'astensione o ricusazione del consulente tecnico",
+   "text_it_current": "L'ordinanza sull'astensione o sulla ricusazione del consulente tecnico prevista nell'articolo 192 del codice e' scritta in calce al ricorso del consulente o della parte.\nIl ricorso e l'ordinanza sono inseriti nel fascicolo d'ufficio.",
+   "text_it_original": "Art. 89. \n \n (Ordinanza sull'astensione o ricusazione del consulente tecnico). \n \n L'ordinanza sull'astensione o sulla ricusazione del consulente tecnico prevista nell'articolo 192 del codice e' scritta in calce al ricorso del consulente o della parte. \n \n Il ricorso e l'ordinanza sono inseriti nel fascicolo d'ufficio.",
+   "text_bn": "ধারা ৮৯। কারিগরি পরামর্শকের নিজেকে প্রত্যাহার বা তাঁকে প্রত্যাখ্যানের আবেদনে আদেশ\n\nকার্যবিধির ১৯২ ধারায় বর্ণিত কারিগরি পরামর্শকের নিজেকে প্রত্যাহার বা তাঁকে প্রত্যাখ্যানের আবেদনের ওপর আদেশটি পরামর্শক বা পক্ষের আবেদনপত্রের শেষে লিখতে হবে।\n\nআবেদনপত্র ও আদেশ দাপ্তরিক নথিতে রাখতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

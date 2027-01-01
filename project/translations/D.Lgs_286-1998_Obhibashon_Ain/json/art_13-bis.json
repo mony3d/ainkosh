@@ -1,0 +1,54 @@
+{
+ "id": "IT-DLGS-286-1998-ART-13-bis",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1998-07-25;286",
+ "law_short": "D.Lgs. 286/1998",
+ "law_name_it": "Testo unico delle disposizioni concernenti la disciplina dell'immigrazione e norme sulla condizione dello straniero",
+ "law_name_bn": "অভিবাসন সমন্বিত আইন (অভিবাসন ও বিদেশিদের অবস্থা বিষয়ক বিধানের সমন্বিত আইন)",
+ "eId": "art_13-bis",
+ "article": "13-bis",
+ "title_it": "((ARTICOLO ABROGATO DAL D.LGS. 1 SETTEMBRE 2011, N. 150))",
+ "text_it": "((ARTICOLO ABROGATO DAL D.LGS. 1 SETTEMBRE 2011, N. 150))\n ((37)) \n---------------\n AGGIORNAMENTO (37) \n Il D.Lgs. 1 settembre 2011, n. 150 ha disposto (con l'art. 36, comma 1) che \"Le norme del presente decreto si applicano ai procedimenti instaurati successivamente alla data di entrata in vigore dello stesso.\" \n Ha inoltre disposto (con l'art. 36, comma 2) che \"Le norme abrogate o modificate dal presente decreto continuano ad applicarsi alle controversie pendenti alla data di entrata in vigore dello stesso.\"",
+ "title_bn": "(বাতিল ধারা)",
+ "text_bn": "(ধারাটি ২০১১ সালের ১ সেপ্টেম্বরের ১৫০ নম্বর আইনসম্মত ডিক্রি দিয়ে বাতিল) (৩৭)\n\nহালনাগাদ টীকা (৩৭): D.Lgs. 150/2011-এর ৩৬ ধারা অনুযায়ী এর নিয়ম ডিক্রি কার্যকরের পর শুরু হওয়া মামলায় প্রযোজ্য; বাতিল বা পরিবর্তিত নিয়ম তখন চলমান মামলায় প্রযোজ্য থাকে।",
+ "summary_bn": "এই ধারা আর নেই; আগে এতে বহিষ্কারের আদেশের বিরুদ্ধে আপিলের পদ্ধতি ছিল, এখন তা D.Lgs. 150/2011-এর ১৮ ধারায়।",
+ "explanation_bn": "আগে ১৩-bis ধারায় বহিষ্কারের বিরুদ্ধে শান্তি-বিচারকের কাছে আপিলের নিয়ম ছিল। ২০১১ সালে দেওয়ানি মামলার পদ্ধতি সরলীকরণের আইন (D.Lgs. 150/2011) সব পদ্ধতি এক জায়গায় নিয়েছে। এখন প্রিফেক্টের বহিষ্কার আদেশের বিরুদ্ধে আপিল D.Lgs. 150/2011-এর ১৮ ধারা অনুযায়ী শান্তি-বিচারকের কাছে, আদেশ জানানোর ৩০ দিনের মধ্যে (ধারা ১৩ উপধারা ৮ দেখুন)।",
+ "problem_bn": "আদালতের পদ্ধতি এক আইনে একত্র করা।",
+ "applies_to_bn": "আর প্রযোজ্য নয়।",
+ "consequences_bn": "নেই।",
+ "what_to_do_bn": [
+  "বহিষ্কারের বিরুদ্ধে আপিলের জন্য ধারা ১৩ উপধারা ৮ ও D.Lgs. 150/2011 ধারা ১৮ দেখুন।"
+ ],
+ "examples_bn": [
+  "পুরোনো কোনো কাগজে 'art. 13-bis' লেখা দেখলে বুঝবেন সেটা ২০১১ সালের আগের নিয়ম।"
+ ],
+ "keywords_it": [
+  "abrogato",
+  "ricorso contro l'espulsione",
+  "D.Lgs. 150/2011"
+ ],
+ "keywords_bn": [
+  "বাতিল",
+  "বহিষ্কারের বিরুদ্ধে আপিল"
+ ],
+ "related": [
+  "D.Lgs. 286/1998 art. 13",
+  "D.Lgs. 150/2011 art. 18"
+ ],
+ "case_against_you_bn": [
+  "প্রযোজ্য নয় — ধারাটি বাতিল"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয় — ধারাটি বাতিল"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয় — ধারাটি বাতিল",
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art13-bis",
+  "text_version": "vigente, consolidato al 28-11-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

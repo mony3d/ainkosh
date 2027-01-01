@@ -1,0 +1,52 @@
+[
+ {
+  "it": "imposizione in uscita (exit tax)",
+  "bn": "প্রস্থান-কর",
+  "note": "কর-বাসস্থান/সম্পদ বিদেশে সরানোর সময় কর"
+ },
+ {
+  "it": "trasferimento della residenza fiscale",
+  "bn": "কর-বাসস্থান সরানো",
+  "note": ""
+ },
+ {
+  "it": "sede centrale",
+  "bn": "প্রধান কার্যালয়",
+  "note": ""
+ },
+ {
+  "it": "valore di mercato",
+  "bn": "বাজারমূল্য",
+  "note": ""
+ },
+ {
+  "it": "riserve in sospensione d'imposta",
+  "bn": "কর-স্থগিত সঞ্চিতি",
+  "note": ""
+ },
+ {
+  "it": "incorporazione / scissione / conferimento",
+  "bn": "একীভূতকরণ / বিভাজন / মূলধন হিসেবে জমা",
+  "note": ""
+ },
+ {
+  "it": "ramo d'azienda",
+  "bn": "ব্যবসার শাখা-অংশ",
+  "note": ""
+ },
+ {
+  "it": "decadenza dalla rateizzazione",
+  "bn": "কিস্তির সুবিধা হারানো",
+  "note": ""
+ },
+ {
+  "it": "perfezionamento dell'operazione",
+  "bn": "লেনদেন সম্পন্ন হওয়া",
+  "note": ""
+ },
+ {
+  "it": "dichiarazione di fallimento / estinzione",
+  "bn": "দেউলিয়া ঘোষণা / বিলুপ্তি",
+  "note": ""
+ }
+]

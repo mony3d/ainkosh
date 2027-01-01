@@ -1,0 +1,59 @@
+{
+ "id": "IT-DLGS-285-1992-ART-46",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1992-04-30;285",
+ "law_short": "D.Lgs. 285/1992",
+ "law_name_it": "Nuovo codice della strada",
+ "law_name_bn": "সড়ক পরিবহন আইন (নতুন সড়ক বিধি, কোদিচে দেল্লা স্ত্রাদা)",
+ "eId": "art_46",
+ "article": "46",
+ "title_it": "Nozione di veicolo",
+ "title_bn": "যানবাহনের সংজ্ঞা",
+ "text_it": "Nozione di veicolo\n 1.\n Ai fini delle norme del presente codice, si intendono per veicoli tutte le macchine di qualsiasi specie, che circolano sulle strade guidate dall'uomo. ((Non rientrano nella definizione di veicolo)) : \n ((a) le macchine per uso di bambini, le cui caratteristiche non superano i limiti stabiliti dal regolamento; \n b) le macchine per uso di invalidi, rientranti tra gli ausili medici secondo le vigenti disposizioni comunitarie, anche se asservite da motore)). \n(4) \n----------------\nAGGIORNAMENTO (4) \n Il D.Lgs. 28 giugno 1993, n. 214 ha disposto (con l'art. 1, comma 1) che le disposizioni del titolo III del presente D.Lgs. si applicano dal 1° ottobre 1993.",
+ "text_bn": "১. এই বিধির নিয়মের জন্য যানবাহন (veicoli) মানে মানুষের চালানো, সড়কে চলা যেকোনো ধরনের সব যন্ত্র। যানবাহনের সংজ্ঞায় পড়ে না:\na) শিশুদের ব্যবহারের যন্ত্র, যার বৈশিষ্ট্য প্রবিধানের সীমা ছাড়ায় না;\nb) প্রতিবন্ধীদের ব্যবহারের যন্ত্র, যা চালু ইউরোপীয় বিধান অনুযায়ী চিকিৎসা-সহায়ক সরঞ্জামের মধ্যে পড়ে, মোটরচালিত হলেও।",
+ "summary_bn": "মানুষের চালানো, রাস্তায় চলা যেকোনো যন্ত্রই 'যানবাহন' — সাইকেল, ঠেলাগাড়িও। শুধু বাচ্চাদের খেলনা-গাড়ি আর প্রতিবন্ধীদের হুইলচেয়ার (মোটরওয়ালা হলেও) যানবাহন নয়।",
+ "explanation_bn": "কী বলে: ইতালির সড়ক আইনে 'যানবাহন' খুব বড় অর্থে — গাড়ি, মোটরসাইকেল, সাইকেল, ঠেলাগাড়ি, ঘোড়ার গাড়ি, ট্রাক্টর — মানুষ চালায় আর রাস্তায় চলে এমন সবকিছু। তাই সাইকেল আরোহীকেও সড়ক আইন মানতে হয়, জরিমানাও হয়।\n\nযা যানবাহন নয়: শিশুদের ছোট খেলনা-যন্ত্র (প্রবিধানের সীমার মধ্যে), আর প্রতিবন্ধীদের হুইলচেয়ার — বৈদ্যুতিক হলেও — যা চিকিৎসা-সহায়ক হিসেবে স্বীকৃত। হুইলচেয়ার ব্যবহারকারী আইনে পথচারী হিসেবে গণ্য।\n\nআমাদের জন্য: 'আমি তো শুধু সাইকেল চালাচ্ছিলাম' — এটা জরিমানা থেকে বাঁচায় না; সাইকেলও যানবাহন।",
+ "problem_bn": "আইনের কোন নিয়ম কোন যন্ত্রে প্রযোজ্য তা ঠিক করতে 'যানবাহন'-এর সংজ্ঞা দেওয়া।",
+ "applies_to_bn": "রাস্তায় যেকোনো যন্ত্র চালানো সবাই।",
+ "consequences_bn": "প্রযোজ্য নয় (সংজ্ঞা)",
+ "what_to_do_bn": [
+  "সাইকেল বা ঠেলাগাড়ি চালালেও সড়কের নিয়ম মানুন।"
+ ],
+ "examples_bn": [
+  "রুহুল ভাই সাইকেলে রাতে বাতি ছাড়া চলছিলেন; পুলিশ জরিমানা করল — সাইকেলও যানবাহন, তাই বাতির নিয়ম প্রযোজ্য।",
+  "মোটরওয়ালা হুইলচেয়ারে চলা এক বৃদ্ধ ফুটপাথ দিয়ে যেতে পারেন — তিনি আইনে পথচারী।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "veicolo",
+  "nozione di veicolo",
+  "ausili medici",
+  "macchine per uso di bambini"
+ ],
+ "keywords_bn": [
+  "যানবাহন",
+  "যানবাহনের সংজ্ঞা",
+  "চিকিৎসা-সহায়ক সরঞ্জাম",
+  "শিশুদের যন্ত্র"
+ ],
+ "related": [
+  "art_47",
+  "art_50",
+  "art_190"
+ ],
+ "amendments_bn": "ব্যতিক্রমের অংশ (শিশু ও প্রতিবন্ধীদের যন্ত্র) পরে নতুন করে লেখা (Normattiva-তে নতুন অংশ হিসেবে চিহ্নিত)।",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art46",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

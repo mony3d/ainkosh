@@ -1,0 +1,125 @@
+{
+ "code": "DACPC",
+ "records": [
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "50",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/5/elementi/3",
+   "title_it": "Istanza di autorizzazione alla notificazione per pubblici proclami",
+   "text_it_current": "L'istanza di autorizzazione a procedere alla notificazione per pubblici proclami a norma dell'articolo 150 del codice e' fatta con ricorso steso in calce all'atto.\nIl pubblico ministero stende il suo parere di seguito al ricorso.",
+   "text_it_original": "Art. 50. \n \n(Istanza di autorizzazione alla notificazione per pubblici proclami). \n \n L'istanza di autorizzazione a procedere alla notificazione per pubblici proclami a norma dell'articolo 150 del codice e' fatta con ricorso steso in calce all'atto. \n \n Il pubblico ministero stende il suo parere di seguito al ricorso.",
+   "text_bn": "ধারা ৫০। প্রকাশ্য ঘোষণার মাধ্যমে নোটিশ জারির অনুমতি চাওয়া\n\nকার্যবিধির ১৫০ ধারা অনুযায়ী প্রকাশ্য ঘোষণার মাধ্যমে নোটিশ জারির অনুমতি চেয়ে আবেদনটি সংশ্লিষ্ট নথির শেষে লিখতে হবে।\n\nসরকারি কৌঁসুলি আবেদনের ঠিক পরে তাঁর মতামত লিখবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "51",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/5/elementi/4",
+   "title_it": "Destinazione della copia dell'atto notificato depositata in cancelleria",
+   "text_it_current": "La copia che l'ufficiale giudiziario deposita in carcelleria a norma dell'articolo 150 quarto comma del codice e' custodita dal cancelliere per essere inserita nel fascicolo d'ufficio.\nNella copia depositata e in quella da consegnare alla parte che ha chiesto la notificazione, l'ufficiale giudiziario deve certificare la data dell'avvenuto deposito in cancelleria.",
+   "text_it_original": "Art. 51. \n \n(Destinazione della copia dell'atto notificato depositata in cancelleria). \n \n La copia che l'ufficiale giudiziario deposita in carcelleria a norma dell'articolo 150 quarto comma del codice e' custodita dal cancelliere per essere inserita nel fascicolo d'ufficio. \n \n Nella copia depositata e in quella da consegnare alla parte che ha chiesto la notificazione, l'ufficiale giudiziario deve certificare la data dell'avvenuto deposito in cancelleria.",
+   "text_bn": "ধারা ৫১। রেজিস্ট্রি দপ্তরে দাখিল করা জারিকৃত নথির অনুলিপি\n\nকার্যবিধির ১৫০ ধারার চতুর্থ অনুচ্ছেদ অনুযায়ী বিচারিক কর্মকর্তা রেজিস্ট্রি দপ্তরে যে অনুলিপি দাখিল করেন, দাপ্তরিক নথিতে অন্তর্ভুক্ত করার জন্য রেজিস্ট্রার তা হেফাজতে রাখবেন।\n\nদাখিলকৃত অনুলিপিতে এবং জারির অনুরোধকারী পক্ষকে দেওয়ার অনুলিপিতে বিচারিক কর্মকর্তা রেজিস্ট্রি দপ্তরে দাখিলের তারিখ প্রত্যয়ন করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "52",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/6/elementi/0",
+   "title_it": "Liquidazione del compenso",
+   "text_it_current": "Il compenso agli ausiliari di cui all'articolo 68 del codice e' liquidato con decreto dal giudice che li ha nominati o dal capo dell'ufficio giudiziario al quale appartiene il cancelliere o l'ufficiale giudiziario che li ha chiamati, tenuto conto dell'attivita' svolta.",
+   "text_it_original": "Art. 52. \n \n (Liquidazione del compenso). \n \n Il compenso agli ausiliari di cui all'articolo 68 del codice e' liquidato con decreto dal giudice che li ha nominati o dal capo dell'ufficio giudiziario al quale appartiene il cancelliere o l'ufficiale giudiziario che li ha chiamati, tenuto conto dell'attivita' svolta.",
+   "text_bn": "ধারা ৫২। পারিশ্রমিক নির্ধারণ\n\nকার্যবিধির ৬৮ ধারায় উল্লিখিত সহায়কদের সম্পাদিত কাজ বিবেচনা করে ডিক্রির মাধ্যমে তাঁদের পারিশ্রমিক নির্ধারণ করবেন যে বিচারক তাঁদের নিযুক্ত করেছেন, অথবা যে রেজিস্ট্রার বা বিচারিক কর্মকর্তা তাঁদের ডেকেছেন তাঁর বিচারিক দপ্তরের প্রধান।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "53",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/6/elementi/1",
+   "title_it": "Contenuto ed efficacia dei provvedimenti che liquidano compensi",
+   "text_it_current": "I decreti con i quali il giudice liquida a favore del custode e degli altri ausiliari i compensi loro dovuti debbono indicare la parte che e' tenuta a corrisponderli. Tali decreti costituiscono titolo esecutivo contro la parte stessa.",
+   "text_it_original": "Art. 53. \n \n (Contenuto ed efficacia dei provvedimenti che liquidano compensi). \n \n I decreti con i quali il giudice liquida a favore del custode e degli altri ausiliari i compensi loro dovuti debbono indicare la parte che e' tenuta a corrisponderli. Tali decreti costituiscono titolo esecutivo contro la parte stessa.",
+   "text_bn": "ধারা ৫৩। পারিশ্রমিক নির্ধারণী আদেশের বিষয়বস্তু ও কার্যকারিতা\n\nতত্ত্বাবধায়ক ও অন্যান্য সহায়কের প্রাপ্য পারিশ্রমিক নির্ধারণ করে বিচারক যে ডিক্রি দেন, তাতে কোন পক্ষ তা পরিশোধে বাধ্য তা উল্লেখ করতে হবে। ওই পক্ষের বিরুদ্ধে ডিক্রিগুলি নির্বাহযোগ্য দলিল হিসেবে গণ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "54",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/7/elementi/0",
+   "title_it": "Determinazione dei giorni d'udienza",
+   "text_it_current": "Le udienze di istruzione e di discussione delle cause sono tenute nei giorni e nelle ore che il capo dell'ufficio del giudice di pace stabilisce annualmente con decreto approvato dal presidente del tribunale d'intesa col procuratore della Repubblica. Il decreto deve rimanere affisso per tutto l'anno in ciascuna sala di udienza dell'ufficio del giudice di pace.(18)((19))",
+   "text_it_original": "Art. 54. \n \n (Determinazione dei giorni d'udienza). \n \n Le udienze di istruzione e di discussione delle cause sono tenute nei giorni e nelle ore che il capo dell'ufficio di pretura o di conciliazione stabilisce annualmente con decreto approvato dal presidente del tribunale d'intesa col procuratore del Re Imperatore.\nIl decreto deve rimanere affisso per tutto l'anno in ciascuna sala di udienza della pretura o dell'ufficio di conciliazione.",
+   "text_bn": "ধারা ৫৪। শুনানির দিন নির্ধারণ\n\nপ্রেতুরা বা মীমাংসা আদালতের প্রধান প্রতি বছর ডিক্রি দিয়ে যেসব দিন ও সময় নির্ধারণ করেন, তখন মামলার সাক্ষ্যপ্রমাণ গ্রহণ ও যুক্তিতর্কের শুনানি হবে। রাজা-সম্রাটের সরকারি কৌঁসুলির সঙ্গে একমত হয়ে ট্রাইব্যুনালের সভাপতি ওই ডিক্রি অনুমোদন করবেন।\n\nপ্রেতুরা বা মীমাংসা আদালতের প্রত্যেক শুনানিকক্ষে ডিক্রিটি সারা বছর টাঙিয়ে রাখতে হবে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (18)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n--------------\nAGGIORNAMENTO (19)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "55",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/7/elementi/1",
+   "title_it": "Distribuzione delle udienze tra i magistrati",
+   "text_it_current": "Il capo dell'ufficio di conciliazione distribuisce con decreto al principio di ogni trimestre le udienze di istruzione o di discussione tra i magistrati addetti all'ufficio.(18)((19))",
+   "text_it_original": "Art. 55. \n \n (Distribuzione delle udienze tra i magistrati). \n \n Il capo dell'ufficio di pretura o di conciliazione distribuisce con decreto al principio di ogni trimestre le udienze di istruzione o di discussione tra i magistrati addetti all'ufficio.",
+   "text_bn": "ধারা ৫৫। বিচারকদের মধ্যে শুনানি বণ্টন\n\nপ্রতি তিন মাসের শুরুতে প্রেতুরা বা মীমাংসা আদালতের প্রধান ডিক্রি দিয়ে দপ্তরের বিচারকদের মধ্যে সাক্ষ্যপ্রমাণ গ্রহণ বা যুক্তিতর্কের শুনানিগুলি বণ্টন করবেন।",
+   "update_notes_it": "-------------\nAGGIORNAMENTO (18)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n-------------\nAGGIORNAMENTO (19)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "56",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/7/elementi/2",
+   "title_it": "Designazione del giudice per ciascuna causa",
+   "text_it_current": "((Dopo il deposito dell'atto introduttivo del giudizio a norma dell'articolo 319 del codice, il capo dell'ufficio del giudice di pace designa il magistrato che viene incaricato dell'istruzione della causa.))\n((59)).\n((COMMA ABROGATO DAL D.LGS. 31 OTTOBRE 2024, N. 164))\n((59))",
+   "text_it_original": "Art. 56. \n \n (Designazione del giudice per ciascuna causa). \n \n Dopo il deposito in cancelleria dell'atto introduttivo del giudizio a norma dell'articolo 314 del codice o, in mancanza, il giorno stesso dell'udienza fissata a norma dell'articolo 312 del codice, su presentazione da parte del cancelliere dell'atto, il capo dell'ufficio di pretura o di conciliazione designa il magistrato che viene incaricato dell'istruzione della causa. \n \n Se nel giorno fissato per la comparizione l'udienza e' tenuta da un magistrato diverso da quello designato, la causa, dopo la costituzione delle parti, e' rinviata d'ufficio alla prima udienza del magistrato designato.",
+   "text_bn": "ধারা ৫৬। প্রতিটি মামলার জন্য বিচারক মনোনয়ন\n\nকার্যবিধির ৩১৪ ধারা অনুযায়ী মামলা শুরুর দলিল রেজিস্ট্রি দপ্তরে দাখিলের পর, অথবা তা দাখিল না হয়ে থাকলে ৩১২ ধারা অনুযায়ী ধার্য শুনানির দিনেই, রেজিস্ট্রার দলিলটি পেশ করলে প্রেতুরা বা মীমাংসা আদালতের প্রধান মামলায় সাক্ষ্যপ্রমাণ গ্রহণ ও অনুসন্ধানের জন্য বিচারক মনোনীত করবেন।\n\nহাজিরার নির্ধারিত দিনে মনোনীত বিচারকের পরিবর্তে অন্য বিচারক শুনানি নিলে, পক্ষদের আনুষ্ঠানিক হাজিরার পর আদালত নিজ উদ্যোগে মামলাটি মনোনীত বিচারকের প্রথম শুনানির দিনে মুলতবি করবে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (18)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n--------------\nAGGIORNAMENTO (19)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n---------------\nAGGIORNAMENTO (59)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "57",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/7/elementi/3",
+   "title_it": "Rinvio dell'udienza di comparizione",
+   "text_it_current": "Se non vi e' udienza nel giorno fissato nell'atto di citazione o nel processo verbale indicato nell'articolo 316 secondo comma del codice, la comparizione s'intende rimandata all'udienza immediatamente successiva tenuta dal giudice designato.\nSe nell'udienza di comparizione non possono essere sentite le parti, il conciliatore da' atto nel processo verbale della loro comparizione e rimanda la causa all'udienza immediatamente successiva.\n(18)((19))",
+   "text_it_original": "Art. 57. \n \n (Rinvio dell'udienza di comparizione). \n \n Se non vi e' udienza nel giorno fissato nell'atto di citazione o nel processo verbale indicato nell'articolo 312 secondo comma del codice, la comparizione s'intende rimandata all'udienza immediatamente successiva tenuta dal giudice designato. \n \n Se nell'udienza di comparizione non possono essere sentite le parti, il pretore o il conciliatore da' atto nel processo verbale della loro comparizione e rimanda la causa all'udienza immediatamente successiva.",
+   "text_bn": "ধারা ৫৭। হাজিরার শুনানি মুলতবি\n\nসমনপত্রে বা কার্যবিধির ৩১২ ধারার দ্বিতীয় অনুচ্ছেদে বর্ণিত কার্যবিবরণীতে নির্ধারিত দিনে শুনানি না থাকলে, মনোনীত বিচারকের অব্যবহিত পরবর্তী শুনানিতে হাজিরা পিছিয়ে গেছে বলে গণ্য হবে।\n\nহাজিরার শুনানিতে পক্ষদের বক্তব্য শোনা সম্ভব না হলে প্রেতোরে বা মীমাংসা বিচারক তাঁদের উপস্থিতি কার্যবিবরণীতে লিপিবদ্ধ করবেন এবং মামলাটি অব্যবহিত পরবর্তী শুনানিতে মুলতবি করবেন।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (18)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n--------------\nAGGIORNAMENTO (19)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "58",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/7/elementi/4",
+   "title_it": "Mancanza di dichiarazione di residenza o di elezione di domicilio",
+   "text_it_current": "Alla parte, che non ha fatto dichiarazione di residenza o elezione di domicilio ((o non ha indicato un indirizzo di posta elettronica certificata)) a norma dell'articolo 319 del codice, le notificazioni e le comunicazioni durante il procedimento possono essere fatte presso la cancelleria, salvo contrarie disposizioni di legge ((e fermo quanto previsto dall'articolo 149-bis del codice)).(18) (19) ((59))",
+   "text_it_original": "Art. 58. \n \n(Mancanza di dichiarazione di residenza o di elezione di domicilio). \n \n Alla parte, che non ha fatto dichiarazione di residenza o elezione di domicilio a norma dell'articolo 314 del codice, le notificazioni e le comunicazioni durante il procedimento possono essere fatte presso la cancelleria, salvo contrarie disposizioni di legge.",
+   "text_bn": "ধারা ৫৮। বাসস্থান ঘোষণা বা আনুষ্ঠানিক যোগাযোগের ঠিকানা নির্বাচন না করা\n\nকোনো পক্ষ কার্যবিধির ৩১৪ ধারা অনুযায়ী বাসস্থান ঘোষণা না করলে বা আনুষ্ঠানিক যোগাযোগের ঠিকানা নির্বাচন না করলে, আইনে ভিন্ন বিধান না থাকলে কার্যধারা চলাকালে ওই পক্ষকে নোটিশ জারি ও অন্যান্য বার্তা প্রদান রেজিস্ট্রি দপ্তরে করা যায়।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (18)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n--------------\nAGGIORNAMENTO (19)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n---------------\nAGGIORNAMENTO (59)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "59",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/7/elementi/5",
+   "title_it": "Dichiarazione di contumacia",
+   "text_it_current": "La dichiarazione di contumacia della parte non costituita e' fatta dal conciliatore a norma dell'articolo 171 ultimo comma del codice, quando e' decorsa almeno un'ora dall'apertura dell'udienza.(18)((19))",
+   "text_it_original": "Art. 59. \n \n (Dichiarazione di contumacia). \n \n La dichiarazione di contumacia della parte non costituita e' fatta dal pretore o dal conciliatore a norma dell'articolo 171 ultimo comma del codice, quando e' decorsa almeno un'ora dall'apertura dell'udienza.",
+   "text_bn": "ধারা ৫৯। অনুপস্থিতি ঘোষণা\n\nশুনানি শুরুর পর অন্তত এক ঘণ্টা পার হলে প্রেতোরে বা মীমাংসা বিচারক কার্যবিধির ১৭১ ধারার শেষ অনুচ্ছেদ অনুযায়ী মামলায় আনুষ্ঠানিক হাজিরা না দেওয়া পক্ষকে অনুপস্থিত ঘোষণা করবেন।",
+   "update_notes_it": "------------\nAGGIORNAMENTO (18)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n------------\nAGGIORNAMENTO (19)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+[
+ {
+  "it": "oneri deducibili",
+  "bn": "আয় থেকে বাদযোগ্য খরচ",
+  "note": "নির্দেশনার তালিকায় আছে; এখানে বহুবচন"
+ },
+ {
+  "it": "contributi previdenziali ed assistenziali",
+  "bn": "সামাজিক-বিমা (পেনশন) ও সহায়তা চাঁদা",
+  "note": "glossary-র 'contributo = ফি' থেকে আলাদা"
+ },
+ {
+  "it": "forme pensionistiche complementari",
+  "bn": "সম্পূরক পেনশন তহবিল",
+  "note": ""
+ },
+ {
+  "it": "prodotto pensionistico individuale paneuropeo (PEPP)",
+  "bn": "প্যান-ইউরোপীয় ব্যক্তিগত পেনশন পণ্য (PEPP)",
+  "note": ""
+ },
+ {
+  "it": "fondi sanitari integrativi",
+  "bn": "সম্পূরক স্বাস্থ্য তহবিল",
+  "note": ""
+ },
+ {
+  "it": "assegni periodici (al coniuge)",
+  "bn": "নিয়মিত ভাতা (স্বামী/স্ত্রীকে)",
+  "note": ""
+ },
+ {
+  "it": "assegni alimentari",
+  "bn": "ভরণপোষণ ভাতা",
+  "note": "Codice civile art. 433-এর ব্যক্তিদের"
+ },
+ {
+  "it": "donazione modale",
+  "bn": "শর্তযুক্ত দান",
+  "note": ""
+ },
+ {
+  "it": "erogazioni liberali",
+  "bn": "দান (অনুদান)",
+  "note": ""
+ },
+ {
+  "it": "organizzazioni non governative (ONG)",
+  "bn": "বেসরকারি সংস্থা (NGO)",
+  "note": ""
+ },
+ {
+  "it": "indennità per perdita dell'avviamento",
+  "bn": "ব্যবসায়িক সুনাম হারানোর ক্ষতিপূরণ",
+  "note": ""
+ },
+ {
+  "it": "addetti ai servizi domestici e all'assistenza personale o familiare",
+  "bn": "গৃহস্থালি সেবা ও ব্যক্তিগত/পারিবারিক সহায়তার কর্মী (কলফ/বাদান্তে)",
+  "note": ""
+ },
+ {
+  "it": "pertinenze",
+  "bn": "আনুষঙ্গিক অংশ",
+  "note": "গ্যারেজ, সেলার ইত্যাদি"
+ },
+ {
+  "it": "ricongiunzione (di periodi assicurativi)",
+  "bn": "বিমা-মেয়াদ একত্রীকরণ",
+  "note": ""
+ },
+ {
+  "it": "scontrino fiscale",
+  "bn": "কর-রসিদ (স্কনত্রিনো ফিসকালে)",
+  "note": ""
+ },
+ {
+  "it": "fattura",
+  "bn": "ইনভয়েস (ফাত্তুরা)",
+  "note": ""
+ },
+ {
+  "it": "articolo abrogato",
+  "bn": "বাতিল ধারা",
+  "note": ""
+ }
+]

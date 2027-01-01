@@ -1,0 +1,127 @@
+[
+ {
+  "it": "contributi previdenziali e assistenziali",
+  "bn": "পেনশন-বীমা ও কল্যাণ চাঁদা (কন্ত্রিবুতি প্রেভিদেনৎসিয়ালি)",
+  "note": "INPS ইত্যাদিতে বাধ্যতামূলক চাঁদা; glossary-র 'contributo = ফি' থেকে আলাদা"
+ },
+ {
+  "it": "contributi di assistenza sanitaria / fondi sanitari integrativi",
+  "bn": "স্বাস্থ্যসেবা চাঁদা / সম্পূরক স্বাস্থ্য তহবিল",
+  "note": ""
+ },
+ {
+  "it": "erogazioni liberali",
+  "bn": "স্বেচ্ছা দান (এরোগাৎসিওনি লিবেরালি)",
+  "note": ""
+ },
+ {
+  "it": "prestazioni sostitutive del vitto / buoni pasto",
+  "bn": "খাবারের বিকল্প সুবিধা / খাবারের ভাউচার (বুওনি পাস্তো)",
+  "note": ""
+ },
+ {
+  "it": "mensa (aziendale)",
+  "bn": "ক্যান্টিন (মেনসা)",
+  "note": ""
+ },
+ {
+  "it": "generalità o categorie di dipendenti",
+  "bn": "সব কর্মী বা কর্মীদের নির্দিষ্ট শ্রেণি",
+  "note": ""
+ },
+ {
+  "it": "indennità",
+  "bn": "ভাতা",
+  "note": ""
+ },
+ {
+  "it": "valore normale",
+  "bn": "স্বাভাবিক মূল্য (ভালোরে নরমালে)",
+  "note": "TUIR art. 9"
+ },
+ {
+  "it": "documenti di legittimazione",
+  "bn": "ভাউচার (দোকুমেন্তি দি লেজিত্তিমাৎসিওনে)",
+  "note": "welfare/fringe benefit ভাউচার"
+ },
+ {
+  "it": "uso promiscuo",
+  "bn": "মিশ্র ব্যবহার (কাজ ও ব্যক্তিগত)",
+  "note": "কোম্পানির গাড়ি"
+ },
+ {
+  "it": "comodato",
+  "bn": "বিনা ভাড়ায় ব্যবহার (কোমোদাতো)",
+  "note": ""
+ },
+ {
+  "it": "utenze",
+  "bn": "বিল-খরচ (উতেনৎসে: বিদ্যুৎ, গ্যাস, পানি)",
+  "note": ""
+ },
+ {
+  "it": "cassa integrazione guadagni",
+  "bn": "মজুরি সম্পূরক তহবিল (কাস্সা ইন্তেগ্রাৎসিওনে গুয়াদাঞ্জি)",
+  "note": ""
+ },
+ {
+  "it": "contratto di solidarietà",
+  "bn": "সংহতি চুক্তি (কন্ত্রাত্তো দি সলিদারিয়েতা)",
+  "note": ""
+ },
+ {
+  "it": "usura",
+  "bn": "মহাজনি সুদ (উজুরা)",
+  "note": ""
+ },
+ {
+  "it": "missione",
+  "bn": "মিশন (সরকারি কাজের সফর)",
+  "note": "trasferta = কাজের সফর"
+ },
+ {
+  "it": "rimborso analitico",
+  "bn": "বিস্তারিত হিসাবে খরচ ফেরত (রিমবোর্সো আনালিতিকো)",
+  "note": ""
+ },
+ {
+  "it": "indennità di trasferimento / di prima sistemazione",
+  "bn": "বদলি-ভাতা / প্রথমবার থিতু হওয়ার ভাতা",
+  "note": ""
+ },
+ {
+  "it": "retribuzioni convenzionali",
+  "bn": "নির্ধারিত প্রচলিত বেতন (রেত্রিবুৎসিওনি কনভেনৎসিওনালি)",
+  "note": "বিদেশে ১৮৩ দিনের বেশি কাজ"
+ },
+ {
+  "it": "azioni / opzione (stock option)",
+  "bn": "শেয়ার / অপশন (শেয়ার কেনার অধিকার)",
+  "note": ""
+ },
+ {
+  "it": "mance",
+  "bn": "বখশিশ (মান্চে)",
+  "note": ""
+ },
+ {
+  "it": "non autosufficiente",
+  "bn": "নিজে চলতে-অক্ষম (নন আউতোসুফিচিয়েন্তে)",
+  "note": ""
+ },
+ {
+  "it": "legge finanziaria / legge di bilancio",
+  "bn": "অর্থ আইন (লেজ্জে ফিনান্ৎসিয়ারিয়া) / বাজেট আইন (লেজ্জে দি বিলানচো)",
+  "note": ""
+ },
+ {
+  "it": "codice della strada",
+  "bn": "সড়ক বিধি (কোদিচে দেল্লা স্ত্রাদা)",
+  "note": ""
+ },
+ {
+  "it": "codice dell'ordinamento militare",
+  "bn": "সামরিক বিধি",
+  "note": "D.Lgs. 66/2010"
+ }
+]

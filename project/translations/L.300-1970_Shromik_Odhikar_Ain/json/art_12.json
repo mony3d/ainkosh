@@ -1,0 +1,60 @@
+{
+ "id": "IT-L-300-1970-ART-12",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_12",
+ "article": "12",
+ "title_it": "(Istituti di patronato)",
+ "title_bn": "প্যাট্রোনাতো (শ্রমিক সহায়তা প্রতিষ্ঠান)",
+ "text_it": "(Istituti di patronato)\n Gli istituti di patronato e di assistenza sociale, riconosciuti dal Ministero del lavoro e della previdenza sociale, per l'adempimento dei compiti di cui al decreto legislativo del Capo provvisorio dello Stato 29 luglio 1947, n. 804, hanno diritto di svolgere, su un piano di parita', la loro attivita' all'interno dell'azienda, secondo le modalita' da stabilirsi con accordi aziendali.",
+ "text_bn": "শ্রম ও সামাজিক বীমা মন্ত্রণালয় স্বীকৃত প্যাট্রোনাতো ও সামাজিক সহায়তা প্রতিষ্ঠানগুলো, ১৯৪৭ সালের ২৯ জুলাইয়ের ৮০৪ নম্বর আইনসম্মত ডিক্রির দায়িত্ব পালনের জন্য, সমতার ভিত্তিতে প্রতিষ্ঠানের ভেতরে তাদের কার্যক্রম চালানোর অধিকার রাখে, প্রতিষ্ঠান-পর্যায়ের চুক্তিতে ঠিক করা পদ্ধতিতে।",
+ "summary_bn": "INCA, ACLI, INAS-এর মতো প্যাট্রোনাতো কর্মস্থলে এসে শ্রমিকদের পেনশন, দুর্ঘটনা, ভাতার কাজে সাহায্য করতে পারে।",
+ "explanation_bn": "প্যাট্রোনাতো কী: সরকার স্বীকৃত সংস্থা (সাধারণত ইউনিয়নের সাথে যুক্ত, যেমন CGIL-এর INCA, CISL-এর INAS, ACLI) যারা বিনামূল্যে বা কম খরচে সাহায্য করে: পেনশন, বেকার ভাতা (NASpI), পারিবারিক ভাতা (Assegno Unico), কাজের দুর্ঘটনার ক্ষতিপূরণ (INAIL), মাতৃত্বের ভাতা, আর অনেকে বসবাসের অনুমতিপত্র (পারমেসো) নবায়ন ও নাগরিকত্বের আবেদনেও সাহায্য করে।\n\nএই ধারা বলে: প্যাট্রোনাতো কোম্পানির ভেতরে এসে শ্রমিকদের সাথে কথা বলতে ও কাজ করতে পারে, কোনো একটাকে বিশেষ সুবিধা না দিয়ে সবাইকে সমান সুযোগ দিতে হবে। কখন, কোথায় আসবে, তা কোম্পানির সাথে চুক্তি করে ঠিক হয়।\n\nপ্রবাসীদের জন্য: প্যাট্রোনাতো খুব কাজের। অনেক প্যাট্রোনাতোতে বাংলাভাষী কর্মীও আছেন।",
+ "problem_bn": "শ্রমিকরা যেন সামাজিক বীমা ও ভাতার অধিকার সহজে পায়।",
+ "applies_to_bn": "সব শ্রমিক ও স্বীকৃত প্যাট্রোনাতো।",
+ "consequences_bn": "মালিক বাধা দিলে ইউনিয়ন আদালতে যেতে পারে।",
+ "what_to_do_bn": [
+  "বেকার ভাতা, পেনশনের হিসাব, দুর্ঘটনার ক্ষতিপূরণ বা পারিবারিক ভাতার জন্য নিকটস্থ প্যাট্রোনাতোতে যান।",
+  "কোম্পানিতে প্যাট্রোনাতোর সেবা কখন আসে জেনে নিন।"
+ ],
+ "examples_bn": [
+  "সাইদুর কাজের দুর্ঘটনার পর INAIL-এর ক্ষতিপূরণ কম পেয়েছেন মনে হলো। কারখানায় আসা INCA-র কর্মীর সাহায্যে আপত্তি করে বেশি ক্ষতিপূরণ পেলেন।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "istituti di patronato",
+  "INCA",
+  "INAS",
+  "ACLI",
+  "assistenza sociale",
+  "previdenza"
+ ],
+ "keywords_bn": [
+  "প্যাট্রোনাতো",
+  "শ্রমিক সহায়তা",
+  "পেনশন সাহায্য",
+  "ভাতার আবেদন"
+ ],
+ "related": [
+  "L. 152/2001",
+  "L. 300/1970 art. 28"
+ ],
+ "amendments_bn": "প্রযোজ্য নয় (প্যাট্রোনাতোর আইন এখন L. 152/2001)",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "মালিক প্যাট্রোনাতোকে ঢুকতে না দিলে ইউনিয়নকে জানান (ধারা ২৮)।"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art12",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

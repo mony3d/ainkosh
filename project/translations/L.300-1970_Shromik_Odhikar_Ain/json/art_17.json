@@ -1,0 +1,56 @@
+{
+ "id": "IT-L-300-1970-ART-17",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_17",
+ "article": "17",
+ "title_it": "(Sindacati di comodo)",
+ "title_bn": "মালিকের বানানো ভুয়া ইউনিয়ন",
+ "text_it": "(Sindacati di comodo)\n E' fatto divieto ai datori di lavoro e alle associazioni di datori di lavoro di costituire o sostenere, con mezzi finanziari o altrimenti, associazioni sindacali di lavoratori.",
+ "text_bn": "মালিক ও মালিকদের সংগঠনের জন্য নিষিদ্ধ শ্রমিকদের ইউনিয়ন গঠন করা বা আর্থিক বা অন্য উপায়ে সমর্থন করা।",
+ "summary_bn": "মালিক নিজের পছন্দের 'পকেট ইউনিয়ন' বানাতে বা টাকা দিয়ে চালাতে পারবে না।",
+ "explanation_bn": "কিছু মালিক নিজেই একটা ইউনিয়ন বানিয়ে দেয় বা টাকা দিয়ে চালায়, যাতে আসল ইউনিয়ন না আসে আর শ্রমিকদের 'প্রতিনিধি' মালিকের কথামতো চলে। একে বলে 'sindacato di comodo' বা পকেট ইউনিয়ন। এটা নিষিদ্ধ।\n\nকীভাবে চিনবেন: ইউনিয়ন নেতারা সবসময় মালিকের পক্ষে বলে, ইউনিয়নের অফিস কোম্পানির ভেতরে মালিকের খরচে, চাঁদা লাগে না কিন্তু সুবিধাও নেই, মালিক বলে 'এই ইউনিয়নে যোগ দাও'।\n\nকী হয়: অন্য ইউনিয়ন ধারা ২৮ অনুযায়ী আদালতে গিয়ে এটা বন্ধ করাতে পারে।",
+ "problem_bn": "মালিক-নিয়ন্ত্রিত ভুয়া প্রতিনিধিত্ব দিয়ে শ্রমিকদের প্রকৃত দাবি দমিয়ে রাখা।",
+ "applies_to_bn": "সব মালিক ও মালিক সংগঠন।",
+ "consequences_bn": "ধারা ২৮ অনুযায়ী আদালতের আদেশে আচরণ বন্ধ ও প্রভাব দূর করা।",
+ "what_to_do_bn": [
+  "সন্দেহ হলে CGIL/CISL/UIL বা স্বাধীন ইউনিয়নের সাথে কথা বলুন।"
+ ],
+ "examples_bn": [
+  "এক ক্লিনিং কোম্পানির মালিক একটা 'শ্রমিক কমিটি' বানিয়ে নেতাদের বাড়তি টাকা দিত, আর তারা বেতন কমানোর চুক্তিতে সই করত। আসল ইউনিয়ন আদালতে গিয়ে চুক্তি বাতিল করাল।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "sindacati di comodo",
+  "sindacato giallo",
+  "finanziamento",
+  "datore di lavoro"
+ ],
+ "keywords_bn": [
+  "পকেট ইউনিয়ন",
+  "ভুয়া ইউনিয়ন",
+  "মালিকের ইউনিয়ন"
+ ],
+ "related": [
+  "L. 300/1970 art. 14",
+  "L. 300/1970 art. 28"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রকৃত ইউনিয়ন ধারা ২৮ অনুযায়ী আদালতে যায়; আপনি তথ্য দিয়ে সাহায্য করুন।"
+ ],
+ "evidence_witness_bn": "মালিক থেকে ইউনিয়ন নেতাদের টাকা পাওয়ার প্রমাণ, মালিকের 'এই ইউনিয়নে যোগ দাও' মেসেজ, সাক্ষী।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art17",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

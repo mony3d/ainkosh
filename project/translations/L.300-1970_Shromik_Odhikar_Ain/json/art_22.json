@@ -1,0 +1,57 @@
+{
+ "id": "IT-L-300-1970-ART-22",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_22",
+ "article": "22",
+ "title_it": "(Trasferimento dei dirigenti delle rappresentanze sindacali aziendali)",
+ "title_bn": "ইউনিয়ন প্রতিনিধিদের বদলি থেকে সুরক্ষা",
+ "text_it": "(Trasferimento dei dirigenti delle rappresentanze sindacali aziendali)\n Il trasferimento dall'unita' produttiva dei dirigenti delle rappresentanze sindacali aziendali di cui al precedente articolo 19, dei candidati e dei membri di commissione interna puo' essere disposto solo previo nulla osta delle associazioni sindacali di appartenenza.\n Le disposizioni di cui al comma precedente ed ai commi quarto, quinto, sesto e settimo dell'articolo 18 si applicano sino alla fine del terzo mese successivo a quello in cui e' stata eletta la commissione interna per i candidati nelle elezioni della commissione stessa e sino alla fine dell'anno successivo a quello in cui e' cessato l'incarico per tutti gli altri.",
+ "text_bn": "ধারা ১৯-এর প্রতিষ্ঠান-পর্যায়ের ইউনিয়ন প্রতিনিধিত্বের নেতা, প্রার্থী ও অভ্যন্তরীণ কমিশনের সদস্যদের উৎপাদন ইউনিট থেকে বদলি করা যায় শুধু তারা যে ইউনিয়ন সংগঠনের সদস্য তাদের আগাম অনাপত্তি নিয়ে।\nআগের অনুচ্ছেদ এবং ধারা ১৮-এর চতুর্থ, পঞ্চম, ষষ্ঠ ও সপ্তম অনুচ্ছেদের বিধান প্রযোজ্য থাকে অভ্যন্তরীণ কমিশন নির্বাচনের প্রার্থীদের জন্য কমিশন নির্বাচিত হওয়ার মাসের পরের তৃতীয় মাসের শেষ পর্যন্ত, আর অন্য সবার জন্য দায়িত্ব শেষ হওয়ার বছরের পরের বছরের শেষ পর্যন্ত।",
+ "summary_bn": "কোম্পানির ইউনিয়ন নেতাকে ইউনিয়নের অনুমতি ছাড়া অন্য শাখায় বদলি করা যায় না; দায়িত্ব শেষ হওয়ার পরের বছর পর্যন্ত এই সুরক্ষা থাকে।",
+ "explanation_bn": "মালিকরা প্রায়ই ঝামেলা করা ইউনিয়ন নেতাকে দূরের শাখায় পাঠিয়ে দিত, যাতে সহকর্মীদের থেকে আলাদা হয়ে যায়। এই ধারা বলে, RSA নেতাকে বদলি করতে হলে তার ইউনিয়নের লিখিত অনুমতি (nulla osta) লাগবে।\n\nকতদিন: দায়িত্বে থাকা পর্যন্ত, আর দায়িত্ব শেষ হওয়ার পরের বছরের শেষ পর্যন্ত। আর ইউনিয়ন নেতাদের ছাঁটাই হলে আদালত দ্রুত চাকরি ফেরতের আদেশ দিতে পারে (ধারা ১৮-এর শেষ অংশ)।",
+ "problem_bn": "ইউনিয়ন নেতাদের দূরে বদলি করে আন্দোলন দুর্বল করা।",
+ "applies_to_bn": "RSA নেতা, প্রার্থী ও অভ্যন্তরীণ কমিশনের সদস্য।",
+ "consequences_bn": "অনুমতি ছাড়া বদলি বাতিল; ইউনিয়ন বিরোধী আচরণ হিসেবে ধারা ২৮-এর মামলা।",
+ "what_to_do_bn": [
+  "ইউনিয়ন নেতা হলে বদলির চিঠি পেলে সাথে সাথে ইউনিয়নকে জানান; ইউনিয়ন অনুমতি না দিলে বদলি বেআইনি।"
+ ],
+ "examples_bn": [
+  "ভেরোনার কারখানার RSA নেতা জাকির হঠাৎ নাপোলির শাখায় বদলির চিঠি পেলেন। ইউনিয়ন অনুমতি দেয়নি, তাই আদালত বদলি বাতিল করল।"
+ ],
+ "deadlines": [
+  "সুরক্ষা: দায়িত্ব শেষের পরের বছরের শেষ পর্যন্ত; প্রার্থীদের জন্য নির্বাচনের মাসের পর ৩ মাস"
+ ],
+ "keywords_it": [
+  "trasferimento",
+  "dirigenti RSA",
+  "nulla osta sindacale",
+  "tutela dei rappresentanti sindacali"
+ ],
+ "keywords_bn": [
+  "ইউনিয়ন নেতার বদলি",
+  "ইউনিয়নের অনুমতি",
+  "প্রতিনিধির সুরক্ষা"
+ ],
+ "related": [
+  "L. 300/1970 art. 18",
+  "L. 300/1970 art. 19",
+  "L. 300/1970 art. 28"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "বদলির আদেশ না মানায় শাস্তির চিঠি এলে ৫ দিনের মধ্যে জবাবে লিখুন যে ইউনিয়নের অনুমতি নেই (ধারা ২২), ইউনিয়নের চিঠি সংযুক্ত করুন।"
+ ],
+ "bring_case_bn": [
+  "ইউনিয়ন ধারা ২৮-এর মামলা করে; আপনি নিজেও আইনজীবীর মাধ্যমে বদলি বাতিলের মামলা করতে পারেন।"
+ ],
+ "evidence_witness_bn": "RSA-তে নিয়োগের কাগজ (মালিককে জানানো চিঠি), বদলির আদেশ, ইউনিয়নের অনুমতি না থাকার চিঠি।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art22",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

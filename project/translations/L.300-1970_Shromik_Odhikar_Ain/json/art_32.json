@@ -1,0 +1,57 @@
+{
+ "id": "IT-L-300-1970-ART-32",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_32",
+ "article": "32",
+ "title_it": "(Permessi ai lavoratori chiamati a funzioni pubbliche elettive)",
+ "title_bn": "স্থানীয় জনপ্রতিনিধি শ্রমিকদের ছুটি",
+ "text_it": "(Permessi ai lavoratori chiamati a funzioni pubbliche elettive)\n I lavoratori eletti alla carica di consigliere comunale o provinciale che non chiedano di essere collocati in aspettativa sono, a loro richiesta, autorizzati ad assentarsi dal servizio per il tempo strettamente necessario all'espletamento del mandato, senza alcuna decurtazione della retribuzione.\n I lavoratori eletti alla carica di sindaco o di assessore comunale, ovvero di presidente di giunta provinciale o di assessore provinciale, hanno diritto anche a permessi non retribuiti per un minimo di trenta ore mensili. (1) ((6))\n ---------------\n AGGIORNAMENTO (1)\n Il D.L. 2 marzo 1974, n. 30, convertito con modificazioni dalla L. 16 aprile 1974, n. 114, ha disposto (con l'art. 16-ter) che \"I periodi di aspettativa previsti dall'articolo 31 della legge 20 maggio 1970, n. 300, e i permessi spettanti a norma degli articoli 23 e 32 della stessa legge, sono considerati come periodi di effettivo lavoro ai fini dell'applicazione delle norme sugli assegni familiari di cui al testo unico 30 maggio 1955, n. 797, o della corresponsione di altri trattamenti per i familiari a carico comunque denominati\".\n ---------------\n AGGIORNAMENTO (6)\n La L. 27 dicembre 1985, n. 816 ha disposto (con l'art. 28, comma 1) che \"Le disposizioni della presente legge sostituiscono le disposizioni contenute nell'articolo 32 della legge 20 maggio 1970, n. 300, quelle della legge 12 dicembre 1966, n. 1078, della legge 26 aprile 1974, n. 169, e della legge 18 dicembre 1979, n. 632, limitatamente a quanto espressamente disciplinato nella presente legge\".",
+ "text_bn": "যে শ্রমিকরা কমুন বা প্রদেশের কাউন্সিলর নির্বাচিত হয়ে দীর্ঘ ছুটি চান না, তাদের অনুরোধে বেতনের কোনো কাটছাঁট ছাড়া দায়িত্ব পালনের জন্য যতটুকু সময় একান্ত প্রয়োজন ততটুকু কাজ থেকে অনুপস্থিত থাকার অনুমতি দেওয়া হয়।\nযে শ্রমিকরা মেয়র বা কমুনের সদস্য (assessore), অথবা প্রাদেশিক নির্বাহী পরিষদের সভাপতি বা সদস্য নির্বাচিত হন, তারা মাসে অন্তত ত্রিশ ঘণ্টা বেতন ছাড়া ছুটির অধিকারও রাখেন। (১) (৬)\n[হালনাগাদ (১): D.L. 30/1974: এই ছুটি পারিবারিক ভাতার জন্য কাজের সময় হিসেবে গণ্য।]\n[হালনাগাদ (৬): L. 816/1985, ধারা ২৮: ওই আইনের বিধান এই ধারাকে প্রতিস্থাপন করে, যতটুকু ওই আইন স্পষ্টভাবে নিয়ন্ত্রণ করে (এখন বিষয়টি D.Lgs. 267/2000-এর ধারা ৭৯-এ)।]",
+ "summary_bn": "কমুন বা প্রদেশের কাউন্সিলর হলে সভার জন্য বেতনসহ ছুটি; মেয়র বা নির্বাহী সদস্য হলে মাসে অন্তত ৩০ ঘণ্টা বাড়তি বেতন ছাড়া ছুটি।",
+ "explanation_bn": "আপনার শহরের কাউন্সিলে (consiglio comunale) নির্বাচিত হলে কাউন্সিলের সভায় যেতে কাজ থেকে ছুটি পাবেন, বেতন কাটা যাবে না (এখনকার বিস্তারিত নিয়ম স্থানীয় সরকার আইন D.Lgs. 267/2000-এ)। মেয়র বা কমুনের নির্বাহী সদস্য (assessore) হলে আরও মাসে অন্তত ৩০ ঘণ্টা বেতন ছাড়া ছুটি। ইতালির নাগরিক প্রবাসীরা কমুন নির্বাচনে দাঁড়াতে পারেন।",
+ "problem_bn": "স্থানীয় সরকারে সাধারণ শ্রমিকের অংশগ্রহণ সম্ভব করা।",
+ "applies_to_bn": "কমুন বা প্রদেশে নির্বাচিত শ্রমিক।",
+ "consequences_bn": "মালিক ছুটি দিতে বাধ্য।",
+ "what_to_do_bn": [
+  "সভার নোটিশ দেখিয়ে আগে জানিয়ে ছুটি নিন।"
+ ],
+ "examples_bn": [
+  "মোনফালকোনের কমুন কাউন্সিলে নির্বাচিত এক বাংলাদেশি বংশোদ্ভূত শিপইয়ার্ড কর্মী কাউন্সিল সভার দিন বেতনসহ ছুটি নেন।"
+ ],
+ "deadlines": [
+  "মেয়র/assessore: মাসে অন্তত ৩০ ঘণ্টা বেতন ছাড়া ছুটি"
+ ],
+ "keywords_it": [
+  "consigliere comunale",
+  "permessi amministratori locali",
+  "sindaco",
+  "assessore",
+  "30 ore mensili"
+ ],
+ "keywords_bn": [
+  "কাউন্সিলরের ছুটি",
+  "স্থানীয় জনপ্রতিনিধি",
+  "মাসে ৩০ ঘণ্টা"
+ ],
+ "related": [
+  "L. 300/1970 art. 31",
+  "D.Lgs. 267/2000 art. 79"
+ ],
+ "amendments_bn": "L. 816/1985 দ্বারা আংশিক প্রতিস্থাপিত; বর্তমানে D.Lgs. 267/2000 (TUEL) ধারা ৭৯-৮১ প্রযোজ্য।",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "ছুটি না দিলে বা বেতন কাটলে আইনজীবীর মাধ্যমে শ্রম আদালতে মামলা।"
+ ],
+ "evidence_witness_bn": "নির্বাচনের সনদ, সভার নোটিশ ও উপস্থিতির প্রমাণ।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art32",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

@@ -1,0 +1,200 @@
+{
+ "644": {
+  "article": "644",
+  "title_it": "Obblighi e facolta' degli amministratori",
+  "title_bn_old": "প্রশাসকদের বাধ্যবাধকতা ও ক্ষমতা)। পূর্ববর্তী ধারাগুলোতে উল্লিখিত প্রশাসকদের ক্ষেত্রেও অনধিকৃত উত্তরাধিকারসম্পত্তির তত্ত্বাবধায়কদের সম্পর্কিত বিধানসমূহ প্রযোজ্য",
+  "repealed": false,
+  "text_it_vigente": "Agli amministratori indicati dai precedenti articoli sono comuni le regole che si riferiscono ai curatori dell'eredita' giacente.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Obblighi e facolta' degli amministratori). \n \n Agli amministratori indicati dai precedenti articoli sono comuni le regole che si riferiscono ai curatori dell'eredita' giacente."
+ },
+ "645": {
+  "article": "645",
+  "title_it": "Condizione sospensiva potestativa senza termine",
+  "title_bn_old": "সময়সীমাহীন ইচ্ছানির্ভর স্থগিতকারী শর্ত)। উত্তরাধিকারী নিয়োগ বা নির্দিষ্ট উইলদানের সঙ্গে যুক্ত শর্তটি ইচ্ছানির্ভর স্থগিতকারী শর্ত হলে এবং তা পূরণের সময়সীমা নির্দিষ্ট না থাকলে, স্বার্থসংশ্লিষ্ট ব্যক্তিরা বিচারিক কর্তৃপক্ষের কাছে সেই সময়সীমা নির্ধারণের আবেদন করতে পারেন",
+  "repealed": false,
+  "text_it_vigente": "Se la condizione apposta all'istituzione di erede o al legato e' sospensiva potestativa e non e' indicato il termine per l'adempimento, gli interessati possono adire l'autorita' giudiziaria perche' fissi questo termine.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Condizione sospensiva potestativa senza termine). \n \n Se la condizione apposta all'istituzione di erede o al legato e' sospensiva potestativa e non e' indicato il termine per l'adempimento, gli interessati possono adire l'autorita' giudiziaria perche' fissi questo termine."
+ },
+ "646": {
+  "article": "646",
+  "title_it": "Retroattivita' della condizione",
+  "title_bn_old": "শর্তের ভূতাপেক্ষ কার্যকারিতা)। শর্ত পূরণের প্রভাব পূর্ববর্তী সময় থেকে কার্যকর হয়; তবে অবসানমূলক শর্তের ক্ষেত্রে উত্তরাধিকারী বা নির্দিষ্ট উইলপ্রাপক শর্ত পূরণের দিন থেকে প্রাপ্ত ফল ও আয় ব্যতীত অন্য ফল ও আয় ফেরত দিতে বাধ্য নন। ফল ও আয় ফেরত চাওয়ার মামলা করার অধিকার পাঁচ বছরে তামাদি হয়",
+  "repealed": false,
+  "text_it_vigente": "L'adempimento della condizione ha effetto retroattivo; ma l'erede o il legatario, nel caso di condizione risolutiva, non e' tenuto a restituire i frutti se non dal giorno in cui la condizione si e' verificata. L'azione per la restituzione dei frutti si prescrive in cinque anni.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Retroattivita' della condizione). \n \n L'adempimento della condizione ha effetto retroattivo; ma l'erede o il legatario, nel caso di condizione risolutiva, non e' tenuto a restituire i frutti se non dal giorno in cui la condizione si e' verificata. L'azione per la restituzione dei frutti si prescrive in cinque anni."
+ },
+ "647": {
+  "article": "647",
+  "title_it": "Onere",
+  "title_bn_old": "দায়ভার)। উত্তরাধিকারী নিয়োগ এবং নির্দিষ্ট উইলদান উভয়ের সঙ্গেই দায়ভার যুক্ত করা যায়",
+  "repealed": false,
+  "text_it_vigente": "Tanto all'istituzione di erede quanto al legato puo' essere apposto un onere. \n Se il testatore non ha diversamente disposto, l'autorita' giudiziaria, qualora ne ravvisi l'opportunita', puo' imporre all'erede o al legatario gravato dall'onere una cauzione. \n L'onere impossibile o illecito si considera non apposto; rende tuttavia nulla la disposizione, se ne ha costituito il solo motivo determinante.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Onere). \n \n Tanto all'istituzione di erede quanto al legato puo' essere apposto un onere. \n \n Se il testatore non ha diversamente disposto, l'autorita' giudiziaria, qualora ne ravvisi l'opportunita', puo' imporre all'erede o al legatario gravato dall'onere una cauzione. \n \n L'onere impossibile o illecito si considera non apposto; rende tuttavia nulla la disposizione, se ne ha costituito il solo motivo determinante."
+ },
+ "648": {
+  "article": "648",
+  "title_it": "Adempimento dell'onere",
+  "title_bn_old": "দায়ভার পালন)। যেকোনো স্বার্থসংশ্লিষ্ট ব্যক্তি দায়ভার পালনের জন্য আইনগত ব্যবস্থা নিতে পারেন",
+  "repealed": false,
+  "text_it_vigente": "Per l'adempimento dell'onere puo' agire qualsiasi interessato. \n Nel caso d'inadempimento dell'onere, l'autorita' giudiziaria puo' pronunziare la risoluzione della disposizione testamentaria, se la risoluzione e' stata prevista dal testatore, o se l'adempimento dell'onere ha costituito il solo motivo determinante della disposizione.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Adempimento dell'onere). \n \n Per l'adempimento dell'onere puo' agire qualsiasi interessato. \n \n Nel caso d'inadempimento dell'onere, l'autorita' giudiziaria puo' pronunziare la risoluzione della disposizione testamentaria, se la risoluzione e' stata prevista dal testatore, o se l'adempimento dell'onere ha costituito il solo motivo determinante della disposizione."
+ },
+ "649": {
+  "article": "649",
+  "title_it": "Acquisto del legato",
+  "title_bn_old": "নির্দিষ্ট উইলদান অর্জন)। প্রত্যাখ্যান করার অধিকার অক্ষুণ্ণ রেখে, গ্রহণের প্রয়োজন ছাড়াই নির্দিষ্ট উইলদান অর্জিত হয়",
+  "repealed": false,
+  "text_it_vigente": "Il legato si acquista senza bisogno di accettazione, salva la facolta' di rinunziare. \n Quando oggetto del legato e' la proprieta' di una cosa determinata o altro diritto appartenente al testatore, la proprieta' o il diritto si trasmette dal testatore al legatario al momento della morte del testatore. \n Il legatario pero' deve domandare all'onerato il possesso della cosa legata, anche quando ne e' stato espressamente dispensato dal testatore.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Acquisto del legato). \n \n Il legato si acquista senza bisogno di accettazione, salva la facolta' di rinunziare. \n \n Quando oggetto del legato e' la proprieta' di una cosa determinata o altro diritto appartenente al testatore, la proprieta' o il diritto si trasmette dal testatore al legatario al momento della morte del testatore. \n \n Il legatario pero' deve domandare all'onerato il possesso della cosa legata, anche quando ne e' stato espressamente dispensato dal testatore."
+ },
+ "650": {
+  "article": "650",
+  "title_it": "Fissazione di un termine per la rinunzia",
+  "title_bn_old": "প্রত্যাখ্যানের সময়সীমা নির্ধারণ)। যেকোনো স্বার্থসংশ্লিষ্ট ব্যক্তি বিচারিক কর্তৃপক্ষের কাছে এমন সময়সীমা নির্ধারণের আবেদন করতে পারেন, যার মধ্যে উইলপ্রাপক প্রত্যাখ্যানের অধিকার প্রয়োগ করতে চান কি না তা ঘোষণা করবেন। কোনো ঘোষণা ছাড়াই ওই সময়সীমা অতিক্রান্ত হলে উইলপ্রাপক প্রত্যাখ্যানের অধিকার হারাবেন",
+  "repealed": false,
+  "text_it_vigente": "Chiunque ha interesse puo' chiedere che l'autorita' giudiziaria fissi un termine entro il quale il legatario dichiari se intende esercitare la facolta' di rinunziare. Trascorso questo termine senza che abbia fatto alcuna dichiarazione, il legatario perde il diritto di rinunziare.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Fissazione di un termine per la rinunzia). \n \n Chiunque ha interesse puo' chiedere che l'autorita' giudiziaria fissi un termine entro il quale il legatario dichiari se intende esercitare la facolta' di rinunziare. Trascorso questo termine senza che abbia fatto alcuna dichiarazione, il legatario perde il diritto di rinunziare."
+ },
+ "651": {
+  "article": "651",
+  "title_it": "Legato di cosa dell'onerato o di un terzo",
+  "title_bn_old": "দায়বদ্ধ ব্যক্তি বা তৃতীয় ব্যক্তির বস্তু উইলদান)। দায়বদ্ধ ব্যক্তি বা তৃতীয় ব্যক্তির মালিকানাধীন বস্তু উইল করে দেওয়া বাতিল, যদি না উইল বা উইলকারীর অন্য লিখিত ঘোষণা থেকে প্রকাশ পায় যে উইলকারী জানতেন বস্তুটি দায়বদ্ধ ব্যক্তি বা তৃতীয় ব্যক্তির মালিকানাধীন। শেষোক্ত ক্ষেত্রে দায়বদ্ধ ব্যক্তি তৃতীয় ব্যক্তির কাছ থেকে বস্তুর মালিকানা অর্জন করে উইলপ্রাপকের কাছে হস্তান্তর করতে বাধ্য; তবে তিনি উইলপ্রাপককে তার ন্যায্য মূল্যও দিতে পারেন",
+  "repealed": false,
+  "text_it_vigente": "II legato di cosa dell'onerato o di un terzo e' nullo, salvo che dal testamento o da altra dichiarazione scritta dal testatore risulti che questi sapeva che la cosa legata apparteneva all'onerato o al terzo. In quest'ultimo caso l'onerato e' obbligato ad acquistare la proprieta' della cosa dal terzo e a trasferirla al legatario, ma e' in sua facolta' di pagarne al legatario il giusto prezzo. \n Se pero' la cosa legata, pur appartenendo ad altri al tempo del testamento, si trova in proprieta' del testatore al momento della sua morte, il legato e' valido.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato di cosa dell'onerato o di un terzo). \n \n II legato di cosa dell'onerato o di un terzo e' nullo, salvo che dal testamento o da altra dichiarazione scritta dal testatore risulti che questi sapeva che la cosa legata apparteneva all'onerato o al terzo. In quest'ultimo caso l'onerato e' obbligato ad acquistare la proprieta' della cosa dal terzo e a trasferirla al legatario, ma e' in sua facolta' di pagarne al legatario il giusto prezzo. \n \n Se pero' la cosa legata, pur appartenendo ad altri al tempo del testamento, si trova in proprieta' del testatore al momento della sua morte, il legato e' valido."
+ },
+ "652": {
+  "article": "652",
+  "title_it": "Legato di cosa solo in parte del testatore",
+  "title_bn_old": "আংশিকভাবে উইলকারীর মালিকানাধীন বস্তু উইলদান)। উইলকৃত বস্তুর কোনো অংশ বা তার ওপর কোনো অধিকার উইলকারীর হলে উইলদান কেবল সেই অংশ বা অধিকারের ক্ষেত্রে বৈধ, যদি না পূর্ববর্তী ধারার বিধান অনুসারে পুরো বস্তুটি উইল করে দেওয়ার অভিপ্রায় প্রকাশ পায়",
+  "repealed": false,
+  "text_it_vigente": "Se al testatore appartiene una parte della cosa legata o un diritto sulla medesima, il legato e' valido solo relativamente a questa parte o a questo diritto, salvo che risulti la volonta' del testatore di legare la cosa per intero, in conformita' dell'articolo precedente.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato di cosa solo in parte del testatore). \n \n Se al testatore appartiene una parte della cosa legata o un diritto sulla medesima, il legato e' valido solo relativamente a questa parte o a questo diritto, salvo che risulti la volonta' del testatore di legare la cosa per intero, in conformita' dell'articolo precedente."
+ },
+ "653": {
+  "article": "653",
+  "title_it": "Legato di cosa genericamente determinata",
+  "title_bn_old": "শ্রেণিগতভাবে নির্ধারিত বস্তু উইলদান)। কেবল শ্রেণি দ্বারা নির্ধারিত বস্তুর উইলদান বৈধ, এমনকি উইল করার সময় উইলকারীর সম্পত্তিতে ওই শ্রেণির কোনো বস্তু না থাকলেও এবং মৃত্যুর সময়ও কোনোটি না পাওয়া গেলেও",
+  "repealed": false,
+  "text_it_vigente": "E' valido il legato di cosa determinata solo nel genere, anche se nessuna del genere ve n'era nel patrimonio del testatore al tempo del testamento e nessuna se ne trova al tempo della morte.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato di cosa genericamente determinata). \n \n E' valido il legato di cosa determinata solo nel genere, anche se nessuna del genere ve n'era nel patrimonio del testatore al tempo del testamento e nessuna se ne trova al tempo della morte."
+ },
+ "654": {
+  "article": "654",
+  "title_it": "Legato di cosa non esistente nell'asse",
+  "title_bn_old": "উত্তরাধিকারসম্পত্তিতে বিদ্যমান নয় এমন বস্তুর উইলদান)। উইলকারী নিজের কোনো নির্দিষ্ট বস্তু অথবা নিজের সম্পত্তি থেকে গ্রহণ করতে হবে এমন কেবল শ্রেণিগতভাবে নির্ধারিত কোনো বস্তু উইল করে দিয়ে থাকলে, তাঁর মৃত্যুর সময় বস্তুটি তাঁর সম্পত্তিতে না থাকলে সেই উইলদান কার্যকর হয় না",
+  "repealed": false,
+  "text_it_vigente": "Quando il testatore ha lasciato una sua cosa particolare, o una cosa determinata soltanto nel genere da prendersi dal suo patrimonio, il legato non ha effetto se la cosa non si trova nel patrimonio del testatore al tempo della sua morte. \n Se la cosa si trova nel patrimonio del testatore al tempo della sua morte, ma non nella quantita' determinata, il legato ha effetto per la quantita' che vi si trova.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato di cosa non esistente nell'asse). \n \n Quando il testatore ha lasciato una sua cosa particolare, o una cosa determinata soltanto nel genere da prendersi dal suo patrimonio, il legato non ha effetto se la cosa non si trova nel patrimonio del testatore al tempo della sua morte. \n \n Se la cosa si trova nel patrimonio del testatore al tempo della sua morte, ma non nella quantita' determinata, il legato ha effetto per la quantita' che vi si trova."
+ },
+ "655": {
+  "article": "655",
+  "title_it": "Legato di cosa da prendersi da certo luogo",
+  "title_bn_old": "নির্দিষ্ট স্থান থেকে গ্রহণযোগ্য বস্তুর উইলদান)। নির্দিষ্ট স্থান থেকে গ্রহণ করতে হবে এমন বস্তুগুলোর উইলদান কেবল সেগুলো সেখানে থাকলে এবং সেখানে বিদ্যমান অংশের জন্য কার্যকর হয়; তবে উইলকারীর মৃত্যুর সময় বস্তুগুলো সাধারণত যেখানে সংরক্ষিত হতো সেখান থেকে সাময়িকভাবে সরিয়ে নেওয়ার কারণে সম্পূর্ণ বা আংশিকভাবে সেখানে না থাকলে, পুরো উইলদান কার্যকর হয়",
+  "repealed": false,
+  "text_it_vigente": "Il legato di cose da prendersi da certo luogo ha effetto soltanto se le cose vi si trovano, e per la parte che vi si trova; ha tuttavia effetto per l'intero quando, alla morte del testatore, le cose non vi si trovano, in tutto o in parte, perche' erano state rimosse temporaneamente dal luogo in cui di solito erano custodite.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato di cosa da prendersi da certo luogo). \n \n Il legato di cose da prendersi da certo luogo ha effetto soltanto se le cose vi si trovano, e per la parte che vi si trova; ha tuttavia effetto per l'intero quando, alla morte del testatore, le cose non vi si trovano, in tutto o in parte, perche' erano state rimosse temporaneamente dal luogo in cui di solito erano custodite."
+ },
+ "656": {
+  "article": "656",
+  "title_it": "Legato di cosa del legatario",
+  "title_bn_old": "উইলগ্রহীতার নিজস্ব বস্তুর উইলদান)। উইল তৈরির সময় যে বস্তুটি ইতিমধ্যেই উইলগ্রহীতার মালিকানাধীন ছিল, উত্তরাধিকার উন্মুক্ত হওয়ার সময়ও তা তাঁর মালিকানায় থাকলে সেই উইলদান বাতিল",
+  "repealed": false,
+  "text_it_vigente": "Il legato di cosa che al tempo in cui fu fatto il testamento era gia' di proprieta' del legatario e' nullo, se la cosa si trova in proprieta' di lui anche al tempo dell'apertura della successione. \n Se al tempo dell'apertura della successione la cosa si trova in proprieta' del testatore, il legato e' valido, ed e' altresi' valido se in questo tempo la cosa si trova in proprieta' dell'onerato o di un terzo, e dal testamento risulta che essa fu legata in previsione di tale avvenimento.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato di cosa del legatario). \n \n Il legato di cosa che al tempo in cui fu fatto il testamento era gia' di proprieta' del legatario e' nullo, se la cosa si trova in proprieta' di lui anche al tempo dell'apertura della successione. \n \n Se al tempo dell'apertura della successione la cosa si trova in proprieta' del testatore, il legato e' valido, ed e' altresi' valido se in questo tempo la cosa si trova in proprieta' dell'onerato o di un terzo, e dal testamento risulta che essa fu legata in previsione di tale avvenimento."
+ },
+ "657": {
+  "article": "657",
+  "title_it": "Legato di cosa acquistata dal legatario",
+  "title_bn_old": "উইলগ্রহীতার অর্জিত বস্তুর উইলদান)। উইল তৈরির পরে উইলগ্রহীতা তাঁকে উইলদান করা বস্তুটি উইলকারীর কাছ থেকে বিনিময়মূল্যের ভিত্তিতে অথবা বিনামূল্যে অর্জন করলে, ধারা ৬৮৬ অনুযায়ী উইলদান কার্যকর হয় না",
+  "repealed": false,
+  "text_it_vigente": "Se il legatario, dopo la confezione del testamento, ha acquistato dal testatore, a titolo oneroso o a titolo gratuito, la cosa a lui legata, il legato e' senza effetto in conformita' dell'art. 686. \n Se dopo la confezione del testamento la cosa legata e' stata dal legatario acquistata, a titolo gratuito, dall'onerato o da un terzo, il legato e' senza effetto; se l'acquisto ha avuto luogo a titolo oneroso, il legatario ha diritto al rimborso del prezzo, qualora ricorrano le circostanze indicate dall'art. 651.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato di cosa acquistata dal legatario). \n \n Se il legatario, dopo la confezione del testamento, ha acquistato dal testatore, a titolo oneroso o a titolo gratuito, la cosa a lui legata, il legato e' senza effetto in conformita' dell'art. 686. \n \n Se dopo la confezione del testamento la cosa legata e' stata dal legatario acquistata, a titolo gratuito, dall'onerato o da un terzo, il legato e' senza effetto; se l'acquisto ha avuto luogo a titolo oneroso, il legatario ha diritto al rimborso del prezzo, qualora ricorrano le circostanze indicate dall'art. 651."
+ },
+ "658": {
+  "article": "658",
+  "title_it": "Legato di credito o di liberazione da debito",
+  "title_bn_old": "পাওনা বা ঋণমুক্তির উইলদান)। কোনো পাওনা বা ঋণ থেকে মুক্তির উইলদান উইলকারীর মৃত্যুর সময় ওই পাওনা বা ঋণের যে অংশ বিদ্যমান থাকে, কেবল সেই অংশের জন্য কার্যকর হয়",
+  "repealed": false,
+  "text_it_vigente": "Il legato di un credito o di liberazione da un debito ha effetto per la sola parte del credito o del debito che sussiste al tempo della morte del testatore. \n L'erede e' soltanto tenuto a consegnare al legatario i titoli del credito legato che si trovavano presso il testatore.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato di credito o di liberazione da debito). \n \n Il legato di un credito o di liberazione da un debito ha effetto per la sola parte del credito o del debito che sussiste al tempo della morte del testatore. \n \n L'erede e' soltanto tenuto a consegnare al legatario i titoli del credito legato che si trovavano presso il testatore."
+ },
+ "659": {
+  "article": "659",
+  "title_it": "Legato a favore del creditore",
+  "title_bn_old": "পাওনাদারের অনুকূলে উইলদান)। উইলকারী ঋণের উল্লেখ না করে নিজের পাওনাদারের অনুকূলে কোনো উইলদান করলে, তা উইলগ্রহীতার পাওনা পরিশোধের উদ্দেশ্যে করা হয়েছে বলে ধরে নেওয়া হয় না",
+  "repealed": false,
+  "text_it_vigente": "Se il testatore, senza fare menzione del debito, fa un legato al suo creditore, il legato non si presume fatto per soddisfare il legatario del suo credito.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato a favore del creditore). \n \n Se il testatore, senza fare menzione del debito, fa un legato al suo creditore, il legato non si presume fatto per soddisfare il legatario del suo credito."
+ },
+ "660": {
+  "article": "660",
+  "title_it": "Legato di alimenti",
+  "title_bn_old": "ভরণপোষণের উইলদান)। যার অনুকূলেই ভরণপোষণের উইলদান করা হোক না কেন, উইলকারী ভিন্ন ব্যবস্থা না করলে তাতে ধারা ৪৩৮-এ নির্দেশিত সরবরাহসমূহ অন্তর্ভুক্ত থাকে",
+  "repealed": false,
+  "text_it_vigente": "Il legato di alimenti, a favore di chiunque sia fatto, comprende le somministrazioni indicate dall'art. 438, salvo che il testatore abbia altrimenti disposto.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato di alimenti). \n \n Il legato di alimenti, a favore di chiunque sia fatto, comprende le somministrazioni indicate dall'art. 438, salvo che il testatore abbia altrimenti disposto."
+ },
+ "661": {
+  "article": "661",
+  "title_it": "Prelegato",
+  "title_bn_old": "সহ-উত্তরাধিকারীর অনুকূলে বিশেষ উইলদান)। সহ-উত্তরাধিকারীদের একজনের অনুকূলে এবং সমগ্র উত্তরাধিকারসম্পত্তির ওপর দায় আরোপ করে করা উইলদানকে তার সম্পূর্ণ পরিমাণের জন্য উইলদান হিসেবে গণ্য করা হয়",
+  "repealed": false,
+  "text_it_vigente": "Il legato a favore di uno dei coeredi e a carico di tutta l'eredita' si considera come legato per l'intero ammontare.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Prelegato). \n \n Il legato a favore di uno dei coeredi e a carico di tutta l'eredita' si considera come legato per l'intero ammontare."
+ },
+ "662": {
+  "article": "662",
+  "title_it": "Onere della prestazione del legato",
+  "title_bn_old": "উইলদান পূরণের দায়)। উইলকারী উইলদান পূরণের দায় উত্তরাধিকারীদের ওপর অথবা এক বা একাধিক উইলগ্রহীতার ওপর আরোপ করতে পারেন। উইলকারী কোনো ব্যবস্থা না করলে উত্তরাধিকারীরাই তা পূরণ করতে বাধ্য",
+  "repealed": false,
+  "text_it_vigente": "Il testatore puo' porre la prestazione del legato a carico degli eredi ovvero a carico di uno o piu' legatari. Quando il testatore non ha disposto, alla prestazione sono tenuti gli eredi. \n Su ciascuno dei diversi onerati il legato grava in proporzione della rispettiva quota ereditaria o del legato, se il testatore non ha diversamente disposto.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Onere della prestazione del legato). \n \n Il testatore puo' porre la prestazione del legato a carico degli eredi ovvero a carico di uno o piu' legatari. Quando il testatore non ha disposto, alla prestazione sono tenuti gli eredi. \n \n Su ciascuno dei diversi onerati il legato grava in proporzione della rispettiva quota ereditaria o del legato, se il testatore non ha diversamente disposto."
+ },
+ "663": {
+  "article": "663",
+  "title_it": "Legato imposto a un solo erede",
+  "title_bn_old": "একজন মাত্র উত্তরাধিকারীর ওপর আরোপিত উইলদান)। উইলদান পূরণের বাধ্যবাধকতা বিশেষভাবে উত্তরাধিকারীদের একজনের ওপর আরোপিত হলে কেবল তিনিই তা পূরণ করতে বাধ্য",
+  "repealed": false,
+  "text_it_vigente": "Se l'obbligo di adempiere il legato e' stato particolarmente imposto a uno degli eredi, questi solo e' tenuto a soddisfarlo. \n Se e' stata legata una cosa propria di un coerede, i coeredi sono tenuti a compensarlo del valore di essa con danaro o con beni ereditari, in proporzione della loro quota ereditaria, quando non consta una contraria volonta' del testatore.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Legato imposto a un solo erede). \n \n Se l'obbligo di adempiere il legato e' stato particolarmente imposto a uno degli eredi, questi solo e' tenuto a soddisfarlo. \n \n Se e' stata legata una cosa propria di un coerede, i coeredi sono tenuti a compensarlo del valore di essa con danaro o con beni ereditari, in proporzione della loro quota ereditaria, quando non consta una contraria volonta' del testatore."
+ },
+ "664": {
+  "article": "664",
+  "title_it": "Adempimento del legato di genere",
+  "title_bn_old": "শ্রেণি দ্বারা নির্ধারিত উইলগত দানের বাস্তবায়ন",
+  "repealed": false,
+  "text_it_vigente": "Nel legato di cosa determinata soltanto nel genere, la scelta, quando dal testatore non e' affidata al legatario o a un terzo, spetta all'onerato. Questi e' obbligato a dare cose di qualita' non inferiore alla media; ma se nel patrimonio ereditario vi e' una sola delle cose appartenenti al genere indicato, l'onerato non ha facolta' ne' puo' essere obbligato a prestarne un'altra, salvo espressa disposizione contraria del testatore. \n Se la scelta e' lasciata dal testatore al legatario o a un terzo, questi devono scegliere una cosa di media qualita'; ma se cose del genere indicato si trovano nell'eredita', il legatario puo' scegliere la migliore. \n Se il terzo non puo' o non vuole fare la scelta, questa e' fatta a norma del terzo comma dell'art. 631.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Adempimento del legato di genere). \n \n Nel legato di cosa determinata soltanto nel genere, la scelta, quando dal testatore non e' affidata al legatario o a un terzo, spetta all'onerato. Questi e' obbligato a dare cose di qualita' non inferiore alla media; ma se nel patrimonio ereditario vi e' una sola delle cose appartenenti al genere indicato, l'onerato non ha facolta' ne' puo' essere obbligato a prestarne un'altra, salvo espressa disposizione contraria del testatore. \n \n Se la scelta e' lasciata dal testatore al legatario o a un terzo, questi devono scegliere una cosa di media qualita'; ma se cose del genere indicato si trovano nell'eredita', il legatario puo' scegliere la migliore. \n \n Se il terzo non puo' o non vuole fare la scelta, questa e' fatta a norma del terzo comma dell'art. 631."
+ },
+ "665": {
+  "article": "665",
+  "title_it": "Scelta nel legato alternativo",
+  "title_bn_old": "বিকল্প উইলগত দানে নির্বাচন",
+  "repealed": false,
+  "text_it_vigente": "Nel legato alternativo la scelta spetta all'onerato, a meno che il testatore l'abbia lasciata al legatario o a un terzo.",
+  "changed_since_1942": true,
+  "text_it_1942": " \n (Scelta nel legato alternativo). \n \n Nel legato alternativo la scelta spetta all'onerato, a meno che il testatore l'abbia lasciata al legatario o a un terzo."
+ }
+}

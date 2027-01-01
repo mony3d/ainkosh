@@ -1,0 +1,59 @@
+{
+ "id": "IT-DLGS-285-1992-ART-4",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1992-04-30;285",
+ "law_short": "D.Lgs. 285/1992",
+ "law_name_it": "Nuovo codice della strada",
+ "law_name_bn": "সড়ক পরিবহন আইন (নতুন সড়ক বিধি, কোদিচে দেল্লা স্ত্রাদা)",
+ "eId": "art_4",
+ "article": "4",
+ "title_it": "Delimitazione del centro abitato",
+ "title_bn": "জনবসতির সীমা নির্ধারণ",
+ "text_it": "Delimitazione del centro abitato\n 1.\n Ai fini dell'attuazione della disciplina della circolazione stradale, il comune, entro centottanta giorni dalla data di entrata in vigore del presente codice, provvede con deliberazione della giunta alla delimitazione del centro abitato. \n 2.\n La deliberazione di delimitazione del centro abitato come definito dall'art. 3 e' pubblicata all'albo pretorio per trenta giorni consecutivi; ad essa viene allegata idonea cartografia nella quale sono evidenziati i confini sulle strade di accesso.",
+ "text_bn": "১. সড়ক চলাচলের নিয়ম বাস্তবায়নের জন্য কমুন এই বিধি কার্যকর হওয়ার একশো আশি দিনের মধ্যে নির্বাহী পরিষদের (giunta) সিদ্ধান্ত দিয়ে জনবসতির সীমা নির্ধারণ করে।\n২. ধারা ৩-এর সংজ্ঞা অনুযায়ী জনবসতির সীমা নির্ধারণের সিদ্ধান্ত টানা ত্রিশ দিন কমুনের নোটিশ বোর্ডে (albo pretorio) প্রকাশ করা হয়; সাথে উপযুক্ত মানচিত্র সংযুক্ত থাকে, যেখানে প্রবেশপথের রাস্তায় সীমানা দেখানো থাকে।",
+ "summary_bn": "কমুন নিজেই ঠিক করে শহর/গ্রামের সীমা কোথায় শুরু ও শেষ, আর তা মানচিত্রসহ প্রকাশ করে; সেখানে নামফলক বসে।",
+ "explanation_bn": "এটা কী: কোথা থেকে 'শহর' শুরু, সেটা কমুনের সিদ্ধান্তে ঠিক হয়। সেই জায়গায় শহরের নাম লেখা সাদা ফলক বসে (শুরু), আর লাল দাগ কাটা ফলক (শেষ)।\n\nকেন জরুরি: শহরের ভেতরে গতিসীমা ৫০ কিমি/ঘণ্টা (ধারা ১৪২), বাইরে বেশি। স্পিড ক্যামেরার জরিমানা অনেক সময় নির্ভর করে জায়গাটা শহরের ভেতরে না বাইরে তার ওপর।\n\nজরিমানায় কাজে লাগে: যদি দেখেন ক্যামেরা বলছে 'শহরের ভেতরে ৫০ সীমা', অথচ সেখানে শহর শুরুর ফলক ছিল না বা কমুনের সিদ্ধান্তে জায়গাটা শহরের বাইরে, তাহলে জরিমানা চ্যালেঞ্জ করা যায়। কমুনের সিদ্ধান্ত ও মানচিত্র চাইতে পারেন।",
+ "problem_bn": "শহরের সীমা নিয়ে অস্পষ্টতা দূর করা, কারণ গতিসীমা ও অনেক নিয়ম এর ওপর নির্ভর করে।",
+ "applies_to_bn": "কমুন (সীমা নির্ধারণের দায়িত্ব); চালকরা (সীমা অনুযায়ী নিয়ম মানা)।",
+ "consequences_bn": "এই ধারায় জরিমানা নেই; ভুল সীমা থাকলে তার ভিত্তিতে দেওয়া জরিমানা চ্যালেঞ্জযোগ্য।",
+ "what_to_do_bn": [
+  "শহরে ঢোকার নামফলক দেখলেই গতি কমান।",
+  "গতির জরিমানায় সন্দেহ হলে কমুনের কাছে জনবসতির সীমা নির্ধারণের সিদ্ধান্ত (delibera di delimitazione del centro abitato) ও মানচিত্র চান।"
+ ],
+ "examples_bn": [
+  "আরিফ শহরের বাইরের একটা রাস্তায় ৬৫ কিমি/ঘণ্টায় চলছিলেন, ক্যামেরা '৫০ সীমা' ধরে জরিমানা দিল। তিনি কমুনের সিদ্ধান্ত দেখে প্রমাণ করলেন জায়গাটা শহরের সীমার বাইরে, আর কোনো ৫০-এর চিহ্নও ছিল না। জরিমানা বাতিল হলো।"
+ ],
+ "deadlines": [
+  "কমুনের সিদ্ধান্ত: বিধি কার্যকরের ১৮০ দিনের মধ্যে (ঐতিহাসিক)",
+  "নোটিশ বোর্ডে প্রকাশ: টানা ৩০ দিন"
+ ],
+ "keywords_it": [
+  "delimitazione del centro abitato",
+  "delibera della giunta",
+  "albo pretorio",
+  "cartello inizio centro abitato"
+ ],
+ "keywords_bn": [
+  "জনবসতির সীমা",
+  "শহরের সীমা",
+  "নামফলক",
+  "কমুনের সিদ্ধান্ত"
+ ],
+ "related": [
+  "D.Lgs. 285/1992 art. 3",
+  "D.Lgs. 285/1992 art. 142"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "গতি বা অন্য জরিমানা 'শহরের ভেতরে' ধরে দেওয়া হলে, আর আপনি মনে করেন জায়গাটা বাইরে, তাহলে কমুনের সীমা নির্ধারণের কাগজ চান এবং জরিমানার বিরুদ্ধে ৩০ দিনের মধ্যে শান্তি-বিচারকের কাছে বা ৬০ দিনের মধ্যে প্রিফেক্টের কাছে আপত্তি করুন (ধারা ২০৪-bis, ২০৩)।"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "কমুনের সীমা নির্ধারণের সিদ্ধান্ত ও মানচিত্র (সরকারি কাগজ, সবচেয়ে শক্ত প্রমাণ), জায়গার ছবি যেখানে নামফলক নেই, গুগল স্ট্রিট ভিউয়ের স্ক্রিনশট।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art4",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

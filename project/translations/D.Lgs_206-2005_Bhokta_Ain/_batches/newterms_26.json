@@ -1,0 +1,92 @@
+[
+ {
+  "it": "messa a disposizione sul mercato",
+  "bn": "বাজারে সরবরাহ",
+  "note": "immissione sul mercato=বাজারে ছাড়া থেকে আলাদা"
+ },
+ {
+  "it": "messa in servizio",
+  "bn": "চালু করা (প্রথম ব্যবহার)",
+  "note": "newterms_28-এর সাথে মিল"
+ },
+ {
+  "it": "fabbricante",
+  "bn": "প্রস্তুতকারক",
+  "note": "produttore=উৎপাদক থেকে আলাদা রাখা হয়েছে; out28 (127-ter)-এর সাথে মিল"
+ },
+ {
+  "it": "importatore",
+  "bn": "আমদানিকারক",
+  "note": ""
+ },
+ {
+  "it": "fornitore di servizi di logistica",
+  "bn": "লজিস্টিক সেবাদাতা",
+  "note": ""
+ },
+ {
+  "it": "file per la fabbricazione digitale",
+  "bn": "ডিজিটাল উৎপাদন-ফাইল",
+  "note": "যেমন 3D প্রিন্টের ফাইল"
+ },
+ {
+  "it": "servizio correlato",
+  "bn": "সংশ্লিষ্ট সেবা",
+  "note": ""
+ },
+ {
+  "it": "componente",
+  "bn": "উপাংশ (কম্পোনেন্ট)",
+  "note": ""
+ },
+ {
+  "it": "controllo del fabbricante",
+  "bn": "প্রস্তুতকারকের নিয়ন্ত্রণ",
+  "note": ""
+ },
+ {
+  "it": "materie prime",
+  "bn": "কাঁচামাল",
+  "note": ""
+ },
+ {
+  "it": "piattaforma online",
+  "bn": "অনলাইন প্ল্যাটফর্ম",
+  "note": ""
+ },
+ {
+  "it": "fornitore di mercato online",
+  "bn": "অনলাইন মার্কেটপ্লেস সরবরাহকারী",
+  "note": ""
+ },
+ {
+  "it": "segreto commerciale",
+  "bn": "বাণিজ্যিক গোপন তথ্য",
+  "note": ""
+ },
+ {
+  "it": "autorità di controllo",
+  "bn": "নিয়ন্ত্রণ কর্তৃপক্ষ",
+  "note": "autorità di vigilanza del mercato=বাজার তদারকি কর্তৃপক্ষ থেকে আলাদা"
+ },
+ {
+  "it": "camera di commercio, industria, artigianato e agricoltura",
+  "bn": "বাণিজ্য, শিল্প, কারুশিল্প ও কৃষি চেম্বার (Camera di commercio)",
+  "note": ""
+ },
+ {
+  "it": "direttiva (UE)",
+  "bn": "নির্দেশিকা",
+  "note": "regolamento=প্রবিধান (glossary) থেকে আলাদা"
+ },
+ {
+  "it": "persona fisica",
+  "bn": "স্বাভাবিক ব্যক্তি (মানুষ)",
+  "note": ""
+ },
+ {
+  "it": "convenuto / attore",
+  "bn": "বিবাদী / বাদী",
+  "note": ""
+ }
+]

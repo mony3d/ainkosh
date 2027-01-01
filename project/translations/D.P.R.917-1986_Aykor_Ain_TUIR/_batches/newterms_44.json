@@ -1,0 +1,77 @@
+[
+ {
+  "it": "riserve tecniche obbligatorie",
+  "bn": "বাধ্যতামূলক কারিগরি সংরক্ষিত তহবিল (রিজার্ভ)",
+  "note": "art. 111"
+ },
+ {
+  "it": "ramo vita / ramo danni",
+  "bn": "জীবনবীমা শাখা / ক্ষতিবীমা শাখা",
+  "note": "art. 111"
+ },
+ {
+  "it": "riserva sinistri",
+  "bn": "দাবি-নিষ্পত্তির সংরক্ষিত তহবিল (রিজার্ভ)",
+  "note": "art. 111 c. 3"
+ },
+ {
+  "it": "provvigioni",
+  "bn": "কমিশন (প্রভিজিওনি)",
+  "note": "art. 111 c. 4"
+ },
+ {
+  "it": "caricamenti dei premi",
+  "bn": "প্রিমিয়ামের লোডিং (খরচ-অংশ)",
+  "note": "art. 111 c. 4"
+ },
+ {
+  "it": "assicurati",
+  "bn": "বীমাগ্রাহক",
+  "note": "art. 111 c. 2"
+ },
+ {
+  "it": "strumenti finanziari derivati",
+  "bn": "ডেরিভেটিভ আর্থিক উপকরণ",
+  "note": "art. 112"
+ },
+ {
+  "it": "finalità di copertura",
+  "bn": "ঝুঁকি-আচ্ছাদনের (হেজিং) উদ্দেশ্য",
+  "note": "art. 112 c. 4-6"
+ },
+ {
+  "it": "contratti uniformi a termine",
+  "bn": "মানসম্মত ফিউচার (আগাম) চুক্তি",
+  "note": "art. 112 c. 3 a)"
+ },
+ {
+  "it": "micro-imprese (art. 2435-ter c.c.)",
+  "bn": "ক্ষুদ্র প্রতিষ্ঠান",
+  "note": "art. 112 c. 3-bis"
+ },
+ {
+  "it": "intermediari finanziari",
+  "bn": "আর্থিক মধ্যস্থতাকারী",
+  "note": "art. 113"
+ },
+ {
+  "it": "Banca d'Italia",
+  "bn": "ব্যাংক অব ইতালি (বাংকা দিতালিয়া)",
+  "note": "art. 113, 114"
+ },
+ {
+  "it": "Sistema europeo di banche centrali (SEBC)",
+  "bn": "ইউরোপীয় কেন্দ্রীয় ব্যাংক ব্যবস্থা (SEBC)",
+  "note": "art. 114"
+ },
+ {
+  "it": "Comitato interministeriale per il credito e il risparmio (CICR)",
+  "bn": "ঋণ ও সঞ্চয় বিষয়ক আন্তঃমন্ত্রণালয় কমিটি (CICR)",
+  "note": "art. 114"
+ },
+ {
+  "it": "piano di risanamento",
+  "bn": "পুনরুদ্ধার পরিকল্পনা",
+  "note": "art. 113 c. 2 b)"
+ }
+]

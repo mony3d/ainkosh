@@ -1,0 +1,57 @@
+{
+ "id": "IT-L-300-1970-ART-16",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_16",
+ "article": "16",
+ "title_it": "(Trattamenti economici collettivi discriminatori)",
+ "title_bn": "বৈষম্যমূলক বাড়তি আর্থিক সুবিধা",
+ "text_it": "(Trattamenti economici collettivi discriminatori)\n E' vietata la concessione di trattamenti economici di maggior favore aventi carattere discriminatorio a mente dell'articolo 15.\n Il pretore, su domanda dei lavoratori nei cui confronti e' stata attuata la discriminazione di cui al comma precedente o delle associazioni sindacali alle quali questi hanno dato mandato, accertati i fatti, condanna il datore di lavoro al pagamento, a favore del fondo adeguamento pensioni, di una somma pari all'importo dei trattamenti economici di maggior favore illegittimamente corrisposti nel periodo massimo di un anno.",
+ "text_bn": "ধারা ১৫ অনুযায়ী বৈষম্যমূলক প্রকৃতির বাড়তি আর্থিক সুবিধা দেওয়া নিষিদ্ধ।\nযেসব শ্রমিকের বিরুদ্ধে আগের অনুচ্ছেদের বৈষম্য করা হয়েছে তাদের আবেদনে, বা তারা যে ইউনিয়নকে দায়িত্ব দিয়েছে তাদের আবেদনে, প্রেতোরে (বিচারক) ঘটনা যাচাই করে মালিককে নির্দেশ দেন পেনশন সমন্বয় তহবিলে এমন পরিমাণ টাকা দিতে যা সর্বোচ্চ এক বছর সময়ে অবৈধভাবে দেওয়া বাড়তি সুবিধার সমান।",
+ "summary_bn": "ইউনিয়ন না করার পুরস্কার বা নির্দিষ্ট দলকে বাড়তি বোনাস দিয়ে বৈষম্য করা নিষেধ; করলে মালিককে সেই টাকার সমান জরিমানা পেনশন তহবিলে দিতে হয়।",
+ "explanation_bn": "বৈষম্য শুধু শাস্তি দিয়ে না, পুরস্কার দিয়েও হয়। যেমন মালিক বলল, 'যারা ইউনিয়ন ছাড়বে তারা মাসে ১০০ ইউরো বোনাস পাবে', বা 'ইতালীয় কর্মীরা বাড়তি ভাতা পাবে, বিদেশিরা না'। এটা নিষিদ্ধ।\n\nশ্রমিক বা ইউনিয়ন আদালতে গেলে বিচারক (আজকের দিনে শ্রম আদালতের বিচারক, আগে বলা হতো pretore) মালিককে এক বছর পর্যন্ত দেওয়া ওই বাড়তি সুবিধার সমান টাকা শাস্তি হিসেবে INPS-এর পেনশন তহবিলে জমা দিতে বলবেন।\n\nখেয়াল: এই টাকা বৈষম্যের শিকার শ্রমিক পায় না, তহবিলে যায়। তবে শ্রমিক আলাদাভাবে সমান সুবিধা বা ক্ষতিপূরণও দাবি করতে পারে (বৈষম্যবিরোধী আইনে)।",
+ "problem_bn": "টাকার লোভ দেখিয়ে শ্রমিকদের ভাগ করা ও ইউনিয়ন দুর্বল করা।",
+ "applies_to_bn": "সব মালিক।",
+ "consequences_bn": "মালিককে সর্বোচ্চ ১ বছরের বৈষম্যমূলক বাড়তি সুবিধার সমান টাকা পেনশন তহবিলে দিতে হয়।",
+ "what_to_do_bn": [
+  "কোনো দলকে বেছে বোনাস দেওয়া হলে বেতনের স্লিপ তুলনা করে প্রমাণ রাখুন।",
+  "ইউনিয়নকে দায়িত্ব দিয়ে আদালতে আবেদন করান।"
+ ],
+ "examples_bn": [
+  "এক কোম্পানি ঘোষণা দিল, যারা ধর্মঘটে যায়নি তারা ২০০ ইউরো 'বিশ্বস্ততার বোনাস' পাবে। ইউনিয়ন মামলা করলে আদালত এক বছরের মোট বোনাসের সমান টাকা পেনশন তহবিলে দিতে বলল।"
+ ],
+ "deadlines": [
+  "শাস্তির হিসাব: সর্বোচ্চ ১ বছরের বাড়তি সুবিধা"
+ ],
+ "keywords_it": [
+  "trattamenti economici discriminatori",
+  "superminimo discriminatorio",
+  "fondo adeguamento pensioni",
+  "pretore"
+ ],
+ "keywords_bn": [
+  "বৈষম্যমূলক বোনাস",
+  "বাড়তি সুবিধা",
+  "পেনশন তহবিল"
+ ],
+ "related": [
+  "L. 300/1970 art. 15",
+  "L. 300/1970 art. 39"
+ ],
+ "amendments_bn": "প্রযোজ্য নয় (১৯৯৯ সালে 'pretore' পদ বিলুপ্ত হয়ে কাজ গেছে ত্রিবুনালের শ্রম বিচারকের কাছে, D.Lgs. 51/1998)",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "ইউনিয়নকে দায়িত্ব দিয়ে বা নিজে শ্রম আদালতে আবেদন।"
+ ],
+ "evidence_witness_bn": "বেতনের স্লিপ তুলনা (কে বোনাস পেয়েছে, কে পায়নি), বোনাস ঘোষণার নোটিশ বা মেসেজ।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art16",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

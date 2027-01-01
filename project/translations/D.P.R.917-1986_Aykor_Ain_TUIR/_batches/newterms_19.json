@@ -1,0 +1,42 @@
+[
+ {
+  "it": "imposta sostitutiva (redditi di capitale di fonte estera)",
+  "bn": "বিদেশি মূলধনের আয়ের বিকল্প স্থির কর",
+  "note": "বিদ্যমান 'বিকল্প স্থির কর' শব্দের প্রয়োগ"
+ },
+ {
+  "it": "ritenuta a titolo d'imposta",
+  "bn": "চূড়ান্ত উৎসে কর কর্তন (রিতেনুতা আ তিতোলো দি ইম্পোস্তা)",
+  "note": "এর পর আর কর দিতে হয় না; ritenuta d'acconto থেকে আলাদা"
+ },
+ {
+  "it": "quadro RM / quadro RW",
+  "bn": "RM অংশ / RW অংশ (রিটার্নের)",
+  "note": "RM: পৃথক বা স্থির করের আয়; RW: বিদেশি সম্পদ"
+ },
+ {
+  "it": "accordi di cooperazione amministrativa",
+  "bn": "প্রশাসনিক সহযোগিতা চুক্তি",
+  "note": "কর-তথ্য বিনিময়ের চুক্তি"
+ },
+ {
+  "it": "revoca (dell'opzione)",
+  "bn": "বিকল্প প্রত্যাহার",
+  "note": ""
+ },
+ {
+  "it": "provvedimento del direttore dell'Agenzia delle entrate",
+  "bn": "রাজস্ব সংস্থার পরিচালকের আদেশ (প্রভেদিমেন্তো)",
+  "note": ""
+ },
+ {
+  "it": "visura catastale",
+  "bn": "কাতাস্তো সনদ (ভিজুরা কাতাস্তালে)",
+  "note": ""
+ },
+ {
+  "it": "reddito complessivo netto",
+  "bn": "নিট মোট আয়",
+  "note": ""
+ }
+]

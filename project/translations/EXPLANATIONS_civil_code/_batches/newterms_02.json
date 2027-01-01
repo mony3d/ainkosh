@@ -1,0 +1,37 @@
+[
+ {
+  "it": "bigamia",
+  "bn": "দ্বিবিবাহ",
+  "note": "Codice penale art. 556"
+ },
+ {
+  "it": "unione civile",
+  "bn": "সিভিল ইউনিয়ন (সমলিঙ্গ যুগলের)",
+  "note": "L. 76/2016"
+ },
+ {
+  "it": "libertà di stato",
+  "bn": "অবিবাহিত অবস্থা (আগের বিয়ে না থাকা)",
+  "note": ""
+ },
+ {
+  "it": "simulazione del matrimonio",
+  "bn": "লোক দেখানো বিয়ে (সিমুলাৎসিওনে)",
+  "note": "art. 123"
+ },
+ {
+  "it": "separazione temporanea",
+  "bn": "অস্থায়ী আলাদা বসবাস",
+  "note": "art. 126"
+ },
+ {
+  "it": "d'ufficio",
+  "bn": "আদালত নিজে থেকেই",
+  "note": ""
+ },
+ {
+  "it": "interdetto",
+  "bn": "সম্পূর্ণ অক্ষম ঘোষিত",
+  "note": "from interdizione"
+ }
+]

@@ -1,0 +1,173 @@
+{
+ "code": "CPMP",
+ "records": [
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "8",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/7",
+   "title_it": "Cessazione dell'appartenenza alle forze armate dello Stato",
+   "text_it_current": "Agli effetti della legge penale militare, cessano di appartenere alle forze armate dello Stato:\n1° gli ufficiali, dal giorno successivo alla notificazione del provvedimento, che stabilisce la cessazione definitiva degli obblighi di servizio militare;\n2° gli altri militari, dal momento della consegna a essi del foglio di congedo assoluto.((24))\n---------------\nAGGIORNAMENTO 824)\nLa Corte Costituzionale con sentenza 12 - 20 dicembre 1989 n. 556 (in G.U. 1a s.s. 27/12/1989 n. 52) ha dichiarato \"l'illegittimita' costituzionale dell'art. 8, n. 2, del codice penale militare di pace, nella parte in cui prevede che, agli effetti della legge penale militare, i sottufficiali ed i militari di truppa cessano di appartenere alle Forze Armate dello Stato dal momento della consegna a essi del foglio di congedo assoluto, anziche' dal momento del loro effettivo congedamento\".",
+   "text_it_original": "Art. 8. \n \n (Cessazione dell'appartenenza alle forze armate dello Stato). \n \n Agli effetti della legge penale militare, cessano di appartenere alle forze armate dello Stato: \n \n 1° gli ufficiali, dal giorno successivo alla notificazione del provvedimento, che stabilisce la cessazione definitiva degli obblighi di servizio militare; \n \n 2° gli altri militari, dal momento della consegna a essi del foglio di congedo assoluto.",
+   "text_bn": "ধারা ৮। রাষ্ট্রের সশস্ত্র বাহিনীর সদস্যপদের অবসান\n\nসামরিক দণ্ডবিধির উদ্দেশ্যে রাষ্ট্রের সশস্ত্র বাহিনীর সদস্যপদ নিম্নরূপে শেষ হবে।\n\n১) অফিসারদের ক্ষেত্রে সামরিক সেবার বাধ্যবাধকতা চূড়ান্তভাবে শেষ করার আদেশ তাঁদের জানানোর পরদিন থেকে।\n\n২) অন্য সামরিক সদস্যদের ক্ষেত্রে তাঁদের হাতে চূড়ান্ত অব্যাহতিপত্র দেওয়ার মুহূর্ত থেকে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "9",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/8",
+   "title_it": "Ufficiali di complemento di prima nomina",
+   "text_it_current": "Agli effetti della legge penale militare, sono considerati militari in congedo gli ufficiali di complemento, dal momento della notificazione del provvedimento di nomina fino al momento stabilito per iniziare il servizio di prima nomina.",
+   "text_it_original": "Art. 9. \n \n (Ufficiali di complemento di prima nomina). \n \n Agli effetti della legge penale militare, sono considerati militari in congedo gli ufficiali di complemento, dal momento della notificazione del provvedimento di nomina fino al momento stabilito per iniziare il servizio di prima nomina.",
+   "text_bn": "ধারা ৯। প্রথমবার নিয়োগপ্রাপ্ত রিজার্ভ অফিসার\n\nসামরিক দণ্ডবিধির উদ্দেশ্যে রিজার্ভ অফিসারদের নিয়োগের আদেশ জানানোর মুহূর্ত থেকে প্রথম নিয়োগের অধীনে কর্তব্য শুরু করার নির্ধারিত মুহূর্ত পর্যন্ত তাঁদের সক্রিয় কর্তব্য থেকে অব্যাহতিপ্রাপ্ত সামরিক সদস্য বলে গণ্য করা হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "10",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/9",
+   "title_it": "Assimilati ai militari. Iscritti ai corpi civili militarmente ordinati",
+   "text_it_current": "La legge penale militare si applica agli assimilati ai militari e agli iscritti ai corpi civili militarmente ordinati:\n1° nei casi preveduti dalle rispettive leggi speciali;\n2° per i reati commessi mentre si trovano in stato di detenzione preventiva in un carcere militare.",
+   "text_it_original": "Art. 10. \n \n(Assimilati ai militari. Iscritti ai corpi civili militarmente ordinati). \n \n La legge penale militare si applica agli assimilati ai militari e agli iscritti ai corpi civili militarmente ordinati: \n \n 1° nei casi preveduti dalle rispettive leggi speciali; \n \n 2° per i reati commessi mentre si trovano in stato di detenzione preventiva in un carcere militare.",
+   "text_bn": "ধারা ১০। সামরিক সদস্যদের সমতুল্য ব্যক্তি ও সামরিক পদ্ধতিতে সংগঠিত বেসামরিক বাহিনীতে তালিকাভুক্ত ব্যক্তি\n\nসামরিক সদস্যদের সমতুল্য ব্যক্তি এবং সামরিক পদ্ধতিতে সংগঠিত বেসামরিক বাহিনীতে তালিকাভুক্ত ব্যক্তিদের ক্ষেত্রে সামরিক দণ্ডবিধি প্রযোজ্য হবে নিম্নলিখিত অবস্থায়।\n\n১) তাঁদের নিজ নিজ বিশেষ আইনে নির্ধারিত ক্ষেত্রে।\n\n২) সামরিক কারাগারে বিচারপূর্ব আটক থাকাকালে সংঘটিত অপরাধের জন্য।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "11",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/10",
+   "title_it": "Piloti e capitani di navi mercantili o aeromobili civili. Persone imbarcate",
+   "text_it_current": "La legge penale militare si applica:\n1° ai piloti e ai capitani di navi mercantili o aeromobili civili, per i reati che, rispetto a essi, sono preveduti da questo codice;\n2° a ogni persona imbarcata sopra nave o aeromobile militare, dal momento della notificazione della sua destinazione a bordo fino all'atto di sbarco regolare, ovvero, nel caso di perdita della nave o dell'aeromobile, fino allo scioglimento dell'equipaggio.\nAgli effetti della legge penale militare, sono navi militari e aeromobili militari le navi e gli aeromobili da guerra, le altre navi o aeromobili regolarmente trasformati in navi o aeromobili da guerra, e ogni altra nave e ogni altro aeromobile adibiti al servizio delle forze armate dello Stato alla dipendenza di un comandante militare.",
+   "text_it_original": "Art. 11. \n \n(Piloti e capitani di navi mercantili o aeromobili civili. Persone imbarcate). \n \n La legge penale militare si applica: \n \n 1° ai piloti e ai capitani di navi mercantili o aeromobili civili, per i reati che, rispetto a essi, sono preveduti da questo codice; \n \n 2° a ogni persona imbarcata sopra nave o aeromobile militare, dal momento della notificazione della sua destinazione a bordo fino all'atto di sbarco regolare, ovvero, nel caso di perdita della nave o dell'aeromobile, fino allo scioglimento dell'equipaggio. \n \n Agli effetti della legge penale militare, sono navi militari e aeromobili militari le navi e gli aeromobili da guerra, le altre navi o aeromobili regolarmente trasformati in navi o aeromobili da guerra, e ogni altra nave e ogni altro aeromobile adibiti al servizio delle forze armate dello Stato alla dipendenza di un comandante militare.",
+   "text_bn": "ধারা ১১। বাণিজ্যিক জাহাজ বা বেসামরিক উড়োজাহাজের পাইলট ও অধিনায়ক। জাহাজ বা উড়োজাহাজে আরোহণকারী ব্যক্তি\n\nসামরিক দণ্ডবিধি নিম্নলিখিত ব্যক্তিদের ক্ষেত্রে প্রযোজ্য হবে।\n\n১) বাণিজ্যিক জাহাজ বা বেসামরিক উড়োজাহাজের পাইলট ও অধিনায়কদের ক্ষেত্রে, এই সংহিতায় তাঁদের সম্পর্কে নির্দিষ্ট অপরাধগুলোর জন্য।\n\n২) সামরিক জাহাজ বা উড়োজাহাজে আরোহণকারী প্রত্যেক ব্যক্তির ক্ষেত্রে, তাঁকে সেখানে নিয়োজিত করার সিদ্ধান্ত জানানোর মুহূর্ত থেকে নিয়মমাফিক অবতরণ পর্যন্ত অথবা জাহাজ বা উড়োজাহাজটি হারিয়ে গেলে তার কর্মীদল ভেঙে দেওয়া পর্যন্ত।\n\nসামরিক দণ্ডবিধির উদ্দেশ্যে সামরিক জাহাজ ও সামরিক উড়োজাহাজ বলতে যুদ্ধজাহাজ ও যুদ্ধবিমান, যথাবিধি যুদ্ধজাহাজ বা যুদ্ধবিমানে রূপান্তরিত অন্যান্য জাহাজ বা উড়োজাহাজ এবং সামরিক অধিনায়কের অধীনে রাষ্ট্রের সশস্ত্র বাহিনীর সেবায় নিয়োজিত অন্য প্রত্যেক জাহাজ ও উড়োজাহাজ বোঝায়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "12",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/11",
+   "title_it": "Determinazione del grado degli assimilati e delle persone imbarcate",
+   "text_it_current": "Agli effetti della legge penale militare, gli assimilati ai militari e ogni altra persona imbarcata sopra navi o aeromobili militari sono considerati come aventi il grado, al quale, rispettivamente, corrisponde l'assimilazione ovvero il rango in cui furono collocati nell'ordine d'imbarco.",
+   "text_it_original": "Art. 12. \n \n(Determinazione del grado degli assimilati e delle persone imbarcate). \n \n Agli effetti della legge penale militare, gli assimilati ai militari e ogni altra persona imbarcata sopra navi o aeromobili militari sono considerati come aventi il grado, al quale, rispettivamente, corrisponde l'assimilazione ovvero il rango in cui furono collocati nell'ordine d'imbarco.",
+   "text_bn": "ধারা ১২। সামরিক সদস্যদের সমতুল্য ব্যক্তি এবং জাহাজ বা উড়োজাহাজে আরোহণকারীদের পদমর্যাদা নির্ধারণ\n\nসামরিক দণ্ডবিধির উদ্দেশ্যে সামরিক সদস্যদের সমতুল্য ব্যক্তির পদমর্যাদা হবে যে সামরিক পদের সঙ্গে তাঁকে সমতুল্য করা হয়েছে সেই পদের মর্যাদা। সামরিক জাহাজ বা উড়োজাহাজে আরোহণকারী অন্য প্রত্যেক ব্যক্তির পদমর্যাদা হবে আরোহণের আদেশে তাঁকে যে স্তরে রাখা হয়েছে তার সমতুল্য সামরিক পদের মর্যাদা।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "13",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/12",
+   "title_it": "Militari in congedo, assimilati ai militari e iscritti ai corpi civili militarmente ordinati, considerati come estranei alle forze armate dello Stato",
+   "text_it_current": "Fuori dei casi preveduti dagli articoli precedenti, i militari in congedo, i militari in congedo assoluto, gli assimilati ai militari e gli iscritti ai corpi civili militarmente ordinati sono considerati, agli effetti della legge penale militare, come persone estranee alle forze armate dello Stato.",
+   "text_it_original": "Art. 13. \n \n(Militari in congedo, assimilati ai militari e iscritti ai corpi civili militarmente ordinati, considerati come estranei alle forze armate dello Stato). \n \n Fuori dei casi preveduti dagli articoli precedenti, i militari in congedo, i militari in congedo assoluto, gli assimilati ai militari e gli iscritti ai corpi civili militarmente ordinati sono considerati, agli effetti della legge penale militare, come persone estranee alle forze armate dello Stato.",
+   "text_bn": "ধারা ১৩। অব্যাহতিপ্রাপ্ত সামরিক সদস্য, সামরিক সদস্যদের সমতুল্য ব্যক্তি ও সামরিক পদ্ধতিতে সংগঠিত বেসামরিক বাহিনীতে তালিকাভুক্ত ব্যক্তিদের রাষ্ট্রের সশস্ত্র বাহিনীর বহির্ভূত বলে গণ্য করা\n\nআগের ধারাগুলোতে বর্ণিত ক্ষেত্র ছাড়া সামরিক দণ্ডবিধির উদ্দেশ্যে সক্রিয় কর্তব্য থেকে অব্যাহতিপ্রাপ্ত সামরিক সদস্য, সামরিক দায়িত্ব থেকে চূড়ান্তভাবে অব্যাহতিপ্রাপ্ত সদস্য, সামরিক সদস্যদের সমতুল্য ব্যক্তি এবং সামরিক পদ্ধতিতে সংগঠিত বেসামরিক বাহিনীতে তালিকাভুক্ত ব্যক্তিদের রাষ্ট্রের সশস্ত্র বাহিনীর বহির্ভূত বলে গণ্য করা হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "14",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/13",
+   "title_it": "Estranei alle forze armate dello Stato",
+   "text_it_current": "Sono soggette alla legge penale militare le persone estranee alle forze armate dello Stato, che concorrono a commettere un reato militare.\nOltre i casi espressamente enunciati nella legge, alle persone estranee alle forze armate dello Stato, che commettono alcuno dei fatti preveduti dagli articoli 94, 136, 140, 141, 142, 145, 182 e 184, si applicano le pene stabilite per i militari, sostituite le pene comuni alle militari secondo le disposizioni dell'articolo 65.\nTuttavia, il giudice puo' diminuire la pena.",
+   "text_it_original": "Art. 14. \n \n (Estranei alle forze armate dello Stato). \n \n Sono soggette alla legge penale militare le persone estranee alle forze armate dello Stato, che concorrono a commettere un reato militare. \n \n Oltre i casi espressamente enunciati nella legge, alle persone estranee alle forze armate dello Stato, che commettono alcuno dei fatti preveduti dagli articoli 94, 136, 140, 141, 142, 145, 182 e 184, si applicano le pene stabilite per i militari, sostituite le pene comuni alle militari secondo le disposizioni dell'articolo 65.\nTuttavia, il giudice puo' diminuire la pena.",
+   "text_bn": "ধারা ১৪। রাষ্ট্রের সশস্ত্র বাহিনীর বহির্ভূত ব্যক্তি\n\nরাষ্ট্রের সশস্ত্র বাহিনীর বাইরের যাঁরা সামরিক অপরাধ সংঘটনে অংশ নেন, তাঁরা সামরিক দণ্ডবিধির আওতাভুক্ত হবেন।\n\nআইনে স্পষ্টভাবে উল্লিখিত ক্ষেত্রগুলো ছাড়াও রাষ্ট্রের সশস্ত্র বাহিনীর বাইরের কোনো ব্যক্তি ৯৪, ১৩৬, ১৪০, ১৪১, ১৪২, ১৪৫, ১৮২ ও ১৮৪ ধারায় বর্ণিত কাজগুলোর কোনোটি করলে তাঁর ক্ষেত্রে সামরিক সদস্যদের জন্য নির্ধারিত দণ্ড প্রযোজ্য হবে। তবে ৬৫ ধারার বিধান অনুযায়ী সামরিক দণ্ডের পরিবর্তে সাধারণ দণ্ড দিতে হবে। বিচারক দণ্ড কমাতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "15",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/14",
+   "title_it": "Reati commessi durante il servizio e scoperti o giudicati dopo la cessazione di esso",
+   "text_it_current": "La legge penale militare si applica per i reati militari commessi durante il servizio militare, ancorche' siano scoperti o giudicati quando il colpevole si trovi in congedo o abbia cessato di appartenere alle forze armate dello Stato.",
+   "text_it_original": "Art. 15. \n \n(Reati commessi durante il servizio e scoperti o giudicati dopo la cessazione di esso). \n \n La legge penale militare si applica per i reati militari commessi durante il servizio militare, ancorche' siano scoperti o giudicati quando il colpevole si trovi in congedo o abbia cessato di appartenere alle forze armate dello Stato.",
+   "text_bn": "ধারা ১৫। সামরিক সেবাকালে সংঘটিত কিন্তু সেবা শেষ হওয়ার পর উদ্‌ঘাটিত বা বিচার করা অপরাধ\n\nসামরিক সেবাকালে সংঘটিত সামরিক অপরাধের ক্ষেত্রে সামরিক দণ্ডবিধি প্রযোজ্য হবে, এমনকি অপরাধটি উদ্‌ঘাটিত হওয়ার বা তার বিচার হওয়ার সময় অপরাধী সক্রিয় কর্তব্য থেকে অব্যাহতিপ্রাপ্ত থাকলেও অথবা রাষ্ট্রের সশস্ত্র বাহিনীতে তাঁর সদস্যপদ শেষ হয়ে গেলেও।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "16",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/15",
+   "title_it": "Nullita' dell'arruolamento; incapacita'; prestazione di fatto del servizio alle armi",
+   "text_it_current": "La legge penale militare si applica alle persone appartenenti alle forze armate dello Stato, ancorche', posteriormente al reato commesso, sia dichiarata la nullita' dell'arruolamento o la loro incapacita' di appartenere alle forze stesse; e, in generale, a chiunque presta di fatto servizio alle armi.",
+   "text_it_original": "Art. 16. \n \n(Nullita' dell'arruolamento; incapacita'; prestazione di fatto del servizio alle armi). \n \n La legge penale militare si applica alle persone appartenenti alle forze armate dello Stato, ancorche', posteriormente al reato commesso, sia dichiarata la nullita' dell'arruolamento o la loro incapacita' di appartenere alle forze stesse; e, in generale, a chiunque presta di fatto servizio alle armi.",
+   "text_bn": "ধারা ১৬। সামরিক বাহিনীতে ভর্তির অবৈধতা, অযোগ্যতা ও বাস্তবে সক্রিয় সামরিক কর্তব্য পালন\n\nরাষ্ট্রের সশস্ত্র বাহিনীর সদস্যদের ক্ষেত্রে সামরিক দণ্ডবিধি প্রযোজ্য হবে, এমনকি অপরাধ সংঘটনের পর তাঁদের বাহিনীতে ভর্তি হওয়া আইনত বাতিল বলে ঘোষিত হলেও বা তাঁদের ওই বাহিনীর সদস্য হওয়ার অযোগ্য ঘোষণা করা হলেও। সাধারণভাবে যিনিই বাস্তবে সক্রিয় সামরিক কর্তব্য পালন করেন, তাঁর ক্ষেত্রেও এই বিধি প্রযোজ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "17",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/16",
+   "title_it": "Reati commessi in territorio estero di occupazione, di soggiorno o di transito",
+   "text_it_current": "La legge penale militare si applica alle persone che vi sono soggette, anche per i reati commessi in territorio estero di occupazione, soggiorno o transito delle forze armate dello Stato, osservate le convenzioni e gli usi internazionali.",
+   "text_it_original": "Art. 17. \n \n(Reati commessi in territorio estero di occupazione, di soggiorno o di transito). \n \n La legge penale militare si applica alle persone che vi sono soggette, anche per i reati commessi in territorio estero di occupazione, soggiorno o transito delle forze armate dello Stato, osservate le convenzioni e gli usi internazionali.",
+   "text_bn": "ধারা ১৭। বিদেশে বাহিনীর দখলে থাকা, অবস্থান বা চলাচলের ভূখণ্ডে সংঘটিত অপরাধ\n\nরাষ্ট্রের সশস্ত্র বাহিনী বিদেশের যে ভূখণ্ড দখলে রাখে, যেখানে অবস্থান করে বা যার মধ্য দিয়ে যাতায়াত করে, সেখানে সংঘটিত অপরাধের জন্যও সামরিক দণ্ডবিধির অধীন ব্যক্তিদের ক্ষেত্রে ওই বিধি প্রযোজ্য হবে। এ ক্ষেত্রে আন্তর্জাতিক চুক্তি ও প্রথা মানতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "18",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/17",
+   "title_it": "Reati commessi in territorio estero",
+   "text_it_current": "Fuori dei casi preveduti dall'articolo precedente, per i reati commessi in territorio estero, le persone soggette alla legge penale militare sono punite secondo la legge medesima, a richiesta del Ministro competente a' termini dell'articolo 260.",
+   "text_it_original": "Art. 18. \n \n (Reati commessi in territorio estero). \n \n Fuori dei casi preveduti dall'articolo precedente, per i reati commessi in territorio estero, le persone soggette alla legge penale militare sono punite secondo la legge medesima, a richiesta del Ministro competente a' termini dell'articolo 260.",
+   "text_bn": "ধারা ১৮। বিদেশের ভূখণ্ডে সংঘটিত অপরাধ\n\nআগের ধারায় বর্ণিত ক্ষেত্র ছাড়া বিদেশের ভূখণ্ডে সংঘটিত অপরাধের জন্য সামরিক দণ্ডবিধির অধীন ব্যক্তিদের ২৬০ ধারা অনুযায়ী দায়িত্বপ্রাপ্ত মন্ত্রীর অনুরোধে ওই দণ্ডবিধি অনুসারে শাস্তি দেওয়া হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "19",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/18",
+   "title_it": "Materie regolate da altre leggi penali militari",
+   "text_it_current": "Le disposizioni di questo codice si applicano anche alle materie regolate dalla legge penale militare di guerra e da altre leggi penali militari, in quanto non sia da esse stabilito altrimenti.",
+   "text_it_original": "Art. 19. \n \n (Materie regolate da altre leggi penali militari). \n \n Le disposizioni di questo codice si applicano anche alle materie regolate dalla legge penale militare di guerra e da altre leggi penali militari, in quanto non sia da esse stabilito altrimenti.",
+   "text_bn": "ধারা ১৯। অন্যান্য সামরিক দণ্ড আইন দ্বারা নিয়ন্ত্রিত বিষয়\n\nযুদ্ধকালীন সামরিক দণ্ডবিধি ও অন্যান্য সামরিক দণ্ড আইন দ্বারা নিয়ন্ত্রিত বিষয়েও এই সংহিতার বিধান প্রযোজ্য হবে, যতটা পর্যন্ত ওই আইনগুলোতে ভিন্ন বিধান নেই।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "20",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/19",
+   "title_it": "Applicazione della legge penale militare di guerra nello stato di pace",
+   "text_it_current": "La legge determina i casi, nei quali la legge penale militare di guerra si applica nello stato di pace.",
+   "text_it_original": "Art. 20. \n \n(Applicazione della legge penale militare di guerra nello stato di pace). \n \n La legge determina i casi, nei quali la legge penale militare di guerra si applica nello stato di pace.",
+   "text_bn": "ধারা ২০। শান্তিকালে যুদ্ধকালীন সামরিক দণ্ডবিধির প্রয়োগ\n\nশান্তিকালে কোন কোন ক্ষেত্রে যুদ্ধকালীন সামরিক দণ্ডবিধি প্রযোজ্য হবে তা আইন নির্ধারণ করে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPMP",
+   "kind": "code",
+   "article": "21",
+   "record_id": "urn:nir:stato:regio.decreto:1941-02-20;303#annessi/elementi/0/elementi/20",
+   "title_it": "Delitti comuni commessi da militari",
+   "text_it_current": "((ARTICOLO ASOPPRESSO DALLA L. 23 MARZO 1956, N. 167))",
+   "text_it_original": "Art. 21. \n \n (Delitti comuni commessi da militari). \n \n Per i delitti indicati nell'articolo 264, commessi da militari, ancorche' fuori del territorio dello Stato, si applicano le disposizioni della legge penale comune. Tuttavia, la pena detentiva temporanea puo' essere aumentata fino a un sesto.",
+   "text_bn": "ধারা ২১। সামরিক সদস্যদের সংঘটিত সাধারণ ফৌজদারি অপরাধ\n\nসামরিক সদস্যরা ২৬৪ ধারায় উল্লিখিত অপরাধগুলো করলে সাধারণ ফৌজদারি আইনের বিধান প্রযোজ্য হবে, এমনকি অপরাধ রাষ্ট্রের ভূখণ্ডের বাইরে সংঘটিত হলেও। তবে নির্দিষ্ট মেয়াদের কারাদণ্ড সর্বাধিক এক-ষষ্ঠাংশ পর্যন্ত বাড়ানো যেতে পারে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

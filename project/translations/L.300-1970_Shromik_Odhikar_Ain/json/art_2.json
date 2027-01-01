@@ -1,0 +1,67 @@
+{
+ "id": "IT-L-300-1970-ART-2",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_2",
+ "article": "2",
+ "title_it": "(Guardie giurate)",
+ "title_bn": "নিরাপত্তা প্রহরী (গার্দিয়া জুরাতা)",
+ "text_it": "(Guardie giurate)\n Il datore di lavoro puo' impiegare le guardie particolari giurate, di cui agli articoli 133 e seguenti del testo unico approvato con regio decreto 18 giugno 1931, n. 773, soltanto per scopi di tutela del patrimonio aziendale. \n Le guardie giurate non possono contestare ai lavoratori azioni o fatti diversi da quelli che attengono alla tutela del patrimonio aziendale. \n E' fatto divieto al datore di lavoro di adibire alla vigilanza sull'attivita' lavorativa le guardie di cui al primo comma, le quali non possono accedere nei locali dove si svolge tale attivita', durante lo svolgimento della stessa, se non eccezionalmente per specifiche e motivate esigenze attinenti ai compiti di cui al primo comma. \n In caso di inosservanza da parte di una guardia particolare giurata delle disposizioni di cui al presente articolo, l'Ispettorato del lavoro ne promuove presso il questore la sospensione dal servizio, salvo il provvedimento di revoca della licenza da parte del prefetto nei casi piu' gravi.",
+ "text_bn": "মালিক ১৯৩১ সালের ১৮ জুনের ৭৭৩ নম্বর রাজকীয় ডিক্রির সমন্বিত আইনের ধারা ১৩৩ ও পরবর্তী ধারায় বলা শপথপ্রাপ্ত বিশেষ প্রহরী নিয়োগ করতে পারেন শুধু প্রতিষ্ঠানের সম্পদ রক্ষার উদ্দেশ্যে।\nশপথপ্রাপ্ত প্রহরীরা শ্রমিকদের বিরুদ্ধে প্রতিষ্ঠানের সম্পদ রক্ষার সাথে সম্পর্কিত বিষয় ছাড়া অন্য কোনো কাজ বা ঘটনার অভিযোগ তুলতে পারে না।\nমালিকের জন্য নিষিদ্ধ প্রথম অনুচ্ছেদের প্রহরীদের দিয়ে কাজের তদারকি করানো; ওই প্রহরীরা কাজ চলার সময় কাজের জায়গায় ঢুকতে পারে না, শুধু ব্যতিক্রম হিসেবে প্রথম অনুচ্ছেদের দায়িত্ব-সংক্রান্ত নির্দিষ্ট ও কারণসহ প্রয়োজনে ছাড়া।\nকোনো শপথপ্রাপ্ত প্রহরী এই ধারার বিধান না মানলে শ্রম পরিদর্শক দপ্তর (Ispettorato del lavoro) কোয়েস্তোরের কাছে তাকে চাকরি থেকে স্থগিত করার উদ্যোগ নেয়; বেশি গুরুতর ক্ষেত্রে প্রিফেক্ট তার লাইসেন্স বাতিল করতে পারেন।",
+ "summary_bn": "কোম্পানির সিকিউরিটি গার্ড শুধু চুরি-ডাকাতি থেকে সম্পদ পাহারা দেবে; শ্রমিকরা ঠিকমতো কাজ করছে কিনা তা দেখার জন্য গার্ড ব্যবহার করা যাবে না।",
+ "explanation_bn": "এটা কী: বড় কারখানা, গুদাম, সুপারমার্কেটে লাইসেন্সধারী নিরাপত্তা প্রহরী (guardia giurata) থাকে। এই ধারা বলে তাদের কাজ একটাই: কোম্পানির জিনিসপত্র রক্ষা করা (চুরি, আগুন, ভাঙচুর থেকে)।\n\nযা পারবে না:\n• আপনি কাজে ঢিলা দিচ্ছেন, দেরি করছেন, মোবাইল দেখছেন, এসব নিয়ে গার্ড অভিযোগ করতে পারবে না।\n• কাজ চলার সময় গার্ড কাজের জায়গায় ঘুরে ঘুরে নজর রাখতে পারবে না; শুধু বিশেষ দরকারে (যেমন চুরির খবর পেয়ে) ঢুকতে পারে।\n\nকেন এল: আগে মালিকরা গার্ডদের দিয়ে শ্রমিকদের ওপর গোয়েন্দাগিরি করাত, ভয় দেখাত।\n\nনা মানলে: শ্রম পরিদর্শক দপ্তর পুলিশ প্রধানকে (কোয়েস্তোরে) জানাবে, গার্ড সাসপেন্ড হবে; বেশি গুরুতর হলে প্রিফেক্ট লাইসেন্স কেড়ে নেবে। আর মালিকের জন্য এটা অপরাধ (ধারা ৩৮): অর্থদণ্ড বা জেল।\n\nখেয়াল: চুরির ঘটনা হলে গার্ড সেই বিষয়ে আপনার বিরুদ্ধে রিপোর্ট দিতে পারে, সেটা বৈধ।",
+ "problem_bn": "নিরাপত্তা প্রহরীকে শ্রমিকদের ওপর নজরদারির হাতিয়ার বানানো।",
+ "applies_to_bn": "যে প্রতিষ্ঠানে লাইসেন্সধারী নিরাপত্তা প্রহরী আছে, এবং সেখানকার শ্রমিক।",
+ "consequences_bn": "প্রহরী সাসপেন্ড বা লাইসেন্স বাতিল; মালিকের জন্য ধারা ৩৮ অনুযায়ী অর্থদণ্ড বা ১৫ দিন থেকে ১ বছর পর্যন্ত স্বল্পমেয়াদি কারাদণ্ড।",
+ "what_to_do_bn": [
+  "গার্ড আপনার কাজের গতি বা উপস্থিতি নিয়ে রিপোর্ট দিলে সেটা লিখে রাখুন।",
+  "শ্রম পরিদর্শক দপ্তরে (Ispettorato Territoriale del Lavoro) বা ইউনিয়নে অভিযোগ দিন।",
+  "এমন রিপোর্টের ভিত্তিতে শাস্তি হলে আইনজীবীকে দেখান; শাস্তি বাতিল হতে পারে।"
+ ],
+ "examples_bn": [
+  "লজিস্টিক গুদামে কাজ করা রাজু দেখলেন, গার্ড প্রতিদিন কে কতক্ষণ টয়লেটে যায় খাতায় লিখছে এবং ম্যানেজারকে দিচ্ছে। এটা নিষিদ্ধ; ইউনিয়ন শ্রম পরিদর্শক দপ্তরে অভিযোগ করল।",
+  "সুপারমার্কেটের গার্ড দেখল এক কর্মী মাল ব্যাগে ভরে নিয়ে যাচ্ছে, সে রিপোর্ট দিল। এটা সম্পদ রক্ষা, তাই বৈধ।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "guardie giurate",
+  "guardie particolari giurate",
+  "tutela del patrimonio aziendale",
+  "vigilanza",
+  "Ispettorato del lavoro"
+ ],
+ "keywords_bn": [
+  "নিরাপত্তা প্রহরী",
+  "সিকিউরিটি গার্ড",
+  "গার্দিয়া জুরাতা",
+  "কোম্পানির সম্পদ রক্ষা",
+  "নজরদারি"
+ ],
+ "related": [
+  "L. 300/1970 art. 3",
+  "L. 300/1970 art. 4",
+  "L. 300/1970 art. 38",
+  "R.D. 773/1931 (TULPS) art. 133"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "গার্ডের রিপোর্টের ভিত্তিতে কাজের গতি/উপস্থিতি নিয়ে অভিযোগ এলে জবাবে লিখুন যে গার্ড এসব বিষয়ে রিপোর্ট দিতে পারে না (ধারা ২)।",
+  "আইনজীবী বা ইউনিয়নের সাহায্যে শাস্তি চ্যালেঞ্জ করুন।"
+ ],
+ "bring_case_bn": [
+  "শ্রম পরিদর্শক দপ্তরে (ITL) লিখিত অভিযোগ দিন, নাম গোপন রাখার অনুরোধ করতে পারেন।",
+  "ইউনিয়ন ধারা ২৮ অনুযায়ী আদালতে যেতে পারে।",
+  "মালিকের বিরুদ্ধে ফৌজদারি অভিযোগ (ধারা ৩৮) পুলিশ বা সরকারি কৌঁসুলির কাছে।"
+ ],
+ "evidence_witness_bn": "গার্ড কাজের জায়গায় ঘুরছে এমন ছবি/ভিডিও, গার্ডের লেখা রিপোর্টের কপি (শাস্তির চিঠিতে উল্লেখ থাকলে), সহকর্মীদের সাক্ষ্য। শ্রম পরিদর্শক নিজে এসে দেখলে সেটাই সবচেয়ে শক্ত প্রমাণ।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art2",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

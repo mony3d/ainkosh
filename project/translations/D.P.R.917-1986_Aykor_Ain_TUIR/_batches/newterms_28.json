@@ -1,0 +1,18 @@
+[
+ {"it":"società non operative / società di comodo","bn":"নন-অপারেটিভ (কাগুজে) কোম্পানি","note":"art. 75, nota 146"},
+ {"it":"maggiorazione (di punti percentuali)","bn":"শতাংশ-বিন্দু বাড়তি","note":"art. 75, 77"},
+ {"it":"addizionale (IRES) per enti creditizi","bn":"অতিরিক্ত ৩,৫ শতাংশ-বিন্দু কর","note":"art. 77"},
+ {"it":"imposta lorda (IRES)","bn":"মোট কর (ছাড়ের আগে)","note":"art. 78; instructions list"},
+ {"it":"attività agricole connesse / altre attività agricole","bn":"অন্যান্য (সংযুক্ত) কৃষি কার্যক্রম","note":"art. 78-bis"},
+ {"it":"manipolazione, conservazione, trasformazione, valorizzazione e commercializzazione","bn":"প্রক্রিয়াকরণ, সংরক্ষণ, রূপান্তর, মূল্য সংযোজন ও বাজারজাতকরণ","note":"art. 78-bis c.2"},
+ {"it":"coefficiente di redditività","bn":"আয়-গুণক","note":"matches earlier newterms"},
+ {"it":"conto economico","bn":"আয়-ব্যয় বিবরণী (কন্তো একোনোমিকো)","note":"art. 83"},
+ {"it":"variazioni in aumento / in diminuzione","bn":"বৃদ্ধিমূলক / হ্রাসমূলক সমন্বয়","note":"art. 83"},
+ {"it":"detassazione (parziale o totale)","bn":"(আংশিক বা পুরো) কর-অব্যাহতি","note":"art. 83"},
+ {"it":"perdita fiscale","bn":"কর-লোকসান","note":"art. 83"},
+ {"it":"criteri di qualificazione, imputazione temporale e classificazione","bn":"শ্রেণিবিন্যাস, সময়ভিত্তিক বণ্টন ও শ্রেণিকরণের মানদণ্ড","note":"art. 83"},
+ {"it":"bilancio in forma ordinaria o abbreviata","bn":"সাধারণ বা সংক্ষিপ্ত আকারের আর্থিক বিবরণী","note":"art. 83"},
+ {"it":"correzione di errori contabili","bn":"হিসাবের ভুল সংশোধন","note":"art. 83 c.1-ter"},
+ {"it":"accessi, ispezioni, verifiche","bn":"প্রবেশ, পরিদর্শন, যাচাই","note":"art. 83 c.1-ter"},
+ {"it":"cessioni obbligatorie di partecipazioni","bn":"শেয়ারের বাধ্যতামূলক হস্তান্তর","note":"art. 82"}
+]

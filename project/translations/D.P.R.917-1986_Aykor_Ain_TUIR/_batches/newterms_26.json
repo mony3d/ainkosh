@@ -1,0 +1,72 @@
+[
+ {
+  "it": "plusvalenze (redditi diversi)",
+  "bn": "মূলধনী লাভ (বিবিধ আয়)",
+  "note": ""
+ },
+ {
+  "it": "indice dei prezzi al consumo per le famiglie di operai e impiegati (FOI)",
+  "bn": "শ্রমিক ও কর্মচারী পরিবারের ভোক্তা মূল্যসূচক (ISTAT FOI)",
+  "note": ""
+ },
+ {
+  "it": "imposta comunale sull'incremento di valore degli immobili (INVIM)",
+  "bn": "স্থাবর সম্পত্তির মূল্যবৃদ্ধির ওপর পৌর কর (INVIM)",
+  "note": "বিলুপ্ত পুরোনো কর"
+ },
+ {
+  "it": "imposta sulle donazioni",
+  "bn": "দান-কর",
+  "note": ""
+ },
+ {
+  "it": "sommate algebricamente",
+  "bn": "বীজগণিতীয়ভাবে যোগ (লাভ-ক্ষতি কাটাকাটি)",
+  "note": ""
+ },
+ {
+  "it": "riportata in deduzione (eccedenza)",
+  "bn": "বাদ দেওয়ার জন্য সামনে নেওয়া",
+  "note": "লোকসান পরের বছরে"
+ },
+ {
+  "it": "interpello",
+  "bn": "আগাম মত (ইন্তেরপেল্লো)",
+  "note": "রাজস্ব সংস্থার কাছে আগাম ব্যাখ্যা চাওয়া"
+ },
+ {
+  "it": "mercati regolamentati",
+  "bn": "নিয়ন্ত্রিত বাজার",
+  "note": "স্টক এক্সচেঞ্জ ইত্যাদি"
+ },
+ {
+  "it": "cambio a pronti / cessione a termine",
+  "bn": "নগদ (আ প্রন্তি) বিনিময় হার / ভবিষ্যৎ তারিখে (আ তেরমিনে) বিক্রি",
+  "note": ""
+ },
+ {
+  "it": "premi su opzioni",
+  "bn": "অপশনের প্রিমিয়াম",
+  "note": ""
+ },
+ {
+  "it": "aumento gratuito del capitale",
+  "bn": "বিনা মূল্যে মূলধন বৃদ্ধি",
+  "note": ""
+ },
+ {
+  "it": "dilazione o rateazione del pagamento",
+  "bn": "পরিশোধ বিলম্বিত বা কিস্তিতে",
+  "note": ""
+ },
+ {
+  "it": "merci (cessione)",
+  "bn": "পণ্য (মের্চি)",
+  "note": "ডেরিভেটিভের প্রসঙ্গে কমোডিটি"
+ },
+ {
+  "it": "Superbonus / incentivo nella misura del 110 per cento",
+  "bn": "সুপারবোনাস (১১০ শতাংশ প্রণোদনা)",
+  "note": "D.L. 34/2020 art. 119"
+ }
+]

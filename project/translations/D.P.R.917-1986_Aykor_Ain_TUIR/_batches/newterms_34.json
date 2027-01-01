@@ -1,0 +1,87 @@
+[
+ {
+  "it": "rimanenze finali / esistenze iniziali",
+  "bn": "সমাপনী মজুত / প্রারম্ভিক মজুত (রিমানেনৎসে ফিনালি / এজিস্তেনৎসে ইনিৎসিয়ালি)",
+  "note": ""
+ },
+ {
+  "it": "costi specifici",
+  "bn": "নির্দিষ্ট খরচ (কোস্তি স্পেচিফিচি)",
+  "note": "মজুত মূল্যায়ন পদ্ধতি"
+ },
+ {
+  "it": "categorie omogenee",
+  "bn": "সমজাতীয় শ্রেণি",
+  "note": ""
+ },
+ {
+  "it": "voci distinte per esercizi di formazione (LIFO a scatti)",
+  "bn": "তৈরি হওয়ার বছর অনুযায়ী আলাদা খাত (বছর-স্তর LIFO)",
+  "note": ""
+ },
+ {
+  "it": "media ponderata",
+  "bn": "ভারিত গড় (মেদিয়া পোন্দেরাতা)",
+  "note": ""
+ },
+ {
+  "it": "primo entrato, primo uscito (FIFO)",
+  "bn": "আগে এসেছে, আগে বেরিয়েছে (FIFO)",
+  "note": ""
+ },
+ {
+  "it": "metodo della percentuale di completamento",
+  "bn": "কাজ-সমাপ্তির শতাংশ পদ্ধতি (পেরচেন্তুয়ালে দি কমপ্লেতামেন্তো)",
+  "note": ""
+ },
+ {
+  "it": "metodo del prezzo al dettaglio",
+  "bn": "খুচরা মূল্য পদ্ধতি (মেতোদো দেল প্রেৎসো আল দেত্তাল্লিও)",
+  "note": ""
+ },
+ {
+  "it": "commercio al minuto",
+  "bn": "খুচরা ব্যবসা (কমের্চো আল মিনুতো)",
+  "note": ""
+ },
+ {
+  "it": "studi di settore",
+  "bn": "খাতভিত্তিক মানদণ্ড (স্তুদি দি সেত্তোরে)",
+  "note": "এখন ISA দ্বারা প্রতিস্থাপিত"
+ },
+ {
+  "it": "beni fungibili",
+  "bn": "বদলযোগ্য পণ্য (বেনি ফুঙ্গিবিলি)",
+  "note": ""
+ },
+ {
+  "it": "idrocarburi",
+  "bn": "হাইড্রোকার্বন (তেল-গ্যাস)",
+  "note": ""
+ },
+ {
+  "it": "opere, forniture e servizi di durata ultrannuale",
+  "bn": "এক বছরের বেশি মেয়াদি কাজ, সরবরাহ ও সেবা",
+  "note": ""
+ },
+ {
+  "it": "stati di avanzamento (SAL)",
+  "bn": "কাজের অগ্রগতি বিল (স্তাতি দি আভান্ৎসামেন্তো, SAL)",
+  "note": ""
+ },
+ {
+  "it": "maggiorazioni di prezzo",
+  "bn": "মূল্যবৃদ্ধি (দাম সংশোধনের দাবি)",
+  "note": ""
+ },
+ {
+  "it": "contratti di riporto",
+  "bn": "রিপোর্তো চুক্তি",
+  "note": "সিকিউরিটি সাময়িক হস্তান্তর ও ফেরত কেনার চুক্তি"
+ },
+ {
+  "it": "passaggio di riserve a capitale",
+  "bn": "সংরক্ষিত তহবিল মূলধনে রূপান্তর",
+  "note": "বোনাস শেয়ার ইস্যু"
+ }
+]

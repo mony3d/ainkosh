@@ -1,0 +1,125 @@
+{
+ "code": "DACPC",
+ "records": [
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "100",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/22",
+   "title_it": "Copie del documento impugnato",
+   "text_it_current": "Il cancelliere non puo' rilasciare copia del documento impugnato di falso che si trova depositato in cancelleria senza l'autorizzazione del giudice istruttore.\nL'autorizzazione e' data con decreto.",
+   "text_it_original": "Art. 100. \n \n (Copie del documento impugnato). \n \n Il cancelliere non puo' rilasciare copia del documento impugnato di falso che si trova depositato in cancelleria senza l'autorizzazione del giudice istruttore. \n \n L'autorizzazione e' data con decreto.",
+   "text_bn": "ধারা ১০০। যে দলিলের সত্যতা চ্যালেঞ্জ করা হয়েছে তার অনুলিপি\n\nরেজিস্ট্রি দপ্তরে জমা থাকা কোনো দলিল জাল বলে চ্যালেঞ্জ করা হলে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের অনুমতি ছাড়া রেজিস্ট্রার সেটির অনুলিপি দিতে পারবেন না।\n\nঅনুমতি ডিক্রির মাধ্যমে দেওয়া হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "101",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/23",
+   "title_it": "Rinvio",
+   "text_it_current": "Nel procedimento di falso si osservano, in quanto applicabili, le disposizioni del codice relative alla verificazione di scrittura privata.",
+   "text_it_original": "Art. 101. \n \n (Rinvio). \n \n Nel procedimento di falso si osservano, in quanto applicabili, le disposizioni del codice relative alla verificazione di scrittura privata.",
+   "text_bn": "ধারা ১০১। অন্যান্য বিধানের প্রয়োগ\n\nদলিল জাল হওয়ার দাবি নিয়ে বিচারকার্যে, যতদূর প্রযোজ্য, বেসরকারি দলিলের সত্যতা যাচাই সম্পর্কে কার্যবিধির বিধানগুলি অনুসরণ করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "102",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/24",
+   "title_it": "Ammissione d'interrogatorio o di prova testimoniale",
+   "text_it_current": "Nell'ordinanza che ammette l'interrogatorio o la prova testimoniale non e' necessario che siano ripetuti i capitoli relativi, se il giudice fa richiamo a quelli contenuti nell'atto di citazione e nella comparsa di risposta o nei processi verbali di causa.",
+   "text_it_original": "Art. 102. \n \n (Ammissione d'interrogatorio o di prova testimoniale). \n \n Nell'ordinanza che ammette l'interrogatorio o la prova testimoniale non e' necessario che siano ripetuti i capitoli relativi, se il giudice fa richiamo a quelli contenuti nell'atto di citazione e nella comparsa di risposta o nei processi verbali di causa.",
+   "text_bn": "ধারা ১০২। জিজ্ঞাসাবাদ বা সাক্ষীর সাক্ষ্য গ্রহণের অনুমতি\n\nজিজ্ঞাসাবাদ বা সাক্ষীর সাক্ষ্য গ্রহণের অনুমতি দেওয়ার আদেশে সংশ্লিষ্ট বিষয়গুলি আবার আলাদা আলাদা করে উল্লেখ করার প্রয়োজন নেই, যদি বিচারক সমনপত্র ও লিখিত জবাবে অথবা মামলার কার্যবিবরণীতে উল্লিখিত সংশ্লিষ্ট বিষয়গুলির উল্লেখ করেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "103",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/25",
+   "title_it": "Termine per l'intimazione al testimone",
+   "text_it_current": "L'intimazione di cui all'articolo 250 del codice deve essere fatta ai testimoni almeno ((sette giorni)) prima dell'udienza in cui sono chiamati a comparire.((27))\nCon l'autorizzazione del giudice il termine puo' essere ridotto nei casi d'urgenza.\n((L'intimazione a cura del difensore contiene:\n1) l'indicazione della parte richiedente e della controparte, nonche' gli estremi dell'ordinanza con la quale e' stata ammessa la prova testimoniale;\n2) il nome, il cognome ed il domicilio della persona da citare;\n3) il giorno, l'ora e il luogo della comparizione, nonche' il giudice davanti al quale la persona deve presentarsi;\n4) l'avvertimento che, in caso di mancata comparizione senza giustificato motivo, la persona citata potra' essere condannata al pagamento di una pena pecuniaria non inferiore a 100 euro e non superiore a 1.000 euro)).((27))",
+   "text_it_original": "Art. 103. \n \n (Termine per l'intimazione al testimone). \n \n L'intimazione di cui all'articolo 250 del codice deve essere fatta ai testimoni almeno tre giorni prima dell'udienza in cui sono chiamati a comparire. \n \n Con l'autorizzazione del giudice il termine puo' essere ridotto nei casi d'urgenza.",
+   "text_bn": "ধারা ১০৩। সাক্ষীকে হাজিরার নির্দেশ দেওয়ার সময়সীমা\n\nকার্যবিধির ২৫০ ধারায় বর্ণিত হাজিরার নির্দেশ সাক্ষীদের যে শুনানিতে হাজির হতে বলা হচ্ছে তার অন্তত তিন দিন আগে দিতে হবে।\n\nজরুরি ক্ষেত্রে বিচারকের অনুমতি নিয়ে এই সময়সীমা কমানো যায়।",
+   "update_notes_it": "----------------\nAGGIORNAMENTO (27)\nLa L. 28 dicembre 2005, n. 263 come modificata dal D.L. 30 dicembre 2005, n. 273 convertito, con modificazioni, dalla L. 23 febbraio 2006, n. 51 ha conseguentemente disposto (con l'art. 2, comma 4) che la presente modifica entra in vigore il 1 marzo 2006.",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "104",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/26",
+   "title_it": "Mancata intimazione ai testimoni",
+   "text_it_current": "((Se la parte senza giusto motivo non fa chiamare i testimoni davanti al giudice, questi la dichiara, anche d'ufficio, decaduta dalla prova, salvo che l'altra parte dichiari di avere interesse all'audizione)).\nSe il giudice riconosce giutificata l'omissione, fissa una nuova udienza per l'assunzione della prova.",
+   "text_it_original": "Art. 104. \n \n (Mancata intimazione ai testimoni). \n \n Se la parte senza giusto motivo non fa chiamare i testimoni davanti al giudice, questi la dichiara decaduta dalla prova. \n \n Se il giudice riconosce giutificata l'omissione, fissa una nuova udienza per l'assunzione della prova.",
+   "text_bn": "ধারা ১০৪। সাক্ষীদের হাজিরার নির্দেশ না দেওয়া\n\nযথার্থ কারণ ছাড়া কোনো পক্ষ বিচারকের সামনে সাক্ষীদের তলব না করালে বিচারক ঘোষণা করবেন যে ওই পক্ষ সেই সাক্ষ্য উপস্থাপনের অধিকার হারিয়েছে।\n\nতলব না করানোর কারণ ন্যায্য বলে স্বীকার করলে বিচারক সাক্ষ্য গ্রহণের জন্য নতুন শুনানি ধার্য করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "105",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/27",
+   "title_it": "Forma speciale di esame testimoniale",
+   "text_it_current": "La disposizione dell'articolo 255 secondo comma del codice, relativa all'esenzione della comparizione dei testimoni davanti al giudice, si applica in ogni caso ai Principi Reali, ai Cardinali ((che svolgono una funzione di rilievo particolare presso la Santa Sede)) e ai Grandi Ufficiali dello Stato.\n((Rivestono funzioni di rilievo particolare presso la Santa Sede il cardinale decano del Sacro Collegio, i cardinali prefetti dei dicasteri della Curia romana aventi la qualifica di congregazione, il cardinale prefetto del Supremo tribunale della Segnatura apostolica ed il cardinale che presiede la Penitenzieria apostolica)).",
+   "text_it_original": "Art. 105. \n \n (Forma speciale di esame testimoniale). \n \n La disposizione dell'articolo 255 secondo comma del codice, relativa all'esenzione della comparizione dei testimoni davanti al giudice, si applica in ogni caso ai Principi Reali, ai Cardinali e ai Grandi Ufficiali dello Stato.",
+   "text_bn": "ধারা ১০৫। সাক্ষীকে জিজ্ঞাসাবাদের বিশেষ পদ্ধতি\n\nবিচারকের সামনে সাক্ষীর হাজিরা থেকে অব্যাহতিসংক্রান্ত কার্যবিধির ২৫৫ ধারার দ্বিতীয় অনুচ্ছেদের বিধান রাজপরিবারের রাজপুত্র, কার্ডিনাল এবং রাষ্ট্রের মহাপদস্থ কর্মকর্তাদের ক্ষেত্রে সর্বাবস্থায় প্রযোজ্য।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "106",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/28",
+   "title_it": "Disposizioni relative al testimone non comparso",
+   "text_it_current": "Il giudice istruttore puo' pronunciare i provvedimenti di cui all'articolo 225 primo comma del codice contro il testimone non comparso dopo che e' decorsa un'ora da quella indicata per la comparizione.\nIl provvedimento di condanna costituisce titolo esecutivo contro il testimone.",
+   "text_it_original": "Art. 106. \n \n (Disposizioni relative al testimone non comparso). \n \n Il giudice istruttore puo' pronunciare i provvedimenti di cui all'articolo 225 primo comma del codice contro il testimone non comparso dopo che e' decorsa un'ora da quella indicata per la comparizione. \n \n Il provvedimento di condanna costituisce titolo esecutivo contro il testimone.",
+   "text_bn": "ধারা ১০৬। অনুপস্থিত সাক্ষী সম্পর্কে ব্যবস্থা\n\nহাজিরার নির্ধারিত সময় থেকে এক ঘণ্টা পার হওয়ার পর মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক অনুপস্থিত সাক্ষীর বিরুদ্ধে কার্যবিধির ২২৫ ধারার প্রথম অনুচ্ছেদে উল্লিখিত ব্যবস্থা গ্রহণের আদেশ দিতে পারেন।\n\nদণ্ডারোপের আদেশ সাক্ষীর বিরুদ্ধে নির্বাহযোগ্য দলিল হিসেবে গণ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "107",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/29",
+   "title_it": "Liquidazione delle indennità ai testimoni",
+   "text_it_current": "(( ARTICOLO ABROGATO DAL D.P.R. 30 MAGGIO 2002, N. 115))",
+   "text_it_original": "Art. 107. \n \n (Liquidazione delle indennita' ai testimoni). \n \n Il giudice, con provvedimento steso in margine al processo verbale, liquida a norma di legge un'indennita' al testimone che ha reso la deposizione, quando esso non dichiara di rinunciarvi. \n \n Il provvedimento costituisce titolo esecutivo.",
+   "text_bn": "ধারা ১০৭। সাক্ষীর ভাতা নির্ধারণ\n\nযিনি সাক্ষ্য দিয়েছেন তিনি ভাতার অধিকার ত্যাগ করার ঘোষণা না দিলে বিচারক কার্যবিবরণীর মার্জিনে আদেশ লিখে আইন অনুযায়ী তাঁর ভাতা নির্ধারণ করবেন।\n\nআদেশটি নির্বাহযোগ্য দলিল হিসেবে গণ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "108",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/30",
+   "title_it": "Procuratore autorizzato ad assistere alle prove delegate",
+   "text_it_current": "Il difensore munito di mandato alla lite puo' assistere all'assunzione delle prove che si eseguono fuori della circoscrizione del tribunale a norma dell'articolo 203 del codice.\nIl difensore stesso puo' anche incaricare un procuratore del luogo mediante delega scritta, che deve essere unita al processo verbale di assunzione della prova.",
+   "text_it_original": "Art. 108. \n \n (Procuratore autorizzato ad assistere alle prove delegate). \n \n Il difensore munito di mandato alla lite puo' assistere all'assunzione delle prove che si eseguono fuori della circoscrizione del tribunale a norma dell'articolo 203 del codice. \n \n Il difensore stesso puo' anche incaricare un procuratore del luogo mediante delega scritta, che deve essere unita al processo verbale di assunzione della prova.",
+   "text_bn": "ধারা ১০৮। অর্পিত দায়িত্বে সাক্ষ্যপ্রমাণ গ্রহণের সময় প্রতিনিধির উপস্থিতি\n\nমামলা পরিচালনার ক্ষমতাপত্রপ্রাপ্ত আইনজীবী কার্যবিধির ২০৩ ধারা অনুযায়ী ট্রাইব্যুনালের বিচারিক এলাকার বাইরে সাক্ষ্যপ্রমাণ গ্রহণের সময় উপস্থিত থাকতে পারেন।\n\nওই আইনজীবী লিখিতভাবে ক্ষমতা অর্পণ করে স্থানীয় একজন মামলা-প্রতিনিধিকেও দায়িত্ব দিতে পারেন। ক্ষমতা অর্পণের দলিল সাক্ষ্যপ্রমাণ গ্রহণের কার্যবিবরণীর সঙ্গে যুক্ত করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "109",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/10/elementi/31",
+   "title_it": "Ordinanza di pagamento durante il rendiconto",
+   "text_it_current": "L'ordinanza prevista nell'articolo 264 ultimo comma del codice costituisce titolo esecutivo.",
+   "text_it_original": "Art. 109. \n \n (Ordinanza di pagamento durante il rendiconto). \n \n L'ordinanza prevista nell'articolo 264 ultimo comma del codice costituisce titolo esecutivo.",
+   "text_bn": "ধারা ১০৯। হিসাব দাখিলের কার্যধারায় অর্থ পরিশোধের আদেশ\n\nকার্যবিধির ২৬৪ ধারার শেষ অনুচ্ছেদে উল্লিখিত আদেশ নির্বাহযোগ্য দলিল হিসেবে গণ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

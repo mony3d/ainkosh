@@ -1,0 +1,77 @@
+[
+ {
+  "it": "danneggiato",
+  "bn": "ক্ষতিগ্রস্ত ব্যক্তি",
+  "note": "পণ্য-দায়ে যার ক্ষতি হয়েছে"
+ },
+ {
+  "it": "immettere sul mercato / mettere in servizio",
+  "bn": "বাজারে ছাড়া / চালু করা",
+  "note": ""
+ },
+ {
+  "it": "modifica sostanziale",
+  "bn": "বড় ধরনের (মৌলিক) পরিবর্তন",
+  "note": ""
+ },
+ {
+  "it": "periodo di latenza (lesioni personali)",
+  "bn": "সুপ্তিকাল (আঘাতের লক্ষণ দেরিতে প্রকাশ)",
+  "note": ""
+ },
+ {
+  "it": "procedura concorsuale",
+  "bn": "দেউলিয়া প্রক্রিয়া (procedura concorsuale)",
+  "note": ""
+ },
+ {
+  "it": "riconoscimento del diritto",
+  "bn": "অধিকার স্বীকার",
+  "note": ""
+ },
+ {
+  "it": "provvedimenti decisori",
+  "bn": "সিদ্ধান্তমূলক আদেশ",
+  "note": ""
+ },
+ {
+  "it": "riparatore",
+  "bn": "মেরামতকারী",
+  "note": ""
+ },
+ {
+  "it": "rappresentante autorizzato",
+  "bn": "অনুমোদিত প্রতিনিধি",
+  "note": ""
+ },
+ {
+  "it": "ricondizionamento",
+  "bn": "পুনর্নবীকরণ (রিকন্ডিশনিং)",
+  "note": ""
+ },
+ {
+  "it": "specifiche di riparabilità",
+  "bn": "মেরামতযোগ্যতার মানদণ্ড",
+  "note": ""
+ },
+ {
+  "it": "modulo europeo di informazioni sulla riparazione",
+  "bn": "ইউরোপীয় মেরামত-তথ্য ফর্ম",
+  "note": ""
+ },
+ {
+  "it": "servizio di diagnostica",
+  "bn": "ডায়াগনস্টিক (রোগনির্ণয়) সেবা",
+  "note": ""
+ },
+ {
+  "it": "allegato",
+  "bn": "পরিশিষ্ট",
+  "note": ""
+ },
+ {
+  "it": "titolo (parte di un codice)",
+  "bn": "অংশ (শিরোনাম)",
+  "note": "কোডের একটি বিভাগ"
+ }
+]

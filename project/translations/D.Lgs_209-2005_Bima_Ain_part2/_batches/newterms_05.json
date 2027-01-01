@@ -1,0 +1,87 @@
+[
+ {
+  "it": "opposizione (allo stato passivo)",
+  "bn": "বিরোধিতার আবেদন (opposizione)",
+  "note": "'reclamo' = অভিযোগ থেকে আলাদা; আদালতে করা হয়"
+ },
+ {
+  "it": "appello",
+  "bn": "উচ্চতর আদালতে আপিল (আপ্পেল্লো)",
+  "note": "'ricorso' = আপিল (আবেদন-চ্যালেঞ্জ) থেকে আলাদা রাখতে পূর্ণরূপ"
+ },
+ {
+  "it": "insinuazione tardiva",
+  "bn": "দেরিতে দায়-তালিকায় অন্তর্ভুক্তির আবেদন",
+  "note": ""
+ },
+ {
+  "it": "riparto",
+  "bn": "বণ্টন (টাকা ভাগের কিস্তি)",
+  "note": ""
+ },
+ {
+  "it": "diritti reali / garanzia reale",
+  "bn": "সম্পত্তিগত অধিকার / সম্পত্তিগত জামানত",
+  "note": ""
+ },
+ {
+  "it": "ipoteca",
+  "bn": "বন্ধক (ইপোতেকা)",
+  "note": ""
+ },
+ {
+  "it": "riserve matematiche",
+  "bn": "গাণিতিক সংরক্ষিত তহবিল",
+  "note": "জীবনবীমায় পলিসিতে জমা হওয়া হিসাবি মূল্য"
+ },
+ {
+  "it": "operazioni di capitalizzazione",
+  "bn": "মূলধনীকরণ চুক্তি",
+  "note": ""
+ },
+ {
+  "it": "rendita",
+  "bn": "বার্ষিক ভাতা (রেন্ডিটা)",
+  "note": ""
+ },
+ {
+  "it": "coassicurazione comunitaria",
+  "bn": "ইইউ সহ-বীমা",
+  "note": ""
+ },
+ {
+  "it": "succursale",
+  "bn": "স্থানীয় কার্যালয় (সুক্কুরসালে)",
+  "note": "'ramo' = শাখা থেকে আলাদা রাখতে"
+ },
+ {
+  "it": "libera prestazione di servizi",
+  "bn": "সেবা প্রদানের স্বাধীনতা",
+  "note": ""
+ },
+ {
+  "it": "impresa cessionaria / cessionario",
+  "bn": "হস্তান্তর-গ্রহীতা প্রতিষ্ঠান / হস্তান্তর-গ্রহীতা",
+  "note": ""
+ },
+ {
+  "it": "disdetta",
+  "bn": "চুক্তি বাতিলের নোটিশ (ডিসদেত্তা)",
+  "note": ""
+ },
+ {
+  "it": "codice di procedura civile",
+  "bn": "দেওয়ানি কার্যবিধি",
+  "note": ""
+ },
+ {
+  "it": "notificazione",
+  "bn": "আনুষ্ঠানিক নোটিফিকেশন (রায়/নথি আইনি পদ্ধতিতে পৌঁছানো)",
+  "note": ""
+ },
+ {
+  "it": "Gazzetta ufficiale dell'Unione europea",
+  "bn": "ইউরোপীয় ইউনিয়নের সরকারি গেজেট",
+  "note": ""
+ }
+]

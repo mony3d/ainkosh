@@ -1,0 +1,127 @@
+[
+ {
+  "it": "comunione legale (dei beni)",
+  "bn": "আইনগত যৌথ সম্পত্তি ব্যবস্থা (কমুনিওনে লেগালে)",
+  "note": "বিয়ের পর অর্জিত সম্পদ দুজনের সমান"
+ },
+ {
+  "it": "fondo patrimoniale",
+  "bn": "পারিবারিক সম্পত্তি তহবিল (ফোন্দো পাত্রিমোনিয়ালে)",
+  "note": ""
+ },
+ {
+  "it": "usufrutto legale",
+  "bn": "আইনগত ভোগাধিকার",
+  "note": "নাবালক সন্তানের সম্পদের আয় বাবা-মায়ের ভোগ করার অধিকার"
+ },
+ {
+  "it": "società semplice",
+  "bn": "সাধারণ অংশীদারি কোম্পানি (società semplice)",
+  "note": ""
+ },
+ {
+  "it": "società in nome collettivo (s.n.c.)",
+  "bn": "যৌথ নামের অংশীদারি কোম্পানি (s.n.c.)",
+  "note": ""
+ },
+ {
+  "it": "società in accomandita semplice (s.a.s.)",
+  "bn": "সীমিত অংশীদারি কোম্পানি (s.a.s.)",
+  "note": ""
+ },
+ {
+  "it": "socio accomandatario",
+  "bn": "সীমাহীন দায়ের অংশীদার",
+  "note": "s.a.s.-এ"
+ },
+ {
+  "it": "società di fatto",
+  "bn": "কার্যত (অলিখিত) অংশীদারি",
+  "note": ""
+ },
+ {
+  "it": "impresa familiare",
+  "bn": "পারিবারিক ব্যবসা (impresa familiare)",
+  "note": "Codice civile art. 230-bis"
+ },
+ {
+  "it": "conferimento",
+  "bn": "মূলধন জমা",
+  "note": "অংশীদারের কোম্পানিতে দেওয়া সম্পদ/টাকা"
+ },
+ {
+  "it": "atto pubblico",
+  "bn": "সরকারি দলিল (নোটারির)",
+  "note": ""
+ },
+ {
+  "it": "scrittura privata autenticata",
+  "bn": "সত্যায়িত ব্যক্তিগত দলিল",
+  "note": ""
+ },
+ {
+  "it": "sede legale / sede di direzione effettiva / gestione ordinaria",
+  "bn": "নিবন্ধিত দপ্তর / প্রকৃত পরিচালনার কেন্দ্র / দৈনন্দিন ব্যবস্থাপনা",
+  "note": ""
+ },
+ {
+  "it": "domicilio",
+  "bn": "দোমিচিলিও (মূল আবাস)",
+  "note": "ব্যক্তিগত ও পারিবারিক সম্পর্কের প্রধান কেন্দ্র"
+ },
+ {
+  "it": "anagrafe della popolazione residente",
+  "bn": "বাসিন্দা জনসংখ্যার পৌর রেজিস্টার (আনাগ্রাফে)",
+  "note": ""
+ },
+ {
+  "it": "parenti / affini",
+  "bn": "রক্তের আত্মীয় / বৈবাহিক আত্মীয়",
+  "note": ""
+ },
+ {
+  "it": "assegni familiari / assegno per il nucleo familiare (ANF)",
+  "bn": "পারিবারিক ভাতা / পরিবার ইউনিট ভাতা (ANF)",
+  "note": ""
+ },
+ {
+  "it": "assegno unico",
+  "bn": "একক শিশু ভাতা (আসেনিও উনিকো)",
+  "note": "২০২২ থেকে"
+ },
+ {
+  "it": "borsa di studio",
+  "bn": "বৃত্তি",
+  "note": ""
+ },
+ {
+  "it": "maggiorazione sociale (dei trattamenti pensionistici)",
+  "bn": "পেনশনের সামাজিক বর্ধিতাংশ",
+  "note": ""
+ },
+ {
+  "it": "eredi / legatari",
+  "bn": "উত্তরাধিকারী / ওসিয়তপ্রাপক",
+  "note": ""
+ },
+ {
+  "it": "interessi moratori",
+  "bn": "বিলম্ব-সুদ",
+  "note": ""
+ },
+ {
+  "it": "redditi esenti",
+  "bn": "করমুক্ত (অব্যাহতিপ্রাপ্ত) আয়",
+  "note": ""
+ },
+ {
+  "it": "anno solare",
+  "bn": "ক্যালেন্ডার বছর",
+  "note": ""
+ },
+ {
+  "it": "obbligazione tributaria",
+  "bn": "কর-দায়",
+  "note": ""
+ }
+]

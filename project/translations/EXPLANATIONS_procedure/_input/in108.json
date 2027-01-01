@@ -1,0 +1,125 @@
+{
+ "code": "DACPC",
+ "records": [
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "190",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/19/elementi/2",
+   "title_it": "Documentazione dell'istanza di dichiarazione di assenza o di morte presunta",
+   "text_it_current": "Ai ricorsi indicati negli articoli 722 e 726 del codice debbono essere allegati i documenti comprovanti lo stato di famiglia, il fatto e il tempo della scomparsa.",
+   "text_it_original": "Art. 190. \n \n(Documentazione dell'istanza di dichiarazione di assenza o di morte presunta). \n \n Ai ricorsi indicati negli articoli 722 e 726 del codice debbono essere allegati i documenti comprovanti lo stato di famiglia, il fatto e il tempo della scomparsa.",
+   "text_bn": "ধারা ১৯০। অনুপস্থিতি বা অনুমিত মৃত্যু ঘোষণার আবেদনের প্রমাণপত্র\n\nসংহিতার ৭২২ ও ৭২৬ ধারায় উল্লিখিত আবেদনগুলোর সঙ্গে পরিবারের সদস্যবিবরণী, নিখোঁজ হওয়ার ঘটনা এবং নিখোঁজ হওয়ার সময়ের প্রমাণপত্র যুক্ত করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "191",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/19/elementi/3",
+   "title_it": "Efficacia del processo verbale di vendita di beni immobili appartenenti a minori",
+   "text_it_current": "Il processo verbale di vendita dei beni immobili appartenenti a minori costituisce titolo esecutivo per il rilascio.",
+   "text_it_original": "Art. 191. \n \n(Efficacia del processo verbale di vendita di beni immobili appartenenti a minori). \n \n Il processo verbale di vendita dei beni immobili appartenenti a minori costituisce titolo esecutivo per il rilascio.",
+   "text_bn": "ধারা ১৯১। অপ্রাপ্তবয়স্কদের মালিকানাধীন স্থাবর সম্পত্তি বিক্রির কার্যবিবরণীর কার্যকারিতা\n\nঅপ্রাপ্তবয়স্কদের মালিকানাধীন স্থাবর সম্পত্তি বিক্রির কার্যবিবরণী ওই সম্পত্তির দখল ছাড়ানোর জন্য বলবৎযোগ্য দলিল হিসেবে গণ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "192",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/19/elementi/4",
+   "title_it": "Modalita' di chiusura dell'inventario",
+   "text_it_current": "L'ufficiale che procede all'inventario deve, prima di chiuderlo, interrogare coloro che avevano la custodia dei mobili o abitavano la casa in cui questi erano posti, se siano a conoscenza che esistano altri oggetti da comprendere nell'inventario.",
+   "text_it_original": "Art. 192. \n \n (Modalita' di chiusura dell'inventario). \n \n L'ufficiale che procede all'inventario deve, prima di chiuderlo, interrogare coloro che avevano la custodia dei mobili o abitavano la casa in cui questi erano posti, se siano a conoscenza che esistano altri oggetti da comprendere nell'inventario.",
+   "text_bn": "ধারা ১৯২। সম্পত্তির তালিকা চূড়ান্ত করার পদ্ধতি\n\nতালিকা প্রস্তুতকারী কর্মকর্তাকে তালিকা চূড়ান্ত করার আগে যাঁদের হেফাজতে অস্থাবর সামগ্রী ছিল অথবা সেগুলো যে বাড়িতে রাখা ছিল সেখানে যাঁরা বসবাস করতেন, তাঁদের জিজ্ঞাসা করতে হবে যে তালিকায় অন্তর্ভুক্ত করার মতো অন্য কোনো সামগ্রী থাকার কথা তাঁরা জানেন কি না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "193",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/19/elementi/5",
+   "title_it": "Giuramento del curatore dell'eredita' giacente",
+   "text_it_current": "Il curatore dell'eredita' giacente, prima d'iniziare l'esercizio delle sue funzioni, deve prestare giuramento davanti al pretore di custodire e amministrare fedelmente i beni dell'eredita'.",
+   "text_it_original": "Art. 193. \n \n (Giuramento del curatore dell'eredita' giacente). \n \n Il curatore dell'eredita' giacente, prima d'iniziare l'esercizio delle sue funzioni, deve prestare giuramento davanti al pretore di custodire e amministrare fedelmente i beni dell'eredita'.",
+   "text_bn": "ধারা ১৯৩। উত্তরাধিকারী কর্তৃক এখনো গৃহীত হয়নি এমন সম্পত্তির তত্ত্বাবধায়কের শপথ\n\nউত্তরাধিকারসূত্রে প্রাপ্য কিন্তু এখনো গৃহীত হয়নি এমন সম্পত্তির তত্ত্বাবধায়ককে দায়িত্ব পালন শুরুর আগে প্রেতোরে বিচারকের সামনে শপথ নিতে হবে যে তিনি বিশ্বস্ততার সঙ্গে ওই সম্পত্তি হেফাজত ও পরিচালনা করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "194",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/19/elementi/6",
+   "title_it": "Nomina dell'esperto nel giudizio di divisione",
+   "text_it_current": "Quando per la formazione della massa da dividersi e delle quote e' necessaria l'opera di un esperto, questi e' nominato, d'ufficio o su istanza del notaio o di uno degli interessati, dal giudice istruttore, che ne riceve il giuramento a norma dell'articolo 193 del codice.",
+   "text_it_original": "Art. 194. \n \n (Nomina dell'esperto nel giudizio di divisione). \n \n Quando per la formazione della massa da dividersi e delle quote e' necessaria l'opera di un esperto, questi e' nominato, d'ufficio o su istanza del notaio o di uno degli interessati, dal giudice istruttore, che ne riceve il giuramento a norma dell'articolo 193 del codice.",
+   "text_bn": "ধারা ১৯৪। বণ্টনের মামলায় বিশেষজ্ঞ নিয়োগ\n\nবণ্টনযোগ্য সম্পত্তির সমষ্টি ও অংশগুলো নির্ধারণের জন্য বিশেষজ্ঞের সহায়তা প্রয়োজন হলে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক নিজ উদ্যোগে অথবা নোটারি কিংবা কোনো স্বার্থসংশ্লিষ্ট ব্যক্তির আবেদনে বিশেষজ্ঞ নিয়োগ করবেন। সংহিতার ১৯৩ ধারা অনুযায়ী ওই বিচারক বিশেষজ্ঞকে শপথ করাবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "195",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/19/elementi/7",
+   "title_it": "Decreto di approvazione dell'attribuzione delle quote nel giudizio di divisione",
+   "text_it_current": "Il processo verbale dal quale risulta l'attribuzione delle quote nelle operazioni di divisione e' approvato con decreto del giudice istruttore se non sorgono contestazioni o con la sentenza che decide sulle contestazioni sorte.\nIl decreto del giudice istruttore costituisce titolo esecutivo.",
+   "text_it_original": "Art. 195. \n \n(Decreto di approvazione dell'attribuzione delle quote nel giudizio di divisione). \n \n Il processo verbale dal quale risulta l'attribuzione delle quote nelle operazioni di divisione e' approvato con decreto del giudice istruttore se non sorgono contestazioni o con la sentenza che decide sulle contestazioni sorte. \n \n Il decreto del giudice istruttore costituisce titolo esecutivo.",
+   "text_bn": "ধারা ১৯৫। বণ্টনের মামলায় অংশ বরাদ্দ অনুমোদনের ডিক্রি\n\nবণ্টনকালে কাকে কোন অংশ বরাদ্দ করা হয়েছে তা যে কার্যবিবরণীতে লিপিবদ্ধ আছে, কোনো আপত্তি না উঠলে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক ডিক্রি দিয়ে সেটি অনুমোদন করবেন। আপত্তি উঠলে যে রায়ে আপত্তির নিষ্পত্তি হবে সেই রায়েই কার্যবিবরণী অনুমোদন করা হবে।\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের ডিক্রি বলবৎযোগ্য দলিল হিসেবে গণ্য হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "196",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/19/elementi/8",
+   "title_it": "Reclamo contro il decreto che nega l'esecutorietà del lodo",
+   "text_it_current": "((ARTICOLO ABROGATO DALLA L. 5 GENNAIO 1994, N. 25))((15))",
+   "text_it_original": "Art. 196. \n \n (Reclamo contro il decreto che nega l'esecutorieta' del lodo). \n \n Le parti debbono proporre il reclamo previsto negli articoli 825 ultimo comma e 456 ultimo comma del codice nel termine perentorio di giorni quindici dalla comunicazione del decreto che nega l'esecutorieta'.",
+   "text_bn": "ধারা ১৯৬। সালিশি রায় বলবৎ করার স্বীকৃতি প্রত্যাখ্যানকারী ডিক্রির বিরুদ্ধে অভিযোগ\n\nসালিশি রায় বলবৎ করার স্বীকৃতি প্রত্যাখ্যানের ডিক্রির কথা জানানোর দিন থেকে পনেরো দিনের বাধ্যতামূলক সময়সীমার মধ্যে পক্ষগুলোকে সংহিতার ৮২৫ ধারার শেষ অনুচ্ছেদ ও ৪৫৬ ধারার শেষ অনুচ্ছেদে উল্লিখিত অভিযোগ দাখিল করতে হবে।",
+   "update_notes_it": "------------\nAGGIORNAMENTO (15)\nLa L. 5 gennaio 1994, n. 25 ha disposto (con l'art. 27, comma 3) che \"Qualora il decreto che nega l'esecutorieta' del lodo sia stato emesso anteriormente alla data di entrata in vigore della presente legge e il termine di cui all'ultimo comma dell'articolo 196 delle disposizioni d'attuazione e transitorie del codice di procedura civile, abrogato dall'articolo 17, comma 2, della presente legge, sia ancora in corso, il termine stesso e' prorogato sino al trentesimo giorno\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "197",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/20/elementi/0",
+   "title_it": "Processi di primo grado nei quali non e' avvenuta la comparizione delle parti",
+   "text_it_current": "Nei processi di primo grado rispetto ai quali nel giorno in cui entra in vigore il codice non sono scaduti i termini fissati nell'atto di citazione per la comparizione delle parti, queste debbono costituirsi in cancelleria nei termini stessi, depositando gli atti indicati negli articoli 165 e 166 del codice e inoltre la carta bollata e la somma indicata nell'articolo 38. Se la scadenza del termine coincide col giorno dell'entrata in vigore del codice o non restano alle parti almeno dieci giorni per la costituzione, questa deve farsi nel termine di quindici giorni dall'entrata in vigore del codice. Se nessuna delle parti si costituisce in termine il processo si estingue.\nEntro un mese dalla scadenza del termine di comparizione fissato nell'atto di citazione o prorogato a norma del comma precedente, le parti debbono inoltre integrare con comparsa le loro deduzioni, indicando specificamente i mezzi di prova e i documenti a norma degli articoli 163 e 167 del codice. Entro trenta giorni dalla scadenza di tale termine, le parti debbono proporre l'istanza di designazione del giudice istruttore a norma e con gli effetti di cui all'articolo 172 del codice.\nSe il termine fissato nell'atto di citazione e' scaduto prima del giorno in cui entra in vigore il codice senza che le parti si siano costituite, queste debbono riassumere la causa con atto di citazione nel termine perentorio di quindici giorni dall'entrata in vigore del codice.",
+   "text_it_original": "Art. 197. \n \n(Processi di primo grado nei quali non e' avvenuta la comparizione delle parti). \n \n Nei processi di primo grado rispetto ai quali nel giorno in cui entra in vigore il codice non sono scaduti i termini fissati nell'atto di citazione per la comparizione delle parti, queste debbono costituirsi in cancelleria nei termini stessi, depositando gli atti indicati negli articoli 165 e 166 del codice e inoltre la carta bollata e la somma indicata nell'articolo 38. Se la scadenza del termine coincide col giorno dell'entrata in vigore del codice o non restano alle parti almeno dieci giorni per la costituzione, questa deve farsi nel termine di quindici giorni dall'entrata in vigore del codice. Se nessuna delle parti si costituisce in termine il processo si estingue. \n \n Entro un mese dalla scadenza del termine di comparizione fissato nell'atto di citazione o prorogato a norma del comma precedente, le parti debbono inoltre integrare con comparsa le loro deduzioni, indicando specificamente i mezzi di prova e i documenti a norma degli articoli 163 e 167 del codice. Entro trenta giorni dalla scadenza di tale termine, le parti debbono proporre l'istanza di designazione del giudice istruttore a norma e con gli effetti di cui all'articolo 172 del codice. \n \n Se il termine fissato nell'atto di citazione e' scaduto prima del giorno in cui entra in vigore il codice senza che le parti si siano costituite, queste debbono riassumere la causa con atto di citazione nel termine perentorio di quindici giorni dall'entrata in vigore del codice.",
+   "text_bn": "ধারা ১৯৭। প্রথম বিচারস্তরে যেসব মামলায় পক্ষগুলো এখনো হাজির হয়নি\n\nসংহিতা কার্যকর হওয়ার দিনে প্রথম বিচারস্তরের যেসব মামলায় সমনপত্রে নির্ধারিত পক্ষগুলোর হাজিরার সময়সীমা শেষ হয়নি, সেগুলোতে ওই সময়ের মধ্যেই পক্ষগুলোকে আদালতের নিবন্ধন দপ্তরে আনুষ্ঠানিক হাজিরা দিতে হবে। এজন্য সংহিতার ১৬৫ ও ১৬৬ ধারায় উল্লিখিত দলিল এবং ৩৮ ধারায় উল্লিখিত স্ট্যাম্প কাগজ ও অর্থ জমা দিতে হবে। সময়সীমা সংহিতা কার্যকর হওয়ার দিনেই শেষ হলে অথবা আনুষ্ঠানিক হাজিরার জন্য পক্ষগুলোর হাতে অন্তত দশ দিন না থাকলে, সংহিতা কার্যকর হওয়ার দিন থেকে পনেরো দিনের মধ্যে হাজিরা দিতে হবে। নির্ধারিত সময়ে কোনো পক্ষ হাজিরা না দিলে কার্যধারার অবসান হবে।\n\nসমনপত্রে নির্ধারিত বা আগের অনুচ্ছেদ অনুযায়ী বাড়ানো হাজিরার সময়সীমা শেষ হওয়ার এক মাসের মধ্যে পক্ষগুলোকে লিখিত হাজিরাপত্রের মাধ্যমে তাদের বক্তব্যও পূর্ণাঙ্গ করতে হবে। তাতে সংহিতার ১৬৩ ও ১৬৭ ধারা অনুযায়ী প্রমাণের উপায় ও দলিলগুলো সুনির্দিষ্টভাবে উল্লেখ করতে হবে। এই সময়সীমা শেষ হওয়ার ত্রিশ দিনের মধ্যে পক্ষগুলোকে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক মনোনয়নের আবেদন করতে হবে। সংহিতার ১৭২ ধারার বিধান ও তাতে নির্ধারিত ফলাফল এই আবেদনে প্রযোজ্য হবে।\n\nসংহিতা কার্যকর হওয়ার দিনের আগেই সমনপত্রে নির্ধারিত সময়সীমা শেষ হয়ে থাকলে এবং পক্ষগুলো আনুষ্ঠানিক হাজিরা না দিয়ে থাকলে, সংহিতা কার্যকর হওয়ার দিন থেকে পনেরো দিনের বাধ্যতামূলক সময়সীমার মধ্যে তাদের সমনপত্রের মাধ্যমে মামলা পুনরায় চালু করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "198",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/20/elementi/1",
+   "title_it": "Processi di primo grado nei quali le parti sono comparse",
+   "text_it_current": "Nei processi di primo grado nei quali, nel giorno in cui entra in vigore il codice, e' avvenuta la comparizione delle parti, queste debbono, nel termine perentorio di tre mesi, procedere ai depositi richiesti dagli articoli 165 e 166 del codice e dall'articolo 38 in quanto necessari, integrare con comparsa le loro deduzioni e proporre l'istanza di designazione del giudice istruttore a norma del secondo comma dell'articolo precedente.",
+   "text_it_original": "Art. 198. \n \n (Processi di primo grado nei quali le parti sono comparse). \n \n Nei processi di primo grado nei quali, nel giorno in cui entra in vigore il codice, e' avvenuta la comparizione delle parti, queste debbono, nel termine perentorio di tre mesi, procedere ai depositi richiesti dagli articoli 165 e 166 del codice e dall'articolo 38 in quanto necessari, integrare con comparsa le loro deduzioni e proporre l'istanza di designazione del giudice istruttore a norma del secondo comma dell'articolo precedente.",
+   "text_bn": "ধারা ১৯৮। প্রথম বিচারস্তরে যেসব মামলায় পক্ষগুলো হাজির হয়েছে\n\nসংহিতা কার্যকর হওয়ার দিন পর্যন্ত প্রথম বিচারস্তরের যেসব মামলায় পক্ষগুলো হাজির হয়েছে, সেগুলোতে তিন মাসের বাধ্যতামূলক সময়সীমার মধ্যে তাদের সংহিতার ১৬৫ ও ১৬৬ ধারা এবং ৩৮ ধারা অনুযায়ী প্রয়োজনমতো নির্ধারিত জিনিসগুলো জমা দিতে হবে, লিখিত হাজিরাপত্রের মাধ্যমে নিজেদের বক্তব্য পূর্ণাঙ্গ করতে হবে এবং আগের ধারার দ্বিতীয় অনুচ্ছেদ অনুযায়ী মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক মনোনয়নের আবেদন করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "199",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/20/elementi/2",
+   "title_it": "Processi di primo grado nei quali e' stata pronunciata sentenza interlocutoria",
+   "text_it_current": "Se e' stata pronunciata sentenza interlocutoria passata in giudicato o esecutiva e, fino al giorno dell'entrata in vigore del codice le parti non hanno riassunta la causa davanti al giudice di primo grado, debbono farlo con citazione nel termine di cui all'articolo precedente.\nSe e' stata pronunciata sentenza interlocutoria non esecutiva soggetta ad impugnazione, il termine per la riassunzione e' fissato dal giudice dell'impugnazione con la sentenza che pronuncia sulla stessa.\nSe la sentenza interlocutoria non esecutiva passa in giudicato dopo l'entrata in vigore del codice, il termine di riassunzione di cui all'articolo precedente decorre dal giorno del passaggio in giudicato della sentenza.",
+   "text_it_original": "Art. 199. \n \n(Processi di primo grado nei quali e' stata pronunciata sentenza interlocutoria). \n \n Se e' stata pronunciata sentenza interlocutoria passata in giudicato o esecutiva e, fino al giorno dell'entrata in vigore del codice le parti non hanno riassunta la causa davanti al giudice di primo grado, debbono farlo con citazione nel termine di cui all'articolo precedente. \n \n Se e' stata pronunciata sentenza interlocutoria non esecutiva soggetta ad impugnazione, il termine per la riassunzione e' fissato dal giudice dell'impugnazione con la sentenza che pronuncia sulla stessa. \n \n Se la sentenza interlocutoria non esecutiva passa in giudicato dopo l'entrata in vigore del codice, il termine di riassunzione di cui all'articolo precedente decorre dal giorno del passaggio in giudicato della sentenza.",
+   "text_bn": "ধারা ১৯৯। প্রথম বিচারস্তরে যেসব মামলায় অন্তর্বর্তী রায় হয়েছে\n\nঅন্তর্বর্তী রায় চূড়ান্ত হয়ে থাকলে অথবা বলবৎযোগ্য হলে এবং সংহিতা কার্যকর হওয়ার দিন পর্যন্ত পক্ষগুলো প্রথম বিচারস্তরের বিচারকের সামনে মামলা পুনরায় চালু না করে থাকলে, তাদের আগের ধারায় নির্ধারিত সময়ের মধ্যে সমনপত্রের মাধ্যমে তা করতে হবে।\n\nঅন্তর্বর্তী রায় বলবৎযোগ্য না হলেও তা চ্যালেঞ্জ করার সুযোগ থাকলে, সেই চ্যালেঞ্জের বিচারক তা নিষ্পত্তির রায়ে মামলা পুনরায় চালু করার সময়সীমা নির্ধারণ করবেন।\n\nবলবৎযোগ্য নয় এমন অন্তর্বর্তী রায় সংহিতা কার্যকর হওয়ার পরে চূড়ান্ত হলে, আগের ধারায় উল্লিখিত পুনরায় মামলা চালুর সময়সীমা রায় চূড়ান্ত হওয়ার দিন থেকে গণনা করা হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

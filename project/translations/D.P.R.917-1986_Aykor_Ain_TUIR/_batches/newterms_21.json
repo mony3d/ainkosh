@@ -1,0 +1,52 @@
+[
+ {
+  "it": "reddito lordo effettivo",
+  "bn": "প্রকৃত মোট আয়",
+  "note": "ভবনের আসল ভাড়া"
+ },
+ {
+  "it": "fabbricati di nuova costruzione",
+  "bn": "নতুন নির্মিত ভবন",
+  "note": ""
+ },
+ {
+  "it": "unità immobiliari non locate / a disposizione",
+  "bn": "ভাড়া না দেওয়া / হাতে রাখা আবাসন ইউনিট",
+  "note": ""
+ },
+ {
+  "it": "costruzioni rurali",
+  "bn": "গ্রামীণ (কৃষি) ভবন",
+  "note": ""
+ },
+ {
+  "it": "immobili strumentali",
+  "bn": "ব্যবসার ভবন (ব্যবসার যন্ত্রপাতি-সম্পদ হিসেবে স্থাবর সম্পত্তি)",
+  "note": ""
+ },
+ {
+  "it": "versamenti dei soci / finanziamento soci",
+  "bn": "অংশীদারদের জমা দেওয়া অর্থ / অংশীদারের ঋণ",
+  "note": ""
+ },
+ {
+  "it": "versamento in conto capitale / a fondo perduto",
+  "bn": "মূলধন জমা / ফেরতযোগ্য নয় এমন জমা",
+  "note": ""
+ },
+ {
+  "it": "rendiconto",
+  "bn": "হিসাববিবরণী",
+  "note": ""
+ },
+ {
+  "it": "consorzio",
+  "bn": "কনসোর্টিয়াম",
+  "note": ""
+ },
+ {
+  "it": "reddito fondiario",
+  "bn": "জমি-বাড়ির আয়",
+  "note": "redditi fondiari-র একবচন"
+ }
+]

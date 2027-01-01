@@ -1,0 +1,147 @@
+[
+ {
+  "it": "beni",
+  "bn": "মালামাল",
+  "note": "১৮ ধারা c-bis; prodotto = পণ্য থেকে আলাদা"
+ },
+ {
+  "it": "beni con elementi digitali",
+  "bn": "ডিজিটাল উপাদানযুক্ত মালামাল",
+  "note": ""
+ },
+ {
+  "it": "beni immobili / bene mobile materiale",
+  "bn": "স্থাবর সম্পত্তি / অস্থাবর বস্তুগত জিনিস",
+  "note": ""
+ },
+ {
+  "it": "microimpresa",
+  "bn": "ক্ষুদ্র প্রতিষ্ঠান (মাইক্রো-এন্টারপ্রাইজ)",
+  "note": "১০ জনের কম কর্মী, ২ মিলিয়ন ইউরোর বেশি নয়"
+ },
+ {
+  "it": "fatturato / totale di bilancio",
+  "bn": "বিক্রয় (টার্নওভার) / মোট স্থিতিপত্র",
+  "note": ""
+ },
+ {
+  "it": "falsare in misura rilevante il comportamento economico",
+  "bn": "অর্থনৈতিক আচরণ উল্লেখযোগ্যভাবে বিকৃত করা",
+  "note": ""
+ },
+ {
+  "it": "codice di condotta",
+  "bn": "আচরণবিধি",
+  "note": ""
+ },
+ {
+  "it": "responsabile del codice",
+  "bn": "আচরণবিধির দায়িত্বপ্রাপ্ত",
+  "note": ""
+ },
+ {
+  "it": "diligenza professionale",
+  "bn": "পেশাগত যত্নশীলতা",
+  "note": ""
+ },
+ {
+  "it": "invito all'acquisto",
+  "bn": "কেনার আমন্ত্রণ",
+  "note": ""
+ },
+ {
+  "it": "indebito condizionamento",
+  "bn": "অন্যায় প্রভাব খাটানো",
+  "note": ""
+ },
+ {
+  "it": "decisione di natura commerciale",
+  "bn": "বাণিজ্যিক সিদ্ধান্ত",
+  "note": ""
+ },
+ {
+  "it": "professione regolamentata",
+  "bn": "নিয়ন্ত্রিত পেশা",
+  "note": ""
+ },
+ {
+  "it": "classificazione",
+  "bn": "র‍্যাংকিং (ক্রম নির্ধারণ)",
+  "note": ""
+ },
+ {
+  "it": "mercato online",
+  "bn": "অনলাইন মার্কেটপ্লেস",
+  "note": ""
+ },
+ {
+  "it": "asserzione ambientale",
+  "bn": "পরিবেশগত দাবি",
+  "note": ""
+ },
+ {
+  "it": "asserzione ambientale generica",
+  "bn": "সাধারণ (অস্পষ্ট) পরিবেশগত দাবি",
+  "note": ""
+ },
+ {
+  "it": "etichetta di sostenibilità",
+  "bn": "টেকসইতা লেবেল",
+  "note": "supporto durevole = টেকসই মাধ্যম থেকে আলাদা"
+ },
+ {
+  "it": "sistema di certificazione",
+  "bn": "সনদ ব্যবস্থা",
+  "note": ""
+ },
+ {
+  "it": "eccellenza riconosciuta delle prestazioni ambientali",
+  "bn": "স্বীকৃত শ্রেষ্ঠ পরিবেশগত মান",
+  "note": ""
+ },
+ {
+  "it": "durabilità",
+  "bn": "স্থায়িত্ব (দীর্ঘদিন চলার ক্ষমতা)",
+  "note": ""
+ },
+ {
+  "it": "aggiornamento del software",
+  "bn": "সফটওয়্যার আপডেট",
+  "note": ""
+ },
+ {
+  "it": "materiali di consumo",
+  "bn": "ব্যবহারে ফুরিয়ে যাওয়া উপকরণ (কনজিউমেবল)",
+  "note": ""
+ },
+ {
+  "it": "funzionalità",
+  "bn": "কার্যক্ষমতা",
+  "note": ""
+ },
+ {
+  "it": "operatore economico",
+  "bn": "অর্থনৈতিক প্রতিষ্ঠান",
+  "note": ""
+ },
+ {
+  "it": "pubblicità ingannevole / pubblicità comparativa illecita",
+  "bn": "প্রতারণামূলক বিজ্ঞাপন / অবৈধ তুলনামূলক বিজ্ঞাপন",
+  "note": ""
+ },
+ {
+  "it": "competenza giurisdizionale",
+  "bn": "আদালতের এখতিয়ার",
+  "note": ""
+ },
+ {
+  "it": "codici deontologici",
+  "bn": "পেশাগত নৈতিকতা বিধি",
+  "note": ""
+ },
+ {
+  "it": "metalli preziosi (titolo dei)",
+  "bn": "মূল্যবান ধাতু (মান-নির্দেশক চিহ্ন)",
+  "note": ""
+ }
+]

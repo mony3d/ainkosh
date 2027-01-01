@@ -1,0 +1,67 @@
+[
+ {
+  "it": "requisito del controllo",
+  "bn": "নিয়ন্ত্রণের শর্ত",
+  "note": "কনসলিদাতোর জন্য ৫০%-এর বেশি অংশ"
+ },
+ {
+  "it": "demoltiplicazione (catena societaria di controllo)",
+  "bn": "শৃঙ্খলে ভাগ-কমা (দেমোলতিপ্লিকাৎসিওনে)",
+  "note": "পরোক্ষ মালিকানায় শতাংশ গুণ করে আসল ভাগ"
+ },
+ {
+  "it": "azioni prive del diritto di voto",
+  "bn": "ভোটাধিকারহীন শেয়ার",
+  "note": ""
+ },
+ {
+  "it": "regime di neutralità fiscale",
+  "bn": "কর-নিরপেক্ষ ব্যবস্থা",
+  "note": "হস্তান্তরে লাভ-লোকসান করযোগ্য নয়"
+ },
+ {
+  "it": "valore di libro / valore fiscale riconosciuto",
+  "bn": "হিসাব-খাতার মূল্য / কর-স্বীকৃত মূল্য",
+  "note": ""
+ },
+ {
+  "it": "reddito complessivo globale (consolidato)",
+  "bn": "গ্রুপের সামগ্রিক মোট আয়",
+  "note": ""
+ },
+ {
+  "it": "imposta di gruppo",
+  "bn": "গ্রুপ-কর",
+  "note": ""
+ },
+ {
+  "it": "somma algebrica",
+  "bn": "বীজগাণিতিক যোগফল (লাভ যোগ, লোকসান বিয়োগ)",
+  "note": ""
+ },
+ {
+  "it": "tassazione di gruppo",
+  "bn": "গ্রুপ-করারোপ",
+  "note": ""
+ },
+ {
+  "it": "eccedenze riportate a nuovo",
+  "bn": "সামনে নেওয়া উদ্বৃত্ত",
+  "note": "পরের বছরে নেওয়া বাড়তি কর-ক্রেডিট"
+ },
+ {
+  "it": "fusione (di società)",
+  "bn": "ফিউশন (একীভূতকরণ)",
+  "note": "দুই কোম্পানি মিশে এক হওয়া"
+ },
+ {
+  "it": "Statuto dei diritti del contribuente (L. 212/2000)",
+  "bn": "করদাতার অধিকার সনদ",
+  "note": "glossary-র statuto=গঠনতন্ত্র থেকে আলাদা, এখানে আইনের নাম"
+ },
+ {
+  "it": "riduzione dell'aliquota (IRES)",
+  "bn": "কম করহার",
+  "note": ""
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "it": "invito all'acquisto",
+  "bn": "কেনার আমন্ত্রণ",
+  "note": "পণ্য ও দাম দেখিয়ে সরাসরি কিনতে বলা বিজ্ঞাপন/অফার"
+ },
+ {
+  "it": "scioglimento del contratto",
+  "bn": "চুক্তির অবসান",
+  "note": "risoluzione (চুক্তি ভেঙে দেওয়া) থেকে আলাদা রাখতে"
+ },
+ {
+  "it": "mercato online",
+  "bn": "অনলাইন মার্কেটপ্লেস",
+  "note": ""
+ },
+ {
+  "it": "recensioni dei consumatori",
+  "bn": "রিভিউ (গ্রাহক-মতামত)",
+  "note": ""
+ },
+ {
+  "it": "interfaccia online",
+  "bn": "অনলাইন ইন্টারফেস",
+  "note": ""
+ },
+ {
+  "it": "motore di ricerca online",
+  "bn": "অনলাইন সার্চ ইঞ্জিন",
+  "note": ""
+ },
+ {
+  "it": "compagnia marittima",
+  "bn": "জাহাজ কোম্পানি",
+  "note": ""
+ },
+ {
+  "it": "tasse portuali",
+  "bn": "বন্দর কর",
+  "note": ""
+ },
+ {
+  "it": "oneri accessori",
+  "bn": "আনুষঙ্গিক খরচ",
+  "note": ""
+ }
+]

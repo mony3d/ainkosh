@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "18",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/0",
+   "title_it": "Foro generale delle persone fisiche",
+   "text_it_current": "Salvo che la legge disponga altrimenti, e' competente il giudice del luogo in cui il convenuto ha la residenza o il domicilio, e, se questi sono sconosciuti, quello del luogo in cui il convenuto ha la dimora.\nSe il convenuto non ha residenza, ne' domicilio, ne' dimora nel Regno o se la dimora e' sconosciuta, e' competente il giudice del luogo in cui risiede l'attore.",
+   "text_it_original": "Art. 18. \n (Foro generale delle persone fisiche). \n \n Salvo che la legge disponga altrimenti, e' competente il giudice del luogo in cui il convenuto ha la residenza o il domicilio, e, se questi sono sconosciuti, quello del luogo in cui il convenuto ha la dimora. \n \n Se il convenuto non ha residenza, ne' domicilio, ne' dimora nel Regno o se la dimora e' sconosciuta, e' competente il giudice del luogo in cui risiede l'attore.",
+   "text_bn": "ধারা ১৮ — স্বাভাবিক ব্যক্তির ক্ষেত্রে সাধারণ আঞ্চলিক এখতিয়ার\n\nআইনে ভিন্ন বিধান না থাকলে বিবাদীর স্বাভাবিক বাসস্থান (residenza) বা তাঁর কাজকর্ম ও স্বার্থের প্রধান কেন্দ্র (domicilio) যে স্থানে, সেখানকার বিচারকের এখতিয়ার থাকবে। উভয় স্থান অজানা হলে বিবাদী যেখানে অবস্থান করেন (dimora), সেখানকার বিচারকের এখতিয়ার থাকবে।\n\nরাজ্যে বিবাদীর এমন কোনো বাসস্থান, প্রধান কেন্দ্র বা অবস্থানস্থল না থাকলে, অথবা তাঁর অবস্থানস্থল অজানা হলে, বাদীর বাসস্থানের বিচারকের এখতিয়ার থাকবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "19",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/1",
+   "title_it": "Foro generale delle persone giuridiche e delle associazioni non riconosciute",
+   "text_it_current": "Salvo che la legge disponga altrimenti, qualora sia convenuta una persona giuridica, e' competente il giudice del luogo dove essa ha sede. E' competente altresi' il giudice del luogo dove la persona giuridica ha uno stabilimento e un rappresentante autorizzato a stare in giudizio per l'oggetto della domanda.\nAi fini della competenza, le societa' non aventi personalita' giuridica, le associazioni non riconosciute e i comitati ((di cui agli articoli 36 e seguenti del codice civile)) hanno sede dove svolgono attivita' in modo continuativo.",
+   "text_it_original": "Art. 19. \n(Foro generale delle persone giuridiche e delle associazioni non riconosciute). \n \n Salvo che la legge disponga altrimenti, qualora sia convenuta una persona giuridica, e' competente il giudice del luogo dove essa ha sede. E' competente altresi' il giudice del luogo dove la persona giuridica ha uno stabilimento e un rappresentante autorizzato a stare in giudizio per l'oggetto della domanda. \n \n Ai fini della competenza, le societa' non aventi personalita' giuridica, le associazioni non riconosciute e i comitati di cui agli articoli 34 e seguenti del libro primo del codice civile hanno sede dove svolgono attivita' in modo continuativo.",
+   "text_bn": "ধারা ১৯ — আইনি ব্যক্তিসত্তা ও স্বীকৃতিহীন সমিতির ক্ষেত্রে সাধারণ আঞ্চলিক এখতিয়ার\n\nআইনে ভিন্ন বিধান না থাকলে আইনি ব্যক্তিসত্তার বিরুদ্ধে মামলায় তার সদর দপ্তরের স্থানের বিচারকের এখতিয়ার থাকবে। যে স্থানে তার একটি প্রতিষ্ঠান এবং দাবির বিষয়টি নিয়ে আদালতে তার প্রতিনিধিত্ব করতে ক্ষমতাপ্রাপ্ত একজন প্রতিনিধি উভয়ই আছেন, সেখানকার বিচারকেরও এখতিয়ার থাকবে।\n\nএখতিয়ার নির্ধারণের জন্য আইনি ব্যক্তিসত্তাবিহীন কোম্পানি, স্বীকৃতিহীন সমিতি এবং দেওয়ানি সংহিতার প্রথম বইয়ের ৩৪ ও পরবর্তী ধারাগুলিতে উল্লিখিত কমিটির সদর দপ্তর সেই স্থানে ধরা হবে যেখানে তারা ধারাবাহিকভাবে কাজ করে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "20",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/2",
+   "title_it": "Foro facoltativo per le cause relative a diritti di obbligazione",
+   "text_it_current": "Per le cause relative a diritti di obbligazione e' anche competente il giudice del luogo in cui e' sorta o deve eseguirsi l'obbligazione dedotta in giudizio.",
+   "text_it_original": "Art. 20. \n (Foro facoltativo per le cause relative a diritti di obbligazione). \n \n Per le cause relative a diritti di obbligazione e' anche competente il giudice del luogo in cui e' sorta o deve eseguirsi l'obbligazione dedotta in giudizio.",
+   "text_bn": "ধারা ২০ — বাধ্যবাধকতা থেকে উদ্ভূত অধিকার সংক্রান্ত মামলায় ঐচ্ছিক আঞ্চলিক এখতিয়ার\n\nএ ধরনের মামলায় আদালতে উত্থাপিত বাধ্যবাধকতা যে স্থানে সৃষ্টি হয়েছে অথবা যেখানে তা পালন করতে হবে, সেই স্থানের বিচারকেরও এখতিয়ার থাকবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "21",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/3",
+   "title_it": "Foro per le cause relative a diritti reali e ad azioni possessorie",
+   "text_it_current": "Per le cause relative a diritti reali su beni immobili, per le cause in materia di locazione e comodato di immobili e di affitto di aziende, nonche' per le cause relative ad apposizione di termini ed osservanza delle distanze stabilite dalla legge, dai regolamenti o dagli usi riguardo al piantamento degli alberi e delle siepi, e' competente il giudice del luogo dove e' posto l'immobile o l'azienda.\nQualora l'immobile sia compreso in piu' circoscrizioni giudiziarie, e' competente il giudice della circoscrizione nella quale e' compresa la parte soggetta a maggior tributo verso lo Stato; quando non e' sottoposto a tributo, e' competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile.(88)((90))\nPer le azioni possessorie e per la denuncia di nuova opera e di danno temuto e' competente il giudice del luogo nel quale e' avvenuto il fatto denunciato.",
+   "text_it_original": "Art. 21. \n(Foro per le cause relative a diritti reali e ad azioni possessorie). \n \n Per le cause relative a diritti reali su beni immobili e per quelle di cui ai numeri 2 e 3 dell'art. 8 e' competente il giudice del luogo dove e' posto l'immobile. Qualora l'immobile sia compreso in piu' circoscrizioni giudiziarie, e' competente il giudice della circoscrizione nella quale e' compresa la parte soggetta a maggior tributo verso lo Stato; quando non e' sottoposto a tributo, e' competente ogni giudice nella cui circoscrizione si trova una parte dell'immobile. \n \n Per le azioni possessorie e per la denuncia di nuova opera e di danno temuto e' competente il giudice del luogo nel quale e' avvenuto il fatto denunciato.",
+   "text_bn": "ধারা ২১ — সম্পত্তির ওপর প্রত্যক্ষ অধিকার ও দখল রক্ষার মামলায় আঞ্চলিক এখতিয়ার\n\nস্থাবর সম্পত্তির ওপর প্রত্যক্ষ অধিকার সংক্রান্ত মামলা এবং ৮ ধারার ২ ও ৩ দফায় উল্লিখিত মামলা যে স্থানে সম্পত্তিটি রয়েছে সেখানকার বিচারকের এখতিয়ারে পড়ে। সম্পত্তি একাধিক বিচারিক এলাকায় পড়লে, যে অংশের জন্য রাষ্ট্রকে সবচেয়ে বেশি কর দিতে হয় সেই অংশের এলাকার বিচারকের এখতিয়ার থাকবে। সম্পত্তিটি করের আওতায় না থাকলে, এর কোনো অংশ যে যে বিচারিক এলাকায় পড়ে সেগুলির প্রত্যেকটির বিচারকের এখতিয়ার থাকবে।\n\nদখল রক্ষার মামলা এবং নতুন নির্মাণকাজ বা আশঙ্কিত ক্ষতি সম্পর্কে আদালতে আবেদনের ক্ষেত্রে, যে ঘটনা সম্পর্কে আবেদন করা হয়েছে তা যেখানে ঘটেছে সেখানকার বিচারকের এখতিয়ার থাকবে।",
+   "update_notes_it": "------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"\n------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51 come modificato dalla L. 16 giugno 1998, n. 188 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "22",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/4",
+   "title_it": "Foro per le cause ereditarie",
+   "text_it_current": "E' competente il giudice del luogo dell'aperta successione per le cause:\n1) relative a petizione o divisione di eredita' e per qualunque altra tra coeredi fino alla divisione;\n2) relative alla rescissione della divisione e alla garanzia delle quote, purche' proposte entro un biennio dalla divisione;\n3) relative a crediti verso il defunto o legati dovuti dall'erede, purche' proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione;\n4) contro l'esecutore testamentario, purche' proposte entro i termini indicati nel numero precedente.\nSe la successione si e' aperta fuori del Regno, le cause suindicate sono di competenza del giudice del luogo in cui e' posta la maggior parte dei beni situati nel Regno, o, in mancanza di questi, del luogo di residenza del convenuto o di alcuno dei convenuti.",
+   "text_it_original": "Art. 22. \n (Foro per le cause ereditarie). \n \n E' competente il giudice del luogo dell'aperta successione per le cause: \n 1) relative a petizione o divisione di eredita' e per qualunque altra tra coeredi fino alla divisione; \n 2) relative alla rescissione della divisione e alla garanzia delle quote, purche' proposte entro un biennio dalla divisione; \n 3) relative a crediti verso il defunto o legati dovuti dall'erede, purche' proposte prima della divisione e in ogni caso entro un biennio dall'apertura della successione; \n 4) contro l'esecutore testamentario, purche' proposte entro i termini indicati nel numero precedente. \n \n Se la successione si e' aperta fuori del Regno, le cause suindicate sono di competenza del giudice del luogo in cui e' posta la maggior parte dei beni situati nel Regno, o, in mancanza di questi, del luogo di residenza del convenuto o di alcuno dei convenuti.",
+   "text_bn": "ধারা ২২ — উত্তরাধিকার সংক্রান্ত মামলায় আঞ্চলিক এখতিয়ার\n\nযেখানে উত্তরাধিকার উন্মুক্ত হয়েছে সেখানকার বিচারকের এখতিয়ারে পড়বে নিম্নলিখিত মামলা।\n\n১) উত্তরাধিকারী হিসেবে সম্পত্তি ফেরত চাওয়া বা উত্তরাধিকারসম্পত্তি বণ্টনের মামলা এবং বণ্টন পর্যন্ত সহ-উত্তরাধিকারীদের মধ্যকার অন্য যেকোনো মামলা।\n\n২) বণ্টন রদ বা বণ্টিত অংশের নিশ্চয়তা সংক্রান্ত মামলা, যদি বণ্টনের দুই বছরের মধ্যে দায়ের করা হয়।\n\n৩) মৃত ব্যক্তির কাছে পাওনা বা উইল অনুসারে উত্তরাধিকারীর কাছ থেকে প্রাপ্য নির্দিষ্ট দান সংক্রান্ত মামলা, যদি বণ্টনের আগে এবং যেকোনো অবস্থাতেই উত্তরাধিকার উন্মুক্ত হওয়ার দুই বছরের মধ্যে দায়ের করা হয়।\n\n৪) উইল কার্যনির্বাহকের বিরুদ্ধে মামলা, যদি আগের দফায় উল্লিখিত সময়সীমার মধ্যে দায়ের করা হয়।\n\nরাজ্যের বাইরে উত্তরাধিকার উন্মুক্ত হলে উপরোক্ত মামলাগুলির এখতিয়ার সেই স্থানের বিচারকের যেখানে রাজ্যের অভ্যন্তরস্থ সম্পদের অধিকাংশ রয়েছে। রাজ্যে এমন সম্পদ না থাকলে বিবাদী বা একাধিক বিবাদীর যেকোনো একজনের বাসস্থানের বিচারকের এখতিয়ার থাকবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "23",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/5",
+   "title_it": "Foro per le cause tra soci e tra condomini",
+   "text_it_current": "Per le cause tra soci e' competente il giudice del luogo dove ha sede la societa'; per le cause tra condomini ((, ovvero tra condomini e condominio,)), il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi.\nTale norma si applica anche dopo lo scioglimento della societa' o del condominio, purche' la domanda sia proposta entro un biennio dalla divisione.",
+   "text_it_original": "Art. 23. \n (Foro per le cause tra soci e tra condomini). \n \n Per le cause tra soci e' competente il giudice del luogo dove ha sede la societa'; per le cause tra condomini, il giudice del luogo dove si trovano i beni comuni o la maggior parte di essi. \n \n Tale norma si applica anche dopo lo scioglimento della societa' o del condominio, purche' la domanda sia proposta entro un biennio dalla divisione.",
+   "text_bn": "ধারা ২৩ — কোম্পানির সদস্যদের পারস্পরিক মামলা ও যৌথ ভবনসম্পত্তির সহমালিকদের পারস্পরিক মামলায় আঞ্চলিক এখতিয়ার\n\nকোম্পানির সদস্যদের পারস্পরিক মামলায় কোম্পানির সদর দপ্তরের স্থানের বিচারকের এবং যৌথ ভবনসম্পত্তির সহমালিকদের পারস্পরিক মামলায় সাধারণ সম্পদ বা তার অধিকাংশ যে স্থানে রয়েছে সেখানকার বিচারকের এখতিয়ার থাকবে।\n\nকোম্পানি বা যৌথ মালিকানা বিলুপ্ত হওয়ার পরেও এই বিধান প্রযোজ্য, যদি বণ্টনের দুই বছরের মধ্যে দাবি দায়ের করা হয়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "24",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/6",
+   "title_it": "Foro per le cause relative alle gestioni tutelari e patrimoniali",
+   "text_it_current": "Per le cause relative alla gestione di una tutela o di un'amministrazione patrimoniale conferita per legge o per provvedimento dell'autorita' e' competente il giudice del luogo d'esercizio della tutela o dell'amministrazione.",
+   "text_it_original": "Art. 24. \n (Foro per le cause relative alle gestioni tutelari e patrimoniali). \n \n Per le cause relative alla gestione di una tutela o di un'amministrazione patrimoniale conferita per legge o per provvedimento dell'autorita' e' competente il giudice del luogo d'esercizio della tutela o dell'amministrazione.",
+   "text_bn": "ধারা ২৪ — অভিভাবকত্ব ও সম্পদ পরিচালনা সংক্রান্ত মামলায় আঞ্চলিক এখতিয়ার\n\nঅভিভাবকত্ব পরিচালনা অথবা আইন বা কর্তৃপক্ষের আদেশে অর্পিত সম্পদ ব্যবস্থাপনা সংক্রান্ত মামলায় যে স্থানে অভিভাবকত্ব বা ব্যবস্থাপনা পরিচালিত হয় সেখানকার বিচারকের এখতিয়ার থাকবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "25",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/7",
+   "title_it": "Foro della pubblica amministrazione",
+   "text_it_current": "Per le cause nelle quali e' parte un'amministrazione dello Stato e' competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. Quando l'amministrazione e' convenuta, tale distretto si determina con riguardo al giudice del luogo in cui e' sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda.",
+   "text_it_original": "Art. 25. \n (Foro della pubblica amministrazione). \n \n Per le cause nelle quali e' parte un'amministrazione dello Stato e' competente, a norma delle leggi speciali sulla rappresentanza e difesa dello Stato in giudizio e nei casi ivi previsti, il giudice del luogo dove ha sede l'ufficio dell'avvocatura dello Stato, nel cui distretto si trova il giudice che sarebbe competente secondo le norme ordinarie. Quando l'amministrazione e' convenuta, tale distretto si determina con riguardo al giudice del luogo in cui e' sorta o deve eseguirsi l'obbligazione o in cui si trova la cosa mobile o immobile oggetto della domanda.",
+   "text_bn": "ধারা ২৫ — সরকারি প্রশাসন সংক্রান্ত মামলায় আঞ্চলিক এখতিয়ার\n\nরাষ্ট্রের কোনো প্রশাসনিক দপ্তর মামলার পক্ষ হলে, আদালতে রাষ্ট্রের প্রতিনিধিত্ব ও পক্ষসমর্থন বিষয়ক বিশেষ আইন অনুসারে এবং তাতে নির্ধারিত ক্ষেত্রে, এখতিয়ার থাকবে রাষ্ট্রের আইনজীবী দপ্তরের (Avvocatura dello Stato) সংশ্লিষ্ট কার্যালয় যে স্থানে অবস্থিত সেখানকার বিচারকের। সংশ্লিষ্ট কার্যালয়টি সেই জেলার, যার মধ্যে সাধারণ নিয়মে এখতিয়ারসম্পন্ন বিচারকের আদালত পড়ে। প্রশাসনিক দপ্তর বিবাদী হলে জেলা নির্ধারণের জন্য দেখা হবে কোন স্থানের বিচারকের আদালত সংশ্লিষ্ট—যেখানে বাধ্যবাধকতা সৃষ্টি হয়েছে বা পালন করতে হবে, অথবা যেখানে দাবির বিষয়বস্তু অস্থাবর বা স্থাবর সম্পত্তিটি রয়েছে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "26",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/8",
+   "title_it": "Foro dell'esecuzione forzata",
+   "text_it_current": "Per l'esecuzione forzata su cose mobili o immobili e' competente il giudice del luogo in cui le cose si trovano. Se le cose immobili soggette all'esecuzione non sono interamente comprese nella circoscrizione di un solo tribunale, si applica l'art. 21.\n((Per l'esecuzione forzata su autoveicoli, motoveicoli e rimorchi e' competente il giudice del luogo in cui il debitore ha la residenza, il domicilio, la dimora o la sede)). ((144))\nPer l'esecuzione forzata degli obblighi di fare e di non fare e' competente il giudice del luogo dove l'obbligo deve essere adempiuto.",
+   "text_it_original": "Art. 26. \n (Foro dell'esecuzione forzata). \n \n Per l'esecuzione forzata su cose mobili o immobili e' competente il giudice del luogo in cui le cose si trovano. Se le cose immobili soggette all'esecuzione non sono interamente comprese nella circoscrizione di un solo tribunale, si applica l'art. 21. \n \n Per l'espropriazione forzata di crediti e' competente il giudice del luogo dove risiede il terzo debitore. \n \n Per l'esecuzione forzata degli obblighi di fare e di non fare e' competente il giudice del luogo dove l'obbligo deve essere adempiuto.",
+   "text_bn": "ধারা ২৬ — বলপূর্বক কার্যকরকরণের আঞ্চলিক এখতিয়ার\n\nঅস্থাবর বা স্থাবর সম্পত্তির ওপর বলপূর্বক কার্যকরকরণের এখতিয়ার সেই স্থানের বিচারকের যেখানে সম্পত্তিটি রয়েছে। কার্যকরকরণের অধীন স্থাবর সম্পত্তি সম্পূর্ণভাবে একটিমাত্র ত্রিবুনালে আদালতের এলাকার মধ্যে না পড়লে ২১ ধারা প্রযোজ্য।\n\nপাওনা ক্রোক করে বলপূর্বক আদায়ের এখতিয়ার সেই স্থানের বিচারকের যেখানে তৃতীয় পক্ষের দেনাদার বাস করেন।\n\nকোনো কাজ করার বা করা থেকে বিরত থাকার বাধ্যবাধকতা বলপূর্বক কার্যকর করার এখতিয়ার সেই স্থানের বিচারকের যেখানে বাধ্যবাধকতাটি পালন করতে হবে।",
+   "update_notes_it": "------------\nAGGIORNAMENTO (144)\nIl D.L. 12 settembre 2014, n. 132, convertito con modificazioni dalla L. 10 novembre 2014, n. 162, ha disposto (con l'art. 19, comma 6-bis) che la presente modifica si applica ai procedimenti iniziati a decorrere dal trentesimo giorno successivo alla data di entrata in vigore della legge di conversione del D.L. medesimo.",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "27",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/2/elementi/9",
+   "title_it": "Foro relativo alle opposizioni all'esecuzione",
+   "text_it_current": "Per le cause di opposizione all'esecuzione forzata di cui agli articoli 615 e 619 e' competente il giudice del luogo dell'esecuzione, salva la disposizione dell'articolo 480 terzo comma.\nPer le cause di opposizione a singoli atti esecutivi e' competente il giudice davanti al quale si svolge l'esecuzione.",
+   "text_it_original": "Art. 27. \n (Foro relativo alle opposizioni all'esecuzione). \n \n Per le cause di opposizione all'esecuzione forzata di cui agli articoli 615 e 619 e' competente il giudice del luogo dell'esecuzione, salva la disposizione dell'articolo 480 terzo comma. \n \n Per le cause di opposizione a singoli atti esecutivi e' competente il giudice davanti al quale si svolge l'esecuzione.",
+   "text_bn": "ধারা ২৭ — কার্যকরকরণের বিরুদ্ধে আপত্তির আঞ্চলিক এখতিয়ার\n\n৪৮০ ধারার তৃতীয় অনুচ্ছেদের বিধান সাপেক্ষে, ৬১৫ ও ৬১৯ ধারায় উল্লিখিত বলপূর্বক কার্যকরকরণের বিরুদ্ধে আপত্তির মামলায় কার্যকরকরণের স্থানের বিচারকের এখতিয়ার থাকবে।\n\nকার্যকরকরণের কোনো নির্দিষ্ট পদক্ষেপের বিরুদ্ধে আপত্তির মামলা সেই বিচারকের এখতিয়ারে পড়বে যাঁর সামনে কার্যকরকরণ চলছে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "it": "obbligazione parziaria / divisibile",
+  "bn": "ভাগযোগ্য দায় (অংশভিত্তিক দায়)",
+  "note": "art. 1314"
+ },
+ {
+  "it": "obbligazione indivisibile",
+  "bn": "অবিভাজ্য দায়",
+  "note": "art. 1316"
+ },
+ {
+  "it": "prestazione",
+  "bn": "দেয় জিনিস বা কাজ (প্রেস্তাৎসিওনে)",
+  "note": "what the debtor must give/do"
+ },
+ {
+  "it": "beneficio della divisione",
+  "bn": "ভাগের সুবিধা",
+  "note": "art. 1315"
+ },
+ {
+  "it": "cosa certa e determinata",
+  "bn": "নির্দিষ্ট জিনিস",
+  "note": "art. 1315"
+ },
+ {
+  "it": "cauzione",
+  "bn": "জামানত (কাউৎসিওনে)",
+  "note": "art. 1319"
+ },
+ {
+  "it": "coeredi",
+  "bn": "সহ-উত্তরাধিকারী",
+  "note": "art. 1319"
+ },
+ {
+  "it": "confusione",
+  "bn": "পাওনাদার-দেনাদার একই ব্যক্তি হয়ে যাওয়া (কনফুজিওনে)",
+  "note": "art. 1320"
+ },
+ {
+  "it": "insolvente / insolvenza",
+  "bn": "ঋণ শোধে অক্ষম / ঋণ শোধে অক্ষমতা",
+  "note": "art. 1313"
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {"it":"casa da gioco","bn":"ক্যাসিনো (কাজা দা জোকো)","note":"art. 69 c.1-bis"},
+ {"it":"rimborsi forfettari","bn":"থোক হারে খরচ-ফেরত","note":"art. 69"},
+ {"it":"sportivi dilettanti / attività sportiva dilettantistica","bn":"শৌখিন ক্রীড়া","note":"art. 69 c.2"},
+ {"it":"censi, decime, quartesi","bn":"সেন্সি, দেচিমে, কোয়ার্তেজি (পুরোনো ধরনের জমি-খাজনা)","note":"art. 70"},
+ {"it":"redditi di natura fondiaria","bn":"জমি-বাড়ি প্রকৃতির আয়","note":"art. 70"},
+ {"it":"società per azioni (S.p.A.)","bn":"শেয়ার-কোম্পানি (S.p.A.)","note":"art. 73"},
+ {"it":"società in accomandita per azioni","bn":"শেয়ারভিত্তিক সীমিত অংশীদারি কোম্পানি (S.a.p.a.)","note":"art. 73"},
+ {"it":"società a responsabilità limitata (S.r.l.)","bn":"সীমিত দায়ের কোম্পানি (S.r.l.)","note":"art. 73"},
+ {"it":"società di mutua assicurazione","bn":"পারস্পরিক বীমা কোম্পানি","note":"art. 73"},
+ {"it":"ente commerciale / ente non commerciale","bn":"বাণিজ্যিক প্রতিষ্ঠান / অ-বাণিজ্যিক প্রতিষ্ঠান","note":"art. 73"},
+ {"it":"associazioni non riconosciute","bn":"অস্বীকৃত সমিতি","note":"art. 73 c.2"},
+ {"it":"atto costitutivo","bn":"গঠন-দলিল (আত্তো কস্তিতুতিভো)","note":"art. 73 c.4"},
+ {"it":"disponente (del trust)","bn":"ট্রাস্টের প্রতিষ্ঠাতা (দিস্পোনেন্তে)","note":"art. 73 c.3"},
+ {"it":"beneficiari (del trust)","bn":"ট্রাস্টের সুবিধাভোগী","note":"art. 73"},
+ {"it":"vincoli di destinazione","bn":"নির্দিষ্ট ব্যবহারের বাধ্যবাধকতা (ভিনকোলি দি দেস্তিনাৎসিওনে)","note":"art. 73 c.3"},
+ {"it":"vigilanza prudenziale","bn":"বিচক্ষণতামূলক তদারকি","note":"art. 73 c.5-quinquies"},
+ {"it":"demanio collettivo","bn":"যৌথ সরকারি সম্পত্তি (দেমানিও কল্লেত্তিভো)","note":"art. 74"},
+ {"it":"comunità montane","bn":"পার্বত্য সম্প্রদায় (কমুনিতা মন্তানে)","note":"art. 74"},
+ {"it":"aziende sanitarie locali (ASL)","bn":"স্থানীয় স্বাস্থ্য সংস্থা (ASL)","note":"art. 74"}
+]

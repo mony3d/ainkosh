@@ -1,0 +1,102 @@
+[
+ {
+  "it": "servizi sociali",
+  "bn": "সামাজিক সেবা",
+  "note": ""
+ },
+ {
+  "it": "alloggi popolari",
+  "bn": "সরকারি গণ-আবাসন (কাসা পপোলারে)",
+  "note": ""
+ },
+ {
+  "it": "assistenza sanitaria",
+  "bn": "স্বাস্থ্যসেবা",
+  "note": ""
+ },
+ {
+  "it": "attività di azzardo / giochi d'azzardo",
+  "bn": "জুয়ার কার্যক্রম / জুয়া",
+  "note": ""
+ },
+ {
+  "it": "beni immobili",
+  "bn": "স্থাবর সম্পত্তি",
+  "note": ""
+ },
+ {
+  "it": "locazione di alloggi",
+  "bn": "বাসা ভাড়া",
+  "note": ""
+ },
+ {
+  "it": "contratti del turismo organizzato",
+  "bn": "সংগঠিত পর্যটন (প্যাকেজ ট্যুর) চুক্তি",
+  "note": "D.Lgs. 79/2011"
+ },
+ {
+  "it": "prodotti per le vacanze di lungo termine",
+  "bn": "দীর্ঘমেয়াদি ছুটির পণ্য",
+  "note": ""
+ },
+ {
+  "it": "contratti di rivendita e di scambio",
+  "bn": "পুনর্বিক্রয় ও বিনিময় চুক্তি",
+  "note": "টাইমশেয়ার প্রসঙ্গে"
+ },
+ {
+  "it": "distributori automatici / locali commerciali automatizzati",
+  "bn": "স্বয়ংক্রিয় বিক্রয় মেশিন / স্বয়ংক্রিয় দোকান",
+  "note": ""
+ },
+ {
+  "it": "trasporto passeggeri",
+  "bn": "যাত্রী পরিবহন",
+  "note": ""
+ },
+ {
+  "it": "vendita forzata",
+  "bn": "আদালতের নির্দেশে বাধ্যতামূলক বিক্রি (ভেন্দিতা ফোর্ৎসাতা)",
+  "note": ""
+ },
+ {
+  "it": "corrispettivo",
+  "bn": "মূল্য (চুক্তিতে দেয় টাকা)",
+  "note": "prezzo = দাম থেকে আলাদা রাখতে"
+ },
+ {
+  "it": "operatore economico",
+  "bn": "অর্থনৈতিক অপারেটর (বিক্রেতা প্রতিষ্ঠান)",
+  "note": ""
+ },
+ {
+  "it": "avviso armonizzato / etichetta armonizzata",
+  "bn": "ইইউ-সমন্বিত নোটিশ / ইইউ-সমন্বিত লেবেল",
+  "note": "৬৫-ter ধারা"
+ },
+ {
+  "it": "servizi postvendita",
+  "bn": "বিক্রয়-পরবর্তী সেবা",
+  "note": ""
+ },
+ {
+  "it": "pezzi di ricambio",
+  "bn": "খুচরা যন্ত্রাংশ",
+  "note": ""
+ },
+ {
+  "it": "misure di protezione tecnica",
+  "bn": "কারিগরি সুরক্ষা ব্যবস্থা",
+  "note": ""
+ },
+ {
+  "it": "contratto a tempo indeterminato / a rinnovo automatico",
+  "bn": "অনির্দিষ্টকালের চুক্তি / স্বয়ংক্রিয়ভাবে নবায়ন হওয়া চুক্তি",
+  "note": ""
+ },
+ {
+  "it": "trattamento dei reclami",
+  "bn": "অভিযোগ নিষ্পত্তি",
+  "note": "glossary: reclamo = অভিযোগ"
+ }
+]

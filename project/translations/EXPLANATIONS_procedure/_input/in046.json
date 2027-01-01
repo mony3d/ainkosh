@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "439",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/56/elementi/2",
+   "title_it": "Cambiamento del rito in appello",
+   "text_it_current": "La corte di appello, se ritiene che il procedimento in primo grado non si sia svolto secondo il rito prescritto, procede a norma degli articoli 426 e 427. (88) ((90))",
+   "text_it_original": "Art. 439. \n (Poteri istruttori del giudice). \n \n Il giudice puo' disporre d'ufficio tutti i mezzi di prova che ritiene opportuni. Puo' disporre la prova testimoniale anche fuori dei limiti stabiliti dal codice civile. \n \n Si applica anche davanti al tribunale la disposizione dell'articolo 316.",
+   "text_bn": "ধারা ৪৩৯। বিচারকের সাক্ষ্যপ্রমাণ গ্রহণের ক্ষমতা\n\nবিচারক যথাযথ মনে করেন এমন সব ধরনের প্রমাণ গ্রহণের জন্য নিজ উদ্যোগে নির্দেশ দিতে পারেন। দেওয়ানি সংহিতায় নির্ধারিত সীমার বাইরেও তিনি সাক্ষীর সাক্ষ্য গ্রহণের নির্দেশ দিতে পারেন।\n\n৩১৬ ধারার বিধান ট্রাইব্যুনালের বিচারেও প্রযোজ্য।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "440",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/56/elementi/3",
+   "title_it": "Appellabilita' delle sentenze",
+   "text_it_current": "((Sono inappellabili le sentenze che hanno deciso una controversia di valore non superiore a lire 50 mila.))",
+   "text_it_original": "Art. 440. \n (Comparizione personale delle parti e di rappresentanti sindacali). \n \n Il giudice interroga di regola le parti a norma dell'articolo 117 e chiede alle associazioni sindacali di cui all'articolo 430 le informazioni opportune; puo' inoltre disporre la comparizione personale dei rappresentanti che hanno partecipato al tentativo di conciliazione.",
+   "text_bn": "ধারা ৪৪০। পক্ষগুলি ও পেশাগত সংগঠনের প্রতিনিধিদের ব্যক্তিগত হাজিরা\n\nসাধারণ নিয়মে বিচারক ১১৭ ধারা অনুসারে পক্ষগুলিকে জিজ্ঞাসাবাদ করেন এবং ৪৩০ ধারায় বর্ণিত পেশাগত সংগঠনগুলির কাছে প্রাসঙ্গিক তথ্য চান। মীমাংসার চেষ্টায় অংশগ্রহণকারী প্রতিনিধিদের ব্যক্তিগত হাজিরার নির্দেশও তিনি দিতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "441",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/56/elementi/4",
+   "title_it": "Consulente tecnico in appello",
+   "text_it_current": "((Il collegio, nell'udienza di cui al primo comma dell'articolo 437, puo' nominare un consulente tecnico rinviando ad altra udienza da fissarsi non oltre trenta giorni. In tal caso con la stessa ordinanza puo' adottare i provvedimenti di cui all'articolo 423.\nIl consulente deve depositare il proprio parere almeno dieci giorni prima della nuova udienza.))",
+   "text_it_original": "Art. 441. \n (Assistenza del consulente tecnico). \n \n I consulenti tecnici, nominati a norma dell'articolo 61, sono scelti in albi speciali. \n \n Il consulente tecnico interviene in camera di consiglio, anche senza la presenza delle parti, per esprimere il suo parere sulle questioni tecniche che la controversia presenta. \n \n Del parere del consulente e' redatto processo verbale, tranne che il consulente lo presenti per iscritto.",
+   "text_bn": "ধারা ৪৪১। কারিগরি পরামর্শকের সহায়তা\n\n৬১ ধারা অনুসারে নিযুক্ত কারিগরি পরামর্শকদের বিশেষ তালিকা থেকে বেছে নিতে হবে।\n\nবিরোধে উদ্ভূত কারিগরি প্রশ্নগুলি সম্পর্কে মতামত দেওয়ার জন্য পরামর্শক রুদ্ধদ্বার বৈঠকে অংশ নেন। পক্ষগুলি অনুপস্থিত থাকলেও তিনি মতামত দিতে পারেন।\n\nপরামর্শক লিখিতভাবে মতামত পেশ না করলে তাঁর মতামতের কার্যবিবরণী প্রস্তুত করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "442",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/56/elementi/5",
+   "title_it": "Controversie in materia di previdenza e di assistenza obbligatorie",
+   "text_it_current": "Nei procedimenti relativi a controversie derivanti dall'applicazione delle norme riguardanti le assicurazioni sociali, gli infortuni sul lavoro, le malattie professionali, gli assegni familiari nonche' ogni altra forma di previdenza e di assistenza obbligatorie, si osservano le disposizioni di cui al capo primo di questo titolo.\nAnche per le controversie relative alla inosservanza degli obblighi di assistenza e di previdenza derivanti da contratti e accordi collettivi si osservano le disposizioni di cui al capo primo di questo titolo.\n((Per le controversie di cui all'articolo 7, terzo comma, numero 3-bis), non si osservano le disposizioni di questo capo, ne' quelle di cui al capo primo di questo titolo)).\n(59) (69)",
+   "text_it_original": "Art. 442. \n (Accertamento tecnico in materia di cottimi). \n \n Quando e' necessario un accertamento tecnico rilevante per l'applicazione, determinazione o variazione delle tariffe di cottimo, il giudice puo' demandarlo al capo dell'ispettorato corporativo competente per territorio, il quale provvede direttamente o a mezzo di suo delegato. Le parti possono assistere a tale accertamento anche a mezzo di un loro consulente. \n \n Sui fatti che hanno formato oggetto dell'accertamento non sono ammesse nuove indagini o prove, salvo che l'accertamento sia viziato da errore manifesto.",
+   "text_bn": "ধারা ৪৪২। কাজের পরিমাণভিত্তিক মজুরি সম্পর্কে কারিগরি যাচাই\n\nকাজের পরিমাণ অনুযায়ী মজুরির হার প্রয়োগ, নির্ধারণ বা পরিবর্তনের জন্য প্রাসঙ্গিক কোনো কারিগরি যাচাই প্রয়োজন হলে বিচারক এলাকার কর্পোরেট পরিদর্শন দপ্তরের প্রধানকে তার দায়িত্ব দিতে পারেন। দপ্তরের প্রধান নিজে অথবা তাঁর মনোনীত প্রতিনিধির মাধ্যমে যাচাই করেন। পক্ষগুলি যাচাইয়ের সময় উপস্থিত থাকতে পারে, নিজেদের পরামর্শকের মাধ্যমেও তা করতে পারে।\n\nযেসব তথ্য ইতিমধ্যে যাচাইয়ের বিষয় হয়েছে, সেগুলি সম্পর্কে নতুন তদন্ত বা প্রমাণ গ্রহণ করা যায় না, যদি না সেই যাচাইয়ে সুস্পষ্ট ভুল থাকে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (59)\nLa Corte Costituzionale, con sentenza 8 - 12 aprile 1991, n. 156 (in G.U. 1a s.s. 17/4/1991, n. 16), ha dichiarato \"l'illegittimita' costituzionale dell'art. 442 cod. proc. civ. nella parte in cui non prevede che il giudice, quando pronuncia sentenza di condanna al pagamento di somme di denaro per crediti relativi a prestazioni di previdenza sociale, deve determinare, oltre gli interessi nella misura legale, il maggior danno eventualmente subito dal titolare per la diminuzione del valore del suo credito, applicando l'indice dei prezzi calcolato dall'ISTAT per la scala mo- bile nel settore dell'industria e condannando al pagamento della somma relativa con decorrenza dal giorno in cui si sono verificate le condizioni legali di responsabilita' dell'istituto o ente debitore per il ritardo dell'adempimento\".\n--------------\nAGGIORNAMENTO (69)\nLa Corte Costituzionale, con sentenza 19 - 27 aprile 1993, n. 196 (in G.U. 1a s.s. 5/5/1993, n. 19), ha dichiarato \"l'illegittimita' costituzionale dell'art. 442 cod. proc. civ. nella parte in cui non prevede, quando il giudice pronuncia sentenza di condanna al pagamento di somme di denaro per crediti relativi a prestazioni di assistenza sociale obbligatoria, il medesimo trattamento dei crediti relativi a prestazioni di previdenza sociale in ordine agli interessi legali e al risarcimento del maggior danno sofferto dal titolare per la diminuzione di valore del suo credito\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "443",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/56/elementi/6",
+   "title_it": "Rilevanza del procedimento amministrativo",
+   "text_it_current": "((La domanda relativa alle controversie in materia di previdenza e assistenza obbligatorie di cui al primo comma dell'articolo 442 non e' procedibile se non quando siano esauriti i procedimenti prescritti dalle leggi speciali per la composizione in sede amministrativa o siano decorsi i termini ivi fissati per il compimento dei procedimenti stessi o siano, comunque, decorsi 180 giorni dalla data in cui e' stato proposto il ricorso amministrativo.\nSe il giudice nella prima udienza di discussione rileva l'improcedibilita' della domanda a norma del comma precedente, sospende il giudizio e fissa all'attore un termine perentorio di sessanta giorni per la presentazione del ricorso in sede amministrativa.\nIl processo deve essere riassunto, a cura dell'attore, nel termine perentorio di 180 giorni che decorre dalla cessazione della causa della sospensione.))",
+   "text_it_original": "Art. 443. \n (Intervento delle associazioni sindacali). \n \n Le associazioni legalmente riconosciute delle categorie alle quali appartengono le parti possono intervenire in qualunque stato e grado del processo per la tutela degli interessi di categoria.",
+   "text_bn": "ধারা ৪৪৩। পেশাগত সংগঠনগুলির মামলায় যোগদান\n\nপক্ষগুলি যে শ্রেণিগুলির অন্তর্গত, সেই শ্রেণিগুলির আইনত স্বীকৃত সংগঠনগুলি নিজ নিজ শ্রেণির স্বার্থ রক্ষার জন্য বিচারপ্রক্রিয়ার যেকোনো পর্যায়ে এবং যেকোনো স্তরের আদালতে মামলায় যোগ দিতে পারে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "444",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/56/elementi/7",
+   "title_it": "Giudice competente",
+   "text_it_current": "Le controversie in materia di previdenza e di assistenza obbligatorie indicate nell'articolo 442 sono di competenza del tribunale, in funzione di giudice del lavoro, nella cui circoscrizione ha la residenza l'attore. ((Se l'attore e' residente all'estero la competenza e' del tribunale, in funzione di giudice del lavoro, nella cui circoscrizione l'attore aveva l'ultima residenza prima del trasferimento all'estero ovvero, quando la prestazione e' chiesta dagli eredi, nella cui circoscrizione il defunto aveva la sua ultima residenza)).\nSe la controversia in materia di infortuni sul lavoro e malattie professionali riguarda gli addetti alla navigazione marittima o alla pesca marittima, e' competente il tribunale, in funzione di giudice del lavoro, del luogo in cui ha sede l'ufficio del porto di iscrizione della nave.\nPer le controversie relative agli obblighi dei datori di lavoro e all'applicazione delle sanzioni civili per l'inadempimento di tali obblighi, e' competente il tribunale, in funzione di giudice del lavoro, del luogo in cui ha sede l'ufficio dell'ente.\n(88) (90)",
+   "text_it_original": "Art. 444. \n (Sospensione del processo). \n \n Se la controversia riguarda l'applicazione di una disposizione di contratto collettivo o di una norma equiparata, ed e' in corso un processo collettivo riguardante l'applicazione di quella disposizione o norma, il giudice sospende il processo fino alla definizione di quello collettivo.",
+   "text_bn": "ধারা ৪৪৪। বিচারপ্রক্রিয়া স্থগিত রাখা\n\nবিরোধটি যদি কোনো সমষ্টিগত চুক্তির বিধান বা তার সমতুল্য কোনো বিধির প্রয়োগ নিয়ে হয় এবং সেই একই বিধান বা বিধির প্রয়োগ নিয়ে একটি সমষ্টিগত মামলা চলতে থাকে, তবে সেই সমষ্টিগত মামলা নিষ্পত্তি না হওয়া পর্যন্ত বিচারক বিচারপ্রক্রিয়া স্থগিত রাখেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (88)\nIl D.Lgs. 19 febbraio 1998, n. 51 ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace decorso il termine stabilito dall'articolo 1, comma 1, lettera r), della legge 16 luglio 1997, n. 254, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".\n---------------\nAGGIORNAMENTO (90)\nIl D.Lgs. 19 febbraio 1998, n. 51, come modificato dalla L. 16 giugno 1998, n. 188, ha disposto (con l'art. 247, comma 1) che \"Il presente decreto legislativo entra in vigore il giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e diventa efficace a decorrere dal 2 giugno 1999, fatta eccezione per le disposizioni previste dagli articoli 17, 33, comma 1, 38, comma 1 e 40, commi 1 e 3\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "445",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/56/elementi/8",
+   "title_it": "Consulente tecnico",
+   "text_it_current": "((Nei processi regolati nel presente capo, relativi a domande di prestazioni previdenziali o assistenziali che richiedano accertamenti tecnici, il giudice nomina uno o piu' consulenti tecnici scelti in appositi albi, ai sensi dell'articolo 424.\nNei casi di particolare complessita' il termine di cui all'articolo 424 puo' essere prorogato fino a sessanta giorni.))",
+   "text_it_original": "Art. 445. \n (Passaggio dal rito ordinario al rito speciale). \n \n Il giudice, quando rileva che una causa promossa nelle forme ordinarie riguarda uno dei rapporti previsti nell'articolo 429, sospende il processo affinche' abbia luogo il tentativo di conciliazione sindacale, fissando il termine perentorio per la riassunzione della causa col rito speciale. \n \n Nel pronunciare il provvedimento di cui al comma precedente, il collegio puo' disporre che il giudizio venga riassunto davanti al giudice istruttore per il compimento dei nuovi atti di istruzione che siano necessari.",
+   "text_bn": "ধারা ৪৪৫। সাধারণ বিচারপদ্ধতি থেকে বিশেষ বিচারপদ্ধতিতে পরিবর্তন\n\nসাধারণ পদ্ধতিতে শুরু হওয়া কোনো মামলা ৪২৯ ধারায় বর্ণিত সম্পর্কগুলির একটির বিষয়ে বলে বিচারক দেখতে পেলে, পেশাগত সংগঠনগুলির মাধ্যমে মীমাংসার চেষ্টা করার জন্য তিনি কার্যক্রম স্থগিত করেন। বিশেষ পদ্ধতিতে মামলা পুনরায় শুরু করার জন্য তিনি একটি বাধ্যতামূলক চূড়ান্ত সময়সীমা নির্ধারণ করেন।\n\nপূর্ববর্তী অনুচ্ছেদের আদেশ দেওয়ার সময় বিচারকমণ্ডলী নির্দেশ দিতে পারেন যে, প্রয়োজনীয় নতুন প্রমাণ সংগ্রহ ও প্রস্তুতিমূলক কার্য সম্পাদনের জন্য মামলাটি প্রস্তুতি ও সাক্ষ্যগ্রহণের দায়িত্বপ্রাপ্ত বিচারকের সামনে পুনরায় শুরু হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "446",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/56/elementi/9",
+   "title_it": "Istituti di patronato e di assistenza sociale",
+   "text_it_current": "((Gli istituti di patronato e di assistenza sociale legalmente riconosciuti, possono, su istanza dell'assistito, in ogni grado del giudizio, rendere informazioni e osservazioni orali o scritte nella forma di cui all'articolo 425.))",
+   "text_it_original": "Art. 446. \n (Passaggio dal rito speciale al rito ordinario). \n \n Quando il giudice rileva che una causa promossa nelle forme stabilite dal presente capo riguarda un rapporto che non rientra fra quelli previsti nell'articolo 429, perche' relativa a diverso rapporto, dispone con ordinanza che gli atti siano messi in regola con le disposizioni fiscali che debbono essere osservate nel procedimento ordinario. \n \n Nel decidere la causa il giudice non puo' tener conto delle prove che sono state ammesse e assunte in deroga alle norme ordinarie.",
+   "text_bn": "ধারা ৪৪৬। বিশেষ বিচারপদ্ধতি থেকে সাধারণ বিচারপদ্ধতিতে পরিবর্তন\n\nবিচারক যদি দেখেন যে এই অধ্যায়ের পদ্ধতিতে শুরু করা মামলাটি ভিন্ন ধরনের সম্পর্ক নিয়ে হওয়ায় তা ৪২৯ ধারায় বর্ণিত সম্পর্কগুলির মধ্যে পড়ে না, তবে তিনি আদেশ দিয়ে মামলার নথিপত্র সাধারণ বিচারপদ্ধতিতে প্রযোজ্য রাজস্ববিধি অনুযায়ী নিয়মিত করার নির্দেশ দেন।\n\nমামলা নিষ্পত্তির সময় বিচারক সাধারণ নিয়মের ব্যতিক্রম ঘটিয়ে অনুমোদিত ও গৃহীত প্রমাণ বিবেচনায় নিতে পারেন না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "447",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/56/elementi/10",
+   "title_it": "Esecuzione provvisoria",
+   "text_it_current": "((Le sentenze pronunciate nei giudizi relativi alle controversie di cui all'articolo 442 sono provvisoriamente esecutive.\nSi applica il disposto dell'articolo 431.))",
+   "text_it_original": "Art. 447. \n (Controversia del lavoro proposta al conciliatore). \n \n Il conciliatore, quando rileva che una causa proposta davanti a lui riguarda alcuno dei rapporti previsti nell'articolo 429, la rimette con ordinanza al pretore. \n \n Il pretore decide le cause che sono proposte davanti a lui dalle parti o gli sono rimesse dal conciliatore perche' relative ad alcuno dei rapporti indicati nel comma precedente, anche quando ritiene che siano cause ordinarie di valore inferiore alle lire mille.",
+   "text_bn": "ধারা ৪৪৭। মীমাংসা বিচারকের কাছে দায়ের করা শ্রমবিরোধ\n\nমীমাংসা বিচারক (conciliatore) যদি দেখেন যে তাঁর কাছে দায়ের করা মামলা ৪২৯ ধারায় বর্ণিত কোনো সম্পর্ক নিয়ে, তবে তিনি আদেশ দিয়ে মামলাটি প্রেতোরের কাছে পাঠান।\n\nপূর্ববর্তী অনুচ্ছেদে বর্ণিত কোনো সম্পর্কের মামলা হিসেবে পক্ষগুলি সরাসরি প্রেতোরের কাছে দায়ের করলে বা মীমাংসা বিচারক তাঁর কাছে পাঠালে, প্রেতোরে তা নিষ্পত্তি করেন। তাঁর বিবেচনায় মামলাটি এক হাজার লিরার কম মূল্যের সাধারণ মামলা হলেও এই বিধান প্রযোজ্য।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "448",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/56/elementi/11",
+   "title_it": "Rimessione al collegio",
+   "text_it_current": "((ARTICOLO NON PIU' PREVISTO A SEGUITO DELLA SOSTITUZIONE DEL TITOLO IV DEL LIBRO II DISPOSTA DALLA L. 11 AGOSTO 1973, N. 533))",
+   "text_it_original": "Art. 448. \n (Rimessione al collegio). \n \n Il giudice istruttore nel rimettere la causa al collegio per la discussione fissa l'udienza di cui all'articolo 190 entro i venti giorni successivi. \n \n Nei processi riguardanti controversie di cottimo, il termine e' ridotto a meta' e la sentenza deve essere pubblicata all'udienza di discussione.",
+   "text_bn": "ধারা ৪৪৮। বিচারকমণ্ডলীর কাছে মামলা পাঠানো\n\nপ্রস্তুতি ও সাক্ষ্যগ্রহণের দায়িত্বপ্রাপ্ত বিচারক যুক্তিতর্কের জন্য মামলাটি বিচারকমণ্ডলীর কাছে পাঠানোর সময় ১৯০ ধারায় উল্লিখিত শুনানির দিন পরবর্তী বিশ দিনের মধ্যে নির্ধারণ করেন।\n\nকাজের পরিমাণভিত্তিক মজুরি নিয়ে বিরোধের ক্ষেত্রে এই সময়সীমা অর্ধেক হয় এবং যুক্তিতর্কের শুনানিতেই রায় প্রকাশ করতে হয়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

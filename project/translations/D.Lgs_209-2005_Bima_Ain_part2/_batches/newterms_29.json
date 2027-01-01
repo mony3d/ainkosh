@@ -1,0 +1,92 @@
+[
+ {
+  "it": "informativa (annuale/trimestrale) all'IVASS",
+  "bn": "IVASS-এর কাছে (বার্ষিক/ত্রৈমাসিক) তথ্য-প্রতিবেদন",
+  "note": ""
+ },
+ {
+  "it": "relazione sulla solvibilità e sulla condizione finanziaria (SFCR)",
+  "bn": "সলভেন্সি ও আর্থিক অবস্থা প্রতিবেদন (SFCR)",
+  "note": ""
+ },
+ {
+  "it": "esercizio (finanziario)",
+  "bn": "আর্থিক বছর",
+  "note": ""
+ },
+ {
+  "it": "ultima società controllante italiana",
+  "bn": "সর্বশেষ (শীর্ষ) ইতালীয় নিয়ন্ত্রক প্রতিষ্ঠান",
+  "note": ""
+ },
+ {
+  "it": "fondi propri di base",
+  "bn": "মৌল নিজস্ব তহবিল",
+  "note": ""
+ },
+ {
+  "it": "livello 1 / livello 2 (tier)",
+  "bn": "স্তর ১ / স্তর ২",
+  "note": ""
+ },
+ {
+  "it": "margine di solvibilità",
+  "bn": "সলভেন্সি মার্জিন",
+  "note": "Solvency I-এর পুরোনো মূলধন-মাপ"
+ },
+ {
+  "it": "Requisito Patrimoniale di Solvibilità (SCR)",
+  "bn": "সলভেন্সি মূলধন চাহিদা (SCR)",
+  "note": "নির্দেশিকার প্রস্তাবিত শব্দ"
+ },
+ {
+  "it": "formula standard",
+  "bn": "স্ট্যান্ডার্ড ফর্মুলা",
+  "note": ""
+ },
+ {
+  "it": "sottomodulo",
+  "bn": "উপ-মডিউল",
+  "note": ""
+ },
+ {
+  "it": "rischio di concentrazione / rischio di spread / rischio azionario",
+  "bn": "কেন্দ্রীভবন ঝুঁকি / স্প্রেড ঝুঁকি / শেয়ার ঝুঁকি",
+  "note": ""
+ },
+ {
+  "it": "parametro standard",
+  "bn": "স্ট্যান্ডার্ড প্যারামিটার",
+  "note": ""
+ },
+ {
+  "it": "fondi propri ammissibili",
+  "bn": "গ্রহণযোগ্য নিজস্ব তহবিল",
+  "note": ""
+ },
+ {
+  "it": "profilo di rischio",
+  "bn": "ঝুঁকি-প্রোফাইল",
+  "note": ""
+ },
+ {
+  "it": "misure di salvaguardia",
+  "bn": "সুরক্ষা ব্যবস্থা",
+  "note": ""
+ },
+ {
+  "it": "modello interno di gruppo",
+  "bn": "গোষ্ঠী অভ্যন্তরীণ মডেল",
+  "note": ""
+ },
+ {
+  "it": "requisito di solvibilità corretta",
+  "bn": "সংশোধিত সলভেন্সি চাহিদা",
+  "note": "Solvency I-এর গোষ্ঠী-মাপ"
+ },
+ {
+  "it": "titoli negoziabili basati su prestiti «confezionati» (cartolarizzazione)",
+  "bn": "প্যাকেজ-করা ঋণভিত্তিক হস্তান্তরযোগ্য সিকিউরিটি (সিকিউরিটাইজেশন)",
+  "note": ""
+ }
+]

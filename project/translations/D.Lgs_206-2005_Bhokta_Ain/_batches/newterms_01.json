@@ -1,0 +1,147 @@
+[
+ {
+  "it": "persona fisica / persona giuridica",
+  "bn": "স্বাভাবিক ব্যক্তি (মানুষ) / আইনি সত্তা (কোম্পানি বা সংস্থা)",
+  "note": "ভোক্তা ও ব্যবসায়ীর সংজ্ঞায়"
+ },
+ {
+  "it": "importatore",
+  "bn": "আমদানিকারক",
+  "note": "ইইউর বাইরে থেকে আনা; ৩ ধারায় উৎপাদকের সমান দায়"
+ },
+ {
+  "it": "fabbricante",
+  "bn": "প্রস্তুতকারক",
+  "note": ""
+ },
+ {
+  "it": "intermediario (in generale)",
+  "bn": "মধ্যস্থতাকারী",
+  "note": "বীমার জন্য গ্লসারির 'বীমা মধ্যস্থতাকারী'"
+ },
+ {
+  "it": "marchio",
+  "bn": "ব্র্যান্ড-চিহ্ন (মার্কা)",
+  "note": ""
+ },
+ {
+  "it": "ragione sociale",
+  "bn": "প্রতিষ্ঠানের আইনি নাম",
+  "note": ""
+ },
+ {
+  "it": "sede legale",
+  "bn": "নিবন্ধিত কার্যালয়",
+  "note": ""
+ },
+ {
+  "it": "confezione",
+  "bn": "প্যাকেট (মোড়ক)",
+  "note": "imballaggio = মোড়ক"
+ },
+ {
+  "it": "denominazione legale o merceologica",
+  "bn": "আইনি বা বাণিজ্যিক নাম",
+  "note": "পণ্যের নাম"
+ },
+ {
+  "it": "Paese di origine",
+  "bn": "উৎপত্তির দেশ",
+  "note": ""
+ },
+ {
+  "it": "punto unico di contatto",
+  "bn": "একক যোগাযোগ কেন্দ্র",
+  "note": ""
+ },
+ {
+  "it": "educazione al consumo / educazione dei consumatori",
+  "bn": "ভোক্তা শিক্ষা",
+  "note": ""
+ },
+ {
+  "it": "consumatori vulnerabili",
+  "bn": "ঝুঁকিপূর্ণ (দুর্বল) ভোক্তা",
+  "note": ""
+ },
+ {
+  "it": "buona fede",
+  "bn": "সরল বিশ্বাস (সততা)",
+  "note": ""
+ },
+ {
+  "it": "Ministro/Ministero dello sviluppo economico",
+  "bn": "অর্থনৈতিক উন্নয়ন মন্ত্রী / মন্ত্রণালয়",
+  "note": ""
+ },
+ {
+  "it": "Ministro per le politiche comunitarie",
+  "bn": "ইউরোপীয় নীতিবিষয়ক মন্ত্রী",
+  "note": ""
+ },
+ {
+  "it": "Ministro della giustizia",
+  "bn": "বিচারমন্ত্রী",
+  "note": ""
+ },
+ {
+  "it": "Conferenza unificata",
+  "bn": "সমন্বিত সম্মেলন (Conferenza unificata)",
+  "note": "রাষ্ট্র, অঞ্চল ও স্থানীয় সরকারের যৌথ সভা"
+ },
+ {
+  "it": "camera di commercio, industria, artigianato e agricoltura",
+  "bn": "বাণিজ্য, শিল্প, কারুশিল্প ও কৃষি চেম্বার (Camera di commercio)",
+  "note": ""
+ },
+ {
+  "it": "organi di polizia amministrativa",
+  "bn": "প্রশাসনিক পুলিশের সংস্থা",
+  "note": ""
+ },
+ {
+  "it": "ufficiali e agenti di polizia giudiziaria",
+  "bn": "বিচারিক পুলিশের কর্মকর্তা ও সদস্য",
+  "note": ""
+ },
+ {
+  "it": "prezzo di listino",
+  "bn": "তালিকা-দাম",
+  "note": ""
+ },
+ {
+  "it": "prezzo di vendita",
+  "bn": "বিক্রয়-দাম",
+  "note": "সব কর সহ চূড়ান্ত দাম"
+ },
+ {
+  "it": "IVA",
+  "bn": "মূসক (IVA)",
+  "note": "মূল্য সংযোজন কর"
+ },
+ {
+  "it": "prodotto commercializzato sfuso",
+  "bn": "খোলা পণ্য",
+  "note": "ভোক্তার সামনে মাপা হয়"
+ },
+ {
+  "it": "prodotto venduto al pezzo",
+  "bn": "পিস হিসেবে বিক্রি পণ্য",
+  "note": ""
+ },
+ {
+  "it": "prodotto venduto a collo",
+  "bn": "প্যাক-বান্ডিল হিসেবে বিক্রি পণ্য (a collo)",
+  "note": ""
+ },
+ {
+  "it": "prodotto preconfezionato",
+  "bn": "আগে থেকে প্যাক করা পণ্য",
+  "note": ""
+ },
+ {
+  "it": "verbale (di accertamento)",
+  "bn": "লঙ্ঘনের নোটিশ (ভেরবালে)",
+  "note": ""
+ }
+]

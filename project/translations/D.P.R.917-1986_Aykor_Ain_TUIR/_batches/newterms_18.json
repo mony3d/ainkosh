@@ -1,0 +1,42 @@
+[
+ {
+  "it": "a titolo definitivo (imposta pagata)",
+  "bn": "চূড়ান্তভাবে পরিশোধিত (আর ফেরতযোগ্য নয়)",
+  "note": ""
+ },
+ {
+  "it": "redditi prodotti all'estero",
+  "bn": "বিদেশে অর্জিত আয়",
+  "note": ""
+ },
+ {
+  "it": "liquidazione (dell'imposta)",
+  "bn": "কর হিসাব করে নির্ধারণ (লিকুইদাৎসিওনে)",
+  "note": ""
+ },
+ {
+  "it": "accertamento",
+  "bn": "কর নিরূপণ (আক্কের্তামেন্তো)",
+  "note": ""
+ },
+ {
+  "it": "esercizio (periodo)",
+  "bn": "হিসাব-বছর",
+  "note": "periodo d'imposta = কর-বছর থেকে আলাদা"
+ },
+ {
+  "it": "consolidato nazionale e mondiale",
+  "bn": "জাতীয় ও বৈশ্বিক একীভূত কর-ব্যবস্থা (কনসলিদাতো)",
+  "note": "bilancio consolidato = একীভূত আর্থিক বিবরণী থেকে আলাদা"
+ },
+ {
+  "it": "interpello",
+  "bn": "আগাম মত চাওয়া (ইন্টারপেল্লো)",
+  "note": "L. 212/2000 art. 11"
+ },
+ {
+  "it": "imponibile",
+  "bn": "করযোগ্য আয়",
+  "note": "base imponibile-এর মতো"
+ }
+]

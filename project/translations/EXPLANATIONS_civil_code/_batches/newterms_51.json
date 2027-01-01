@@ -1,0 +1,72 @@
+[
+ {
+  "it": "giudice tutelare",
+  "bn": "অভিভাবকত্ব-বিষয়ক বিচারক",
+  "note": "same as earlier blocks of cc51"
+ },
+ {
+  "it": "protutore",
+  "bn": "সহ-অভিভাবক",
+  "note": "oversees the tutore"
+ },
+ {
+  "it": "rendiconto / conto annuale",
+  "bn": "বছরের হিসাব",
+  "note": "art. 380"
+ },
+ {
+  "it": "conto finale",
+  "bn": "শেষ হিসাব",
+  "note": "art. 385"
+ },
+ {
+  "it": "cauzione (del tutore)",
+  "bn": "জামানত (কাউৎসিওনে)",
+  "note": "art. 381"
+ },
+ {
+  "it": "equa indennità",
+  "bn": "ন্যায্য ভাতা",
+  "note": "art. 379"
+ },
+ {
+  "it": "esonero dall'ufficio",
+  "bn": "দায়িত্ব থেকে ছুটি (অব্যাহতি)",
+  "note": "art. 383"
+ },
+ {
+  "it": "rimozione / sospensione del tutore",
+  "bn": "অভিভাবককে সরানো / সাময়িক বরখাস্ত",
+  "note": "art. 384"
+ },
+ {
+  "it": "diligenza del buon padre di famiglia",
+  "bn": "ভালো সংসারী মানুষের যত্ন",
+  "note": "art. 382, art. 1176"
+ },
+ {
+  "it": "interposta persona",
+  "bn": "অন্যের নাম দিয়ে (সামনে রাখা লোক)",
+  "note": "art. 378"
+ },
+ {
+  "it": "all'incanto / trattativa privata",
+  "bn": "নিলামে / সরাসরি দরদামে",
+  "note": "art. 376"
+ },
+ {
+  "it": "prezzo minimo",
+  "bn": "সবচেয়ে কম দাম",
+  "note": "art. 376"
+ },
+ {
+  "it": "aventi causa",
+  "bn": "অধিকারপ্রাপ্ত",
+  "note": "those to whom the right passed"
+ },
+ {
+  "it": "titoli al portatore / nominativi",
+  "bn": "বাহক-সিকিউরিটি / নামের সিকিউরিটি",
+  "note": "art. 373"
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "id": "IT-L-300-1970-ART-26",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_26",
+ "article": "26",
+ "title_it": "(Contributi sindacali)",
+ "title_bn": "ইউনিয়নের চাঁদা ও সদস্য সংগ্রহ",
+ "text_it": "(Contributi sindacali)\n I lavoratori hanno diritto di raccogliere contributi e di svolgere opera di proselitismo per le loro organizzazioni sindacali all'interno dei luoghi di lavoro, senza pregiudizio del normale svolgimento dell'attivita' aziendale.\n ((COMMA ABROGATO DAL D.P.R. 28 LUGLIO 1995, N. 313 A SEGUITO DI REFERENDUM POPOLARE)).\n ((COMMA ABROGATO DAL D.P.R. 28 LUGLIO 1995, N. 313 A SEGUITO DI REFERENDUM POPOLARE)).",
+ "text_bn": "শ্রমিকরা প্রতিষ্ঠানের স্বাভাবিক কাজের ক্ষতি না করে কাজের জায়গার ভেতরে নিজেদের ইউনিয়নের জন্য চাঁদা সংগ্রহ ও সদস্য সংগ্রহের কাজ করার অধিকার রাখেন।\n[বাতিল — D.P.R. ২৮ জুলাই ১৯৯৫, n. ৩১৩, গণভোটের ফলে]\n[বাতিল — D.P.R. ২৮ জুলাই ১৯৯৫, n. ৩১৩, গণভোটের ফলে]",
+ "summary_bn": "কাজের ক্ষতি না করে কর্মস্থলে ইউনিয়নের চাঁদা তোলা ও নতুন সদস্য আনা যায়।",
+ "explanation_bn": "আপনি সহকর্মীদের ইউনিয়নে যোগ দিতে বলতে পারেন, চাঁদা তুলতে পারেন, শুধু কাজ ফেলে না রেখে (বিরতিতে, কাজের আগে-পরে)।\n\nবাতিল অংশ: আগে আইনে বলা ছিল মালিক বেতন থেকে ইউনিয়নের চাঁদা কেটে ইউনিয়নকে দিতে বাধ্য। ১৯৯৫ সালের গণভোটে এটা বাতিল হয়। এখন বেতন থেকে কাটা হয় শুধু CCNL-এর নিয়মে বা আপনি নিজে লিখিত অনুমতি দিলে। সদস্যপদ ছাড়তে চাইলে লিখে জানালে কাটা বন্ধ হয়।",
+ "problem_bn": "ইউনিয়নের অর্থায়ন ও সদস্য বাড়ানোর সুযোগ নিশ্চিত করা।",
+ "applies_to_bn": "১৫ জনের বেশি কর্মীর ইউনিটের শ্রমিক।",
+ "consequences_bn": "বাধা দিলে ধারা ২৮-এর মামলা।",
+ "what_to_do_bn": [
+  "বেতনের স্লিপে 'trattenuta sindacale' দেখুন; অনুমতি ছাড়া কাটা হলে মালিক ও ইউনিয়নকে লিখে জানান।"
+ ],
+ "examples_bn": [
+  "জসিম বিরতির সময় সহকর্মীদের ইউনিয়নের ফর্ম দিচ্ছিলেন; মালিক নিষেধ করতে পারে না।",
+  "সাথী ইউনিয়ন ছেড়ে দিলেন কিন্তু বেতন থেকে চাঁদা কাটা চলছিল। মালিক ও ইউনিয়নকে লিখিত চিঠি দিয়ে বন্ধ করালেন।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "contributi sindacali",
+  "proselitismo",
+  "trattenuta sindacale",
+  "referendum 1995"
+ ],
+ "keywords_bn": [
+  "ইউনিয়নের চাঁদা",
+  "সদস্য সংগ্রহ",
+  "বেতন থেকে চাঁদা"
+ ],
+ "related": [
+  "L. 300/1970 art. 14",
+  "L. 300/1970 art. 28"
+ ],
+ "amendments_bn": "দ্বিতীয় ও তৃতীয় অনুচ্ছেদ বাতিল: D.P.R. 313/1995 (গণভোটের ফল)।",
+ "case_against_you_bn": [
+  "কাজের সময়ে সদস্য সংগ্রহের অভিযোগ এলে জবাবে দেখান যে বিরতিতে করেছেন এবং কাজের ক্ষতি হয়নি।"
+ ],
+ "bring_case_bn": [
+  "মালিক বাধা দিলে ইউনিয়ন ধারা ২৮-এর মামলা করে।"
+ ],
+ "evidence_witness_bn": "কখন সংগ্রহ করেছেন তার সাক্ষী, বিরতির সময়সূচি।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art26",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

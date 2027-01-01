@@ -1,0 +1,57 @@
+[
+ {
+  "it": "contributo (in conto esercizio / a fondo perduto, art. 88)",
+  "bn": "অনুদান (কন্ত্রিবুতো)",
+  "note": "ব্যবসাকে দেওয়া সরকারি বা বেসরকারি অর্থসাহায্য; সরকারি ফি/চাঁদা অর্থে নয়"
+ },
+ {
+  "it": "liberalità",
+  "bn": "দান",
+  "note": "বিনা প্রতিদানে দেওয়া"
+ },
+ {
+  "it": "rinuncia ai crediti (dei soci)",
+  "bn": "পাওনা ছেড়ে দেওয়া (রিনুনচা আই ক্রেদিতি)",
+  "note": "অংশীদার কোম্পানির কাছে পাওনা মাফ করে"
+ },
+ {
+  "it": "valore fiscale (del credito / delle partecipazioni)",
+  "bn": "কর-মূল্য",
+  "note": "কর-হিসাবে স্বীকৃত মূল্য"
+ },
+ {
+  "it": "procedure concorsuali",
+  "bn": "সমষ্টিগত দেউলিয়া প্রক্রিয়া",
+  "note": "সব পাওনাদারের জন্য একসাথে চলা আদালতি প্রক্রিয়া"
+ },
+ {
+  "it": "concordato fallimentare",
+  "bn": "দেউলিয়া আপস-নিষ্পত্তি (কনকর্দাতো ফাল্লিমেন্তারে)",
+  "note": ""
+ },
+ {
+  "it": "concordato preventivo liquidatorio / di risanamento",
+  "bn": "অবসায়নমূলক / পুনরুদ্ধারমূলক আপস-নিষ্পত্তি",
+  "note": ""
+ },
+ {
+  "it": "aiuto alla crescita economica (ACE)",
+  "bn": "অর্থনৈতিক প্রবৃদ্ধি সহায়তা (ACE)",
+  "note": "D.L. 201/2011 art. 1"
+ },
+ {
+  "it": "Istituti autonomi per le case popolari (IACP)",
+  "bn": "স্বায়ত্তশাসিত সরকারি আবাসন সংস্থা (IACP)",
+  "note": ""
+ },
+ {
+  "it": "cooperative edilizie a proprietà indivisa",
+  "bn": "অবিভক্ত মালিকানার আবাসন-নির্মাণ সমবায়",
+  "note": ""
+ },
+ {
+  "it": "amministrazione straordinaria (banche, D.Lgs. 385/1993)",
+  "bn": "বিশেষ প্রশাসন",
+  "note": ""
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "it": "quantità dichiarata / quantità nominale",
+  "bn": "ঘোষিত পরিমাণ",
+  "note": "প্যাকেটে লেখা পরিমাণ"
+ },
+ {
+  "it": "liquido di governo",
+  "bn": "সংরক্ষণ তরল",
+  "note": "টিন/বোতলের খাবারের পানি, তেল, ব্রাইন"
+ },
+ {
+  "it": "peso netto sgocciolato",
+  "bn": "তরল ঝরানোর পর নিট ওজন",
+  "note": ""
+ },
+ {
+  "it": "congelato / surgelato",
+  "bn": "হিমায়িত / দ্রুত-হিমায়িত",
+  "note": ""
+ },
+ {
+  "it": "impianti di distribuzione dei carburanti",
+  "bn": "জ্বালানি বিতরণ কেন্দ্র (পেট্রোল পাম্প)",
+  "note": ""
+ },
+ {
+  "it": "riporzionamento (shrinkflation)",
+  "bn": "পরিমাণ কমানো (শ্রিংকফ্লেশন)",
+  "note": ""
+ },
+ {
+  "it": "etichetta adesiva",
+  "bn": "স্টিকার-লেবেল",
+  "note": ""
+ },
+ {
+  "it": "immissione in commercio",
+  "bn": "বাজারে ছাড়া",
+  "note": ""
+ },
+ {
+  "it": "somministrazione di alimenti e bevande",
+  "bn": "খাবার ও পানীয় পরিবেশন",
+  "note": "রেস্টুরেন্ট, বার"
+ },
+ {
+  "it": "vendite all'asta",
+  "bn": "নিলামে বিক্রি",
+  "note": ""
+ },
+ {
+  "it": "oggetti d'arte e d'antiquariato",
+  "bn": "শিল্পকর্ম ও প্রাচীন সামগ্রী",
+  "note": ""
+ },
+ {
+  "it": "distributori automatici",
+  "bn": "স্বয়ংক্রিয় বিক্রয়যন্ত্র (ভেন্ডিং মেশিন)",
+  "note": "distributore (পরিবেশক) থেকে আলাদা"
+ },
+ {
+  "it": "prodotti di fantasia",
+  "bn": "শৌখিন সামগ্রী",
+  "note": ""
+ },
+ {
+  "it": "gelati monodose",
+  "bn": "একক-পরিবেশন আইসক্রিম",
+  "note": ""
+ },
+ {
+  "it": "annuncio di riduzione di prezzo",
+  "bn": "দাম-ছাড়ের ঘোষণা",
+  "note": ""
+ },
+ {
+  "it": "prezzo precedente",
+  "bn": "আগের দাম",
+  "note": "ছাড়ের আগের ৩০ দিনের সর্বনিম্ন দাম"
+ },
+ {
+  "it": "prezzo di lancio",
+  "bn": "উদ্বোধনী দাম",
+  "note": ""
+ },
+ {
+  "it": "vendite straordinarie (saldi)",
+  "bn": "বিশেষ বিক্রি (সেল/সালদি)",
+  "note": ""
+ },
+ {
+  "it": "vendite sottocosto",
+  "bn": "কেনা-দামের নিচে বিক্রি (সত্তোকস্তো)",
+  "note": ""
+ },
+ {
+  "it": "prodotti agricoli e alimentari deperibili",
+  "bn": "পচনশীল কৃষি ও খাদ্যপণ্য",
+  "note": ""
+ },
+ {
+  "it": "campagna di vendita",
+  "bn": "বিক্রয় প্রচারণা",
+  "note": ""
+ },
+ {
+  "it": "transfrontaliero",
+  "bn": "আন্তঃসীমান্ত",
+  "note": ""
+ }
+]

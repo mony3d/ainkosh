@@ -1,0 +1,125 @@
+{
+ "code": "DACPC",
+ "records": [
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "140",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/13/elementi/7",
+   "title_it": "ARTICOLO ABROGATO DAL D.LGS. 10 OTTOBRE 2022, N. 149, COME MODIFICATO DALLA L. 29 DICEMBRE 2022, N. 197",
+   "text_it_current": "((55))",
+   "text_it_original": "Art. 140. \n \n (Deposito delle memorie di parte). \n \n Le parti che depositano memorie a norma dell'articolo 378 del codice debbono unire almeno tre copie in carta libera, oltre le copie per ciascuna delle altre parti. \n \n Il cancelliere non puo' ricevere le memorie che non siano accompagnate dalle tre copie in carta libera.",
+   "text_bn": "ধারা ১৪০। পক্ষগুলোর লিখিত বক্তব্য জমা\n\nসংহিতার ৩৭৮ ধারা অনুযায়ী যেসব পক্ষ লিখিত বক্তব্য জমা দেয়, তাদের অন্য প্রত্যেক পক্ষের জন্য প্রয়োজনীয় অনুলিপি ছাড়াও অন্তত তিনটি অনুলিপি স্ট্যাম্পবিহীন কাগজে সংযুক্ত করতে হবে।\n\nস্ট্যাম্পবিহীন কাগজে ওই তিনটি অনুলিপি সঙ্গে না থাকলে নিবন্ধক লিখিত বক্তব্য গ্রহণ করতে পারবেন না।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (55)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 5) che \"Salvo quanto disposto dal comma 6, le norme del capo III del titolo III del libro secondo del codice di procedura civile e del capo IV delle disposizioni per l'attuazione del codice di procedura civile e disposizioni transitorie, di cui al regio decreto 18 dicembre 1941, n. 1368, come modificati dal presente decreto, hanno effetto a decorrere dal 1° gennaio 2023 e si applicano ai giudizi introdotti con ricorso notificato a decorrere da tale data\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "141",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/13/elementi/8",
+   "title_it": "Deliberazione dei provvedimenti",
+   "text_it_current": "Nel deliberare i provvedimenti la corte applica le disposizioni dell'articolo 276 del codice.\nIl relatore vota per primo, quindi votano i consiglieri in ordine inverso di anzianita' e per ultimo il presidente.\nLa scelta dell'estensore della sentenza e' fatta dal presidente tra i componenti il collegio che hanno espresso voto conforme alla decisione.",
+   "text_it_original": "Art. 141. \n \n (Deliberazione dei provvedimenti). \n \n Nel deliberare i provvedimenti la corte applica le disposizioni dell'articolo 276 del codice. \n \n Il relatore vota per primo, quindi votano i consiglieri in ordine inverso di anzianita' e per ultimo il presidente. \n \n La scelta dell'estensore della sentenza e' fatta dal presidente tra i componenti il collegio che hanno espresso voto conforme alla decisione.",
+   "text_bn": "ধারা ১৪১। আদালতের সিদ্ধান্ত গ্রহণ\n\nসিদ্ধান্ত গ্রহণকালে আদালত সংহিতার ২৭৬ ধারার বিধান প্রয়োগ করবে। প্রথমে ভোট দেবেন প্রতিবেদনকারী বিচারক, তারপর জ্যেষ্ঠতার বিপরীত ক্রমে অন্য বিচারকেরা এবং সবশেষে সভাপতি।\n\nগৃহীত সিদ্ধান্তের পক্ষে ভোট দিয়েছেন এমন বেঞ্চ সদস্যদের মধ্য থেকে সভাপতি রায়ের লেখক বেছে নেবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "142",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/13/elementi/9",
+   "title_it": "Ricorso di competenza delle sezioni unite e delle sezioni semplici",
+   "text_it_current": "((Se nel ricorso sono contenuti motivi di competenza delle sezioni semplici insieme con motivi di competenza delle sezioni unite, queste, se non ritengono opportuno decidere l'intero ricorso, dopo aver deciso i motivi di propria competenza, rimettono, con ordinanza, alla sezione semplice la causa per la decisione, con separata sentenza, degli ulteriori motivi.\nLe sezioni unite possono disporre ai sensi del primo comma anche nel caso di rimessione ai sensi dell'articolo 374, terzo comma, del codice.))",
+   "text_it_original": "Art. 142. \n \n(Ricorso di competenza delle sezioni unite e delle sezioni semplici). \n \n Se nel ricorso sono contenuti insieme con motivi di competenza delle sezioni unite motivi di competenza delle sezioni semplici, queste pronunciano con separata sentenza dopo la pronuncia delle sezioni unite.",
+   "text_bn": "ধারা ১৪২। যৌথ বেঞ্চ ও সাধারণ বেঞ্চের এখতিয়ারভুক্ত আবেদন\n\nএকই আবেদনে যৌথ বেঞ্চের এখতিয়ারভুক্ত কারণের পাশাপাশি সাধারণ বেঞ্চের এখতিয়ারভুক্ত কারণও থাকলে যৌথ বেঞ্চের রায়ের পর সাধারণ বেঞ্চ নিজ এখতিয়ারভুক্ত বিষয়ে পৃথক রায় দেবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "143",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/13/elementi/10",
+   "title_it": "Formulazione del principio di diritto affermato dalla corte",
+   "text_it_current": "La Corte enuncia specificamente, a norma dell'articolo 384 del codice, il principio di diritto al quale il giudice di rinvio deve uniformarsi.\n(54) ((55))",
+   "text_it_original": "Art 143. \n \n (Formulazione del principio di diritto affermato dalla corte). \n \n La corte enuncia specificamente nella sentenza di accoglimento, pronunciata a norma dell'articolo 384 del codice, il principio di diritto al quale il giudice di rinvio deve uniformarsi.",
+   "text_bn": "ধারা ১৪৩। আদালত যে আইনি নীতি স্থির করেছে তার সুনির্দিষ্ট বর্ণনা\n\nসংহিতার ৩৮৪ ধারা অনুযায়ী আবেদন মঞ্জুর করে দেওয়া রায়ে আদালত সুনির্দিষ্টভাবে উল্লেখ করবে যে মামলাটি পুনর্বিচারের জন্য যে বিচারকের কাছে পাঠানো হয়েছে তাঁকে কোন আইনি নীতি অনুসরণ করতে হবে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (54)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\nHa inoltre disposto (con l'art. 35, comma 6) che \"Salvo quanto disposto dal comma 7, le norme di cui al capo III del titolo III del libro secondo del codice di procedura civile e di cui al capo IV delle disposizioni per l'attuazione del codice di procedura civile e disposizioni transitorie, di cui al regio decreto 18 dicembre 1941, n. 1368, come modificate dal presente decreto, si applicano ai giudizi introdotti con ricorso notificato a decorrere dal 1° gennaio 2023\".\n---------------\nAGGIORNAMENTO (55)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto:\n- (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".\n- (con l'art. 35, comma 5) che \"Salvo quanto disposto dal comma 6, le norme del capo III del titolo III del libro secondo del codice di procedura civile e del capo IV delle disposizioni per l'attuazione del codice di procedura civile e disposizioni transitorie, di cui al regio decreto 18 dicembre 1941, n. 1368, come modificati dal presente decreto, hanno effetto a decorrere dal 1° gennaio 2023 e si applicano ai giudizi introdotti con ricorso notificato a decorrere da tale data\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "144",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/13/elementi/11",
+   "title_it": "Forma della domanda di restituzione o di riduzione in pristino",
+   "text_it_current": "Le domande conseguenti alla cassazione della sentenza previste nell'articolo 389 del codice debbono essere proposte con citazione da notificarsi personalmente alla parte a norma degli articoli 137 e seguenti del codice.",
+   "text_it_original": "Art. 144. \n \n (Forma della domanda di restituzione o di riduzione in pristino). \n \n Le domande conseguenti alla cassazione della sentenza previste nell'articolo 389 del codice debbono essere proposte con citazione da notificarsi personalmente alla parte a norma degli articoli 137 e seguenti del codice.",
+   "text_bn": "ধারা ১৪৪। ফেরত পাওয়া বা পূর্বাবস্থা পুনঃপ্রতিষ্ঠার দাবির রূপ\n\nরায় বাতিলের ফলে উদ্ভূত সংহিতার ৩৮৯ ধারায় উল্লিখিত দাবিগুলো আদালতে হাজিরার সমনপত্রের মাধ্যমে উত্থাপন করতে হবে। সংহিতার ১৩৭ ও পরবর্তী ধারাগুলো অনুযায়ী ওই সমনপত্র সংশ্লিষ্ট পক্ষের ওপর ব্যক্তিগতভাবে জারি করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "145",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/14/elementi/0",
+   "title_it": "Termine per la nomina del consulente tecnico",
+   "text_it_current": "((Per le controversie di lavoro e per quelle in materia di previdenza e di assistenza il termine previsto dall'articolo 201 del codice non deve superare i giorni sei)).",
+   "text_it_original": "Art. 145. \n \n (Prosecuzione del giudizio ad istanza del pubblico ministero). \n \n Il pubblico ministero, che intende richiedere la prosecuzione del giudizio a norma dell'articolo 424 del codice, deve farne dichiarazione con ricorso al presidente della magistratura del lavoro. \n \n Il presidente dispone con decreto che il ricorso sia notificato alle parti e da' i provvedimenti di cui al primo comma dell'articolo 417 del codice.",
+   "text_bn": "ধারা ১৪৫। রাষ্ট্রপক্ষের কৌঁসুলির আবেদনে বিচারকার্য অব্যাহত রাখা\n\nরাষ্ট্রপক্ষের কৌঁসুলি সংহিতার ৪২৪ ধারা অনুসারে বিচারকার্য অব্যাহত রাখার অনুরোধ করতে চাইলে শ্রম আদালতের সভাপতি বরাবর আবেদন করে সেই অভিপ্রায় জানাবেন।\n\nসভাপতি ডিক্রি দিয়ে পক্ষগুলোর কাছে আবেদনটি আনুষ্ঠানিকভাবে জারি করার নির্দেশ দেবেন এবং সংহিতার ৪১৭ ধারার প্রথম অনুচ্ছেদে উল্লিখিত আদেশগুলো দেবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "146",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/14/elementi/1",
+   "title_it": "Albo dei consulenti tecnici",
+   "text_it_current": "((Nell'albo dei consulenti tecnici istituiti presso ogni tribunale debbono essere inclusi, per i processi relativi a domande di prestazioni previdenziali e assistenziali, i medici legali e delle assicurazioni e i medici del lavoro)).",
+   "text_it_original": "Art. 146. \n \n (Accertamente tecnico a mezzo dell'ispettorato corporativo). \n \n Il giudice, nell'ordinanza con la quale dispone un accertamento tecnico a mezzo dell'ispettorato corporativo, a norma dell'articolo 442 del codice, fissa il termine entro il quale deve essere compiuto l'accertamento. \n \n L'ordinanza del giudice e' notificata a cura del cancelliere al capo dell'ispettorato corporativo competente, il quale nomina il funzionario delegato all'accertamento e ne comunica il nome al cancelliere stesso. \n \n Il delegato all'accertamento, almeno quattro giorni prima, deve dare a mezzo del cancelliere comunicazione alle parti del giorno, ora e luogo in cui procedera' all'accertamento.",
+   "text_bn": "ধারা ১৪৬। কর্পোরেটিভ পরিদপ্তরের মাধ্যমে কারিগরি যাচাই\n\nসংহিতার ৪৪২ ধারা অনুযায়ী বিচারক যে আদেশে কর্পোরেটিভ পরিদপ্তরের মাধ্যমে কারিগরি যাচাইয়ের নির্দেশ দেন, সেই আদেশেই যাচাই শেষ করার সময়সীমা নির্ধারণ করবেন।\n\nআদালতের নিবন্ধক সংশ্লিষ্ট কর্পোরেটিভ পরিদপ্তরের প্রধানের কাছে বিচারকের আদেশ আনুষ্ঠানিকভাবে জারি করার ব্যবস্থা করবেন। পরিদপ্তরের প্রধান যাচাইয়ের জন্য একজন কর্মকর্তাকে দায়িত্ব দেবেন এবং তাঁর নাম ওই নিবন্ধককে জানাবেন।\n\nদায়িত্বপ্রাপ্ত কর্মকর্তা অন্তত চার দিন আগে নিবন্ধকের মাধ্যমে পক্ষগুলোকে যাচাইয়ের দিন, সময় ও স্থান জানাবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "147",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/14/elementi/2",
+   "title_it": "Conciliazione, arbitrati e collegiali mediche nelle controversie in materia di previdenza e di assistenza obbligatorie",
+   "text_it_current": "((Nelle controversie in materia di previdenza e di assistenza obbligatorie sono privi di qualsiasi efficacia vincolante, sostanziale e processuale, gli arbitrati rituali, gli arbitrati irrituali, le collegiali mediche, quale ne sia la natura giuridica, e le conciliazioni stragiudiziali intervenute anteriormente o posteriormente alla proposizione dell'azione giudiziaria. Nelle controversie di cui al comma precedente i ricorsi amministrativi hanno effetto sospensivo di ogni provvedimento che implichi l'annullamento del rapporto assicurativo)).",
+   "text_it_original": "Art. 147. \n \n (Forma dell'intervento delle associazioni sindacali). \n \n Le associazioni sindacali, che intendono intervenire nel processo a norma dell'articolo 443 del codice, debbono farlo con comparsa davanti ai giudici di merito e con controricorso davanti alla corte suprema di cassazione, osservate le norme relative all'intervento e alla proposizione dei controricorsi.",
+   "text_bn": "ধারা ১৪৭। পেশাগত সংগঠনগুলোর মামলায় হস্তক্ষেপের পদ্ধতি\n\nসংহিতার ৪৪৩ ধারা অনুযায়ী যে পেশাগত সংগঠনগুলো মামলায় হস্তক্ষেপ করতে চায়, তাদের মামলার মূল বিষয় বিচারকারী আদালতে লিখিত হাজিরাপত্র এবং সর্বোচ্চ কাসেশন আদালতে জবাবপত্র দাখিল করে তা করতে হবে। এ ক্ষেত্রে হস্তক্ষেপ ও জবাবপত্র দাখিলের বিধান মানতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "148",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/14/elementi/3",
+   "title_it": "Abrogazione delle disposizioni di leggi speciali circa la proponibilita' della domanda in materia di previdenza e di assistenza obbligatorie",
+   "text_it_current": "((Sono abrogate tutte le disposizioni contenute nelle leggi speciali in materia di previdenza e di assistenza obbligatorie che, in difformita' da quanto stabilito dall'articolo 443 del codice, condizionano la proponibilita' della domanda giudiziaria al preventivo esperimento dei procedimenti amministrativi contenziosi)).",
+   "text_it_original": "Art. 148. \n \n (Rimessione della causa ad altro giudice). \n \n Il conciliatore, nell'ordinanza con la quale rimette la causa al pretore, a norma dell'articolo 447 del codice, fissa il termine perentorio nel quale le parti debbono riassumere la causa. \n \n Ugualmente dispone il giudice d'appello che rimette le parti alla magistratura del lavoro, a norma dell'articolo 450 secondo comma del codice.",
+   "text_bn": "ধারা ১৪৮। অন্য বিচারকের কাছে মামলা পাঠানো\n\nমীমাংসা বিচারক সংহিতার ৪৪৭ ধারা অনুসারে যে আদেশে মামলাটি প্রেতোরে বিচারকের কাছে পাঠান, তাতেই তিনি বাধ্যতামূলক সময়সীমা নির্ধারণ করবেন, যার মধ্যে পক্ষগুলোকে মামলাটি পুনরায় চালু করতে হবে।\n\nসংহিতার ৪৫০ ধারার দ্বিতীয় অনুচ্ছেদ অনুযায়ী আপিল বিচারক পক্ষগুলোকে শ্রম আদালতে পাঠালেও একইভাবে সময়সীমা নির্ধারণ করবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "DACPC",
+   "kind": "code",
+   "article": "149",
+   "record_id": "urn:nir:stato:regio.decreto:1941-12-18;1368#annessi/elementi/14/elementi/4",
+   "title_it": "Controversie in materia di invalidita' pensionabile",
+   "text_it_current": "((Nelle controversie in materia di invalidita' pensionabile deve essere valutato dal giudice anche l'aggravamento della malattia, nonche' tutte le infermita' comunque incidenti sul complesso invalidante che si siano verificate nel corso tanto del procedimento amministrativo che di quello giudiziario)).",
+   "text_it_original": "Art. 149. \n \n (Parere del consulente tecnico). \n \n Il parere che il consulente tecnico presenta per iscritto a norma dell'articolo 441 ultimo comma del codice e' unito al processo verbale d'udienza.",
+   "text_bn": "ধারা ১৪৯। কারিগরি পরামর্শকের মতামত\n\nসংহিতার ৪৪১ ধারার শেষ অনুচ্ছেদ অনুসারে কারিগরি পরামর্শক যে লিখিত মতামত দাখিল করেন তা শুনানির কার্যবিবরণীর সঙ্গে যুক্ত করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

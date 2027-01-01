@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "107",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/8",
+   "title_it": "Intervento per ordine del giudice",
+   "text_it_current": "Il giudice, quando ritiene opportuno che il processo si svolga in confronto di un terzo al quale la causa e' comune, ne ordina l'intervento.",
+   "text_it_original": "Art. 107. \n (Intervento per ordine del giudice). \n \n Il giudice, quando ritiene opportuno che il processo si svolga in confronto di un terzo al quale la causa e' comune, ne ordina l'intervento.",
+   "text_bn": "ধারা ১০৭ — বিচারকের নির্দেশে তৃতীয় ব্যক্তির যোগদান\n\nবিরোধটি কোনো তৃতীয় ব্যক্তির সঙ্গেও অভিন্ন এবং তাঁকেও পক্ষ করে কার্যধারা চালানো সমীচীন বলে বিচারক মনে করলে, তিনি ওই ব্যক্তিকে মামলায় যোগ দেওয়ার নির্দেশ দেবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "108",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/9",
+   "title_it": "Estromissione del garantito",
+   "text_it_current": "Se il garante comparisce e accetta di assumere la causa in luogo del garantito, questi puo' chiedere, qualora le altre parti non si oppongano, la propria estromissione. Questa e' disposta dal giudice con ordinanza; ma la sentenza di merito pronunciata nel giudizio spiega i suoi effetti anche contro l'estromesso.",
+   "text_it_original": "Art. 108. \n (Estromissione del garantito). \n \n Se il garante comparisce e accetta di assumere la causa in luogo del garantito, questi puo' chiedere, qualora le altre parti non si oppongano, la propria estromissione. Questa e' disposta dal giudice con ordinanza; ma la sentenza di merito pronunciata nel giudizio spiega i suoi effetti anche contro l'estromesso.",
+   "text_bn": "ধারা ১০৮ — যাঁর দায়ভার বহনের নিশ্চয়তা দেওয়া হয়েছে তাঁকে মামলা থেকে অব্যাহতি\n\nদায়ভার বহনের নিশ্চয়তা প্রদানকারী আদালতে হাজির হয়ে নিশ্চয়তাপ্রাপ্ত পক্ষের স্থলে মামলা পরিচালনার ভার নিতে সম্মত হলে, অন্য পক্ষগুলি আপত্তি না করলে নিশ্চয়তাপ্রাপ্ত পক্ষ মামলা থেকে নিজের অব্যাহতি চাইতে পারে। বিচারক আদেশ দিয়ে অব্যাহতি দেন। তবে মামলার মূল বিষয়ে প্রদত্ত রায় অব্যাহতিপ্রাপ্ত পক্ষের বিরুদ্ধেও কার্যকর হয়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "109",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/10",
+   "title_it": "Estromissione dell'obbligato",
+   "text_it_current": "Se si contende a quale di piu' parti spetta una prestazione e l'obbligato si dichiara pronto a eseguirla a favore di chi ne ha diritto, il giudice puo' ordinare il deposito della cosa o della somma dovuta e, dopo il deposito, puo' estromettere l'obbligato dal processo.",
+   "text_it_original": "Art. 109. \n (Estromissione dell'obbligato). \n \n Se si contende a quale di piu' parti spetta una prestazione e l'obbligato si dichiara pronto a eseguirla a favore di chi ne ha diritto, il giudice puo' ordinare il deposito della cosa o della somma dovuta e, dopo il deposito, puo' estromettere l'obbligato dal processo.",
+   "text_bn": "ধারা ১০৯ — দায় পালনে বাধ্য ব্যক্তিকে মামলা থেকে অব্যাহতি\n\nএকাধিক পক্ষের মধ্যে কে পাওনা বা প্রতিশ্রুত কার্যসম্পাদন পাওয়ার অধিকারী তা নিয়ে বিরোধ থাকলে এবং দায়বদ্ধ ব্যক্তি প্রকৃত অধিকারীর অনুকূলে দায় পালনে প্রস্তুত বলে জানালে, বিচারক প্রাপ্য বস্তু বা অর্থ জমা দেওয়ার নির্দেশ দিতে পারেন। জমা হওয়ার পর তিনি দায়বদ্ধ ব্যক্তিকে মামলা থেকে অব্যাহতি দিতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "110",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/11",
+   "title_it": "Successione nel processo",
+   "text_it_current": "Quando la parte vien meno per morte o per altra causa, il processo e' proseguito dal successore universale o in suo confronto.",
+   "text_it_original": "Art. 110. \n (Successione nel processo). \n \n Quando la parte vien meno per morte o per altra causa, il processo e' proseguito dal successore universale o in suo confronto.",
+   "text_bn": "ধারা ১১০ — মামলায় পক্ষের উত্তরসূরি\n\nমৃত্যু বা অন্য কারণে কোনো পক্ষের অস্তিত্বের অবসান হলে, তার সামগ্রিক অধিকার ও দায়ের উত্তরসূরি মামলাটি চালিয়ে যান অথবা তাঁর বিরুদ্ধে মামলাটি চলতে থাকে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "111",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/14/elementi/12",
+   "title_it": "Successione a titolo particolare nel diritto controverso",
+   "text_it_current": "Se nel corso del processo si trasferisce il diritto controverso per atto tra vivi a titolo particolare, il processo prosegue tra le parti originarie.\nSe il trasferimento a titolo particolare avviene a causa di morte, il processo e' proseguito dal successore universale o in suo confronto.\nIn ogni caso il successore a titolo particolare puo' intervenire o essere chiamato nel processo e, se le altre parti vi consentono, l'alienante o il successore universale puo' esserne estromesso.\nLa sentenza pronunciata contro questi ultimi spiega sempre i suoi effetti anche contro il successore a titolo particolare ed e' impugnabile anche da lui, salve le norme sull'acquisto in buona fede dei mobili e sulla trascrizione ((...)).",
+   "text_it_original": "Art. 111. \n (Successione a titolo particolare nel diritto controverso). \n \n Se nel corso del processo si trasferisce il diritto controverso per atto tra vivi a titolo particolare, il processo prosegue tra le parti originarie. \n \n Se il trasferimento a titolo particolare avviene a causa di morte, il processo e' proseguito dal successore universale o in suo confronto. \n \n In ogni caso il successore a titolo particolare puo' intervenire o essere chiamato nel processo e, se le altre parti vi consentono, l'alienante o il successore universale puo' esserne estromesso. \n \n La sentenza pronunciata contro questi ultimi spiega sempre i suoi effetti anche contro il successore a titolo particolare ed e' impugnabile anche da lui, salve le norme sull'acquisto in buona fede dei mobili e sulla trascrizione per gli immobili.",
+   "text_bn": "ধারা ১১১ — বিরোধাধীন নির্দিষ্ট অধিকারের উত্তরসূরি\n\nমামলা চলাকালে জীবিত ব্যক্তিদের মধ্যে কোনো লেনদেনের মাধ্যমে বিরোধাধীন নির্দিষ্ট অধিকারটি হস্তান্তরিত হলে মামলা মূল পক্ষগুলির মধ্যেই চলতে থাকে।\n\nমৃত্যুর কারণে ওই নির্দিষ্ট অধিকার হস্তান্তরিত হলে মৃত পক্ষের সামগ্রিক অধিকার ও দায়ের উত্তরসূরি মামলাটি চালিয়ে যান অথবা তাঁর বিরুদ্ধে মামলাটি চলে।\n\nউভয় ক্ষেত্রেই নির্দিষ্ট অধিকারটির প্রাপক স্বেচ্ছায় মামলায় যোগ দিতে পারেন বা তাঁকে ডাকা যেতে পারে। অন্য পক্ষগুলি সম্মত হলে হস্তান্তরকারী বা সামগ্রিক উত্তরসূরিকে মামলা থেকে অব্যাহতি দেওয়া যায়।\n\nহস্তান্তরকারী বা সামগ্রিক উত্তরসূরির বিরুদ্ধে দেওয়া রায় নির্দিষ্ট অধিকারের প্রাপকের বিরুদ্ধেও সর্বদা কার্যকর হয়। তিনিও রায় চ্যালেঞ্জ করতে পারেন। অস্থাবর সম্পত্তি সরল বিশ্বাসে অর্জন এবং স্থাবর সম্পত্তি সংক্রান্ত দলিল রেজিস্টারে লিপিবদ্ধ করার বিধানগুলি বহাল থাকবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "112",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/15/elementi/0",
+   "title_it": "Corrispondenza tra il chiesto e il pronunciato",
+   "text_it_current": "Il giudice deve pronunciare su tutta la domanda e non oltre i limiti di essa; e non puo' pronunciare d'ufficio su eccezioni, che possono essere proposte soltanto dalle parti.",
+   "text_it_original": "Art. 112. \n (Corrispondenza tra il chiesto e il pronunciato). \n \n Il giudice deve pronunciare su tutta la domanda e non oltre i limiti di essa; e non puo' pronunciare d'ufficio su eccezioni, che possono essere proposte soltanto dalle parti.",
+   "text_bn": "ধারা ১১২ — দাবি ও সিদ্ধান্তের সীমা\n\nবিচারককে সম্পূর্ণ দাবির বিষয়ে সিদ্ধান্ত দিতে হবে এবং দাবির সীমা অতিক্রম করা যাবে না। যে আপত্তি কেবল পক্ষগুলিই তুলতে পারে, সে সম্পর্কে তিনি নিজ উদ্যোগে সিদ্ধান্ত দিতে পারেন না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "113",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/15/elementi/1",
+   "title_it": "Pronuncia secondo diritto",
+   "text_it_current": "Nel pronunciare sulla causa il giudice deve seguire le norme del diritto, salvo che la legge gli attribuisca il potere di decidere secondo equita'.\nIl giudice di pace decide secondo equita' le cause il cui valore non eccede ((duemilacinquecento)) euro, salvo quelle derivanti da rapporti giuridici relativi a contratti conclusi secondo le modalita' di cui all'articolo 1342 del codice civile.(107) (111) ((155))\n((160))\n((179))\n((183))",
+   "text_it_original": "Art. 113. \n (Pronuncia secondo diritto). \n \n Nel pronunciare sulla causa il giudice deve seguire le norme del diritto, salvo che la legge gli attribuisca il potere di decidere secondo equita'. \n \n Il conciliatore decide secondo equita' le cause il cui valore non eccede le lire seicento.",
+   "text_bn": "ধারা ১১৩ — আইন অনুসারে সিদ্ধান্ত\n\nমামলার সিদ্ধান্ত দেওয়ার সময় বিচারক আইনের বিধান অনুসরণ করবেন, যদি না আইন তাঁকে ন্যায্যতা অনুসারে সিদ্ধান্ত দেওয়ার ক্ষমতা দেয়।\n\nযে মামলার মূল্য ছয়শ লিরা অতিক্রম করে না, তাতে মীমাংসা বিচারক (conciliatore) ন্যায্যতা অনুসারে সিদ্ধান্ত দেন।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (9)\nLa L. 25 luglio 1966, n. 571 come modificata dall'errata corrige in G.U. 03/08/1966, n. 192 ha disposto (con l'art. 2, comma 1) che \"Il limite di valore entro il quale il conciliatore decide le cause secondo equita' ed inappellabilmente, a norma degli articoli 113, secondo comma, e 339, ultimo comma del Codice di procedura civile, e' elevato a lire ventimila.\"\n--------------\nAGGIORNAMENTO (72)\nLa L. 21 novembre 1991, n. 374 come modificata dal D.L. 7 ottobre 1994, n. 571, convertito con modificazioni dalla L. 6 dicembre 1994, n. 673 ha disposto (con l'art. 49, comma 1) che \"Le disposizioni di cui agli articoli 3, commi 2 e 3; 7; 9; 10; 11; 13; da 15 a 34; da 39 a 41 e da 43 a 47 hanno efficacia a partire dal 1 maggio 1995.\"\n--------------\nAGGIORNAMENTO (107)\nIl D.L. 8 febbraio 2003, n. 18, convertito con modificazioni dalla L. 7 aprile 2003, n. 63 ha disposto (con l'art. 1-bis, comma 1) che la disposizione di cui al comma secondo si applica ai giudizi instaurati con citazione notificata dal 10 febbraio 2003.\n--------------\nAGGIORNAMENTO (111)\nLa Corte Cotituzionale con sentenza 5-6 luglio 2004, n. 206 (in G.U. 1a s.s. 14/07/2004 n. 27) ha dichiarato \"l'illegittimita' costituzionale dell'art. 113, secondo comma, del codice di procedura civile, nella parte in cui non prevede che il giudice di pace debba osservare i principi informatori della materia\".\n------------\nAGGIORNAMENTO (155)\nIl D.Lgs. 13 luglio 2017, n. 116 ha disposto (con l'art. 32, comma 5) che \"A decorrere dal 31 ottobre 2021 ai procedimenti civili contenziosi, di volontaria giurisdizione e di espropriazione forzata introdotti dinanzi al giudice di pace a norma dell'articolo 27 si applicano le disposizioni, anche regolamentari, in materia di processo civile telematico per i procedimenti di competenza del tribunale vigenti alla medesima data. Per i procedimenti di cui all'articolo 27, comma 1, lettera a), numero 1, lettera c), numero 2), e comma 3, lettera d), capoverso «Art. 60-bis», e lettera e), la disposizione del primo periodo si applica a decorrere dal 31 ottobre 2025\".\n------------\nAGGIORNAMENTO (160)\nIl D.Lgs. 13 luglio 2017, n. 116, come modificato dal D.L. 30 dicembre 2019, n. 162, convertito con modificazioni dalla L. 28 febbraio 2020, n. 8, ha disposto (con l'art. 32, comma 3) che la modifica di cui al secondo comma del presente articolo entra in vigore il 31 ottobre 2025.\n---------------\nAGGIORNAMENTO (179)\nIl D.Lgs. 13 luglio 2017, n. 116, come modificato dal D.L. 8 agosto 2025, n. 117, convertito con modificazioni dalla L. 3 ottobre 2025, n. 148, ha disposto (con l'art. 32, comma 3) che la modifica di cui al secondo comma del presente articolo entra in vigore il 31 ottobre 2026.\n---------------\nAGGIORNAMENTO (183)\nIl D.Lgs. 13 luglio 2017, n. 116, come modificato dal D.L. 12 giugno 2026, n. 100, ha disposto (con l'art. 32, comma 3) che \"Le disposizioni dell'articolo 27 entrano in vigore il 31 ottobre 2027\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "114",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/15/elementi/2",
+   "title_it": "Pronuncia secondo equita' a richiesta di parte",
+   "text_it_current": "Il giudice, sia in primo grado che in appello, decide il merito della causa secondo equita' quando esso riguarda diritti disponibili delle parti e queste gliene fanno concorde richiesta.",
+   "text_it_original": "Art. 114. \n (Pronuncia secondo equita' a richiesta di parte). \n \n Il giudice, sia in primo grado che in appello, decide il merito della causa secondo equita' quando esso riguarda diritti disponibili delle parti e queste gliene fanno concorde richiesta.",
+   "text_bn": "ধারা ১১৪ — পক্ষগুলির অনুরোধে ন্যায্যতা অনুসারে সিদ্ধান্ত\n\nমামলার বিষয় যদি এমন অধিকার হয় যা নিয়ে পক্ষগুলি নিজেরাই আইনত সিদ্ধান্ত নিতে পারে, এবং তারা একমত হয়ে বিচারককে অনুরোধ করে, তবে প্রথম বিচার ও আপিল উভয় স্তরেই বিচারক মামলার মূল বিষয়ে ন্যায্যতা অনুসারে সিদ্ধান্ত দেবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "115",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/15/elementi/3",
+   "title_it": "Disponibilita' delle prove",
+   "text_it_current": "((Salvi i casi previsti dalla legge, il giudice deve porre a fondamento della decisione le prove proposte dalle parti o dal pubblico ministero, nonche' i fatti non specificatamente contestati dalla parte costituita.\nIl giudice puo' tuttavia, senza bisogno di prova, porre a fondamento della decisione le nozioni di fatto che rientrano nella comune esperienza)).",
+   "text_it_original": "Art. 115. \n (Disponibilita' delle prove). \n \n Salvi i casi previsti dalla legge, il giudice deve porre a fondamento della decisione le prove proposte dalle parti o dal pubblico ministero. \n \n Puo' tuttavia, senza bisogno di prova, porre a fondamento della decisione le nozioni di fatto che rientrano nella comune esperienza.",
+   "text_bn": "ধারা ১১৫ — সিদ্ধান্তের ভিত্তি হিসেবে প্রমাণ\n\nআইনে নির্ধারিত ব্যতিক্রমগুলি সাপেক্ষে, পক্ষগুলি বা সরকারি কৌঁসুলি যে প্রমাণ উপস্থাপন করেন তার ওপরই বিচারককে সিদ্ধান্ত প্রতিষ্ঠা করতে হবে।\n\nতবে সাধারণ অভিজ্ঞতা থেকে জানা যায় এমন বাস্তব তথ্য তিনি আলাদা প্রমাণ ছাড়াই সিদ্ধান্তের ভিত্তি করতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "116",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/15/elementi/4",
+   "title_it": "Valutazione delle prove",
+   "text_it_current": "Il giudice deve valutare le prove secondo il suo prudente apprezzamento, salvo che la legge disponga altrimenti.\nIl giudice puo' desumere argomenti di prova dalle risposte che le parti gli danno a norma dell'articolo seguente, dal loro rifiuto ingiustificato a consentire le ispezioni che egli ha ordinate e, in generale, dal contegno delle parti stesse nel processo.",
+   "text_it_original": "Art. 116. \n (Valutazione delle prove). \n \n Il giudice deve valutare le prove secondo il suo prudente apprezzamento, salvo che la legge disponga altrimenti. \n \n Il giudice puo' desumere argomenti di prova dalle risposte che le parti gli danno a norma dell'articolo seguente, dal loro rifiuto ingiustificato a consentire le ispezioni che egli ha ordinate e, in generale, dal contegno delle parti stesse nel processo.",
+   "text_bn": "ধারা ১১৬ — প্রমাণ মূল্যায়ন\n\nআইনে ভিন্ন বিধান না থাকলে বিচারক বিচক্ষণতার সঙ্গে নিজ বিবেচনায় প্রমাণ মূল্যায়ন করবেন।\n\nপরবর্তী ধারা অনুযায়ী পক্ষগুলি তাঁকে যে উত্তর দেয়, তাঁর নির্দেশিত পরিদর্শনে সম্মতি দিতে তাদের অযৌক্তিক অস্বীকৃতি এবং সাধারণভাবে মামলায় তাদের আচরণ থেকে বিচারক প্রমাণ মূল্যায়নের জন্য যুক্তি আহরণ করতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "67",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/8/elementi/6",
+   "title_it": "Responsabilita' del custode",
+   "text_it_current": "Ferme le disposizioni del codice penale, il custode che non esegue l'incarico assunto puo' essere condannato dal giudice a una pena pecuniaria non superiore a lire cinquemila.(2)((125))\nEgli e' tenuto al risarcimento dei danni cagionati alle parti, se non esercita la custodia da buon padre di famiglia.",
+   "text_it_original": "Art. 67. \n (Responsabilita' del custode). \n \n Ferme le disposizioni del codice penale, il custode che non esegue l'incarico assunto puo' essere condannato dal giudice a una pena pecuniaria non superiore a lire cinquemila. \n \n Egli e' tenuto al risarcimento dei danni cagionati alle parti, se non esercita la custodia da buon padre di famiglia.",
+   "text_bn": "ধারা ৬৭ — জিম্মাদারের দায়\n\nদণ্ডসংহিতার বিধানগুলি বহাল রেখে, জিম্মাদার তাঁর গৃহীত দায়িত্ব পালন না করলে বিচারক তাঁকে সর্বোচ্চ পাঁচ হাজার লিরা অর্থদণ্ড দিতে পারেন।\n\nএকজন বিচক্ষণ গৃহকর্তার মতো যথাযথ যত্ন নিয়ে জিম্মার দায়িত্ব পালন না করলে পক্ষগুলির যে ক্ষতি হয়, তা পূরণ করতে তিনি বাধ্য।",
+   "update_notes_it": "-----------------\nAGGIORNAMENTO (2)\nIl D.Lgs. 9 aprile 1948, n. 438 ha disposto (con l'art. 3, comma 1) che \"Le pene pecuniarie previste dal Codice di procedura civile sono moltiplicate per quattro.\".\n-----------------\nAGGIORNAMENTO (125)\nLa L. 18 giugno 2009, n. 69 ha disposto (con l'art. 45, comma 8) che \"All'articolo 67, primo comma, del codice di procedura civile, le parole: \"non superiore a euro 10\" sono sostituite dalle seguenti: \"da euro 250 a euro 500\".\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "68",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/8/elementi/7",
+   "title_it": "Altri ausiliari",
+   "text_it_current": "Nei casi previsti dalla legge o quando ne sorge necessita', il giudice, il cancelliere o l'ufficiale giudiziario si puo' fare assistere da esperti in una determinata arte o professione e, in generale, da persona idonea al compimento di atti che egli non e' in grado di compiere da se' solo.\nIl giudice puo' commettere a un notaio il compimento di determinati atti nei casi previsti dalla legge.\nIl giudice puo' sempre richiedere l'assistenza della forza pubblica.",
+   "text_it_original": "Art. 68. \n (Altri ausiliari). \n \n Nei casi previsti dalla legge o quando ne sorge necessita', il giudice, il cancelliere o l'ufficiale giudiziario si puo' fare assistere da esperti in una determinata arte o professione e, in generale, da persona idonea al compimento di atti che egli non e' in grado di compiere da se' solo. \n \n Il giudice puo' commettere a un notaio il compimento di determinati atti nei casi previsti dalla legge. \n \n Il giudice puo' sempre richiedere l'assistenza della forza pubblica.",
+   "text_bn": "ধারা ৬৮ — অন্যান্য সহায়তাকারী\n\nআইনে নির্ধারিত ক্ষেত্রে বা প্রয়োজন দেখা দিলে বিচারক, রেজিস্ট্রার বা জারি কর্মকর্তা কোনো বিশেষ কারিগরি বিদ্যা বা পেশায় অভিজ্ঞ ব্যক্তির সহায়তা নিতে পারেন। সাধারণভাবে, একা যে কাজ তিনি করতে সক্ষম নন, তা সম্পাদনের উপযুক্ত কোনো ব্যক্তির সহায়তা নিতে পারেন।\n\nআইনে নির্ধারিত ক্ষেত্রে বিচারক নির্দিষ্ট কাজ সম্পাদনের দায়িত্ব একজন নোটারিকে দিতে পারেন।\n\nবিচারক সর্বদা আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সহায়তা চাইতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "69",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/9/elementi/0",
+   "title_it": "Azione del pubblico ministero",
+   "text_it_current": "Il pubblico ministero esercita l'azione civile nei casi stabiliti dalla legge.",
+   "text_it_original": "Art. 69. \n (Azione del pubblico ministero). \n \n Il pubblico ministero esercita l'azione civile nei casi stabiliti dalla legge.",
+   "text_bn": "ধারা ৬৯ — সরকারি কৌঁসুলির দেওয়ানি মামলা দায়ের\n\nআইনে নির্ধারিত ক্ষেত্রে সরকারি কৌঁসুলি দেওয়ানি মামলা দায়ের করেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "70",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/9/elementi/1",
+   "title_it": "Intervento in causa del pubblico ministero",
+   "text_it_current": "Il pubblico ministero deve intervenire, a pena di nullita' rilevabile d'ufficio:\n1) nelle cause che egli stesso potrebbe proporre;\n2) nelle cause matrimoniali, comprese quelle di separazione personale dei coniugi;\n3) nelle cause riguardanti lo stato e la capacita' delle persone;\n3-bis) ((nelle cause in cui devono essere emessi provvedimenti relativi ai figli minori;))\n((178))\n4) NUMERO ABROGATO DALLA L. 11 AGOSTO 1973, N. 533;\n5) negli altri casi previsti dalla legge.\nDeve intervenire nelle cause davanti alla corte di cassazione nei casi stabiliti dalla legge. (140)\nPuo' infine intervenire in ogni altra causa in cui ravvisa un pubblico interesse.\n(80)",
+   "text_it_original": "Art. 70. \n (Intervento in causa del pubblico ministero). \n \n Il pubblico ministero deve intervenire, a pena di nullita' rilevabile d'ufficio: \n 1) nelle cause che egli stesso potrebbe proporre; \n 2) nelle cause matrimoniali, comprese quelle di separazione personale dei coniugi; \n 3) nelle cause riguardanti lo stato e la capacita' delle persone; \n 4) nelle cause collettive e nelle cause individuali di lavoro in grado di appello; \n 5) negli altri casi previsti dalla legge. \n \n Deve intervenire in ogni causa davanti alla Corte di cassazione. \n \n Puo' infine intervenire in ogni altra causa in cui ravvisa un pubblico interesse.",
+   "text_bn": "ধারা ৭০ — দেওয়ানি মামলায় সরকারি কৌঁসুলির অংশগ্রহণ\n\nনিচের মামলাগুলিতে সরকারি কৌঁসুলিকে অংশ নিতে হবে। তা না হলে কার্যধারা অবৈধ হওয়ার বিষয়টি আদালত নিজ উদ্যোগেও উত্থাপন করতে পারে।\n\n১) যে মামলা কৌঁসুলি নিজেই দায়ের করতে পারতেন।\n\n২) বিবাহসংক্রান্ত মামলা, যার মধ্যে স্বামী-স্ত্রীর আইনগত পৃথকবাসের মামলাও অন্তর্ভুক্ত।\n\n৩) ব্যক্তির আইনগত অবস্থা ও সক্ষমতা সংক্রান্ত মামলা।\n\n৪) সমষ্টিগত মামলা এবং আপিল স্তরের ব্যক্তিগত শ্রম মামলা।\n\n৫) আইনে নির্ধারিত অন্য সব ক্ষেত্রে।\n\nকাসসেশন আদালতের প্রতিটি মামলায় তাঁকে অংশ নিতে হবে।\n\nঅন্য যেকোনো মামলায় তিনি জনস্বার্থ দেখতে পেলে তাতেও অংশ নিতে পারেন।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (80)\nLa Corte Costituzionale con sentenza 14-25 giugno 1996 n. 214 (in G.U. 1a s.s. 03/07/1996 n. 27) ha dichiarato l'illegittimita' \"costituzionale dell'art. 70 del codice di procedura civile nella parte in cui non prescrive l'intervento obbligatorio del pubblico ministero nei giudizi tra genitori naturali che comportino \"provvedimenti relativi ai figli\", nei sensi di cui agli artt. 9 della legge n.898 del 1970 e 710 del codice di procedura civile come risulta a seguito della sentenza n. 416 del 1992.\"\n------------\nAGGIORNAMENTO (140)\nIl D.L. 21 giugno 2013, n. 69 convertito con modificazioni dalla L. 9 agosto 2013, n. 98 ha disposto (con l'art. 75, comma 2) che \"Le disposizioni di cui al presente articolo si applicano ai giudizi dinanzi alla Corte di cassazione nei quali il decreto di fissazione dell'udienza o dell'adunanza in camera di consiglio sia adottato a partire dal giorno successivo alla data di entrata in vigore della legge di conversione del presente decreto\".\n--------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "71",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/9/elementi/2",
+   "title_it": "Comunicazione degli atti processuali al pubblico ministero",
+   "text_it_current": "Il giudice, davanti al quale e' proposta una delle cause indicate nel primo comma dell'articolo precedente, ordina la comunicazione degli atti al pubblico ministero affinche' possa intervenire.\nLo stesso ordine il giudice puo' dare ogni volta che ravvisi uno dei casi previsti nell'ultimo comma dell'articolo precedente.",
+   "text_it_original": "Art. 71. \n (Comunicazione degli atti processuali al pubblico ministero). \n \n Il giudice, davanti al quale e' proposta una delle cause indicate nel primo comma dell'articolo precedente, ordina la comunicazione degli atti al pubblico ministero affinche' possa intervenire. \n \n Lo stesso ordine il giudice puo' dare ogni volta che ravvisi uno dei casi previsti nell'ultimo comma dell'articolo precedente.",
+   "text_bn": "ধারা ৭১ — সরকারি কৌঁসুলিকে মামলার নথি জানানো\n\nপূর্ববর্তী ধারার প্রথম অনুচ্ছেদে উল্লিখিত কোনো মামলা যে বিচারকের কাছে দায়ের হয়, তিনি সরকারি কৌঁসুলিকে নথিগুলি জানানোর নির্দেশ দেবেন, যাতে কৌঁসুলি অংশ নিতে পারেন।\n\nপূর্ববর্তী ধারার শেষ অনুচ্ছেদে উল্লিখিত পরিস্থিতি রয়েছে বলে বিচারক মনে করলেও তিনি একই নির্দেশ দিতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "72",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/9/elementi/3",
+   "title_it": "Poteri del pubblico ministero",
+   "text_it_current": "((Il pubblico ministero, che interviene nelle cause che avrebbe potuto proporre, ha gli stessi poteri che competono alle parti e li esercita nelle forme che la legge stabilisce per queste ultime.\nNegli altri casi di intervento previsti nell'articolo 70, tranne che nelle cause davanti alla Corte di cassazione, il pubblico ministero puo' produrre documenti, dedurre prove, prendere conclusioni nei limiti delle domande proposte dalle parti.\nIl pubblico ministero puo' proporre impugnazioni contro le sentenze relative a cause matrimoniali, salvo che per quelle di separazione personale dei coniugi.\nLo stesso potere spetta al pubblico ministero contro le sentenze che dichiarino l'efficacia o l'inefficacia di sentenze straniere relative a cause matrimoniali, salvo che per quelle di separazione personale dei coniugi.\nNelle ipotesi prevedute nei commi terzo e quarto, la facolta' di impugnazione spetta tanto al pubblico ministero presso il giudice che ha pronunziato la sentenza quanto a quello presso il giudice competente a decidere sull'impugnazione.\nIl termine decorre dalla comunicazione della sentenza a norma dell'articolo 133.\nRestano salve le disposizioni dell'articolo 397)).",
+   "text_it_original": "Art. 72. \n (Poteri del pubblico ministero). \n \n Il pubblico ministero, che interviene nelle cause che avrebbe potuto proporre, ha gli stessi poteri che competono alle parti e li esercita nelle forme che la legge stabilisce per queste ultime. \n \n Negli altri casi di intervento previsti nell'art. 70, tranne che in quello di cui al secondo comma, il pubblico ministero puo' produrre documenti, dedurre prove e prendere conclusioni nei limiti delle domande proposte dalle parti, ma non puo' proporre impugnazioni contro le sentenze, salvo che nel caso previsto nell'articolo 397.",
+   "text_bn": "ধারা ৭২ — সরকারি কৌঁসুলির ক্ষমতা\n\nনিজে দায়ের করতে পারতেন এমন মামলায় অংশ নিলে সরকারি কৌঁসুলি মামলার পক্ষগুলির সমান ক্ষমতা পান এবং আইন পক্ষগুলির জন্য যে পদ্ধতি নির্ধারণ করেছে সেই পদ্ধতিতে তা প্রয়োগ করেন।\n\n৭০ ধারায় উল্লিখিত অংশগ্রহণের অন্যান্য ক্ষেত্রে, ওই ধারার দ্বিতীয় অনুচ্ছেদের ক্ষেত্রটি বাদে, সরকারি কৌঁসুলি দলিল দাখিল করতে পারেন, প্রমাণ গ্রহণের প্রস্তাব দিতে পারেন এবং পক্ষগুলির উত্থাপিত দাবির সীমার মধ্যে চূড়ান্ত বক্তব্য দিতে পারেন। তবে ৩৯৭ ধারায় নির্ধারিত ক্ষেত্র ছাড়া তিনি রায় চ্যালেঞ্জ করতে পারেন না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "73",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/9/elementi/4",
+   "title_it": "Astensione del pubblico ministero",
+   "text_it_current": "Ai magistrati del pubblico ministero che intervengono nel processo civile si applicano le disposizioni del presente codice relative all'astensione dei giudici, ma non quelle relative alla ricusazione.",
+   "text_it_original": "Art. 73. \n (Astensione del pubblico ministero). \n \n Ai magistrati del pubblico ministero che intervengono nel processo civile si applicano le disposizioni del presente codice relative all'astensione dei giudici, ma non quelle relative alla ricusazione.",
+   "text_bn": "ধারা ৭৩ — সরকারি কৌঁসুলির স্বেচ্ছায় সরে দাঁড়ানো\n\nদেওয়ানি কার্যধারায় অংশগ্রহণকারী সরকারি কৌঁসুলি দপ্তরের ম্যাজিস্ট্রেটদের ক্ষেত্রে বিচারকের নিজেকে মামলা থেকে প্রত্যাহার সম্পর্কিত বিধানগুলি প্রযোজ্য। কোনো পক্ষের আবেদনে বিচারককে সরানোর বিধানগুলি তাঁদের ক্ষেত্রে প্রযোজ্য নয়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "74",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/9/elementi/5",
+   "title_it": "Responsabilita' del pubblico ministero",
+   "text_it_current": "((ARTICOLO ABROGATO DAL D.P.R. 9 DICEMBRE 1987, N. 497 A SEGUITO DI REFERENDUM POPOLARE))",
+   "text_it_original": "Art. 74. \n (Responsabilita' del pubblico ministero). \n \n Le norme sulla responsabilita' del giudice e sull'esercizio dell'azione relativa si applicano anche ai magistrati del pubblico ministero che intervengono nel processo civile, quando nell'esercizio delle loro funzioni sono imputabili di dolo, frode o concussione.",
+   "text_bn": "ধারা ৭৪ — সরকারি কৌঁসুলির দায়\n\nদেওয়ানি কার্যধারায় অংশগ্রহণকারী সরকারি কৌঁসুলি দপ্তরের ম্যাজিস্ট্রেটরা দায়িত্ব পালনে ইচ্ছাকৃত অন্যায়, প্রতারণা বা সরকারি পদের ক্ষমতার অপব্যবহার করে অন্যায় সুবিধা আদায়ের (concussione) জন্য দায়ী হলে, বিচারকের দায় ও সেই দায় প্রতিষ্ঠার মামলা দায়ের সংক্রান্ত বিধানগুলি তাঁদের ক্ষেত্রেও প্রযোজ্য।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "75",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/10/elementi/0",
+   "title_it": "Capacita' processuale",
+   "text_it_current": "Sono capaci di stare in giudizio le persone che hanno il libero esercizio dei diritti che vi si fanno valere.\nLe persone che non hanno il libero esercizio dei diritti non possono stare in giudizio se non rappresentate, assistite o autorizzate secondo le norme che regolano la loro capacita'.\nLe persone giuridiche stanno in giudizio per mezzo di chi le rappresenta a norma della legge o dello statuto.\nLe associazioni e i comitati, che non sono persone giuridiche, stanno in giudizio per mezzo delle persone indicate negli articoli 36 e seguenti del codice civile.\n((46))",
+   "text_it_original": "Art. 75. \n (Capacita' processuale). \n \n Sono capaci di stare in giudizio le persone che hanno il libero esercizio dei diritti che vi si fanno valere. \n \n Le persone che non hanno il libero esercizio dei diritti non possono stare in giudizio se non rappresentate, assistite o autorizzate secondo le norme che regolano la loro capacita'. \n \n Le persone giuridiche stanno in giudizio per mezzo di chi le rappresenta a norma della legge o dello statuto. \n \n Le associazioni e i comitati, che non sono persone giuridiche, stanno in giudizio per mezzo delle persone indicate negli articoli 34 e seguenti del libro primo del codice civile.",
+   "text_bn": "ধারা ৭৫ — আদালতে পক্ষ হিসেবে কাজ করার সক্ষমতা\n\nআদালতে যে অধিকার দাবি করা হচ্ছে, সেই অধিকার স্বাধীনভাবে প্রয়োগ করতে পারেন এমন ব্যক্তি মামলায় নিজে পক্ষ হিসেবে কাজ করতে পারেন।\n\nযাঁরা নিজেদের অধিকার স্বাধীনভাবে প্রয়োগ করতে পারেন না, তাঁদের আইনগত সক্ষমতা নিয়ন্ত্রণকারী বিধি অনুসারে প্রতিনিধিত্ব, সহায়তা বা অনুমোদনের মাধ্যমেই তাঁরা মামলায় অংশ নিতে পারেন।\n\nআইনি ব্যক্তিসত্তাবিশিষ্ট সংস্থা আইন বা গঠনতন্ত্র অনুযায়ী তার প্রতিনিধিত্বকারী ব্যক্তির মাধ্যমে মামলায় অংশ নেয়।\n\nস্বতন্ত্র আইনি ব্যক্তিসত্তাহীন সমিতি ও কমিটি দেওয়ানি সংহিতার প্রথম বইয়ের ৩৪ ও পরবর্তী ধারাগুলিতে নির্দেশিত ব্যক্তিদের মাধ্যমে মামলায় অংশ নেয়।",
+   "update_notes_it": "----------------\nAGGIORNAMENTO (46)\nLa Corte Costituzionale con sentenza 14-16 ottobre 1986 n. 220 (in G.U. 1a s.s. 22-11-1986 n. 50) ha dichiarato \"l'illegittimita' costituzionale degli artt. 75 e 300 c.p.c. nella parte in cui non prevedono, ove emerga una situazione di scomparsa del convenuto, la interruzione del processo e la segnalazione, ad opera del giudice, del caso al Pubblico Ministero perche' promuova la nomina di un curatore, nei cui confronti debba l'attore riassumere il giudizio.\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "76",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/10/elementi/1",
+   "title_it": "Famiglia Reale",
+   "text_it_current": "Al Re Imperatore, alla Regina Imperatrice e ai Principi della Casa Reale e' sostituito in giudizio il Ministro della Real Casa.",
+   "text_it_original": "Art. 76. \n (Famiglia Reale). \n \n Al Re Imperatore, alla Regina Imperatrice e ai Principi della Casa Reale e' sostituito in giudizio il Ministro della Real Casa.",
+   "text_bn": "ধারা ৭৬ — রাজপরিবার\n\nআদালতের কার্যধারায় রাজা-সম্রাট, রানি-সম্রাজ্ঞী এবং রাজবংশের রাজকুমারদের স্থলাভিষিক্ত হন রাজগৃহবিষয়ক মন্ত্রী।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

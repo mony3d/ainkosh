@@ -1,0 +1,97 @@
+[
+ {
+  "it": "indennità di preavviso",
+  "bn": "নোটিশ-বদলি ভাতা (ইনদেন্নিতা দি প্রেআভিজো)",
+  "note": "নোটিশ না দিয়ে চাকরি শেষ হলে দেওয়া টাকা"
+ },
+ {
+  "it": "emolumenti arretrati",
+  "bn": "বকেয়া বেতন (আর্রেত্রাতি)",
+  "note": ""
+ },
+ {
+  "it": "transazione",
+  "bn": "আপস-মীমাংসা",
+  "note": ""
+ },
+ {
+  "it": "procedure esecutive",
+  "bn": "জারি-কার্যক্রম (ক্রোক ইত্যাদি)",
+  "note": ""
+ },
+ {
+  "it": "collaborazione coordinata e continuativa (co.co.co.)",
+  "bn": "সমন্বিত ও ধারাবাহিক সহযোগিতা সম্পর্ক (co.co.co.)",
+  "note": ""
+ },
+ {
+  "it": "indennità di mobilità",
+  "bn": "মোবিলিটি ভাতা (ইনদেন্নিতা দি মোবিলিতা)",
+  "note": ""
+ },
+ {
+  "it": "trattamento di integrazione salariale",
+  "bn": "বেতন-সম্পূরক ভাতা (কাসা ইন্তেগ্রাৎসিওনে)",
+  "note": ""
+ },
+ {
+  "it": "azienda",
+  "bn": "ব্যবসা-প্রতিষ্ঠান (আজিয়েন্দা)",
+  "note": "impresa = ব্যবসা"
+ },
+ {
+  "it": "avviamento",
+  "bn": "সুনাম-মূল্য (আভ্যামেন্তো)",
+  "note": "goodwill"
+ },
+ {
+  "it": "liquidazione (anche concorsuale)",
+  "bn": "অবসায়ন (দেউলিয়া-প্রক্রিয়ার অবসায়নসহ)",
+  "note": ""
+ },
+ {
+  "it": "cessione della clientela",
+  "bn": "গ্রাহক-তালিকা (ক্লায়েন্টেলা) হস্তান্তর",
+  "note": ""
+ },
+ {
+  "it": "conduttore (locazione)",
+  "bn": "ভাড়াটিয়া",
+  "note": ""
+ },
+ {
+  "it": "recesso del socio / esclusione",
+  "bn": "অংশীদারের সরে যাওয়া / বহিষ্কার",
+  "note": "গ্লসারির 'recesso = প্রত্যাহার' চুক্তি প্রসঙ্গে; অংশীদারের ক্ষেত্রে 'সরে যাওয়া'"
+ },
+ {
+  "it": "riduzione del capitale",
+  "bn": "মূলধন হ্রাস",
+  "note": ""
+ },
+ {
+  "it": "valore normale",
+  "bn": "স্বাভাবিক মূল্য",
+  "note": "বাজারমূল্য"
+ },
+ {
+  "it": "imposta sul reddito delle persone giuridiche (IRES)",
+  "bn": "কর্পোরেট আয়কর (IRES)",
+  "note": ""
+ },
+ {
+  "it": "società in nome collettivo / in accomandita semplice",
+  "bn": "সাধারণ অংশীদারি প্রতিষ্ঠান (s.n.c.) / সীমিত অংশীদারি প্রতিষ্ঠান (s.a.s.)",
+  "note": "società di persone = অংশীদারি প্রতিষ্ঠান"
+ },
+ {
+  "it": "iscrivere a ruolo",
+  "bn": "আদায় তালিকায় তোলা",
+  "note": "কর আদায়ের জন্য তালিকাভুক্ত করা"
+ },
+ {
+  "it": "erede",
+  "bn": "উত্তরাধিকারী",
+  "note": ""
+ }
+]

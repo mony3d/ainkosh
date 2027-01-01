@@ -1,0 +1,2816 @@
+[
+ {
+  "it": "accertamento della morte",
+  "bn": "মৃত্যু নিশ্চিতকরণ",
+  "note": "ধারা ৬৭",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "accessione",
+  "bn": "জুড়ে যাওয়া (আক্কেসসিওনে)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "accessione del possesso",
+  "bn": "দখল জুড়ে দেওয়া",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "accessione invertita",
+  "bn": "উল্টো সংযোজন",
+  "note": "art. 938",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "accessioni",
+  "bn": "সংযুক্ত অংশ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "accettazione espressa / tacita",
+  "bn": "প্রকাশ্য গ্রহণ / নীরব গ্রহণ",
+  "note": "arts. 474-476",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "accettazione pura e semplice",
+  "bn": "নিঃশর্ত গ্রহণ",
+  "note": "art. 470",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "acqua di sopravanzo",
+  "bn": "বাড়তি পানি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "acqua viva",
+  "bn": "প্রবাহমান পানি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "acquedotto",
+  "bn": "পানির নালা (আকুয়েদোত্তো)",
+  "note": "art. 1033-1036",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "acquisto a titolo particolare",
+  "bn": "নির্দিষ্ট জিনিস কেনা/পাওয়া",
+  "note": "পুরো সম্পত্তির ওয়ারিশ হওয়া নয়",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "addebito della separazione",
+  "bn": "সেপারাৎসিওনে দোষ চাপানো (আদেবিতো)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "addizioni",
+  "bn": "সংযোজন",
+  "note": "খুলে নেওয়া যায় এমন নতুন জিনিস",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "adesione",
+  "bn": "চুক্তিতে যোগদান",
+  "note": "art. 1332",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "affidamento familiare",
+  "bn": "অন্য পরিবারে দেখাশোনায় দেওয়া",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "affine",
+  "bn": "বৈবাহিক আত্মীয়",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "affinità / affine",
+  "bn": "বৈবাহিক সূত্রে আত্মীয়তা / শ্বশুরবাড়ির আত্মীয় (affine)",
+  "note": "art. 78",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "affinità in linea retta",
+  "bn": "বিয়ের সূত্রে সরাসরি আত্মীয়তা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "affrancazione",
+  "bn": "খাজনা শোধ করে জমি কিনে নেওয়া (আফ্রাঙ্কাৎসিওনে)",
+  "note": "art. 971",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "alienare / alienazione",
+  "bn": "বিক্রি (হস্তান্তর)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "alienazione",
+  "bn": "হস্তান্তর",
+  "note": "বিক্রি/দান করে অন্যকে দেওয়া",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "alienazione a titolo oneroso",
+  "bn": "টাকার বিনিময়ে হস্তান্তর",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "all'incanto / trattativa privata",
+  "bn": "নিলামে / সরাসরি দরদামে",
+  "note": "art. 376",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "alluvione",
+  "bn": "পলি জমে জমি বাড়া",
+  "note": "art. 941",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "alluvione (accessione fluviale)",
+  "bn": "পলি জমে নতুন জমি",
+  "note": "art. 941",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "alveo",
+  "bn": "নদীখাত",
+  "note": "art. 946",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "amministratore dell'eredità",
+  "bn": "উত্তরাধিকার-সম্পত্তির প্রশাসক",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "amministratore di condominio",
+  "bn": "কন্ডোমিনিয়ামের পরিচালক (আমিনিস্ত্রাতোরে)",
+  "note": "artt. 1117-1124",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "amministrazione dei beni",
+  "bn": "সম্পত্তির প্রশাসন",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "anagrafe condominiale",
+  "bn": "মালিকদের তালিকা খাতা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "anatocismo",
+  "bn": "সুদের উপর সুদ",
+  "note": "art. 1283",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "annotazione",
+  "bn": "রেজিস্টারে টীকা (আন্নোতাৎসিওনে)",
+  "note": "শেয়ার্ড গ্লসারির সাথে মিল",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "annotazione (in margine all'atto di nascita)",
+  "bn": "জন্ম নিবন্ধনের পাশে নোট",
+  "note": "art. 423, 430",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "apertura della successione",
+  "bn": "উত্তরাধিকার খোলা (মৃত্যুর দিন ও শেষ বাসস্থান)",
+  "note": "art. 456",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "apposizione dei sigilli",
+  "bn": "সিলমোহর লাগানো",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "archivio notarile",
+  "bn": "নোটারি নথিভাণ্ডার",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ascendenti",
+  "bn": "পূর্বপুরুষ (দাদা-দাদি, নানা-নানি)",
+  "note": "art. 148 / 316-bis",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ascolto del minore",
+  "bn": "সন্তানের কথা শোনা",
+  "note": "art. 316, 12 years",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "assegno vitalizio",
+  "bn": "আজীবন ভাতা",
+  "note": "art. 548",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "assemblea condominiale",
+  "bn": "কন্ডোমিনিয়ামের সভা (আসেম্বলেয়া)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "assemblea dei condomini",
+  "bn": "মালিকদের সভা",
+  "note": "condominium assembly",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "assenso",
+  "bn": "সম্মতি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "assistenza morale e materiale",
+  "bn": "নৈতিক ও আর্থিক সাহায্য",
+  "note": "art. 143, 146",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "assistere moralmente i figli",
+  "bn": "মানসিকভাবে পাশে থাকা",
+  "note": "art. 147",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "atti conservativi",
+  "bn": "রক্ষার কাজ",
+  "note": "art. 460",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "atti di tolleranza",
+  "bn": "সহ্য করে দেওয়া কাজ (সৌজন্যের সুবিধা)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "atti eccedenti l'ordinaria amministrazione",
+  "bn": "সাধারণ প্রশাসনের বাইরের (বড়) কাজ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "atto di costituzione (del fondo)",
+  "bn": "গঠনের দলিল",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "atto di nascita",
+  "bn": "জন্ম নিবন্ধনের দলিল",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "atto notorio",
+  "bn": "নোটারির শপথপূর্বক বিবৃতি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "autorità aeronautiche",
+  "bn": "বিমান চলাচল কর্তৃপক্ষ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "avanzi d'acqua",
+  "bn": "বাড়তি পানি",
+  "note": "নির্দিষ্ট ব্যবহারের পর বেঁচে যাওয়া পানি",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "aventi causa",
+  "bn": "উত্তরসূরি",
+  "note": "buyers/heirs deriving rights",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "avulsione",
+  "bn": "আকস্মিক ভূমিখণ্ড বিচ্ছিন্নতা",
+  "note": "art. 944",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione confessoria",
+  "bn": "অধিকার রক্ষার মামলা",
+  "note": "art. 1079",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione confessoria / azione negatoria",
+  "bn": "স্বীকৃতির মামলা / অস্বীকৃতির মামলা",
+  "note": "servitù, art. 1012",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione di manutenzione",
+  "bn": "দখলে বাধা ঠেকানোর মামলা",
+  "note": "art. 1170",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione di reintegrazione",
+  "bn": "দখল ফেরতের মামলা (রেইনতেগ্রাৎসিওনে)",
+  "note": "art. 1168",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione di riduzione",
+  "bn": "কমানোর মামলা",
+  "note": "art. 521, 553 ff.",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione di rivendicazione",
+  "bn": "মালিকানা দাবি করে ফেরত চাওয়ার মামলা",
+  "note": "art. 948",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione di spoglio",
+  "bn": "দখল ফেরতের মামলা",
+  "note": "art. 1168",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione negatoria",
+  "bn": "অস্বীকারের মামলা (অন্যের দাবি-করা অধিকার নেই ঘোষণা)",
+  "note": "art. 949",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione possessoria",
+  "bn": "দখলের মামলা",
+  "note": "artt. 1168, 1170",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione revocatoria",
+  "bn": "বাতিলের মামলা (azione revocatoria)",
+  "note": "art. 2901, creditor protection",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "azione surrogatoria",
+  "bn": "দেনাদারের বদলে মামলা (সুররোগাতোরিয়া)",
+  "note": "art. 2900",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "beneficiario (dell'amministrazione di sostegno)",
+  "bn": "সুবিধাভোগী",
+  "note": "যার জন্য সহায়ক প্রশাসক নিয়োগ হয়",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "beneficio della divisione",
+  "bn": "ভাগের সুবিধা",
+  "note": "art. 1315",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "beni mobili",
+  "bn": "অস্থাবর জিনিস",
+  "note": "নড়ানো যায় এমন জিনিস",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "beni mobili iscritti in pubblici registri",
+  "bn": "নিবন্ধিত অস্থাবর জিনিস (গাড়ি, নৌকা)",
+  "note": "art. 1156",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "bigamia",
+  "bn": "দ্বিবিবাহ",
+  "note": "Codice penale art. 556",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "binubo",
+  "bn": "দ্বিতীয়বার বিয়ে করা ব্যক্তি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "bisogni della famiglia",
+  "bn": "পরিবারের প্রয়োজন",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "bonifica",
+  "bn": "ভূমি উন্নয়ন (বোনিফিকা)",
+  "note": "art. 857",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "bonifica / prosciugamento",
+  "bn": "জমি উন্নয়ন (বোনিফিকা) / জমি শুকানো",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "boschi cedui / alto fusto",
+  "bn": "কাটার-জন্য বন / বড় কাণ্ডের গাছ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "buona fede",
+  "bn": "সরল বিশ্বাস",
+  "note": "art. 1328",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cambiale",
+  "bn": "বিনিময় দলিল (কাম্বিয়ালে)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "camera di consiglio",
+  "bn": "বন্ধ কক্ষে সিদ্ধান্ত (camera di consiglio)",
+  "note": "non-public court procedure",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cancelliere",
+  "bn": "আদালতের কেরানি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "canone (enfiteutico)",
+  "bn": "খাজনা (কানোনে)",
+  "note": "এনফিতেউজির নিয়মিত প্রদেয় অর্থ",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "capacità di agire",
+  "bn": "কাজের আইনগত ক্ষমতা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "capacità di discernimento",
+  "bn": "বোঝার ক্ষমতা",
+  "note": "ascolto del minore",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "capitale",
+  "bn": "মূলধন (আসল)",
+  "note": "loan principal",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cappellano militare",
+  "bn": "সামরিক ধর্মযাজক",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "causa non imputabile al debitore",
+  "bn": "দেনাদারের দোষ নয় এমন কারণ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "causale (del bonifico)",
+  "bn": "টাকা পাঠানোর কারণ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cause di prelazione",
+  "bn": "অগ্রাধিকারের কারণ (প্রেলাৎসিওনে)",
+  "note": "art. 514, 2741",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cauzione",
+  "bn": "জামানত (কাউৎসিওনে)",
+  "note": "art. 515",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cauzione (del tutore)",
+  "bn": "জামানত (কাউৎসিওনে)",
+  "note": "art. 381",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cave / torbiere / miniere",
+  "bn": "পাথর-বালির খনি / পিট-মাটির খনি / খনি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cedente",
+  "bn": "হস্তান্তরকারী",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cessazione degli effetti civili del matrimonio",
+  "bn": "বিয়ের দেওয়ানি ফল শেষ",
+  "note": "divorce of religious (concordat) marriage",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cessione dei diritti di successione",
+  "bn": "উত্তরাধিকারের অধিকার হস্তান্তর",
+  "note": "art. 477",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cessione del credito",
+  "bn": "পাওনা হস্তান্তর (চেসিওনে দেল ক্রেদিতো)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cessione dell'usufrutto / cessionario",
+  "bn": "উজুফ্রুত্তো হস্তান্তর / হস্তান্তর-গ্রহীতা",
+  "note": "গ্লসারির cessionario-র সাথে মিল",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "chiamato all'eredità",
+  "bn": "উত্তরাধিকারের ডাক পাওয়া ব্যক্তি",
+  "note": "person called to inherit, not yet erede",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "chiusa",
+  "bn": "বাঁধ/দরজা",
+  "note": "পানি আটকানোর",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "clausola risolutiva espressa",
+  "bn": "স্বয়ংক্রিয় বাতিলের শর্ত",
+  "note": "art. 1456",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "coeredi",
+  "bn": "সহ-উত্তরাধিকারী",
+  "note": "art. 1319",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "collaterali entro il terzo grado",
+  "bn": "তৃতীয় ধাপ পর্যন্ত পাশের আত্মীয়",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "comandante",
+  "bn": "ক্যাপ্টেন",
+  "note": "জাহাজ/বিমানের",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "comodato",
+  "bn": "বিনা ভাড়ায় ব্যবহারের চুক্তি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "comunione forzosa",
+  "bn": "বাধ্যতামূলক যৌথ মালিকানা",
+  "note": "arts. 874-879",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "comunità di tipo familiare",
+  "bn": "পারিবারিক ধাঁচের আশ্রয়কেন্দ্র",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "concedente",
+  "bn": "স্বত্বদাতা",
+  "note": "এনফিতেউজিতে জমির মূল মালিক",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "concedente (dell'acqua)",
+  "bn": "পানিদাতা (কনচেদেন্তে)",
+  "note": "যে নিজের উৎস/খাল থেকে অন্যকে পানি দেয়",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "concessione amministrativa",
+  "bn": "সরকারি অনুমতি (প্রশাসনিক)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "concessione demaniale",
+  "bn": "সরকারি অনুমতি (জনসম্পত্তি ব্যবহারের)",
+  "note": "art. 822–824",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "condizione risolutiva",
+  "bn": "অবসানকারী শর্ত",
+  "note": "এখনই কার্যকর, শর্ত পূরণ হলে শেষ",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "condizione sospensiva",
+  "bn": "স্থগিতকারী শর্ত",
+  "note": "শর্ত পূরণ হলে তবে দান কার্যকর",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "condomino",
+  "bn": "কন্ডোমিনিয়ামের সদস্য-মালিক",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "condomino dissenziente / astenuto",
+  "bn": "দ্বিমতকারী (বিরোধী) মালিক / ভোটদানে বিরত মালিক",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "condutture elettriche / elettrodotto",
+  "bn": "বিদ্যুতের লাইন",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "conflitto / opposizione di interessi",
+  "bn": "স্বার্থের বিরোধ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "confusione",
+  "bn": "পাওনাদার ও দেনাদার এক হয়ে যাওয়া",
+  "note": "art. 1303",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "congrua indennità",
+  "bn": "ন্যায্য ক্ষতিপূরণ",
+  "note": "art. 997",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "congruo termine",
+  "bn": "যুক্তিসংগত সময়",
+  "note": "art. 1236",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "conguaglio",
+  "bn": "সমতার টাকা",
+  "note": "division",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "consorzi di miglioramento fondiario",
+  "bn": "জমি-উন্নয়ন সমিতি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "consorzio coattivo",
+  "bn": "বাধ্যতামূলক সমিতি",
+  "note": "প্রশাসনের গড়া, ৯২১ ধারা",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "consorzio volontario",
+  "bn": "স্বেচ্ছা সমিতি (কনসোর্ৎসিও)",
+  "note": "৯১৮–৯২০ ধারা; consorzio = সমিতি (কনসোর্ৎসিও)",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "consultorio familiare",
+  "bn": "কনসুলতোরিও ফামিলিয়ারে (পরিবার পরামর্শ কেন্দ্র)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "conto finale",
+  "bn": "শেষ হিসাব",
+  "note": "art. 385",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "controproposta / nuova proposta",
+  "bn": "নতুন প্রস্তাব",
+  "note": "art. 1326",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "convalida",
+  "bn": "বৈধতা অনুমোদন",
+  "note": "শেয়ার্ড গ্লসারির মতো",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "convenzioni matrimoniali",
+  "bn": "বিয়ের সম্পত্তি চুক্তি",
+  "note": "used in earlier articles of this batch",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "copia in forma esecutiva",
+  "bn": "কার্যকরযোগ্য কপি",
+  "note": "art. 1237",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "correttezza",
+  "bn": "সততা ও ন্যায্য আচরণ (কোরেত্তেৎসা)",
+  "note": "art. 1175",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cosa certa e determinata",
+  "bn": "নির্দিষ্ট জিনিস",
+  "note": "art. 1315",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cosa determinata",
+  "bn": "নির্দিষ্ট জিনিস",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cose abbandonate",
+  "bn": "ফেলে দেওয়া জিনিস",
+  "note": "হারানো জিনিস থেকে আলাদা",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cose consumabili",
+  "bn": "ভোগে শেষ হওয়া জিনিস",
+  "note": "art. 995",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "cose deteriorabili",
+  "bn": "ধীরে ধীরে পুরোনো হওয়া জিনিস",
+  "note": "art. 996",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "costruzione in aderenza",
+  "bn": "গা লাগিয়ে বানানো",
+  "note": "art. 877",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "crediti liquidi ed esigibili",
+  "bn": "পরিষ্কার অঙ্কের শোধযোগ্য পাওনা",
+  "note": "liquido = অঙ্ক নির্দিষ্ট; esigibile = এখনই চাওয়া যায়",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "credito contestato",
+  "bn": "বিতর্কিত পাওনা",
+  "note": "art. 515",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "credito privilegiato",
+  "bn": "অগ্রাধিকারপ্রাপ্ত পাওনা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "credito strettamente personale",
+  "bn": "একান্ত ব্যক্তিগত পাওনা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "creditore apparente",
+  "bn": "দৃশ্যমান পাওনাদার",
+  "note": "art. 1189",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "creditori separatisti / non separatisti",
+  "bn": "পৃথকীকরণকারী পাওনাদার / পৃথকীকরণ না করা পাওনাদার",
+  "note": "art. 514",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "curatore speciale",
+  "bn": "বিশেষ তত্ত্বাবধায়ক",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "d'ufficio",
+  "bn": "আদালত নিজে থেকেই",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "data certa",
+  "bn": "নিশ্চিত তারিখ",
+  "note": "art. 197, art. 2704",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "debito più oneroso",
+  "bn": "বেশি ভারী দেনা",
+  "note": "art. 1193",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "debito scaduto",
+  "bn": "মেয়াদ-পেরোনো দেনা",
+  "note": "art. 1193",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "debitori in solido / condebitori in solido",
+  "bn": "যৌথ দেনাদার",
+  "note": "arts. 1233, 1237",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "decadenza dal termine",
+  "bn": "মেয়াদের সুবিধা হারানো",
+  "note": "art. 1186",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "decoro architettonico",
+  "bn": "স্থাপত্য-সৌন্দর্য",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "decreto motivato",
+  "bn": "কারণসহ আদেশ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "delega",
+  "bn": "প্রতিনিধিপত্র (লিখিত প্রতিনিধি)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "delegazione / espromissione / accollo",
+  "bn": "দেনা পরিশোধের দায় অর্পণ / স্বেচ্ছায় অন্যের দেনা নেওয়া / দেনা নিজের ঘাড়ে নেওয়া",
+  "note": "art. 1235, capo VI",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "demanio idrico",
+  "bn": "সরকারি জলসম্পদ (দেমানিও ইদ্রিকো)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "demanio pubblico",
+  "bn": "সরকারি জনসম্পত্তি (দেমানিও পুবলিকো)",
+  "note": "art. 822–825",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "denunzia di danno temuto",
+  "bn": "আশঙ্কিত ক্ষতির অভিযোগ",
+  "note": "art. 1172",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "denunzia di nuova opera",
+  "bn": "নতুন নির্মাণের বিরুদ্ধে অভিযোগ",
+  "note": "art. 1171",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "deposito",
+  "bn": "জমা",
+  "note": "দেনাদারের পাওনা জিনিস/টাকা জমা রাখা, artt. 1210–1215",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "destinazione (della cosa)",
+  "bn": "উদ্দেশ্য (জিনিসের কাজের ধরন)",
+  "note": "art. 1102",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "destinazione del padre di famiglia",
+  "bn": "পরিবারের কর্তার ব্যবস্থা",
+  "note": "art. 1031, 1062",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "detentore / detenzione",
+  "bn": "হাতে রাখা ব্যক্তি / হাতে রাখা (দেতেনৎসিওনে)",
+  "note": "মালিক বা দখলদার হিসেবে নয়, যেমন ভাড়াটিয়া",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "detenzione",
+  "bn": "হাতে রাখা (দেতেনৎসিওনে)",
+  "note": "অন্যের হয়ে জিনিস রাখা, দখল নয়",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "detenzione / detentore",
+  "bn": "ধারণ / ধারণকারী (মালিকের মতো নয়, যেমন ভাড়াটিয়া)",
+  "note": "cc46",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "deterioramento",
+  "bn": "খারাপ হয়ে যাওয়া",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "devoluzione",
+  "bn": "জমি ফেরত (দেভোলুৎসিওনে)",
+  "note": "art. 972",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "devoluzione (del fondo enfiteutico)",
+  "bn": "জমি ফেরত নেওয়া (দেভোলুৎসিওনে)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "dichiarazione di credito",
+  "bn": "পাওনার দাবি",
+  "note": "arts. 498-499",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "dichiarazione di esistenza",
+  "bn": "বেঁচে থাকার ঘোষণা",
+  "note": "ধারা ৬৭",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diligenza",
+  "bn": "যত্ন (দিলিজেন্সা)",
+  "note": "art. 1176",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diligenza del buon padre di famiglia",
+  "bn": "ভালো গৃহস্থের যত্ন",
+  "note": "art. 1001",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diritto d'uso",
+  "bn": "ব্যবহারের অধিকার (উজো)",
+  "note": "art. 1021",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diritto di abitazione",
+  "bn": "বসবাসের অধিকার",
+  "note": "art. 540",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diritto di accrescimento",
+  "bn": "অংশবৃদ্ধির অধিকার",
+  "note": "একজন না পেলে তার অংশ অন্যদের ভাগে যোগ",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diritto di prelazione",
+  "bn": "অগ্রাধিকারের অধিকার",
+  "note": "art. 499",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diritto di rappresentazione",
+  "bn": "প্রতিনিধিত্বের অধিকার",
+  "note": "সন্তান বাবা/মায়ের জায়গায় উত্তরাধিকার পায়",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diritto di regresso",
+  "bn": "পরে আদায়ের অধিকার",
+  "note": "art. 197",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diritto di ritenzione",
+  "bn": "ধরে রাখার অধিকার",
+  "note": "arts. 1006, 1011",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diritto di superficie",
+  "bn": "নির্মাণ-স্বত্ব (সুপারফিচে)",
+  "note": "অন্যের জমির ওপর/নিচে বাড়ি বানানো ও রাখার অধিকার",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "diritto reale di godimento",
+  "bn": "বাস্তব ভোগাধিকার",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "discendenti",
+  "bn": "বংশধর",
+  "note": "children, grandchildren",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "dispensa",
+  "bn": "মাফ (বাধা থেকে ছাড়)",
+  "note": "impedimenti non suscettibili di dispensa = মাফ-অযোগ্য বাধা",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "dispensa (dall'ufficio tutelare)",
+  "bn": "অব্যাহতি / মুক্তি (dispensa)",
+  "note": "exemption from guardianship",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "distacco dall'impianto centralizzato",
+  "bn": "কেন্দ্রীয় ব্যবস্থা থেকে আলাদা হওয়া",
+  "note": "art. 1118",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "divisione in natura",
+  "bn": "বাস্তবে ভাগ",
+  "note": "art. 1114",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "dolo",
+  "bn": "প্রতারণা (দোলো)",
+  "note": "ইচ্ছাকৃত প্রতারণার উদ্দেশ্য",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "donante / donatario",
+  "bn": "দাতা / দানগ্রহীতা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "donatario",
+  "bn": "দানগ্রহীতা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "donazione indiretta / liberalità",
+  "bn": "পরোক্ষ দান / উদারতা (বিনা মূল্যে দেওয়া)",
+  "note": "art. 809",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "donazione rimuneratoria",
+  "bn": "কৃতজ্ঞতা-দান",
+  "note": "art. 770, 805",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "dote",
+  "bn": "যৌতুক (পুরোনো ব্যবস্থা)",
+  "note": "L. 151/1975-এ বাদ",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "effetti civili",
+  "bn": "দেওয়ানি ফল",
+  "note": "বাতিল বিয়ের ক্ষেত্রে",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "emancipazione",
+  "bn": "মুক্তি (এমানচিপাৎসিওনে)",
+  "note": "old text art. 316",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "emancipazione / minore emancipato",
+  "bn": "আইনগত মুক্তি (এমানচিপাৎসিওনে) / মুক্তিপ্রাপ্ত অপ্রাপ্তবয়স্ক",
+  "note": "এখন শুধু বিয়ের মাধ্যমে (ধারা ৩৯০)",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "enfiteusi",
+  "bn": "দীর্ঘমেয়াদি ভূমিভোগ-স্বত্ব (এনফিতেউজি)",
+  "note": "অন্যের জমি চিরকাল বা কমপক্ষে ২০ বছর ভোগের অধিকার, বিনিময়ে খাজনা",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "enfiteuta",
+  "bn": "ভূমিভোগ-স্বত্বধারী",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ente di assistenza",
+  "bn": "সহায়তা প্রতিষ্ঠান",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "enti ecclesiastici",
+  "bn": "ধর্মীয় প্রতিষ্ঠান",
+  "note": "art. 831",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "enti pubblici non territoriali",
+  "bn": "অ-ভৌগোলিক সরকারি সংস্থা",
+  "note": "art. 830",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "equa indennità",
+  "bn": "ন্যায্য ভাতা",
+  "note": "art. 379",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "esecuzione / pignoramento",
+  "bn": "ক্রোক",
+  "note": "forced execution on assets",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "esonero dall'ufficio",
+  "bn": "দায়িত্ব থেকে ছুটি (অব্যাহতি)",
+  "note": "art. 383",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "espropriazione",
+  "bn": "অধিগ্রহণ",
+  "note": "ক্ষতিপূরণ (indennità) দিয়ে",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "espropriazione forzata",
+  "bn": "জোর করে নিলাম",
+  "note": "art. 1010",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "espropriazione per pubblico interesse",
+  "bn": "সরকারি অধিগ্রহণ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "estinzione per confusione",
+  "bn": "দুই জমি একই মালিকের হাতে মিলে যাওয়ায় অধিকার শেষ (কনফুজিওনে)",
+  "note": "art. 1072",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "estratto",
+  "bn": "উদ্ধৃতি (এস্ত্রাত্তো)",
+  "note": "সিভিল রেজিস্ট্রির দলিলের সংক্ষিপ্ত কপি",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "estratto conto",
+  "bn": "হিসাব বিবরণী",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "estratto dell'atto di morte",
+  "bn": "মৃত্যু সনদের নির্যাস",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fallito",
+  "bn": "দেউলিয়া",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "figlio nato fuori del matrimonio",
+  "bn": "বিয়ের বাইরে জন্মানো সন্তান",
+  "note": "replaces old figlio naturale",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "figlio premorto",
+  "bn": "মারা যাওয়া সন্তান (বাবা/মায়ের আগে মৃত)",
+  "note": "art. 255",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "filare",
+  "bn": "গাছের সারি",
+  "note": "art. 895",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fitti e pigioni",
+  "bn": "বাড়ি-জমির ভাড়া",
+  "note": "art. 1282",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fondo dominante",
+  "bn": "সুবিধাভোগী জমি",
+  "note": "servitù",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fondo dotale / dote",
+  "bn": "যৌতুকের জমি / যৌতুক",
+  "note": "abolished by L. 151/1975",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fondo intercluso",
+  "bn": "ঘেরা জমি",
+  "note": "সরকারি রাস্তায় পথ নেই",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fondo patrimoniale",
+  "bn": "পারিবারিক সম্পদ তহবিল",
+  "note": "glossary term, used consistently",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fondo servente",
+  "bn": "ভারবাহী জমি",
+  "note": "servitù",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fondo speciale",
+  "bn": "বিশেষ তহবিল",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fosso",
+  "bn": "নালা",
+  "note": "art. 897",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fratelli germani",
+  "bn": "আপন ভাই-বোন (জের্মানি)",
+  "note": "বাবা-মা দুজনই এক",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "fratelli unilaterali",
+  "bn": "সৎ ভাই-বোন (উনিলাতেরালি)",
+  "note": "শুধু বাবা বা শুধু মা এক",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "frutti",
+  "bn": "আয়-ফল (ভাড়া, সুদ)",
+  "note": "art. 807",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "frutti (dei beni)",
+  "bn": "সম্পত্তির আয় (ফল)",
+  "note": "rent, interest etc.",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "frutti naturali / frutti civili",
+  "bn": "প্রাকৃতিক ফল (ফসল) / নগদ আয় (ভাড়া, সুদ)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "garanzia (dell'usufruttuario)",
+  "bn": "জামানত",
+  "note": "art. 1002",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "garanzie dell'obbligazione",
+  "bn": "দায়ের জামানত",
+  "note": "art. 1238",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "giornale di bordo / giornale nautico",
+  "bn": "জাহাজের লগবুক",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "giornale di rotta",
+  "bn": "যাত্রা-খাতা",
+  "note": "বিমানের লগবুক",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "giudice tutelare",
+  "bn": "অভিভাবকত্ব-তদারকি বিচারক (জুদিচে তুতেলারে)",
+  "note": "used across cc10",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "giuramento",
+  "bn": "শপথ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "giusti motivi",
+  "bn": "ন্যায্য কারণ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "godimento",
+  "bn": "ভোগদখল",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "grado (dell'iscrizione)",
+  "bn": "ক্রম (গ্রাদো)",
+  "note": "art. 518",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "grado (di parentela)",
+  "bn": "স্তর",
+  "note": "আত্মীয়তার স্তর",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "idonea garanzia",
+  "bn": "উপযুক্ত জামানত",
+  "note": "ব্যাংক গ্যারান্টি, বন্ধক, জামিনদার ইত্যাদি",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "illegittimità costituzionale",
+  "bn": "সংবিধানবিরোধী ঘোষণা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "imminente pericolo di vita",
+  "bn": "আসন্ন জীবন-বিপদ",
+  "note": "art. 101",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "impedimento",
+  "bn": "আইনি বাধা",
+  "note": "impedimenti al matrimonio, artt. 84-89",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "impossibilità sopravvenuta",
+  "bn": "পরে দেখা দেওয়া অসম্ভবতা",
+  "note": "art. 1256",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "imprenditore",
+  "bn": "উদ্যোক্তা (ব্যবসায়ী)",
+  "note": "art. 1330",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "impresa commerciale",
+  "bn": "ব্যবসা প্রতিষ্ঠান",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "imputazione del pagamento",
+  "bn": "পরিশোধের বরাদ্দ (কোন দেনায় টাকা গণ্য হবে)",
+  "note": "arts. 1193-1194",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "inabilitato / inabilitando",
+  "bn": "আংশিক অক্ষম ঘোষিত ব্যক্তি / যাকে আংশিক অক্ষম ঘোষণার আবেদন",
+  "note": "art. 415 ff.",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "inalienabile",
+  "bn": "বিক্রি-অযোগ্য",
+  "note": "art. 823",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "incapacità d'intendere o di volere (incapacità naturale)",
+  "bn": "বোধ বা ইচ্ছাশক্তির অক্ষমতা (প্রাকৃতিক অক্ষমতা)",
+  "note": "art. 428",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "indegnità",
+  "bn": "উত্তরাধিকারের অযোগ্যতা",
+  "note": "art. 463",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "indennità",
+  "bn": "ক্ষতিপূরণ-মূল্য",
+  "note": "artt. 937, 944",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "indirizzo della vita familiare",
+  "bn": "পারিবারিক জীবনের দিক",
+  "note": "art. 144",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "infortunio",
+  "bn": "দুর্ঘটনা",
+  "note": "ধারা ৬০",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ingiuria grave",
+  "bn": "গুরুতর অপমান",
+  "note": "art. 801",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ingombro",
+  "bn": "আবর্জনা/বাধা (নালায় আটকে থাকা)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ingratitudine",
+  "bn": "অকৃতজ্ঞতা",
+  "note": "art. 801",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "innesto (nel muro)",
+  "bn": "দেয়ালে জোড়া (গাঁথা)",
+  "note": "art. 876",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "innovazioni",
+  "bn": "নতুন কাজ বা উন্নতি",
+  "note": "art. 1120",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "innovazioni (condominio)",
+  "bn": "নতুন সংযোজন",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "insolvente / insolvenza",
+  "bn": "ঋণ শোধে অক্ষম / ঋণ শোধে অক্ষমতা",
+  "note": "art. 1313",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "institore",
+  "bn": "ব্যবস্থাপক (ইনস্তিতোরে)",
+  "note": "art. 425, 2203",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "interdetto",
+  "bn": "সম্পূর্ণ অক্ষম ঘোষিত",
+  "note": "from interdizione",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "interdetto / inabilitato",
+  "bn": "সম্পূর্ণ অক্ষম ঘোষিত / আংশিক অক্ষম ঘোষিত",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "interdetto / interdicendo",
+  "bn": "সম্পূর্ণ অক্ষম ঘোষিত ব্যক্তি / যাকে সম্পূর্ণ অক্ষম ঘোষণার আবেদন",
+  "note": "art. 414 ff.",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "interesse del figlio",
+  "bn": "সন্তানের স্বার্থ",
+  "note": "art. 316",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "interposta persona",
+  "bn": "অন্যের নাম দিয়ে (সামনে রাখা লোক)",
+  "note": "art. 378",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "intervento del giudice",
+  "bn": "বিচারকের হস্তক্ষেপ",
+  "note": "art. 145",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "interversione del possesso",
+  "bn": "দখলের ধরন বদল",
+  "note": "art. 1164",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "intimazione",
+  "bn": "আনুষ্ঠানিক নোটিশ (ইন্তিমাৎসিওনে)",
+  "note": "ufficiale giudiziario-র মাধ্যমে পাঠানো তলব/নোটিশ, artt. 1209, 1216",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "inventario",
+  "bn": "সম্পদের তালিকা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "inventario (dei beni del minore)",
+  "bn": "সম্পত্তির তালিকা / সম্পদ-তালিকা",
+  "note": "not the beneficio d'inventario of successions",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "invenzione (cose smarrite)",
+  "bn": "হারানো জিনিস পাওয়া",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "istituto di pubblica assistenza",
+  "bn": "সরকারি সহায়তা প্রতিষ্ঠান",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "lastrico solare",
+  "bn": "খোলা ছাদ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "legato di specie",
+  "bn": "নির্দিষ্ট জিনিসের দান",
+  "note": "art. 499",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "leggi speciali",
+  "bn": "বিশেষ আইন",
+  "note": "art. 1281",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "legittimazione",
+  "bn": "বৈধকরণ",
+  "note": "abolished institution",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "legittimazione ad agire",
+  "bn": "মামলা করার অধিকার",
+  "note": "art. 336",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "libertà di stato",
+  "bn": "অবিবাহিত অবস্থা (আগের বিয়ে না থাকা)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "linea paterna / linea materna",
+  "bn": "বাবার দিকের লাইন / মায়ের দিকের লাইন",
+  "note": "art. 569",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "linea retta / linea collaterale",
+  "bn": "সরল রেখা / পাশের রেখা",
+  "note": "art. 75",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "liquidazione dell'eredità",
+  "bn": "মৃতের সম্পদের নিষ্পত্তি",
+  "note": "arts. 498-499",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "luce",
+  "bn": "আলো-জানালা",
+  "note": "art. 900-901: আলো-বাতাসের জানালা, উঁকি দেওয়া যায় না",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "maggioranza degli intervenuti",
+  "bn": "উপস্থিতদের সংখ্যাগরিষ্ঠতা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "mala fede",
+  "bn": "অসৎ বিশ্বাস (জেনেশুনে)",
+  "note": "art. 937",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "malafede",
+  "bn": "অসৎ উদ্দেশ্য",
+  "note": "art. 428",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "mandra / gregge",
+  "bn": "গরুর পাল / ভেড়া-ছাগলের পাল",
+  "note": "art. 994",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "mano d'opera",
+  "bn": "মজুরি",
+  "note": "artt. 936, 940",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "manutenzione ordinaria",
+  "bn": "সাধারণ রক্ষণাবেক্ষণ",
+  "note": "art. 1004",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "manutenzione straordinaria",
+  "bn": "বড় (অসাধারণ) মেরামত",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "miglioramenti",
+  "bn": "উন্নয়ন কাজ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "millesimi",
+  "bn": "মিল্লেজিমি",
+  "note": "ভবনের মূল্যের হাজার ভাগের অংশ",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "millesimi / tabella millesimale",
+  "bn": "হাজার-ভাগের হিসাব (মিল্লেজিমি) / হাজার-ভাগের টেবিল",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "minima unità colturale",
+  "bn": "ন্যূনতম চাষযোগ্য একক",
+  "note": "artt. 846-849",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "minore emancipato",
+  "bn": "মুক্তিপ্রাপ্ত অপ্রাপ্তবয়স্ক",
+  "note": "art. 472",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "modificazione accessoria",
+  "bn": "পার্শ্ব-পরিবর্তন",
+  "note": "art. 1231",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "molestia / turbativa del possesso",
+  "bn": "দখলে বাধা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "motivo illecito",
+  "bn": "বেআইনি উদ্দেশ্য",
+  "note": "art. 788",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "muro di cinta",
+  "bn": "ঘেরের দেয়াল",
+  "note": "art. 878",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "mutare il titolo del possesso",
+  "bn": "দখলের ধরন বদল",
+  "note": "interversione del possesso, art. 1141",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "nascituro",
+  "bn": "গর্ভের সন্তান",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "nascituro / non concepito / concepito",
+  "bn": "অনাগত সন্তান / গর্ভে না আসা সন্তান / গর্ভস্থ সন্তান",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "necessità od utilità evidente",
+  "bn": "দরকার বা স্পষ্ট লাভ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "non uso",
+  "bn": "অব্যবহার",
+  "note": "২০ বছরে তামাদি",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "notorietà",
+  "bn": "লোকমুখে জানা কথা",
+  "note": "art. 196, প্রমাণের উপায়",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "novazione oggettiva",
+  "bn": "বিষয়গত নবায়ন",
+  "note": "art. 1230",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "novazione soggettiva",
+  "bn": "ব্যক্তিগত নবায়ন",
+  "note": "art. 1235",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "nuda proprietà / nudo proprietario",
+  "bn": "খালি মালিকানা / নিছক মালিক",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "nudo proprietario / nuda proprietà",
+  "bn": "শুধু-নামের মালিক / শুধু-নামের মালিকানা",
+  "note": "usufrutto থাকা অবস্থায় মালিক",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "nulla osta",
+  "bn": "অনাপত্তিপত্র",
+  "note": "art. 116",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "obbligazione indivisibile",
+  "bn": "অবিভাজ্য দায়",
+  "note": "art. 1316",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "obbligazione parziaria / divisibile",
+  "bn": "ভাগযোগ্য দায় (অংশভিত্তিক দায়)",
+  "note": "art. 1314",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "occupazione (modo di acquisto)",
+  "bn": "দখল করে মালিকানা",
+  "note": "মালিকহীন অস্থাবর জিনিস নেওয়া",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "offerta reale",
+  "bn": "সরাসরি প্রস্তাব",
+  "note": "artt. 1208–1209, 1215",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "onerato",
+  "bn": "দানের দায় যার ঘাড়ে",
+  "note": "নির্দিষ্ট দান দিতে বাধ্য ওয়ারিশ/প্রাপক",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "onere (donazione modale)",
+  "bn": "দায় (ওনেরে)",
+  "note": "দানের সাথে প্রাপকের ওপর চাপানো কাজ; donazione modale = দায়যুক্ত দান",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "opposizione",
+  "bn": "আপত্তি",
+  "note": "art. 498",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "opposizione al matrimonio",
+  "bn": "বিয়েতে আপত্তি",
+  "note": "artt. 102 ff.",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "opposizione all'esecuzione",
+  "bn": "ক্রোকের বিরুদ্ধে আপত্তি",
+  "note": "c.p.c. art. 615",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "opzione",
+  "bn": "অপশন (বেছে নেওয়ার অধিকার)",
+  "note": "art. 1331",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ordinaria amministrazione",
+  "bn": "সাধারণ দৈনন্দিন ব্যবস্থাপনা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ordinaria amministrazione / atti eccedenti l'ordinaria amministrazione",
+  "bn": "প্রতিদিনের ছোট কাজ (সাধারণ পরিচালনা) / বড় কাজ (সাধারণ পরিচালনার বাইরে)",
+  "note": "art. 427, 432",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "parentela",
+  "bn": "আত্মীয়তা (রক্তের সম্পর্ক)",
+  "note": "art. 74",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "parentela in linea retta",
+  "bn": "সরাসরি রক্তের আত্মীয়তা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "partecipante (alla comunione)",
+  "bn": "যৌথ মালিক / অংশীদার",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "parti comuni dell'edificio",
+  "bn": "ভবনের সাধারণ অংশ",
+  "note": "art. 1117",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "passaggio coattivo",
+  "bn": "বাধ্যতামূলক যাতায়াতের অধিকার",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "passata in giudicato",
+  "bn": "চূড়ান্ত রায় (আর আপিল সম্ভব নয়)",
+  "note": "art. 422, 431",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "patrimonio disponibile",
+  "bn": "বিক্রয়যোগ্য সরকারি সম্পদ",
+  "note": "art. 826",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "patrimonio indisponibile",
+  "bn": "হস্তান্তর-অযোগ্য সরকারি সম্পদ",
+  "note": "art. 826, 828",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "perimento",
+  "bn": "সম্পূর্ণ ধ্বংস",
+  "note": "of a thing",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "persona giuridica",
+  "bn": "আইনগত সত্তা",
+  "note": "art. 473",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "persona interposta",
+  "bn": "মাঝের লোক",
+  "note": "art. 599",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "persona stabilmente convivente",
+  "bn": "স্থায়ীভাবে একসাথে থাকা সঙ্গী",
+  "note": "art. 417, 426",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "petizione di eredità",
+  "bn": "উত্তরাধিকারী দাবির মামলা",
+  "note": "art. 533",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "piano di ammortamento",
+  "bn": "কিস্তির তালিকা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "piantagioni",
+  "bn": "গাছপালা (বাগান)",
+  "note": "art. 956",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "piccolo imprenditore",
+  "bn": "ছোট উদ্যোক্তা",
+  "note": "art. 1330, 2083",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "pignoramento",
+  "bn": "বাধ্যতামূলক আদায় (পিনিওরামেন্তো)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "porzione disponibile",
+  "bn": "স্বাধীন অংশ (পোরৎসিওনে দিসপোনিবিলে)",
+  "note": "art. 521",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "possesso di buona fede / mala fede",
+  "bn": "সৎ বিশ্বাসে দখল / অসৎ বিশ্বাসে দখল",
+  "note": "cc46",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "possesso temporaneo",
+  "bn": "সাময়িক দখল",
+  "note": "নিখোঁজের সম্পত্তিতে (ধারা ৫০–৫৬)",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "prelazione",
+  "bn": "অগ্রক্রয়াধিকার",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "prelevamento",
+  "bn": "তুলে নেওয়া (বণ্টনের আগে ব্যক্তিগত জিনিস)",
+  "note": "arts. 195, 228",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "prelevamento (dei beni mobili)",
+  "bn": "নিজের জিনিস তুলে নেওয়া",
+  "note": "art. 195-197, বণ্টনের আগে ব্যক্তিগত অস্থাবর জিনিস নেওয়া",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "presa d'acqua continua",
+  "bn": "একটানা পানি নেওয়ার অধিকার",
+  "note": "art. 1080",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "prescrizione per non uso",
+  "bn": "ব্যবহার না করায় তামাদি",
+  "note": "art. 1014, 20 anni",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "prestazione",
+  "bn": "করণীয় (প্রেস্তাৎসিওনে)",
+  "note": "art. 1174",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "presunto erede legittimo",
+  "bn": "সম্ভাব্য আইনগত ওয়ারিশ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "preventivo delle spese",
+  "bn": "বাজেট (আনুমানিক খরচ)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "prezzo minimo",
+  "bn": "সবচেয়ে কম দাম",
+  "note": "art. 376",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "prima / seconda convocazione",
+  "bn": "প্রথম ডাক / দ্বিতীয় ডাক",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "privilegio",
+  "bn": "বিশেষ অগ্রাধিকার",
+  "note": "credit privilege, art. 499",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "processo verbale / verbale",
+  "bn": "কার্যবিবরণী",
+  "note": "as in glossary",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "procura",
+  "bn": "লিখিত ক্ষমতা (প্রোকুরা)",
+  "note": "arts. 221, 222",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "prodigalità",
+  "bn": "অপচয়",
+  "note": "art. 415",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "proposta irrevocabile",
+  "bn": "অপ্রত্যাহারযোগ্য প্রস্তাব",
+  "note": "art. 1329",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "proprietà indivisa per pari quota",
+  "bn": "সমান অংশে অবিভক্ত মালিকানা",
+  "note": "art. 219",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "protutore",
+  "bn": "বিকল্প অভিভাবক (প্রোতুতোরে)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "prova contraria",
+  "bn": "উল্টো প্রমাণ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "pubblicazione del testamento",
+  "bn": "উইল প্রকাশ",
+  "note": "notaio-র কাছে মৃত্যুর পর উইল খোলা/নথিভুক্ত করা (৬২০–৬২১)",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "pubblicazione della sentenza",
+  "bn": "রায় প্রকাশ",
+  "note": "art. 421",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "quartiere generale",
+  "bn": "সদর দপ্তর",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "querela di falso",
+  "bn": "জাল দাবির মামলা (কেরেলা দি ফালসো)",
+  "note": "সরকারি দলিল জাল বলে বিশেষ মামলা",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "quietanza",
+  "bn": "প্রাপ্তিস্বীকার রসিদ",
+  "note": "glossary অনুযায়ী, artt. 1195, 1199",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "quota",
+  "bn": "অংশ (কোটা)",
+  "note": "যৌথ মালিকানার ভাগ",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rami protesi",
+  "bn": "ঝুঁকে থাকা ডাল",
+  "note": "art. 896",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rappresentazione",
+  "bn": "প্রতিনিধিত্ব (উত্তরাধিকারে মৃতের জায়গায় তার সন্তান)",
+  "note": "art. 467",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rappresentazione (successione)",
+  "bn": "স্থলাভিষিক্ত হওয়া",
+  "note": "arts. 467-469",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "reclamo",
+  "bn": "অভিযোগ (reclamo)",
+  "note": "আদেশের বিরুদ্ধে উচ্চ আদালতে; শেয়ার্ড গ্লসারির মতো",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "registri dello stato civile",
+  "bn": "সিভিল রেজিস্ট্রির নিবন্ধন খাতা",
+  "note": "কমুনের জন্ম-বিয়ে-মৃত্যুর খাতা",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "registro delle successioni",
+  "bn": "উত্তরাধিকার রেজিস্টার",
+  "note": "art. 519",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "Registro generale dei testamenti",
+  "bn": "উইলের সাধারণ রেজিস্টার",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "regolamento contrattuale",
+  "bn": "চুক্তিভিত্তিক নিয়মাবলি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "regolamento di condominio",
+  "bn": "কন্ডোমিনিয়ামের নিয়মাবলি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "regolamento di confini",
+  "bn": "সীমানা নির্ধারণের মামলা",
+  "note": "art. 950",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "regresso",
+  "bn": "টাকা ফেরত চাওয়ার অধিকার (রেগ্রেসো)",
+  "note": "art. 1299",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "reintegrazione nel possesso",
+  "bn": "দখল ফেরতের মামলা (রেইন্তেগ্রাৎসিওনে)",
+  "note": "art. 1168–1169",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rendiconto / conto annuale",
+  "bn": "বছরের হিসাব",
+  "note": "art. 380",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rendiconto condominiale",
+  "bn": "বার্ষিক হিসাব",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rendita vitalizia",
+  "bn": "আজীবন ভাতা",
+  "note": "old art. 547",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "residenza abituale del minore",
+  "bn": "সন্তানের স্বাভাবিক বাসস্থান",
+  "note": "art. 316",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "residenza familiare",
+  "bn": "পরিবারের বাসস্থান / পরিবারের বাসা",
+  "note": "artt. 144-146",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "responsabilità genitoriale",
+  "bn": "পিতামাতার দায়িত্ব",
+  "note": "glossary term, used throughout",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "retroattività",
+  "bn": "পেছন দিকে কার্যকর হওয়া",
+  "note": "art. 521",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rettificazione",
+  "bn": "সিভিল রেজিস্ট্রির ভুল সংশোধন (রেত্তিফিকাৎসিওনে)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "revoca (dell'interdizione)",
+  "bn": "অক্ষম ঘোষণা প্রত্যাহার",
+  "note": "art. 429–432",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "revocazione della donazione",
+  "bn": "দান প্রত্যাহার",
+  "note": "arts. 800-809",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ricognizione",
+  "bn": "অধিকারের স্বীকৃতি",
+  "note": "art. 969",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ricomposizione fondiaria / riordinamento",
+  "bn": "জমি পুনর্বিন্যাস",
+  "note": "artt. 850-856",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "riconciliazione",
+  "bn": "আপসে আবার একসঙ্গে হওয়া (মিলমিশ)",
+  "note": "art. 154-157",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "riduzione / azione di riduzione",
+  "bn": "দান কমানো / দান কমানোর মামলা",
+  "note": "protects legittima",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "riduzione delle donazioni",
+  "bn": "দান কমানো",
+  "note": "art. 809",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rimborso di spese",
+  "bn": "খরচের টাকা ফেরত",
+  "note": "art. 1110",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rimessione in pristino",
+  "bn": "আগের অবস্থায় ফেরানো",
+  "note": "art. 1079",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rimozione / sospensione del tutore",
+  "bn": "অভিভাবককে সরানো / সাময়িক বরখাস্ত",
+  "note": "art. 384",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rinunzia preventiva",
+  "bn": "আগাম অধিকার ত্যাগ",
+  "note": "art. 806",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "riparazioni ordinarie / straordinarie",
+  "bn": "সাধারণ মেরামত / বড় মেরামত",
+  "note": "art. 1025",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "riparazioni straordinarie",
+  "bn": "বড় মেরামত",
+  "note": "art. 1005",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ripetizione del valore",
+  "bn": "দাম ফেরত",
+  "note": "art. 196",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "riserva di disporre",
+  "bn": "ক্ষমতা সংরক্ষণ",
+  "note": "art. 790",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "ritenzione",
+  "bn": "আটকে রাখার অধিকার",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "riunione / consolidazione (usufrutto e proprietà)",
+  "bn": "ভোগদখল আর মালিকানা এক হাতে আসা (একীভূত হওয়া)",
+  "note": "art. 1014",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "rivendicazione",
+  "bn": "জিনিস ফেরতের মামলা",
+  "note": "art. 948, used in 832",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "riversibilità",
+  "bn": "দান ফিরে আসার শর্ত (প্রত্যাবর্তন)",
+  "note": "arts. 791–792",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "sciame di api",
+  "bn": "মৌমাছির ঝাঁক",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "scoli / acque colaticce",
+  "bn": "চুইয়ে আসা পানি (স্কোলি)",
+  "note": "ওপরের জমি থেকে গড়িয়ে আসা বাড়তি পানি",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "scorte vive / scorte morte",
+  "bn": "জীবিত মজুত / জড় মজুত",
+  "note": "art. 998",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "scrittura privata di data certa",
+  "bn": "নিশ্চিত তারিখওয়ালা লিখিত দলিল",
+  "note": "art. 999, 2704",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "sdemanializzazione tacita",
+  "bn": "সরকারি জমি চুপচাপ ব্যক্তিগত হয়ে যাওয়া",
+  "note": "art. 947: নিষেধ",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "semenzaio",
+  "bn": "চারাগাছের বাগান",
+  "note": "art. 993",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "separazione dei beni del defunto",
+  "bn": "মৃতের সম্পত্তি পৃথকীকরণ",
+  "note": "arts. 512–518; not the spouses' separazione dei beni",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "separazione giudiziale / consensuale",
+  "bn": "আদালতের সেপারাৎসিওন / সমঝোতার সেপারাৎসিওন",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "separazione giudiziale dei beni",
+  "bn": "আদালতের মাধ্যমে সম্পত্তি পৃথকীকরণ",
+  "note": "arts. 193, 226",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "separazione temporanea",
+  "bn": "অস্থায়ী আলাদা বসবাস",
+  "note": "art. 126",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "sequestratario",
+  "bn": "রক্ষক (সেকুয়েস্ত্রাতারিও)",
+  "note": "বিচারকের নিয়োগ করা জিনিস/সম্পত্তির রক্ষক, art. 1216",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "sequestro dei beni",
+  "bn": "সম্পত্তি আটক (সেকুয়েস্ত্রো)",
+  "note": "art. 146",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "servitù coattiva",
+  "bn": "বাধ্যতামূলক সার্ভিচু",
+  "note": "art. 1031-1032",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "servitù negativa",
+  "bn": "নেতিবাচক সুবিধাভোগের অধিকার",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "servitù prediale",
+  "bn": "জমির সুবিধাভোগের অধিকার (সার্ভিচু)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "servizi sociali",
+  "bn": "সামাজিক সেবা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "siepe",
+  "bn": "জীবন্ত বেড়া",
+  "note": "art. 898",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "simulazione del matrimonio",
+  "bn": "লোক দেখানো বিয়ে (সিমুলাৎসিওনে)",
+  "note": "art. 123",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "smarrimento",
+  "bn": "হারিয়ে যাওয়া",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "sopravvenienza di figli",
+  "bn": "দানের পরে সন্তান আসা",
+  "note": "art. 803",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "sospensione / interruzione (della prescrizione)",
+  "bn": "স্থগিত / বিরতি",
+  "note": "art. 1165",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "sostituzione (testamentaria)",
+  "bn": "বিকল্প ওয়ারিশ নিয়োগ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "specificazione",
+  "bn": "অন্যের জিনিস দিয়ে নতুন জিনিস বানানো",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "spoglio",
+  "bn": "দখলচ্যুতি (স্পোলিও)",
+  "note": "art. 1168",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "sponde e argini",
+  "bn": "তীর-বাঁধ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "stato di abbandono materiale o morale",
+  "bn": "শারীরিক বা নৈতিক পরিত্যাগ",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "stato di bisogno",
+  "bn": "অভাব",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "stato di graduazione",
+  "bn": "পাওনাদারদের ক্রম-তালিকা",
+  "note": "art. 499",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "stato giuridico della filiazione",
+  "bn": "সন্তানের আইনগত অবস্থা",
+  "note": "art. 315",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "stipite (comune)",
+  "bn": "মূল পূর্বপুরুষ",
+  "note": "art. 74–76",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "stirpe / divisione per stirpi",
+  "bn": "বংশধারা (শাখা) / শাখা অনুযায়ী ভাগ",
+  "note": "art. 469",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "subenfiteusi",
+  "bn": "অধীনস্থ এনফিতেউজি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "superficiario",
+  "bn": "নির্মাণ-স্বত্বধারী",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "surrogazione",
+  "bn": "স্থলাভিষেক",
+  "note": "glossary অনুযায়ী, artt. 1201–1205",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "tasso legale",
+  "bn": "আইনগত সুদের হার",
+  "note": "art. 1284, প্রতি বছর ঠিক হয়",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "termine di confine",
+  "bn": "সীমানা-খুঁটি",
+  "note": "art. 898",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "termine finale",
+  "bn": "শেষ-সময়সীমা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "termini (tra fondi)",
+  "bn": "সীমানা-খুঁটি",
+  "note": "art. 951",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "terzi",
+  "bn": "তৃতীয় ব্যক্তি",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "terzo possessore",
+  "bn": "তৃতীয় দখলকারী",
+  "note": "art. 1166",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "tesoro / ritrovatore",
+  "bn": "গুপ্তধন / খুঁজে-পাওয়া লোক",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "testamento segreto",
+  "bn": "গোপন উইল",
+  "note": "sealed will deposited with notary",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "titoli al portatore / nominativi",
+  "bn": "বাহক-সিকিউরিটি / নামের সিকিউরিটি",
+  "note": "art. 373",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "titoli di credito",
+  "bn": "ঋণপত্র-দলিল (চেক, বিনিময় দলিল)",
+  "note": "art. 1157",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "titolo",
+  "bn": "চুক্তি বা দলিল (titolo)",
+  "note": "অধিকারের ভিত্তি-দলিল",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "titolo (possesso)",
+  "bn": "অধিকারপত্র",
+  "note": "দলিল যা দখলের ভিত্তি",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "titolo idoneo",
+  "bn": "উপযুক্ত কারণ / উপযুক্ত দলিল (মালিকানা বদলের)",
+  "note": "arts. 1153, 1159",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "titolo originale del credito",
+  "bn": "আসল ঋণপত্র",
+  "note": "art. 1237",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "transazione",
+  "bn": "আপস-চুক্তি",
+  "note": "art. 1304",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "trasferimenti coattivi",
+  "bn": "বাধ্যতামূলক হস্তান্তর",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "Tribunale per i minorenni",
+  "bn": "অপ্রাপ্তবয়স্কদের আদালত",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "turbative o molestie",
+  "bn": "উৎপাত বা বিরক্ত করা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "turni d'acqua",
+  "bn": "পানির পালা",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "tutela",
+  "bn": "অভিভাবকত্ব (তুতেলা)",
+  "note": "court-appointed guardianship",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "tutore provvisorio / curatore provvisorio",
+  "bn": "অস্থায়ী অভিভাবক / অস্থায়ী তত্ত্বাবধায়ক",
+  "note": "art. 419",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "unione / commistione",
+  "bn": "জোড়া লাগা / মিশে যাওয়া",
+  "note": "art. 939",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "unione civile",
+  "bn": "সিভিল ইউনিয়ন (সমলিঙ্গ যুগলের)",
+  "note": "L. 76/2016",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "unione o commistione",
+  "bn": "মিশে যাওয়া",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "unità immobiliare",
+  "bn": "ইউনিট (ফ্ল্যাট/দোকান)",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "universalità di mobili",
+  "bn": "জিনিসের সমষ্টি",
+  "note": "art. 816",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "usi",
+  "bn": "প্রচলিত রীতি",
+  "note": "art. 1326-1327",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "usufrutto legale",
+  "bn": "আইনগত ভোগদখলের অধিকার",
+  "note": "parents' legal usufruct",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "usufruttuario",
+  "bn": "ভোগদখলের অধিকারী (উজুফ্রুত্তুয়ারিও)",
+  "note": "arts. 218, 221",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "usurpazione",
+  "bn": "অবৈধ দখল",
+  "note": "art. 1012",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "utenti",
+  "bn": "ব্যবহারকারী",
+  "note": "খাল/পানির ব্যবহারকারী",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "veduta / prospetto",
+  "bn": "দেখার জানালা",
+  "note": "art. 900: ঝুঁকে দেখা যায় এমন জানালা/বারান্দা",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "verbale (di assemblea)",
+  "bn": "সভার কার্যবিবরণী",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "verbale di pubblicazione",
+  "bn": "প্রকাশের কার্যবিবরণী",
+  "note": "",
+  "domain": "Codice civile"
+ },
+ {
+  "it": "vie funicolari aeree",
+  "bn": "ঝুলন্ত তারের পথ (রজ্জুপথ)",
+  "note": "",
+  "domain": "Codice civile"
+ }
+]

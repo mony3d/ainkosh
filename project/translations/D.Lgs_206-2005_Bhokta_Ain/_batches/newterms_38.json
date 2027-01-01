@@ -1,0 +1,122 @@
+[
+ {
+  "it": "ente legittimato",
+  "bn": "অনুমোদিত সংস্থা (এন্তে লেজিত্তিমাতো)",
+  "note": "প্রতিনিধিত্বমূলক মামলা করার যোগ্য তালিকাভুক্ত সংস্থা"
+ },
+ {
+  "it": "azione rappresentativa",
+  "bn": "প্রতিনিধিত্বমূলক মামলা (আৎসিওনে রাপ্রেজেন্তাতিভা)",
+  "note": "নির্দেশিকা (UE) 2020/1828; azione di classe (ক্লাস অ্যাকশন) থেকে আলাদা"
+ },
+ {
+  "it": "provvedimento inibitorio",
+  "bn": "বন্ধের আদেশ (ইনিবিতোরিয়া)",
+  "note": "azione inibitoria = বন্ধের আদেশ চাওয়ার মামলা"
+ },
+ {
+  "it": "provvedimento compensativo",
+  "bn": "ক্ষতিপূরণমূলক আদেশ",
+  "note": ""
+ },
+ {
+  "it": "provvedimento provvisorio",
+  "bn": "অস্থায়ী আদেশ",
+  "note": ""
+ },
+ {
+  "it": "sezione specializzata in materia di impresa",
+  "bn": "ব্যবসা-বিষয়ক বিশেষ আদালত-শাখা",
+  "note": ""
+ },
+ {
+  "it": "codice di procedura civile",
+  "bn": "দেওয়ানি কার্যবিধি",
+  "note": ""
+ },
+ {
+  "it": "ordinanza",
+  "bn": "আদেশ (অর্দিনান্সা)",
+  "note": ""
+ },
+ {
+  "it": "udienza",
+  "bn": "শুনানি",
+  "note": ""
+ },
+ {
+  "it": "inammissibilità / inammissibile",
+  "bn": "অগ্রহণযোগ্যতা / অগ্রহণযোগ্য",
+  "note": ""
+ },
+ {
+  "it": "pubblico ministero",
+  "bn": "সরকারি কৌঁসুলি (পুব্লিকো মিনিস্তেরো)",
+  "note": ""
+ },
+ {
+  "it": "soccombenza",
+  "bn": "মামলায় হারা",
+  "note": ""
+ },
+ {
+  "it": "mala fede / colpa grave",
+  "bn": "অসৎ উদ্দেশ্য (মালা ফেদে) / গুরুতর অবহেলা",
+  "note": ""
+ },
+ {
+  "it": "dolo / colpa",
+  "bn": "ইচ্ছাকৃত অন্যায় / দোষ (অবহেলা)",
+  "note": ""
+ },
+ {
+  "it": "transazione",
+  "bn": "আপস (ত্রানসাৎসিওনে)",
+  "note": "conciliazione = সমঝোতা (কনচিলিয়াৎসিওনে)"
+ },
+ {
+  "it": "norme imperative",
+  "bn": "বাধ্যতামূলক আইন-বিধান",
+  "note": ""
+ },
+ {
+  "it": "interessi collettivi dei consumatori",
+  "bn": "ভোক্তাদের সমষ্টিগত স্বার্থ",
+  "note": ""
+ },
+ {
+  "it": "misure di coercizione indiretta",
+  "bn": "পরোক্ষ জবরদস্তির ব্যবস্থা",
+  "note": "coercizione = জবরদস্তি (newterms_06)"
+ },
+ {
+  "it": "contributo unificato",
+  "bn": "একীভূত মামলা-ফি (কন্ত্রিবুতো উনিফিকাতো)",
+  "note": "glossary: contributo = ফি"
+ },
+ {
+  "it": "Ministero delle imprese e del made in Italy (MIMIT)",
+  "bn": "ব্যবসা ও মেড ইন ইতালি মন্ত্রণালয় (MIMIT)",
+  "note": "আগের অর্থনৈতিক উন্নয়ন মন্ত্রণালয়ের বর্তমান নাম"
+ },
+ {
+  "it": "diritto internazionale privato",
+  "bn": "আন্তর্জাতিক ব্যক্তিগত আইন",
+  "note": ""
+ },
+ {
+  "it": "giurisdizione",
+  "bn": "বিচার-এখতিয়ার",
+  "note": "competenza giurisdizionale = আদালতের এখতিয়ার (newterms_03)"
+ },
+ {
+  "it": "adesione (all'azione)",
+  "bn": "মামলায় যোগ দেওয়া (আদেসিওনে)",
+  "note": ""
+ },
+ {
+  "it": "ricorso (atto introduttivo)",
+  "bn": "আপিল-আবেদন (রিকোর্সো)",
+  "note": "glossary-র 'আপিল (আবেদন-চ্যালেঞ্জ)' রাখা হয়েছে; এখানে মামলা শুরুর আবেদনপত্র অর্থে"
+ }
+]

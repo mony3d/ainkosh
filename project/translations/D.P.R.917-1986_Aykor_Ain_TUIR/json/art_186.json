@@ -1,0 +1,64 @@
+{
+ "id": "IT-DPR-917-1986-ART-186",
+ "law_urn": "urn:nir:presidente.repubblica:decreto:1986-12-22;917",
+ "law_short": "D.P.R. 917/1986",
+ "law_name_it": "Testo unico delle imposte sui redditi",
+ "law_name_bn": "আয়কর সমন্বিত আইন (TUIR)",
+ "eId": "art_186",
+ "article": "186",
+ "title_it": "Societa' civili",
+ "title_bn": "দেওয়ানি কোম্পানি (পুরনো 'সোচিয়েতা চিভিলি')",
+ "text_it": "((1.\n Ai fini delle imposte sui redditi le societa' civili esistenti alla data di entrata in vigore del codice civile, di cui all'articolo 204, commi primo e secondo, del regio decreto 30 marzo 1942, n. 318, sono equiparate alle societa' in nome collettivo o alle societa' semplici secondo che abbiano o non abbiano per oggetto l'esercizio di attivita' commerciali. Alle societa' civili costituite in forma di societa' per azioni, di cui al terzo comma del predetto articolo 204, si applicano le disposizioni del presente testo unico relative a questo tipo di societa'.))",
+ "text_bn": "১. আয়করের উদ্দেশ্যে, দেওয়ানি বিধি বলবৎ হওয়ার তারিখে বিদ্যমান, ৩০ মার্চ ১৯৪২-এর রাজকীয় ডিক্রি (R.D.) 318/1942-এর ২০৪ ধারার প্রথম ও দ্বিতীয় উপধারায় উল্লিখিত দেওয়ানি কোম্পানিগুলো বাণিজ্যিক কাজ তাদের উদ্দেশ্য কি না সেই অনুযায়ী যৌথ নামের অংশীদারি কোম্পানি (s.n.c.) বা সাধারণ অংশীদারি কোম্পানি (società semplice)-র সমান গণ্য হয়। উক্ত ২০৪ ধারার তৃতীয় উপধারায় উল্লিখিত, যৌথমূলধনী কোম্পানি (S.p.A.) রূপে গঠিত দেওয়ানি কোম্পানির ক্ষেত্রে এই সমন্বিত আইনের সেই ধরনের কোম্পানি সংক্রান্ত বিধান প্রযোজ্য হয়।",
+ "summary_bn": "১৯৪২ সালের দেওয়ানি বিধির আগে থেকে টিকে থাকা পুরনো 'দেওয়ানি কোম্পানি' কর-আইনে বাণিজ্যিক হলে s.n.c.-র মতো, অবাণিজ্যিক হলে সাধারণ অংশীদারি কোম্পানির মতো, আর S.p.A. রূপে গঠিত হলে S.p.A.-র মতো গণ্য হয়।",
+ "explanation_bn": "এটা কী?\nইতালির বর্তমান দেওয়ানি বিধি (কোদিচে চিভিলে) ১৯৪২ সালের। তার আগে \"দেওয়ানি কোম্পানি\" (সোচিয়েতা চিভিলি) নামে একধরনের কোম্পানি ছিল। কিছু এখনও কাগজে টিকে থাকতে পারে। এই ধারা শুধু বলে কর-আইনে এগুলোকে কী ধরা হবে: বাণিজ্যিক কাজ করলে s.n.c. (যৌথ নামের অংশীদারি — আয় অংশীদারদের উপর ভাগ হয়ে করযোগ্য), বাণিজ্যিক কাজ না করলে সাধারণ অংশীদারি কোম্পানি (società semplice — সাধারণত জমি-বাড়ি রাখা), আর S.p.A. রূপে গঠিত হলে S.p.A. হিসেবে।\n\nকার জন্য?\nএটা প্রায় ঐতিহাসিক নিয়ম; ইতালিতে বাস করা বাংলাদেশি প্রবাসীর এর সাথে কার্যত কোনো সম্পর্ক নেই। মূল শিক্ষা: কর-আইনে কোম্পানির নাম নয়, তার আসল কাজ (বাণিজ্যিক কি না) দেখে কর ঠিক হয়।",
+ "problem_bn": "দেওয়ানি বিধির আগের পুরনো কোম্পানি-রূপের জন্য আধুনিক কর-আইনে কোন নিয়ম খাটবে, তা স্পষ্ট করা।",
+ "applies_to_bn": "দেওয়ানি বিধি (১৯৪২) বলবৎ হওয়ার তারিখে বিদ্যমান দেওয়ানি কোম্পানি (R.D. 318/1942 art. 204) এবং তাদের অংশীদার।",
+ "consequences_bn": "বাণিজ্যিক হলে s.n.c.-র নিয়মে (আয় অংশীদারদের মধ্যে ভাগ হয়ে IRPEF), অবাণিজ্যিক হলে সাধারণ অংশীদারি কোম্পানির নিয়মে, S.p.A. রূপে হলে কর্পোরেট আয়কর (IRES)-এর নিয়মে কর হয়।",
+ "what_to_do_bn": [
+  "সাধারণ মানুষের কিছু করার নেই।",
+  "উত্তরাধিকারে এমন পুরনো কোম্পানির অংশ পেলে হিসাবরক্ষক বা নোটারির সাথে কথা বলুন।"
+ ],
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "examples_bn": [
+  "নাসরিন Firenze-তে একটি পুরনো পারিবারিক বাড়ির অংশ কিনলেন, যা ১৯৩০-এর দশকের একটি দেওয়ানি কোম্পানির নামে রেজিস্টার্ড। কোম্পানিটি শুধু বাড়ি রাখে, ব্যবসা করে না — তাই কর-আইনে এটি সাধারণ অংশীদারি কোম্পানির মতো গণ্য; ভাড়ার আয় অংশীদারদের মধ্যে ভাগ হয়ে প্রত্যেকের রিটার্নে যাবে।",
+  "একই রকম পুরনো দেওয়ানি কোম্পানি যদি মদ উৎপাদন ও বিক্রির ব্যবসা করে, তাহলে তা s.n.c.-র মতো গণ্য হবে এবং ব্যবসার আয়ের নিয়ম খাটবে।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "società civili",
+  "R.D. 318/1942",
+  "società in nome collettivo",
+  "società semplice",
+  "società per azioni",
+  "attività commerciali"
+ ],
+ "keywords_bn": [
+  "দেওয়ানি কোম্পানি",
+  "যৌথ নামের অংশীদারি কোম্পানি (s.n.c.)",
+  "সাধারণ অংশীদারি কোম্পানি",
+  "যৌথমূলধনী কোম্পানি (S.p.A.)",
+  "বাণিজ্যিক কাজ"
+ ],
+ "related": [
+  "D.P.R. 917/1986 art. 5",
+  "D.P.R. 917/1986 art. 73",
+  "R.D. 318/1942 art. 204",
+  "Codice civile art. 2251"
+ ],
+ "amendments_bn": "মূল পাঠে (( )) চিহ্নিত অংশ পরে সংশোধিত; নির্দিষ্ট সংশোধনী আইন Normattiva-র টীকায় দেখুন।",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1986-12-22;917~art186",
+  "text_version": "vigente al 15-12-2026 (Normattiva AKN, scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

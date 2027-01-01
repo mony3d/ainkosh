@@ -1,0 +1,55 @@
+{
+ "id": "IT-DLGS-285-1992-ART-49",
+ "law_urn": "urn:nir:stato:decreto.legislativo:1992-04-30;285",
+ "law_short": "D.Lgs. 285/1992",
+ "law_name_it": "Nuovo codice della strada",
+ "law_name_bn": "সড়ক পরিবহন আইন (নতুন সড়ক বিধি, কোদিচে দেল্লা স্ত্রাদা)",
+ "eId": "art_49",
+ "article": "49",
+ "title_it": "Veicoli a trazione animale",
+ "title_bn": "পশুটানা যান",
+ "text_it": "Veicoli a trazione animale\n 1.\n I veicoli a trazione animale sono i veicoli trainati da uno o piu' animali e si distinguono in: \n a)\n veicoli destinati principalmente al trasporto di persone; \n b)\n veicoli destinati principalmente al trasporto di cose; \n c)\n carri agricoli destinati a trasporti per uso esclusivo delle aziende agricole. \n 2.\n I veicoli a trazione animale muniti di pattini sono denominati slitte. \n((4))\n ----------------\n AGGIORNAMENTO (4)\n Il D.Lgs. 28 giugno 1993, n. 214 ha disposto (con l'art. 1, comma 1) che le disposizioni del titolo III del presente D.Lgs. si applicano dal 1° ottobre 1993.",
+ "text_bn": "১. পশুটানা যান হলো এক বা একাধিক পশুর টানা যান, এবং ভাগ:\na) প্রধানত মানুষ পরিবহনের যান;\nb) প্রধানত মাল পরিবহনের যান;\nc) শুধু কৃষি খামারের নিজস্ব পরিবহনের কৃষি-গাড়ি।\n২. পাতওয়ালা (স্কি-র মতো) পশুটানা যানকে স্লেজ বলা হয়।",
+ "summary_bn": "ঘোড়া বা অন্য পশুর টানা গাড়ি — যাত্রী, মাল বা খামারের কাজের — আর পশুটানা স্লেজ।",
+ "explanation_bn": "কী বলে: ঘোড়ার গাড়ি (যেমন রোম বা ফ্লোরেন্সে পর্যটকদের 'carrozzella'), মাল টানা পশুর গাড়ি, খামারের পশুটানা গাড়ি — এগুলো পশুটানা যান। পাহাড়ে বরফের উপর পশুটানা স্লেজও।\n\nসাধারণ প্রবাসীর সাথে সম্পর্ক কম; পর্যটন বা খামারে কাজ করলে জানবেন এগুলোরও সড়ক আইন মানতে হয়।",
+ "problem_bn": "পশুটানা যানকে আইনে চিহ্নিত ও ভাগ করা।",
+ "applies_to_bn": "পশুটানা গাড়ির মালিক ও চালক।",
+ "consequences_bn": "প্রযোজ্য নয় (সংজ্ঞা)",
+ "what_to_do_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "examples_bn": [
+  "রোমে পর্যটকদের ঘোড়ার গাড়ি চালানো ব্যক্তি সড়ক আইনের 'পশুটানা যানের' চালক — তাকেও ট্রাফিক নিয়ম মানতে হয়।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "veicoli a trazione animale",
+  "slitte",
+  "carri agricoli"
+ ],
+ "keywords_bn": [
+  "পশুটানা যান",
+  "স্লেজ",
+  "কৃষি-গাড়ি"
+ ],
+ "related": [
+  "art_47",
+  "art_67"
+ ],
+ "amendments_bn": "১৯৯২ থেকে মূলত অপরিবর্তিত।",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art49",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

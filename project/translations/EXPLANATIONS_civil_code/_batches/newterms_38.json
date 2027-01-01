@@ -1,0 +1,102 @@
+[
+ {
+  "it": "enfiteusi",
+  "bn": "চিরস্থায়ী উন্নয়ন-ইজারা (এনফিতেউসি)",
+  "note": "পুরোনো জমি-অধিকার; কাগজে livello নামেও"
+ },
+ {
+  "it": "enfiteuta",
+  "bn": "ইজারাদার (এনফিতেউতা)",
+  "note": ""
+ },
+ {
+  "it": "concedente",
+  "bn": "জমির মালিক / ইজারাদাতা (কনচেদেন্তে)",
+  "note": "এনফিতেউসির প্রসঙ্গে"
+ },
+ {
+  "it": "affrancazione",
+  "bn": "জমি কিনে মুক্ত হওয়া (আফ্রাঙ্কাৎসিওনে)",
+  "note": ""
+ },
+ {
+  "it": "devoluzione (del fondo enfiteutico)",
+  "bn": "জমি ফেরত নেওয়া (দেভোলুৎসিওনে)",
+  "note": ""
+ },
+ {
+  "it": "canone (enfiteutico)",
+  "bn": "বার্ষিক খাজনা (কানোনে)",
+  "note": "ভাড়ার canone হলে 'ভাড়া'"
+ },
+ {
+  "it": "usufruttuario",
+  "bn": "ভোগাধিকারী (উজুফ্রুত্তুয়ারিও)",
+  "note": "শেয়ার্ড গ্লসারির সাথে মিল"
+ },
+ {
+  "it": "nuda proprietà / nudo proprietario",
+  "bn": "খালি মালিকানা / নিছক মালিক",
+  "note": ""
+ },
+ {
+  "it": "miglioramenti",
+  "bn": "উন্নয়ন কাজ",
+  "note": ""
+ },
+ {
+  "it": "addizioni",
+  "bn": "সংযোজন",
+  "note": "খুলে নেওয়া যায় এমন নতুন জিনিস"
+ },
+ {
+  "it": "ritenzione",
+  "bn": "আটকে রাখার অধিকার",
+  "note": ""
+ },
+ {
+  "it": "clausola risolutiva espressa",
+  "bn": "স্বয়ংক্রিয় বাতিলের শর্ত",
+  "note": "art. 1456"
+ },
+ {
+  "it": "accessioni",
+  "bn": "সংযুক্ত অংশ",
+  "note": ""
+ },
+ {
+  "it": "frutti naturali / frutti civili",
+  "bn": "প্রাকৃতিক ফল (ফসল) / নগদ আয় (ভাড়া, সুদ)",
+  "note": ""
+ },
+ {
+  "it": "tesoro / ritrovatore",
+  "bn": "গুপ্তধন / খুঁজে-পাওয়া লোক",
+  "note": ""
+ },
+ {
+  "it": "cave / torbiere / miniere",
+  "bn": "পাথর-বালির খনি / পিট-মাটির খনি / খনি",
+  "note": ""
+ },
+ {
+  "it": "boschi cedui / alto fusto",
+  "bn": "কাটার-জন্য বন / বড় কাণ্ডের গাছ",
+  "note": ""
+ },
+ {
+  "it": "cessione dell'usufrutto / cessionario",
+  "bn": "উজুফ্রুত্তো হস্তান্তর / হস্তান্তর-গ্রহীতা",
+  "note": "গ্লসারির cessionario-র সাথে মিল"
+ },
+ {
+  "it": "indennità",
+  "bn": "ক্ষতিপূরণ টাকা",
+  "note": "উন্নয়ন/সংযোজনের বদলে পাওনা"
+ },
+ {
+  "it": "inventario",
+  "bn": "জিনিসের তালিকা",
+  "note": "art. 1002"
+ }
+]

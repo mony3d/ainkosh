@@ -1,0 +1,56 @@
+{
+ "id": "IT-L-300-1970-ART-41",
+ "law_urn": "urn:nir:stato:legge:1970-05-20;300",
+ "law_short": "L. 300/1970",
+ "law_name_it": "Norme sulla tutela della libertà e dignità dei lavoratori, della libertà sindacale e dell'attività sindacale nei luoghi di lavoro e norme sul collocamento (Statuto dei lavoratori)",
+ "law_name_bn": "শ্রমিক অধিকার সনদ (স্তাতুতো দেই লাভোরাতোরি)",
+ "eId": "art_41",
+ "article": "41",
+ "title_it": "(Esenzioni fiscali)",
+ "title_bn": "কর ও স্ট্যাম্প ফি থেকে ছাড়",
+ "text_it": "(Esenzioni fiscali)\n Tutti gli atti e documenti necessari per la attuazione della presente legge e per l'esercizio dei diritti connessi, nonche' tutti gli atti e documenti relativi ai giudizi nascenti dalla sua applicazione sono esenti da bollo, imposte di registro o di qualsiasi altra specie e da tasse.",
+ "text_bn": "এই আইন বাস্তবায়ন ও সংশ্লিষ্ট অধিকার প্রয়োগের জন্য প্রয়োজনীয় সব দলিল ও কাগজ, এবং এর প্রয়োগ থেকে উদ্ভূত মামলার সব দলিল ও কাগজ স্ট্যাম্প ফি, নিবন্ধন কর বা অন্য যেকোনো কর ও ফি থেকে মুক্ত।",
+ "summary_bn": "এই আইনের অধিকার আদায়ের কাগজপত্র ও মামলায় স্ট্যাম্প বা কর লাগে না।",
+ "explanation_bn": "এই আইনের অধিকার আদায় করতে গিয়ে যেন টাকা বাধা না হয়, তাই এসব কাজের কাগজে স্ট্যাম্প (marca da bollo) বা নিবন্ধন কর লাগে না। শ্রম মামলাতেও অনেক খরচ কম।\nখেয়াল: আদালতের এককালীন ফি (contributo unificato) শ্রম মামলায় পরে আলাদা আইনে চালু হয়েছে, তবে নির্দিষ্ট আয়ের নিচে থাকলে লাগে না। আইনজীবীর ফি আলাদা বিষয়।",
+ "problem_bn": "খরচের ভয়ে শ্রমিক যেন অধিকার আদায়ে পিছিয়ে না যায়।",
+ "applies_to_bn": "এই আইনের অধিকার প্রয়োগকারী শ্রমিক ও ইউনিয়ন।",
+ "consequences_bn": "প্রযোজ্য নয়",
+ "what_to_do_bn": [
+  "কেউ এই আইনের কাগজে স্ট্যাম্প চাইলে এই ধারা দেখান।"
+ ],
+ "examples_bn": [
+  "ছাঁটাইয়ের আপত্তির চিঠি আর মামলার কাগজে আলমকে কোনো স্ট্যাম্প কিনতে হয়নি।"
+ ],
+ "deadlines": [
+  "প্রযোজ্য নয়"
+ ],
+ "keywords_it": [
+  "esenzioni fiscali",
+  "esenzione da bollo",
+  "imposta di registro",
+  "contributo unificato"
+ ],
+ "keywords_bn": [
+  "কর ছাড়",
+  "স্ট্যাম্প লাগে না",
+  "মামলার খরচ"
+ ],
+ "related": [
+  "L. 300/1970 art. 18",
+  "L. 300/1970 art. 28"
+ ],
+ "amendments_bn": "প্রযোজ্য নয়",
+ "case_against_you_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "bring_case_bn": [
+  "প্রযোজ্য নয়"
+ ],
+ "evidence_witness_bn": "প্রযোজ্য নয়",
+ "source": {
+  "name": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300~art41",
+  "text_version": "vigente al 15-12-2026 (scaricato 15-12-2026)"
+ },
+ "status": "draft_ai_translation_unverified"
+}

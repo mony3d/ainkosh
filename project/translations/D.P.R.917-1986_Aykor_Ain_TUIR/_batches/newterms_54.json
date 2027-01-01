@@ -1,0 +1,52 @@
+[
+ {
+  "it": "sede fissa di affari",
+  "bn": "ব্যবসার নির্দিষ্ট স্থান",
+  "note": ""
+ },
+ {
+  "it": "imposta regionale sulle attività produttive (IRAP)",
+  "bn": "আঞ্চলিক উৎপাদন-কার্যক্রম কর (IRAP)",
+  "note": ""
+ },
+ {
+  "it": "succursale",
+  "bn": "শাখা অফিস",
+  "note": ""
+ },
+ {
+  "it": "cantiere di costruzione o di montaggio o di installazione",
+  "bn": "নির্মাণ, সংযোজন বা স্থাপনের কাজের সাইট",
+  "note": ""
+ },
+ {
+  "it": "attività di carattere preparatorio o ausiliario",
+  "bn": "প্রস্তুতিমূলক বা সহায়ক প্রকৃতির কাজ",
+  "note": ""
+ },
+ {
+  "it": "impresa strettamente correlata",
+  "bn": "ঘনিষ্ঠভাবে সম্পর্কিত প্রতিষ্ঠান",
+  "note": "৫০%-এর বেশি মালিকানা/নিয়ন্ত্রণ"
+ },
+ {
+  "it": "agente indipendente",
+  "bn": "স্বাধীন এজেন্ট",
+  "note": ""
+ },
+ {
+  "it": "veicolo di investimento non residente",
+  "bn": "অনিবাসী বিনিয়োগ-বাহন",
+  "note": "বিদেশি বিনিয়োগ তহবিল ইত্যাদি"
+ },
+ {
+  "it": "raccomandatario marittimo / mediatore marittimo",
+  "bn": "জাহাজ-এজেন্ট / জাহাজ-দালাল",
+  "note": ""
+ },
+ {
+  "it": "presenza economica significativa e continuativa",
+  "bn": "উল্লেখযোগ্য ও ধারাবাহিক অর্থনৈতিক উপস্থিতি",
+  "note": ""
+ }
+]

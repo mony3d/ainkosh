@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "205",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/27/elementi/3",
+   "title_it": "Risoluzione degli incidenti relativi alla prova",
+   "text_it_current": "Il giudice che procede all'assunzione dei mezzi di prova, anche se delegato a norma dell'articolo 203, pronuncia con ordinanza su tutte le questioni che sorgono nel corso della stessa.",
+   "text_it_original": "Art. 205. \n (Risoluzione degli incidenti relativi alla prova). \n \n Il giudice che procede all'assunzione dei mezzi di prova, anche se delegato a norma dell'articolo 203, pronuncia con ordinanza su tutte le questioni che sorgono nel corso della stessa.",
+   "text_bn": "ধারা ২০৫ — প্রমাণ গ্রহণের সময় উদ্ভূত প্রশ্নের নিষ্পত্তি\n\nপ্রমাণ গ্রহণকারী বিচারক, এমনকি ২০৩ ধারা অনুসারে ক্ষমতাপ্রাপ্ত বিচারক হলেও, প্রমাণ গ্রহণের সময় উদ্ভূত সব প্রশ্ন আদেশ দিয়ে নিষ্পত্তি করেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "206",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/27/elementi/4",
+   "title_it": "Assistenza delle parti all'assunzione",
+   "text_it_current": "Le parti possono assistere personalmente all'assunzione dei mezzi di prova.",
+   "text_it_original": "Art. 206. \n (Assistenza delle parti all'assunzione). \n \n Le parti possono assistere personalmente all'assunzione dei mezzi di prova.",
+   "text_bn": "ধারা ২০৬ — প্রমাণ গ্রহণে পক্ষগুলির উপস্থিতি\n\nপক্ষগুলি প্রমাণ গ্রহণের সময় ব্যক্তিগতভাবে উপস্থিত থাকতে পারে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "207",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/27/elementi/5",
+   "title_it": "Processo verbale dell'assunzione",
+   "text_it_current": "Dell'assunzione dei mezzi di prova si redige processo verbale sotto la direzione del giudice.\nLe dichiarazioni delle parti e dei testimoni sono riportate in prima persona e sono lette al dichiarante ((...)).\nIl giudice, quando lo ritiene opportuno, nel riportare le dichiarazioni descrive il contegno della parte e del testimone.",
+   "text_it_original": "Art. 207. \n (Processo verbale dell'assunzione). \n \n Dell'assunzione dei mezzi di prova si redige processo verbale sotto la direzione del giudice. \n \n Le dichiarazioni delle parti e dei testimoni sono riportate in prima persona e sono lette al dichiarante che le sottoscrive. \n \n Il giudice, quando lo ritiene opportuno, nel riportare le dichiarazioni descrive il contegno della parte e del testimone.",
+   "text_bn": "ধারা ২০৭ — প্রমাণ গ্রহণের কার্যবিবরণী\n\nবিচারকের নির্দেশনায় প্রমাণ গ্রহণের কার্যবিবরণী তৈরি করা হয়।\n\nপক্ষ ও সাক্ষীদের বক্তব্য তাঁদের নিজের বয়ানে, উত্তম পুরুষে লেখা হয়। যিনি বক্তব্য দিয়েছেন তাঁকে তা পড়ে শোনানো হয় এবং তিনি তাতে স্বাক্ষর করেন।\n\nসমীচীন মনে করলে বিচারক বক্তব্য লিপিবদ্ধ করার সময় সংশ্লিষ্ট পক্ষ বা সাক্ষীর আচরণেরও বর্ণনা দেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "208",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/27/elementi/6",
+   "title_it": "Decadenza dall'assunzione",
+   "text_it_current": "Se non si presenta la parte su istanza della quale deve iniziarsi o preseguirsi la prova, il giudice istruttore la dichiara decaduta dal diritto di farla assumere, salvo che l'altra parte presente non ne chieda l'assunzione.\nLa parte interessata puo' chiedere nell'udienza successiva al giudice la revoca dell'ordinanza che ha pronunciato la sua decadenza dal diritto di assumere la prova. Il giudice dispone la revoca con ordinanza, quando riconosce che la mancata comparizione e' stata cagionata da causa non imputabile alla stessa parte.\n(67) ((72))",
+   "text_it_original": "Art. 208. \n (Decadenza dall'assunzione). \n \n Se nessuna delle parti si presenta nel giorno fissato per l'inizio o la prosecuzione della prova, il giudice istruttore le dichiara decadute dal diritto di farla assumere. \n \n Il giudice provvede analogamente, su istanza della parte comparsa, se non si presenta quella su istanza della quale deve iniziarsi o proseguirsi la prova. \n \n La parte interessata puo' chiedere nell'udienza successiva al giudice istruttore la revoca dell'ordinanza che ha pronunciato la sua decadenza dal diritto di assumere la prova. II giudice dispone la revoca con ordinanza, quando riconosce che la mancata comparizione e' stata cagionata da gravi motivi.",
+   "text_bn": "ধারা ২০৮ — প্রমাণ গ্রহণ করানোর অধিকার হারানো\n\nপ্রমাণ গ্রহণ শুরু বা পুনরায় চালানোর নির্ধারিত দিনে কোনো পক্ষই হাজির না হলে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক ঘোষণা করেন যে পক্ষগুলি ওই প্রমাণ গ্রহণ করানোর অধিকার হারিয়েছে।\n\nযে পক্ষের আবেদনে প্রমাণ গ্রহণ শুরু বা পুনরায় চালানোর কথা, সেই পক্ষ হাজির না হলে উপস্থিত পক্ষের আবেদনে বিচারক একই ব্যবস্থা নেন।\n\nসংশ্লিষ্ট পক্ষ পরবর্তী শুনানিতে অধিকার হারানোর আদেশ প্রত্যাহারের জন্য মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের কাছে আবেদন করতে পারে। গুরুতর কারণে হাজির হওয়া যায়নি বলে বিচারক স্বীকার করলে তিনি আদেশ দিয়ে আগের আদেশ প্রত্যাহার করেন।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (67)\nLa L. 26 novembre 1990, n. 353, come modificata dalla L. 4 dicembre 1992, n. 477, ha disposto:\n- (con l'art. 92, comma 1) che \"Fatta eccezione per la disposizione di cui all'articolo 1, la presente legge entra in vigore il 1 gennaio 1993. Ai giudizi pendenti a tale data si applicano, fino al 2 gennaio 1994, le disposizioni anteriormente vigenti.\";\n- (con l'art. 92, comma 2) che \"Le disposizioni di cui agli articoli 3; 4; da 7 a 15; da 17 a 19; da 22 a 32; da 36 a 47; da 50 a 58; 70; 73; da 78 a 83 e 88 hanno efficacia a partire dal 2 gennaio 1994.\"\n---------------\nAGGIORNAMENTO (72)\nLa L. 26 novembre 1990, n. 353, come modificata dal D.L. 7 ottobre 1994, n. 571, convertito con modificazioni dalla L. 6 dicembre 1994, n. 673, ha disposto:\n- (con l'art. 92, comma 1) che \"Fatta eccezione per la disposizione di cui all'articolo 1, la presente legge entra in vigore il 1 gennaio 1993. Ai giudizi pendenti a tale data si applicano, fino al 30 aprile 1995, le disposizioni anteriormente vigenti.\";\n- (con l'art. 92, comma 2) che \"Le disposizioni di cui agli articoli 3; 4; da 7 a 15; da 17 a 19; da 22 a 32; da 36 a 47; da 50 a 58; 70; 73; da 78 a 83 e 88 hanno efficacia a partire dal 30 aprile 1995.\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "209",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/27/elementi/7",
+   "title_it": "Chiusura dell'assunzione",
+   "text_it_current": "Il giudice istruttore dichiara chiusa l'assunzione quando sono eseguiti i mezzi ammessi o quando, dichiarata la decadenza di cui all'articolo precedente, non vi sono altri mezzi da assumere, oppure quando egli ravvisa superflua, per i risultati gia' raggiunti, la ulteriore assunzione.",
+   "text_it_original": "Art. 209. \n (Chiusura dell'assunzione). \n \n Il giudice istruttore dichiara chiusa l'assunzione quando sono eseguiti i mezzi ammessi o quando, dichiarata la decadenza di cui all'articolo precedente, non vi sono altri mezzi da assumere, oppure quando egli ravvisa superflua, per i risultati gia' raggiunti, la ulteriore assunzione.",
+   "text_bn": "ধারা ২০৯ — প্রমাণ গ্রহণের সমাপ্তি\n\nঅনুমোদিত প্রমাণগুলি গ্রহণ করা হলে, অথবা পূর্ববর্তী ধারা অনুযায়ী অধিকার হারানোর ঘোষণার পর আর কোনো প্রমাণ গ্রহণের বাকি না থাকলে, মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক প্রমাণ গ্রহণ সমাপ্ত ঘোষণা করেন। ইতিমধ্যে পাওয়া ফলাফলের পরিপ্রেক্ষিতে আরও প্রমাণ গ্রহণ অপ্রয়োজনীয় মনে করলেও তিনি সমাপ্তি ঘোষণা করেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "210",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/28/elementi/0",
+   "title_it": "Ordine di esibizione alla parte o al terzo",
+   "text_it_current": "Negli stessi limiti entro i quali puo' essere ordinata a norma dell'articolo 118 l'ispezione di cose in possesso di una parte o di un terzo, il giudice istruttore, su istanza di parte, puo' ordinare all'altra parte o a un terzo di esibire in giudizio un documento o altra cosa di cui ritenga necessaria l'acquisizione al processo.\nNell'ordinare l'esibizione, il giudice da' i provvedimenti opportuni circa il tempo, il luogo e il modo dell'esibizione.\nSe l'esibizione importa una spesa, questa deve essere in ogni caso anticipata dalla parte che ha proposta l'istanza di esibizione.\nSe la parte non adempie senza giustificato motivo all'ordine di esibizione, il giudice la condanna a una pena pecuniaria da euro 500 a euro 3.000 e puo' da questo comportamento desumere argomenti di prova a norma dell'articolo 116, secondo comma. (171) ((173))\nSe non adempie il terzo, il giudice lo condanna a una pena pecuniaria da euro 250 a euro 1.500. (171) ((173))",
+   "text_it_original": "Art. 210. \n (Ordine di esibizione alla parte o al terzo). \n \n Negli stessi limiti entro i quali puo' essere ordinata a norma dell'articolo 118 l'ispezione di cose in possesso di una parte o di un terzo, il giudice istruttore, su istanza di parte, puo' ordinare all'altra parte o a un terzo di esibire in giudizio un documento o altra cosa di cui ritenga necessaria l'acquisizione al processo. \n \n Nell'ordinare l'esibizione, il giudice da' i provvedimenti opportuni circa il tempo, il luogo e il modo dell'esibizione. \n \n Se l'esibizione importa una spesa, questa deve essere in ogni caso anticipata dalla parte che ha proposta l'istanza di esibizione.",
+   "text_bn": "ধারা ২১০ — পক্ষ বা তৃতীয় ব্যক্তিকে দলিল বা বস্তু হাজির করার নির্দেশ\n\n১১৮ ধারায় কোনো পক্ষ বা তৃতীয় ব্যক্তির দখলে থাকা বস্তু পরিদর্শনের নির্দেশ দেওয়ার যে সীমা নির্ধারিত আছে, তার মধ্যেই মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক এক পক্ষের আবেদনে অপর পক্ষ বা তৃতীয় ব্যক্তিকে কোনো দলিল বা অন্য বস্তু আদালতে হাজির করতে বলতে পারেন, যদি তা মামলার জন্য সংগ্রহ করা প্রয়োজন মনে করেন।\n\nহাজির করার নির্দেশ দেওয়ার সময় বিচারক কখন, কোথায় এবং কীভাবে তা করতে হবে সে বিষয়ে উপযুক্ত নির্দেশ দেন।\n\nদলিল বা বস্তু হাজির করতে খরচ হলে আবেদনকারী পক্ষকেই সব ক্ষেত্রে সেই খরচ অগ্রিম দিতে হবে।",
+   "update_notes_it": "-----------\nAGGIORNAMENTO (171)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n-----------\nAGGIORNAMENTO (173)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "211",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/28/elementi/1",
+   "title_it": "Tutela dei diritti del terzo",
+   "text_it_current": "Quando l'esibizione e' ordinata ad un terzo, il giudice istruttore deve cercare di conciliare nel miglior modo possibile l'interesse della giustizia col riguardo dovuto ai diritti del terzo, e prima di ordinare l'esibizione puo' disporre che il terzo sia citato in giudizio, assegnando alla parte istante un termine per provvedervi.\nIl terzo puo' sempre fare opposizione contro l'ordinanza di esibizione, intervenendo nel giudizio prima della scadenza del termine assegnatogli.",
+   "text_it_original": "Art. 211. \n (Tutela dei diritti del terzo). \n \n Quando l'esibizione e' ordinata ad un terzo, il giudice istruttore deve cercare di conciliare nel miglior modo possibile l'interesse della giustizia col riguardo dovuto ai diritti del terzo, e prima di ordinare l'esibizione puo' disporre che il terzo sia citato in giudizio, assegnando alla parte istante un termine per provvedervi. \n \n Il terzo puo' sempre fare opposizione contro l'ordinanza di esibizione, intervenendo nel giudizio prima della scadenza del termine assegnatogli.",
+   "text_bn": "ধারা ২১১ — তৃতীয় ব্যক্তির অধিকার রক্ষা\n\nকোনো তৃতীয় ব্যক্তিকে দলিল বা বস্তু হাজির করতে বলার ক্ষেত্রে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারককে ন্যায়বিচারের স্বার্থ ও ওই ব্যক্তির অধিকারের প্রতি প্রাপ্য সম্মানের মধ্যে যথাসম্ভব সামঞ্জস্য রাখতে হবে। হাজির করার নির্দেশ দেওয়ার আগে তিনি তৃতীয় ব্যক্তিকে মামলায় সমন দেওয়ার নির্দেশ দিতে পারেন এবং আবেদনকারী পক্ষকে তা করার সময়সীমা নির্ধারণ করে দিতে পারেন।\n\nতৃতীয় ব্যক্তি তাঁকে দেওয়া সময়সীমা শেষ হওয়ার আগে মামলায় যোগ দিয়ে হাজির করার আদেশের বিরুদ্ধে সর্বদা আপত্তি জানাতে পারেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "212",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/28/elementi/2",
+   "title_it": "Esibizione di copia del documento e dei libri di commercio",
+   "text_it_current": "Il giudice istruttore puo' disporre che, in sostituzione dell'originale, si esibisca una copia anche fotografica o un estratto autentico del documento.\nNell'ordinare l'esibizione di libri di commercio o di registri al fine di estrarne determinate partite, il giudice, su istanza dell'interessato, puo' disporre che siano prodotti estratti, per la formazione dei quali nomina un notaio e, quando occorre, un esperto affinche' lo assista.",
+   "text_it_original": "Art. 212. \n (Esibizione di copia del documento e dei libri di commercio). \n \n Il giudice istruttore puo' disporre che, in sostituzione dell'originale, si esibisca una copia anche fotografica o un estratto autentico del documento. \n \n Nell'ordinare l'esibizione di libri di commercio o di registri al fine di estrarne determinate partite, il giudice, su istanza dell'interessato, puo' disporre che siano prodotti estratti, per la formazione dei quali nomina un notaio e, quando occorre, un esperto affinche' lo assista.",
+   "text_bn": "ধারা ২১২ — দলিলের অনুলিপি ও ব্যবসায়িক হিসাববই হাজির করা\n\nমামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক মূল দলিলের পরিবর্তে তার অনুলিপি, এমনকি আলোকচিত্রে তোলা অনুলিপি, অথবা দলিলের সত্যায়িত অংশবিশেষ হাজির করার নির্দেশ দিতে পারেন।\n\nনির্দিষ্ট হিসাবের এন্ট্রি তুলে নেওয়ার জন্য ব্যবসায়িক হিসাববই বা রেজিস্টার হাজির করার নির্দেশ দেওয়ার সময়, সংশ্লিষ্ট ব্যক্তির আবেদনে বিচারক শুধু নির্যাস পেশ করার নির্দেশ দিতে পারেন। নির্যাস প্রস্তুত করতে তিনি একজন নোটারি এবং প্রয়োজনে নোটারিকে সহায়তার জন্য একজন বিশেষজ্ঞ নিয়োগ করেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "213",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/28/elementi/3",
+   "title_it": "Richiesta d'informazioni alla pubblica amministrazione",
+   "text_it_current": "Fuori dei casi previsti negli articoli 210 e 211, il giudice puo' richiedere d'ufficio alla pubblica amministrazione le informazioni scritte relative ad atti e documenti dell'amministrazione stessa, che e' necessario acquisire al processo.\nL'amministrazione entro sessanta giorni dalla comunicazione del provvedimento di cui al primo comma trasmette le informazioni richieste o comunica le ragioni del diniego. (171) ((173))",
+   "text_it_original": "Art. 213. \n (Richiesta d'informazioni alla pubblica amministrazione). \n \n Fuori dei casi previsti negli articoli 210 e 211, il giudice puo' richiedere d'ufficio alla pubblica amministrazione le informazioni scritte relative ad atti e documenti dell'amministrazione stessa, che e' necessario acquisire al processo.",
+   "text_bn": "ধারা ২১৩ — সরকারি প্রশাসনের কাছে তথ্য চাওয়া\n\n২১০ ও ২১১ ধারায় বর্ণিত ক্ষেত্রগুলি ছাড়া, মামলার জন্য সংগ্রহ করা প্রয়োজন হলে বিচারক নিজ উদ্যোগে সরকারি প্রশাসনের কাছে ওই প্রশাসনের কাজ ও নথি সম্পর্কে লিখিত তথ্য চাইতে পারেন।",
+   "update_notes_it": "-----------\nAGGIORNAMENTO (171)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n-----------\nAGGIORNAMENTO (173)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "214",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/29/elementi/0",
+   "title_it": "Disconoscimento della scrittura privata",
+   "text_it_current": "Colui contro il quale e' prodotta una scrittura privata, se intende disconoscerla, e' tenuto a negare formalmente la propria scrittura o la propria sottoscrizione.\nGli eredi o aventi causa possono limitarsi a dichiarare di non conoscere la scrittura o la sottoscrizione del loro autore.",
+   "text_it_original": "Art. 214. \n (Disconoscimento della scrittura privata). \n \n Colui contro il quale e' prodotta una scrittura privata, se intende disconoscerla, e' tenuto a negare formalmente la propria scrittura o la propria sottoscrizione. \n \n Gli eredi o aventi causa possono limitarsi a dichiarare di non conoscere la scrittura o la sottoscrizione del loro autore.",
+   "text_bn": "ধারা ২১৪ — ব্যক্তিগত দলিলের হাতের লেখা বা স্বাক্ষর অস্বীকার\n\nযাঁর বিরুদ্ধে ব্যক্তিগত দলিল পেশ করা হয়েছে, তিনি তা অস্বীকার করতে চাইলে আনুষ্ঠানিকভাবে বলতে হবে যে হাতের লেখা বা স্বাক্ষর তাঁর নিজের নয়।\n\nউত্তরাধিকারী বা অন্যভাবে অধিকারপ্রাপ্ত ব্যক্তি শুধু এটুকু ঘোষণা করতে পারেন যে যাঁর কাছ থেকে তাঁরা অধিকার পেয়েছেন তাঁর হাতের লেখা বা স্বাক্ষর তাঁরা চেনেন না।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+[
+ {
+  "it": "Collegio di garanzia",
+  "bn": "নিশ্চয়তা পর্ষদ (Collegio di garanzia)",
+  "note": "IVASS-এর অধীনে জরিমানা-প্রক্রিয়ায় প্রস্তাব দেওয়া তিন সদস্যের নিরপেক্ষ পর্ষদ (৩২৪-octies)"
+ },
+ {
+  "it": "contestazione degli addebiti",
+  "bn": "অভিযোগনামা প্রদান",
+  "note": "জরিমানা-প্রক্রিয়ার শুরুতে লিখিত অভিযোগ জানানো"
+ },
+ {
+  "it": "deduzioni difensive / scritti difensivi",
+  "bn": "আত্মপক্ষ সমর্থনের লিখিত জবাব",
+  "note": "এই ব্যাচে প্রথম ব্যবহৃত; গ্লসারিতে নেই"
+ },
+ {
+  "it": "audizione",
+  "bn": "শুনানি",
+  "note": "এই ব্যাচে প্রথম ব্যবহৃত; গ্লসারিতে নেই"
+ },
+ {
+  "it": "archiviazione",
+  "bn": "অভিযোগ বন্ধ করা (archiviazione)",
+  "note": "প্রমাণ না থাকায় প্রক্রিয়া শেষ"
+ },
+ {
+  "it": "giudice amministrativo",
+  "bn": "প্রশাসনিক আদালত",
+  "note": "TAR ও Consiglio di Stato"
+ },
+ {
+  "it": "sanzione amministrativa pecuniaria",
+  "bn": "আর্থিক প্রশাসনিক জরিমানা",
+  "note": "গ্লসারির 'প্রশাসনিক জরিমানা'-র আর্থিক রূপ"
+ },
+ {
+  "it": "esternalizzazione / funzioni affidate a terzi",
+  "bn": "আউটসোর্সিং (কাজ বাইরে দেওয়া)",
+  "note": "এই ব্যাচে প্রথম ব্যবহৃত; গ্লসারিতে নেই"
+ },
+ {
+  "it": "società di partecipazione assicurativa / di partecipazione finanziaria mista",
+  "bn": "বীমা হোল্ডিং কোম্পানি / মিশ্র আর্থিক হোল্ডিং কোম্পানি",
+  "note": "এই ব্যাচে প্রথম ব্যবহৃত; গ্লসারিতে নেই"
+ },
+ {
+  "it": "fatturato",
+  "bn": "টার্নওভার (বার্ষিক মোট ব্যবসা)",
+  "note": "এই ব্যাচে প্রথম ব্যবহৃত; গ্লসারিতে নেই"
+ },
+ {
+  "it": "Bollettino IVASS",
+  "bn": "IVASS বুলেটিন",
+  "note": "এই ব্যাচে প্রথম ব্যবহৃত; গ্লসারিতে নেই"
+ },
+ {
+  "it": "pubblicazione in forma anonima",
+  "bn": "বেনামে প্রকাশ",
+  "note": "এই ব্যাচে প্রথম ব্যবহৃত; গ্লসারিতে নেই"
+ },
+ {
+  "it": "ricorso straordinario al Presidente della Repubblica",
+  "bn": "রাষ্ট্রপতির কাছে বিশেষ আপিল",
+  "note": "এই ব্যাচে প্রথম ব্যবহৃত; গ্লসারিতে নেই"
+ },
+ {
+  "it": "esponenti aziendali",
+  "bn": "প্রতিষ্ঠানের শীর্ষ কর্মকর্তা",
+  "note": "নির্দেশনায় প্রস্তাবিত"
+ },
+ {
+  "it": "società di intermediazione assicurativa",
+  "bn": "বীমা মধ্যস্থতা কোম্পানি",
+  "note": "এই ব্যাচে প্রথম ব্যবহৃত; গ্লসারিতে নেই"
+ }
+]

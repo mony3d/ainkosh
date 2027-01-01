@@ -1,0 +1,125 @@
+{
+ "code": "CPC",
+ "records": [
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "284",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/39/elementi/2",
+   "title_it": "Concessione o revoca dell'esecuzione provvisoria relativa a sentenze parziali",
+   "text_it_current": "((ARTICOLO ABROGATO DALLA L. 4 LUGLIO 1950, N. 581))",
+   "text_it_original": "Art. 284. \n(Concessione o revoca dell'esecuzione provvisoria relativa a sentenze parziali). \n \n Se l'esecuzione provvisoria riguarda sentenze parziali, l'istanza di concessione o di revoca di cui all'articolo precedente puo' essere proposta con ricorso contenente, quando o' chiesta la revoca, la dichiarazione di cui all'articolo 340, se non e' stata gia' fatta. \n \n Il ricorso deve essere presentato, a norma dell'articolo 351 secondo comma, nel termine per proporre appello decorrente dalla comunicazione della sentenza.",
+   "text_bn": "ধারা ২৮৪ — আংশিক রায়ের সাময়িক কার্যকরকরণের অনুমতি বা তা প্রত্যাহার\n\nসাময়িক কার্যকরকরণ আংশিক রায়সংক্রান্ত হলে আগের ধারায় উল্লিখিত অনুমতি বা প্রত্যাহারের অনুরোধ আবেদনপত্রের মাধ্যমে পেশ করা যায়। প্রত্যাহার চাওয়া হলে এবং ৩৪০ ধারায় উল্লিখিত ঘোষণা আগে দেওয়া না হয়ে থাকলে, আবেদনপত্রে সেই ঘোষণা অন্তর্ভুক্ত করতে হবে।\n\n৩৫১ ধারার দ্বিতীয় অনুচ্ছেদ অনুসারে আবেদনটি রায়ের বিষয়ে আনুষ্ঠানিক সংবাদ দেওয়ার দিন থেকে গণিত আপিলের সময়সীমার মধ্যে দাখিল করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "285",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/39/elementi/3",
+   "title_it": "Modo di notificazione della sentenza",
+   "text_it_current": "La notificazione della sentenza, al fine della decorrenza del termine per l'impugnazione, si fa, su istanza di parte, a norma dell'articolo 170 ((...)).",
+   "text_it_original": "Art. 285. \n (Modo di notificazione della sentenza). \n \n La notificazione della sentenza, al fine della decorrenza del termine per l'impugnazione, si fa, su istanza di parte, a norma dell'articolo 170 primo e terzo comma.",
+   "text_bn": "ধারা ২৮৫ — রায় আনুষ্ঠানিকভাবে জারির পদ্ধতি\n\nরায় চ্যালেঞ্জ করার সময়সীমার গণনা শুরু করার উদ্দেশ্যে কোনো পক্ষের আবেদনে ১৭০ ধারার প্রথম ও তৃতীয় অনুচ্ছেদ অনুসারে রায় জারি করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "286",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/39/elementi/4",
+   "title_it": "Notificazione nel caso d'interruzione",
+   "text_it_current": "Se dopo la chiusura della discussione si e' avverato uno dei casi previsti nell'articolo 299, la notificazione della sentenza si puo' fare, anche a norma dell'articolo 303 secondo comma, a coloro ai quali spetta stare in giudizio.\nSe si e' avverato uno dei casi previsti nell'articolo 301, la notificazione si fa alla parte personalmente.",
+   "text_it_original": "Art. 286. \n (Notificazione nel caso d'interruzione) \n \n Se dopo la chiusura della discussione si e' avverato uno dei casi previsti nell'articolo 299, la notificazione della sentenza si puo' fare, anche a norma dell'articolo 303 secondo comma, a coloro ai quali spetta stare in giudizio. \n \n Se si e' avverato uno dei casi previsti nell'articolo 301, la notificazione si fa alla parte personalmente.",
+   "text_bn": "ধারা ২৮৬ — কার্যধারায় ছেদ ঘটলে রায় জারি\n\nযুক্তিতর্ক শেষ হওয়ার পর ২৯৯ ধারায় উল্লিখিত কোনো ঘটনা ঘটলে, মামলায় পক্ষ হিসেবে যাঁদের হাজির হওয়ার অধিকার বা দায়িত্ব বর্তায় তাঁদের কাছে রায় জারি করা যেতে পারে। এ ক্ষেত্রে ৩০৩ ধারার দ্বিতীয় অনুচ্ছেদের পদ্ধতিও ব্যবহার করা যায়।\n\n৩০১ ধারায় উল্লিখিত কোনো ঘটনা ঘটলে সংশ্লিষ্ট পক্ষের কাছেই ব্যক্তিগতভাবে রায় জারি করতে হবে।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "287",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/40/elementi/0",
+   "title_it": "Casi di correzione",
+   "text_it_current": "Le sentenze contro le quali non sia stato proposto appello e le ordinanze non revocabili possono essere corrette, su ricorso di parte, dallo stesso giudice che le ha pronunciate, qualora egli sia incorso in omissioni o in errori materiali o di calcolo.\n((112))",
+   "text_it_original": "Art. 287. \n (Casi di correzione). \n \n Le sentenze contro le quali non sia stato proposto appello e le ordinanze non revocabili possono essere corrette, su ricorso di parte, dallo stesso giudice che le ha pronunciate, qualora egli sia incorso in omissioni o in errori materiali o di calcolo.",
+   "text_bn": "ধারা ২৮৭ — যেসব ক্ষেত্রে সংশোধন করা যায়\n\nযেসব রায়ের বিরুদ্ধে আপিল দায়ের করা হয়নি এবং যেসব আদেশ প্রত্যাহারযোগ্য নয়, সেগুলি যে বিচারক দিয়েছেন তিনি কোনো পক্ষের আবেদনে সংশোধন করতে পারেন, যদি তাঁর কাছ থেকে কিছু বাদ পড়ে থাকে অথবা লেখাজোখা বা গণনার ভুল হয়ে থাকে।",
+   "update_notes_it": "--------------\nAGGIORNAMENTO (112)\nLa Corte Cotituzionale con sentenza 28 ottobre - 10 novembre 2004, n. 335 (in G.U. 1a s.s. 17/11/2004, n. 45) ha dichiarato \"l'illegittimita' costituzionale dell'art. 287 del codice di procedura civile limitatamente alle parole \"contro le quali non sia stato proposto appello\".\"",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "288",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/40/elementi/1",
+   "title_it": "Procedimento di correzione",
+   "text_it_current": "Se tutte le parti concordano nel chiedere la stessa correzione, il giudice provvede con decreto.\nSe e' chiesta da una delle parti, il giudice, con decreto da notificarsi insieme col ricorso a norma dell'articolo 170 primo e terzo comma, fissa l'udienza nella quale le parti debbono comparire davanti a lui. Sull'istanza il giudice provvede con ordinanza, che deve essere annotata sull'originale del provvedimento.\nSe e' chiesta la correzione di una sentenza dopo un anno dalla pubblicazione, il ricorso e il decreto debbono essere notificati alle altre parti personalmente.\nLe sentenze possono essere impugnate relativamente alle parti corrette nel termine ordinario decorrente dal giorno in cui e' stata notificata l'ordinanza di correzione.",
+   "text_it_original": "Art. 288. \n (Procedimento di correzione). \n \n Se tutte le parti concordano nel chiedere la stessa correzione, il giudice provvede con decreto. \n \n Se e' chiesta da una delle parti, il giudice, con decreto da notificarsi insieme col ricorso a norma dell'articolo 170 primo e terzo comma, fissa l'udienza nella quale le parti debbono comparire davanti a lui. Sull'istanza il giudice provvede con ordinanza, che deve essere annotata sull'originale del provvedimento. \n \n Se e' chiesta la correzione di una sentenza dopo un anno dalla pubblicazione, il ricorso e il decreto debbono essere notificati alle altre parti personalmente. \n \n Le sentenze possono essere impugnate relativamente alle parti corrette nel termine ordinario decorrente dal giorno in cui e' stata notificata l'ordinanza di correzione.",
+   "text_bn": "ধারা ২৮৮ — সংশোধনের পদ্ধতি\n\nসব পক্ষ একই সংশোধন চাওয়ার বিষয়ে একমত হলে বিচারক ডিক্রি দিয়ে ব্যবস্থা নেবেন।\n\nকোনো এক পক্ষ সংশোধন চাইলে বিচারক ডিক্রিতে একটি শুনানি নির্ধারণ করবেন, যাতে পক্ষগুলিকে তাঁর সামনে হাজির হতে হবে। আবেদনপত্রসহ ডিক্রিটি ১৭০ ধারার প্রথম ও তৃতীয় অনুচ্ছেদ অনুসারে জারি করতে হবে। বিচারক আবেদনের ওপর আদেশ দেবেন এবং যে সিদ্ধান্ত সংশোধন করা হচ্ছে তার মূল কপিতে আদেশটির উল্লেখ করতে হবে।\n\nরায় প্রকাশের এক বছর পার হওয়ার পর তার সংশোধন চাওয়া হলে আবেদনপত্র ও ডিক্রিটি অন্য পক্ষগুলির কাছে ব্যক্তিগতভাবে জারি করতে হবে।\n\nসংশোধনের আদেশ জারির দিন থেকে গণিত সাধারণ সময়সীমার মধ্যে রায়ের সংশোধিত অংশগুলি চ্যালেঞ্জ করা যায়।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "289",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/40/elementi/2",
+   "title_it": "Integrazione dei provvedimenti istruttori",
+   "text_it_current": "((I provvedimenti istruttori, che non contengono la fissazione dell'udienza successiva o del termine entro il quale le parti debbono compiere gli atti processuali, possono essere integrati, su istanza di parte o d'ufficio, entro il termine perentorio di sei mesi dall'udienza in cui i provvedimenti furono pronunciati, oppure dalla loro notificazione o comunicazione se prescritte.\nL'integrazione e' disposta dal presidente del collegio nel caso di provvedimento collegiale e dal giudice istruttore negli altri casi, con decreto che e' comunicato a tutte le parti a cura del cancelliere))",
+   "text_it_original": "Art. 289. \n (Integrazione dei provvedimenti istruttori). \n \n I provvedimenti istruttori, che non contengono la fissazione dell'udienza successiva o del termine entro il quale le parti debbono compiere gli atti processuali, possono essere integrati, su istanza di parte o d'ufficio, entro il termine perentorio di tre mesi dall'udienza in cui i provvedimenti furono pronunciati, oppure dalla loro notificazione o comunicazione se prescritte. \n \n L'integrazione e' disposta dal presidente del collegio nel caso di provvedimento collegiale e dal giudice istruttore negli altri casi, con decreto che e' comunicato a tutte le parti a cura del cancelliere.",
+   "text_bn": "ধারা ২৮৯ — মামলা প্রস্তুতিসংক্রান্ত অসম্পূর্ণ নির্দেশ পূরণ\n\nমামলা প্রস্তুতির কোনো নির্দেশে পরবর্তী শুনানির তারিখ অথবা পক্ষগুলির প্রক্রিয়াগত কাজ সম্পন্ন করার সময়সীমা নির্ধারিত না থাকলে কোনো পক্ষের আবেদনে বা বিচারকের নিজ উদ্যোগে সেই ঘাটতি পূরণ করা যায়। যে শুনানিতে নির্দেশ দেওয়া হয়েছে সেদিন থেকে, অথবা জারি বা আনুষ্ঠানিকভাবে জানানোর বিধান থাকলে সেই জারি বা জানানোর দিন থেকে, তিন মাসের বাধ্যতামূলক সময়সীমার মধ্যে তা করতে হবে।\n\nবিচারকমণ্ডলীর নির্দেশ হলে তাঁদের সভাপতি এবং অন্যান্য ক্ষেত্রে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক ডিক্রি দিয়ে ঘাটতি পূরণ করবেন। আদালতের দপ্তরের কর্মকর্তা সব পক্ষকে সেই ডিক্রির কথা জানাবেন।",
+   "update_notes_it": "",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "290",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/41/elementi/0",
+   "title_it": "Contumacia dell'attore",
+   "text_it_current": "Nel dichiarare la contumacia dell'attore a norma dell'articolo 171 ultimo comma, il giudice istruttore, se il convenuto ne fa richiesta ((nella comparsa di risposta)), ordina che sia proseguito il giudizio e da' le disposizioni previste nell'articolo 187, altrimenti dispone che la causa sia cancellata dal ruolo, e il processo si estingue. ((178))",
+   "text_it_original": "Art. 290. \n (Contumacia dell'attore). \n \n Nel dichiarare la contumacia dell'attore a norma dell'articolo 171 ultimo comma, il giudice istruttore, se il convenuto ne fa richiesta, ordina che sia proseguito il giudizio e da' le disposizioni previste nell'articolo 187, altrimenti dispone che la causa sia cancellata dal ruolo, e il processo si estingue.",
+   "text_bn": "ধারা ২৯০ — বাদীর আনুষ্ঠানিক অনুপস্থিতি\n\n১৭১ ধারার শেষ অনুচ্ছেদ অনুসারে বাদীর আনুষ্ঠানিক অনুপস্থিতি ঘোষণা করার সময় বিবাদী অনুরোধ করলে মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক বিচার চালিয়ে যাওয়ার আদেশ দেবেন এবং ১৮৭ ধারায় নির্ধারিত নির্দেশগুলি দেবেন। অন্যথায় তিনি মামলাটি তালিকা থেকে বাদ দেওয়ার নির্দেশ দেবেন এবং কার্যধারার অবসান হবে।",
+   "update_notes_it": "---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "291",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/41/elementi/1",
+   "title_it": "Contumacia del convenuto",
+   "text_it_current": "Se il convenuto non si costituisce e il giudice istruttore rileva un vizio che importi nullita' nella notificazione della citazione, fissa all'attore un termine perentorio per rinnovarla. La rinnovazione impedisce ogni decadenza.\nSe il convenuto non si costituisce neppure anteriormente alla pronuncia del decreto di cui all'articolo 171-bis, secondo ((e terzo)) comma, il giudice provvede a norma dell'art. 171, ultimo comma. (171) (173) ((178))\nSe l'ordine di rinnovazione della citazione di cui al primo comma non e' eseguito, il giudice ordina la cancellazione della causa dal ruolo e il processo si estingue a norma dell'art. 307, comma terzo.",
+   "text_it_original": "Art. 291. \n (Contumacia del convenuto). \n \n Se il convenuto non si costituisce e il giudice istruttore rileva un vizio importante nullita' nella notificazione della citazione, fissa all'attore un termine perentorio per rinnovarla. La rinnovazione impedisce ogni decadenza. \n \n Se il convenuto non si costituisce neppure all'udienza fissata a norma del comma precedente, il giudice provvede a norma dell'articolo 171 ultimo comma.",
+   "text_bn": "ধারা ২৯১ — বিবাদীর আনুষ্ঠানিক অনুপস্থিতি\n\nবিবাদী আনুষ্ঠানিক হাজিরা না দিলে এবং মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক সমন জারিতে এমন ত্রুটি পেলে যার ফলে জারি অবৈধ হয়, তিনি বাদীকে আবার সমন জারি করার জন্য বাধ্যতামূলক সময়সীমা দেবেন। পুনরায় জারি করলে সময় অতিক্রমজনিত কোনো অধিকারহানি ঘটবে না।\n\nআগের অনুচ্ছেদ অনুসারে নির্ধারিত শুনানিতেও বিবাদী আনুষ্ঠানিক হাজিরা না দিলে বিচারক ১৭১ ধারার শেষ অনুচ্ছেদ অনুসারে ব্যবস্থা নেবেন।",
+   "update_notes_it": "-----------\nAGGIORNAMENTO (171)\nIl D.Lgs. 10 ottobre 2022, n. 149 ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 30 giugno 2023 e si applicano ai procedimenti instaurati successivamente a tale data.\nAi procedimenti pendenti alla data del 30 giugno 2023 si applicano le disposizioni anteriormente vigenti\".\n-----------\nAGGIORNAMENTO (173)\nIl D.Lgs. 10 ottobre 2022, n. 149, come modificato dalla L. 29 dicembre 2022, n. 197, ha disposto (con l'art. 35, comma 1) che \"Le disposizioni del presente decreto, salvo che non sia diversamente disposto, hanno effetto a decorrere dal 28 febbraio 2023 e si applicano ai procedimenti instaurati successivamente a tale data. Ai procedimenti pendenti alla data del 28 febbraio 2023 si applicano le disposizioni anteriormente vigenti\".\n---------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164 ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "292",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/41/elementi/2",
+   "title_it": "Notificazione e comunicazione di atti al contumace",
+   "text_it_current": "L'ordinanza che ammette l'interrogatorio o il giuramento, e le comparse contenenti domande nuove o riconvenzionali da chiunque proposte sono notificate personalmente al contumace nei termini che il giudice istruttore fissa ((...)). (54) ((178))\nLe altre comparse si considerano comunicate con il deposito ((...)). ((178))\nTutti gli altri atti non sono soggetti a notificazione o comunicazione.\nLe sentenze sono notificate alla parte personalmente.\n(47)",
+   "text_it_original": "Art. 292. \n (Notificazione e comunicazione di atti al contumace). \n \n L'ordinanza che ammette l'interrogatorio o il giuramento, e le comparse contenenti domande nuove o riconvenzionali da chiunque proposte sono notificate personalmente al contumace nei termini che il giudice istruttore fissa con ordinanza. \n \n Le altre comparse si considerano comunicate con il deposito in cancelleria e con l'apposizione del visto del cancelliere sull'originale. \n \n Tutti gli altri atti non sono soggetti a notificazione o comunicazione. \n \n Le sentenze sono notificate alla parte personalmente.",
+   "text_bn": "ধারা ২৯২ — আনুষ্ঠানিকভাবে অনুপস্থিত পক্ষকে নথি জারি ও জানানো\n\nজিজ্ঞাসাবাদ বা শপথের অনুমতিদানকারী আদেশ এবং যে পক্ষই পেশ করুক, নতুন দাবি বা পাল্টা দাবিসংবলিত লিখিত বক্তব্য, আনুষ্ঠানিকভাবে অনুপস্থিত পক্ষের কাছে ব্যক্তিগতভাবে জারি করতে হবে। মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারক আদেশে এর সময়সীমা নির্ধারণ করবেন।\n\nঅন্য লিখিত বক্তব্য আদালতের দপ্তরে দাখিল এবং মূল কপিতে দপ্তরের কর্মকর্তার প্রত্যয়ন দেওয়ার মাধ্যমে জানানো হয়েছে বলে গণ্য হবে।\n\nঅন্যান্য কোনো কার্যপত্র জারি বা জানানোর প্রয়োজন নেই।\n\nরায় সংশ্লিষ্ট পক্ষের কাছে ব্যক্তিগতভাবে জারি করতে হবে।",
+   "update_notes_it": "---------------------\nAGGIORNAMENTO (47)\nLa Corte Costituzionale, con sentenza 25 - 28 novembre 1986, n. 250 (in G.U. 1a s.s. 03/12/1986, n. 250), ha dichiarato \"l'illegittimita' costituzionale dell'art. 292 c.p.c. nella parte in cui non prevede la notificazione al contumace del verbale in cui si da' atto della produzione della scrittura privata nei procedimenti di cognizione ordinaria dinanzi al pretore e al conciliatore, di cui al Titolo II del libro II del codice di procedura civile\".\n---------------------\nAGGIORNAMENTO (54)\nLa Corte Costituzionale, con sentenza 18 maggio-6 giugno 1989, n. 317 (in G.U. 1a s.s. 14/06/1989, n. 24), ha dichiarato \"l'illegittimita' costituzionale dell'art. 292, primo comma, del codice di procedura civile, in relazione all'art. 215, n. 1, dello stesso codice, nella parte in cui non prevede la notificazione al contumace del verbale in cui si da' atto della produzione della scrittura privata non indicata in atti notificati in precedenza\".\n---------------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164, ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  },
+  {
+   "code": "CPC",
+   "kind": "code",
+   "article": "293",
+   "record_id": "urn:nir:stato:regio.decreto:1940-10-28;1443#annessi/elementi/41/elementi/3",
+   "title_it": "Costituzione del contumace",
+   "text_it_current": "La parte che e' stata dichiarata contumace puo' costituirsi in ogni momento del procedimento ((fino al momento in cui il giudice fissa l'udienza di rimessione della causa in decisione)). (116) ((178))\nLa costituzione ((avviene)) mediante deposito di una comparsa, della procura e dei documenti ((...)). ((178))\nIn ogni caso il contumace che si costituisce puo' disconoscere, nella prima udienza o nel termine assegnatogli dal giudice istruttore, le scritture contro di lui prodotte.",
+   "text_it_original": "Art. 293. \n (Costituzione del contumace). \n \n La parte che e' stata dichiarata contumace puo' costituirsi in ogni momento del procedimento fino all'udienza in cui la causa e' rimessa al collegio a norma dell'articolo 189. \n \n La costituzione puo' avvenire mediante deposito di una comparsa, della procura e dei documenti in cancelleria o mediante comparizione all'udienza. \n \n In ogni caso il contumace che si costituisce puo' disconoscere, nella prima udienza o nel termine assegnatogli dal giudice istruttore, le scritture contro di lui prodotte.",
+   "text_bn": "ধারা ২৯৩ — আনুষ্ঠানিকভাবে অনুপস্থিত ঘোষিত পক্ষের পরবর্তী হাজিরা\n\nযে পক্ষকে আনুষ্ঠানিকভাবে অনুপস্থিত ঘোষণা করা হয়েছে সে কার্যধারার যেকোনো পর্যায়ে, ১৮৯ ধারা অনুযায়ী যে শুনানিতে মামলা বিচারকমণ্ডলীর কাছে পাঠানো হয় সেই শুনানি পর্যন্ত, আনুষ্ঠানিক হাজিরা দিতে পারে।\n\nআদালতের দপ্তরে লিখিত বক্তব্য, প্রতিনিধিত্বের ক্ষমতাপত্র ও নথি দাখিল করে অথবা শুনানিতে উপস্থিত হয়ে হাজিরা দেওয়া যায়।\n\nউভয় ক্ষেত্রেই হাজিরা দেওয়া পক্ষ প্রথম শুনানিতে অথবা মামলা প্রস্তুতির দায়িত্বপ্রাপ্ত বিচারকের নির্ধারিত সময়ের মধ্যে তার বিরুদ্ধে পেশ করা লিখিত দলিলের প্রামাণিকতা অস্বীকার করতে পারে।",
+   "update_notes_it": "---------------------\nAGGIORNAMENTO (116)\nLa L. 28 dicembre 2005, n. 263, come modificata dal D.L. 30 dicembre 2005, n. 273, convertito, con modificazioni, dalla L. 23 febbraio 2006, n. 51, ha disposto (con l'art. 2, comma 4) che \"Le disposizioni dei commi 1, 2 e 3 entrano in vigore il 1° marzo 2006 e si applicano ai procedimenti instaurati successivamente a tale data di entrata in vigore\".\n---------------------\nAGGIORNAMENTO (178)\nIl D.Lgs. 31 ottobre 2024, n. 164, ha disposto (con l'art. 7, comma 1) che \"Ove non diversamente previsto, le disposizioni del presente decreto si applicano ai procedimenti introdotti successivamente al 28 febbraio 2023\".",
+   "old_translation_status": "historical_translation_draft"
+  }
+ ]
+}

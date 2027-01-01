@@ -1,0 +1,142 @@
+[
+ {
+  "it": "mutuo (ipotecario)",
+  "bn": "বন্ধকী ঋণ (মুতুও)",
+  "note": "বাড়ি বন্ধক রেখে নেওয়া ঋণ"
+ },
+ {
+  "it": "ipoteca",
+  "bn": "বন্ধক (ইপোতেকা)",
+  "note": ""
+ },
+ {
+  "it": "interessi passivi",
+  "bn": "পরিশোধিত সুদ",
+  "note": "ঋণের জন্য দেওয়া সুদ"
+ },
+ {
+  "it": "oneri accessori",
+  "bn": "আনুষঙ্গিক খরচ",
+  "note": ""
+ },
+ {
+  "it": "quote di rivalutazione dipendenti da clausole di indicizzazione",
+  "bn": "সূচক-সংযুক্তি শর্তের কারণে পুনর্মূল্যায়নের অংশ",
+  "note": ""
+ },
+ {
+  "it": "stabile organizzazione",
+  "bn": "স্থায়ী প্রতিষ্ঠান (শাখা)",
+  "note": "বিদেশি প্রতিষ্ঠানের ইতালিতে স্থায়ী শাখা"
+ },
+ {
+  "it": "unità immobiliare",
+  "bn": "বাসস্থান-ইউনিট (ফ্ল্যাট/বাড়ি)",
+  "note": "এই ধারায় আবাসিক অর্থে"
+ },
+ {
+  "it": "locatario",
+  "bn": "ভাড়াটিয়া",
+  "note": ""
+ },
+ {
+  "it": "sfratto per finita locazione / intimazione di licenza",
+  "bn": "ভাড়ার মেয়াদ শেষে উচ্ছেদের নোটিশ / বাড়ি ছাড়ার নোটিশ",
+  "note": ""
+ },
+ {
+  "it": "dimora abituale",
+  "bn": "স্বাভাবিক বাসস্থান",
+  "note": ""
+ },
+ {
+  "it": "intermediazione immobiliare",
+  "bn": "বাড়ি কেনাবেচার মধ্যস্থতা (এজেন্সি)",
+  "note": ""
+ },
+ {
+  "it": "fattura",
+  "bn": "চালান (ফাত্তুরা)",
+  "note": ""
+ },
+ {
+  "it": "scontrino fiscale",
+  "bn": "কর রসিদ (স্কনত্রিনো ফিসকালে)",
+  "note": ""
+ },
+ {
+  "it": "erogazione liberale",
+  "bn": "দান",
+  "note": "নগদ বা জিনিসে স্বেচ্ছায় দেওয়া অনুদান"
+ },
+ {
+  "it": "ONLUS",
+  "bn": "অলাভজনক সামাজিক কল্যাণ সংস্থা (ONLUS)",
+  "note": ""
+ },
+ {
+  "it": "non autosufficienza",
+  "bn": "স্বনির্ভর না থাকা (দৈনন্দিন কাজ নিজে করতে না পারা)",
+  "note": ""
+ },
+ {
+  "it": "disturbo specifico dell'apprendimento (DSA)",
+  "bn": "শেখার নির্দিষ্ট ব্যাধি (DSA)",
+  "note": ""
+ },
+ {
+  "it": "locazione finanziaria (leasing)",
+  "bn": "লিজিং (আর্থিক ভাড়া চুক্তি)",
+  "note": ""
+ },
+ {
+  "it": "società semplice",
+  "bn": "সাধারণ অংশীদারি প্রতিষ্ঠান (সোচিয়েতা সেম্পলিচে)",
+  "note": ""
+ },
+ {
+  "it": "pertinenze",
+  "bn": "সংলগ্ন অংশ (গ্যারেজ, গুদাম ইত্যাদি)",
+  "note": ""
+ },
+ {
+  "it": "soprintendenza",
+  "bn": "ঐতিহ্য তত্ত্বাবধান দপ্তর (সোপ্রিনতেন্দেনৎসা)",
+  "note": ""
+ },
+ {
+  "it": "diritto di prelazione",
+  "bn": "অগ্রক্রয়াধিকার",
+  "note": ""
+ },
+ {
+  "it": "Pubblico registro automobilistico (PRA)",
+  "bn": "সরকারি মোটরযান নিবন্ধন (PRA)",
+  "note": ""
+ },
+ {
+  "it": "società e associazioni sportive dilettantistiche",
+  "bn": "শৌখিন (অপেশাদার) ক্রীড়া কোম্পানি ও সমিতি",
+  "note": ""
+ },
+ {
+  "it": "contratto di ospitalità",
+  "bn": "আবাসন চুক্তি",
+  "note": "ছাত্রাবাস ইত্যাদি"
+ },
+ {
+  "it": "Gazzetta Ufficiale",
+  "bn": "সরকারি গেজেট",
+  "note": ""
+ },
+ {
+  "it": "esenzione dalla partecipazione alla spesa sanitaria",
+  "bn": "চিকিৎসা-খরচে অংশগ্রহণ (টিকেট) থেকে অব্যাহতি",
+  "note": ""
+ },
+ {
+  "it": "abbonamento (trasporto pubblico)",
+  "bn": "গণপরিবহন পাস (আবোনামেন্তো)",
+  "note": ""
+ }
+]
