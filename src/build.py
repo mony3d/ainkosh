@@ -500,6 +500,61 @@ def write_app(data):
     return len(one) / 1e6
 
 
+TERM_FIX = [('কুয়েরেলা', 'কেরেলা'), ('কন্তুমাচে', 'কোন্তুমাচে'), ('রিকর্সো', 'রিকোর্সো'), ('দেনুনচা', 'দেনুন্‌চা'), ('শান্তি বিচারক', 'শান্তি-বিচারক'),
+            ('বসবাসের অনুমতি (permesso', 'বসবাসের অনুমতিপত্র (permesso'), ('থাকার অনুমতি (permesso', 'বসবাসের অনুমতিপত্র (permesso'),
+            ('থাকার অনুমতিপত্র', 'বসবাসের অনুমতিপত্র')]
+OLD_TR = re.compile(r'(?:পুরোনো|পুরনো|পুরানো|আগের) (?:বাংলা )?অনুবাদ|অনুবাদটা? [^।\n]{0,25}(?:পুরোনো|পুরনো|সেই) [^।\n]{0,6}পাঠের|অনুবাদটা? [০-৯]+ সালের')
+
+
+def drop_old_note(t):
+    """নতুন করে অনুবাদ করা ধারায় "বাংলা অনুবাদটা পুরোনো পাঠের" জাতীয় কথা সরায়; সাথে পুরোনো আইনের খবর থাকলে সেটুকু রাখে"""
+    out = []
+    for line in t.split('\n'):
+        keep = []
+        for snt in re.findall(r'[^।]*।?', line):
+            if not snt or not OLD_TR.search(snt):
+                keep.append(snt)
+                continue
+            m = re.search(r'(?:;|,|—)\s*(?:তাই )?(?:সেখানে|তখন)\s*(.+)$', snt)
+            if m:
+                y = re.search(r'[০-৯]{4} সালের', snt)
+                lead = re.match(r'\s*(?:•\s*)?(?:সতর্কতা|সাবধান)?\s*[:—]?\s*', snt)[0]
+                keep.append(lead + (y[0] + ' ' if y else '') + 'পুরোনো আইনে ' + m[1].strip())
+            elif snt.strip().endswith(':'):
+                keep.append('আগের আইন থেকে কী বদলেছে:')
+        x = ''.join(keep)
+        if x.strip() and x.strip() not in ('•',) or not line.strip():
+            out.append(x.rstrip())
+    return '\n'.join(out).strip()
+
+
+def polish(arts):
+    same = json.load(open(os.path.join(ROOT, 'translations', '_baki_2027', 'src', 'same_text.json')))
+    for a in arts:
+        it, ti = (a.get('it') or '').strip(), a.get('title_it') or ''
+        if len(it) < 15 and len(ti) > 300:  # Normattiva-তে পাঠটা শিরোনামের ঘরে ঢুকে গেছে
+            m = re.match(r'[\s(]*((?:Norme in materia di competenza)|(?:Norma transitoria))[).\s]*(.*)$', ti, re.S)
+            if m:
+                a['title_it'], a['it'] = m[1], re.sub(r'\)+\s*$', '', m[2]).strip()
+                a['bn'] = re.sub(r'^\[Normattiva-তে এই ধারার পাঠ[^\]]*\]\s*', '', a['bn'])
+                for f in ('detail',):
+                    a[f] = re.sub(r'^এটা কী: Normattiva-তে এই ধারার আসল লেখা ভুল করে শিরোনামের ঘরে ঢুকে গেছে; বিষয়টা হলো', 'এটা কী: বিষয়টা হলো', a.get(f) or '')
+        chk = a.get('check') or ''
+        if flag(a) == 1 and a['part'] != 'decree' and a['num'] in same.get(a['law'], ()):  # পুরোনো আর চালু ইতালিয়ান পাঠ শব্দে শব্দে এক
+            a['check'] = chk = 'বাংলা অনুবাদ বর্তমানে চালু পাঠের সাথে মেলে (মূল পাঠ বদলায়নি)।'
+        now = chk.startswith('বাংলা অনুবাদ বর্তমানে চালু পাঠের')
+        for f, v in list(a.items()):
+            if not isinstance(v, str) or f in ('it', 'title_it', 'id', 'num', 'law', 'check'):
+                continue
+            for x, y in TERM_FIX:
+                v = v.replace(x, y)
+            if now and f in ('simple', 'detail', 'example', 'amend', 'todo', 'against', 'bring', 'evidence', 'conseq') and OLD_TR.search(v):
+                v = drop_old_note(v)
+            a[f] = v
+    import topic_guides
+    print('বিষয়ভিত্তিক পথ বসেছে:', topic_guides.fill(arts))
+
+
 def main():
     load_record_files()
     tr = os.path.join(ROOT, 'translations')
@@ -546,6 +601,7 @@ def main():
         elif a['status'] != 'draft_current':
             a['status'] = 'draft'
         a.pop('rid', None)
+    polish(arts)
     order = {l['key']: (l.get('order', 99), l['key']) for l in LAWS.values()}
     arts.sort(key=lambda a: (order[a['law']], 0 if a['part'] == 'decree' else 1, nkey(a['num'])))
     counts = {}
