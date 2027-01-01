@@ -12,3 +12,5 @@
 - সার্চের সাজেশন: `template.html`-এর `suggest()`; সমার্থক শব্দ `SYN`-এ।
 
 `topic_guides.py`: যে ধারায় "মামলা এলে", "মামলা করতে" বা "প্রমাণ" অংশ খুব ছোট, সেখানে `build.py`-এর `polish()` বিষয় অনুযায়ী সাধারণ পথ বসায়। ২০২৭-এর নতুন ও হালনাগাদ ধারা: `translations/_baki_2027/`।
+
+ধারার অংশ (`part`): `code` মূল আইন, `decree` অনুমোদন ডিক্রি, `pre` দেওয়ানি বিধির শুরুর বিধান, `all2`/`all3`/`all4` পরিশিষ্ট, `tab` ছক। JSONL-এর `eId` থেকে ঠিক হয় (`preleggi_art_16`, `all2_art_13-bis`, `tab_art_A`)। নতুন অংশ আনলে `build.py`-এর `PARTS` আর `template.html`-এর `PARTS`/`PL` একসাথে বদলান। পরিশিষ্ট লেখা হয় `translations/_baki_2027/_batches/annex*.txt`, `preleggi_*.txt`-এ, জোড়া দেয় `tools/annex.py`।

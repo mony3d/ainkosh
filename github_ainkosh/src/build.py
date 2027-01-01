@@ -73,6 +73,18 @@ def clean(t):
 
 ANNEX_LAWS = set()
 
+# ধারার অংশ: সূচিতে এই ক্রমের নম্বরই যায় (template.html-এর PARTS-এর সাথে মিল রাখুন)
+PARTS = ['code', 'decree', 'pre', 'all2', 'all3', 'all4', 'tab']
+PART_ORDER = ['decree', 'pre', 'code', 'tab', 'all2', 'all3', 'all4']
+
+
+def part_of(eid):
+    """'decreto_art_1' -> decree, 'preleggi_art_16' -> pre, 'all2_art_3' -> all2, 'tab_art_A' -> tab, বাকি সব code"""
+    if eid.startswith('decreto'):
+        return 'decree'
+    m = re.match(r'(preleggi|all[234]|tab)_art_', eid)
+    return {'preleggi': 'pre'}.get(m.group(1), m.group(1)) if m else 'code'
+
 
 def split_article(raw, law=None):
     """'CODICE CIVILE-art. 51' -> ('code','51'); '3' -> ('decree','3')"""
@@ -98,7 +110,7 @@ def art(law, part, num):
     k = (law['key'], part, num)
     if k not in ARTS:
         ARTS[k] = {'law': law['key'], 'part': part, 'num': num,
-                   'id': law['key'] + ('-decreto' if part == 'decree' else '') + '-' + slug(num)}
+                   'id': law['key'] + {'code': '', 'decree': '-decreto'}.get(part, '-' + part) + '-' + slug(num)}
     return ARTS[k]
 
 
@@ -368,7 +380,7 @@ def load_json_file(path):
         num = pick(x, 'num').replace('Art.', '').replace('art.', '').strip().translate(BN_DIG)
         if not num or not (pick(x, 'bn')):
             continue
-        part = 'decree' if str(x.get('eId', '')).startswith('decreto') else 'code'
+        part = part_of(str(x.get('eId', '')))
         a = art(law, part, num)
         if part == 'decree':
             ANNEX_LAWS.add(law['key'])
@@ -377,7 +389,7 @@ def load_json_file(path):
             put(a, f, pick(x, f), True)
         rel = [re.search(r'art\.?\s*([\w\-]+)', r).group(1) for r in x.get('related', [])
                if isinstance(r, str) and re.search(r'art\.?\s*[\w\-]+', r) and (law['short_it'] in r or 'art' == r[:3].lower())]
-        rel += [r for r in x.get('related', []) if isinstance(r, str) and re.fullmatch(r'\d+(?:-\w+)?', r)]
+        rel += [r for r in x.get('related', []) if isinstance(r, str) and re.fullmatch(r'(?:(?:pre|all[234])-)?\d+(?:-\w+)?', r)]
         if rel:
             a['related'] = rel
         if isinstance(x.get('keywords_bn'), list):
@@ -405,9 +417,15 @@ def fill_from_source_it():
                 put(a, 'title_it', v.get('title'))
 
 
+SUFFIX = 'bis ter quater quinquies sexies septies octies novies nonies decies undecies duodecies terdecies quaterdecies quinquiesdecies'.split()
+
+
 def nkey(n):
     m = re.match(r'(\d+)(.*)', n or '')
-    return (int(m.group(1)), m.group(2)) if m else (10 ** 9, n or '')
+    if not m:
+        return (10 ** 9, 0, n or '')
+    w = re.search(r'[a-z]+', m.group(2).lower())
+    return (int(m.group(1)), SUFFIX.index(w[0]) + 1 if w and w[0] in SUFFIX else 99 if w else 0, m.group(2))
 
 
 CHUNK = 70  # এক টুকরোয় কয়টা ধারা
@@ -443,7 +461,7 @@ def fonts_css():
 
 
 PUB_URL = 'https://mony3d.github.io/ainkosh/'
-PUB_DESC = 'ইতালির আইন সহজ বাংলায়: ধারার অনুবাদ, ব্যাখ্যা, কী করবেন, সময়সীমা ও উদাহরণ। প্রবাসী বাংলাদেশিদের জন্য। তৈরি করেছেন mony।'
+PUB_DESC = 'ইতালির আইন সহজ বাংলায়: ধারার অনুবাদ, ব্যাখ্যা, কী করবেন, সময়সীমা ও উদাহরণ। প্রবাসী বাংলাদেশিদের জন্য। তৈরি করেছেন ফয়সাল জামান মনি।'
 
 
 def write_github(tpl, packed):
@@ -456,7 +474,7 @@ def write_github(tpl, packed):
     for i, c in enumerate(packed):
         open(os.path.join(gh, 'data', f'{i}.txt'), 'w').write(c)
     title = 'ইতালি প্রবাসীদের আইনি বিশ্বকোষ'
-    head = f"""<meta name="description" content="{PUB_DESC}"><meta name="author" content="mony"><meta name="theme-color" content="#003f30">
+    head = f"""<meta name="description" content="{PUB_DESC}"><meta name="author" content="ফয়সাল জামান মনি"><meta name="theme-color" content="#003f30">
 <link rel="canonical" href="{PUB_URL}"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/192.png"><link rel="apple-touch-icon" href="icons/180.png">
 <meta property="og:type" content="website"><meta property="og:title" content="{title}"><meta property="og:description" content="{PUB_DESC}"><meta property="og:url" content="{PUB_URL}"><meta property="og:image" content="{PUB_URL}icons/og.png"><meta name="twitter:card" content="summary_large_image">
 <script>window.AK_PUB=1</script>"""
@@ -477,7 +495,7 @@ def write_app(data):
         cur.append({k: v for k, v in a.items() if k not in drop and v} | {'law': law, 'part': a['part']})
         if a.get('related'):
             cur[-1]['related'] = [str(r).lstrip('_') for r in a['related']]
-        rows.append([a['id'], li[law], int(a['part'] == 'decree'), a['num'], a.get('title_bn', ''), a.get('title_it', ''),
+        rows.append([a['id'], li[law], PARTS.index(a['part']), a['num'], a.get('title_bn', ''), a.get('title_it', ''),
                      a.get('kw', ''), a.get('simple', ''), flag(a), len(chunks)])
     chunks.append(cur)
     with multiprocessing.Pool(min(4, os.cpu_count() or 1)) as pool:
@@ -540,7 +558,7 @@ def polish(arts):
                 for f in ('detail',):
                     a[f] = re.sub(r'^এটা কী: Normattiva-তে এই ধারার আসল লেখা ভুল করে শিরোনামের ঘরে ঢুকে গেছে; বিষয়টা হলো', 'এটা কী: বিষয়টা হলো', a.get(f) or '')
         chk = a.get('check') or ''
-        if flag(a) == 1 and a['part'] != 'decree' and a['num'] in same.get(a['law'], ()):  # পুরোনো আর চালু ইতালিয়ান পাঠ শব্দে শব্দে এক
+        if flag(a) == 1 and a['part'] == 'code' and a['num'] in same.get(a['law'], ()):  # পুরোনো আর চালু ইতালিয়ান পাঠ শব্দে শব্দে এক
             a['check'] = chk = 'বাংলা অনুবাদ বর্তমানে চালু পাঠের সাথে মেলে (মূল পাঠ বদলায়নি)।'
         now = chk.startswith('বাংলা অনুবাদ বর্তমানে চালু পাঠের')
         for f, v in list(a.items()):
@@ -551,6 +569,7 @@ def polish(arts):
             if now and f in ('simple', 'detail', 'example', 'amend', 'todo', 'against', 'bring', 'evidence', 'conseq') and OLD_TR.search(v):
                 v = drop_old_note(v)
             a[f] = v
+    sys.path.insert(0, HERE)  # python3 -I স্ক্রিপ্টের ফোল্ডার ধরে না
     import topic_guides
     print('বিষয়ভিত্তিক পথ বসেছে:', topic_guides.fill(arts))
 
@@ -578,6 +597,7 @@ def main():
             a['id'] = a['law'] + '-' + slug(a['num'])
         if a['id'] in seen:
             a['id'] += '-2'
+            a['dup'] = 1
         seen.add(a['id'])
     # a sample record without Italian text duplicates an article of a full translation: keep the translation
     full = {(a['law'], a['num']) for a in arts if a.get('status') == 'draft_current'}
@@ -586,7 +606,7 @@ def main():
     cur = {a['id'] for a in arts if a.get('status') == 'draft_current'}
     arts = [a for a in arts if not (a.get('status') != 'draft_current' and a['id'] + '-2' in cur)]
     for a in arts:
-        if a['id'].endswith('-2') and a.get('status') == 'draft_current' and a['id'][:-2] not in {b['id'] for b in arts}:
+        if a.pop('dup', 0) and a['id'].endswith('-2') and a.get('status') == 'draft_current' and a['id'][:-2] not in {b['id'] for b in arts}:
             a['id'] = a['id'][:-2]
         if not a.get('title_bn') and a.get('title_it'):
             ls = a['bn'].split('\n')
@@ -603,7 +623,7 @@ def main():
         a.pop('rid', None)
     polish(arts)
     order = {l['key']: (l.get('order', 99), l['key']) for l in LAWS.values()}
-    arts.sort(key=lambda a: (order[a['law']], 0 if a['part'] == 'decree' else 1, nkey(a['num'])))
+    arts.sort(key=lambda a: (order[a['law']], PART_ORDER.index(a['part']), nkey(a['num'])))
     counts = {}
     for a in arts:
         c = counts.setdefault(a['law'], {'n': 0, 'x': 0})

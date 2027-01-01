@@ -647,7 +647,7 @@ def repealed(a):
 def fill(arts):
     n = 0
     for a in arts:
-        if a['law'] not in G or repealed(a):
+        if a['law'] not in G or a.get('part') != 'code' or repealed(a):
             continue
         m = re.match(r'\d+', a['num'] or '')
         if not m:

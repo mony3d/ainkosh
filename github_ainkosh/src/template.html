@@ -147,7 +147,7 @@ const f=+g('ak-fs');if(f>=14&&f<=28)E.style.fontSize=f+'px'})();
 </div></header>
 <main id="app"><div id="load"><p><b>বিশ্বকোষ খোলা হচ্ছে…</b></p><p class="mut">প্রথমবার একটু সময় লাগতে পারে।</p></div></main>
 <div id="toast" role="status" hidden></div>
-<footer><p class="wrap">এটি আইনি পরামর্শ নয়। অনুবাদ ও ব্যাখ্যা খসড়া, কোনো আইনজীবী এখনো যাচাই করেননি। সিদ্ধান্ত নেওয়ার আগে আইনজীবী, patronato বা CAF-এর সাথে কথা বলুন।</p><p class="wrap by">তৈরি করেছেন <a href="https://github.com/mony3d" target="_blank" rel="noopener">mony</a></p></footer>
+<footer><p class="wrap">এটি আইনি পরামর্শ নয়। অনুবাদ ও ব্যাখ্যা খসড়া, কোনো আইনজীবী এখনো যাচাই করেননি। সিদ্ধান্ত নেওয়ার আগে আইনজীবী, patronato বা CAF-এর সাথে কথা বলুন।</p><p class="wrap by">তৈরি করেছেন <a href="https://mony3d.github.io/monys/profile/" target="_blank" rel="noopener">ফয়সাল জামান মনি</a></p></footer>
 </div>
 <script id="idx" type="application/octet-stream">__IDX_B64__</script>
 <!--CHUNKS-->
@@ -259,14 +259,18 @@ async function full(a){const c=await chunk(a.c),x=c.find(x=>x.id===a.id);if(!x){
 async function load(){
   D=await gunz($('#idx').textContent);
   D.laws.forEach(l=>L[l.key]=l);
-  A=D.rows.map(r=>{const a={id:r[0],law:D.laws[r[1]].key,part:r[2]?'decree':'code',num:r[3],title_bn:r[4],title_it:r[5],kw:r[6],simple:r[7],f:r[8],c:r[9]};a.nt=nf(a.title_bn+' '+a.title_it);a.nk=nf(a.kw);a.ns=nf(a.simple);return a});
+  A=D.rows.map(r=>{const a={id:r[0],law:D.laws[r[1]].key,part:PARTS[r[2]],num:r[3],title_bn:r[4],title_it:r[5],kw:r[6],simple:r[7],f:r[8],c:r[9]};a.nt=nf(a.title_bn+' '+a.title_it);a.nk=nf(a.kw+(PL[a.part]?' '+PL[a.part]:''));a.ns=nf(a.simple);return a});
   D.rows=null;
   A.forEach(a=>{byId[a.id]=a;(byLaw[a.law]=byLaw[a.law]||[]).push(a)});
+  D.laws.forEach(l=>[l.key,l.key+'-decreto'].forEach(k=>{const a=byId[k+'-2'];if(a&&!byId[k])byId[k]=a})); /* আগের লিংক #cc ইত্যাদি */
   TOPICS.forEach(t=>t[5].forEach(x=>{const a=byId[x[1]];if(a)a.nk+=' '+nf(x[0])}));
   route();setTimeout(vocab,60);if(PUB)pwa();
 }
 
-const artLabel=a=>(a.part==='decree'?'অনুমোদন ডিক্রি, ':'')+'ধারা '+bn(a.num);
+const PARTS=['code','decree','pre','all2','all3','all4','tab'];
+const PL={decree:'অনুমোদন ডিক্রি',pre:'শুরুর বিধান (preleggi)',all2:'পরিশিষ্ট ২',all3:'পরিশিষ্ট ৩',all4:'পরিশিষ্ট ৪'};
+const artLabel=a=>a.part==='tab'?'ছক '+a.num:(PL[a.part]?PL[a.part]+', ':'')+'ধারা '+bn(a.num);
+const codeFirst=(x,y)=>(x.part!=='code')-(y.part!=='code');
 const title=a=>a.title_bn||a.title_it||'';
 const NAV=nf('প্রযোজ্য নয়');
 const has=v=>{const t=nf(v).replace(/[•।.\s-]+/g,' ').trim();return !!t&&t!==NAV&&t!=='নেই'};
@@ -334,18 +338,19 @@ function laws(){
 }
 
 function lawView(k){
-  const l=L[k],arts=byLaw[k]||[];
+  const l=L[k],arts=byLaw[k]||[],ps=[...new Set(arts.map(a=>a.part))];
   put(`${back('laws','সব আইন')}<h1>${esc(l.name_bn)}</h1><p class="mut"><span lang="it">${esc(l.name_it)}</span>, ${esc(l.short_it)}</p>
   ${k==='strada285'&&!byId['strada285-142']?`<p class="note">${GAP.road}</p>`:''}
   ${l.history&&l.history.length?`<details><summary>এই আইনের ছোট ইতিহাস</summary><div>${ul(l.history)}</div></details>`:''}
   ${l.todo&&l.todo.length?`<details><summary>এই আইনে সাধারণত কী করবেন</summary><div><ol class="steps">${l.todo.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div></details>`:''}
   ${nlink(l)?`<p class="bar"><a href="${esc(nlink(l))}" target="_blank" rel="noopener">সরকারি সাইটে (Normattiva) মূল আইন দেখুন</a></p>`:''}
-  ${arts.length?`<section class="sec"><h2>ধারাগুলো</h2><input class="in" type="search" id="lf" placeholder="ধারা নম্বর বা শব্দ লিখুন" aria-label="এই আইনের ভেতরে খুঁজুন"><p class="mut sm" id="lc" style="margin:8px 0" aria-live="polite"></p><div class="rows" id="ll"></div><p class="bar"><button class="btn" id="lm">আরও দেখুন</button></p></section>`:'<p class="note">এই আইনের অনুবাদ চলছে।</p>'}`);
+  ${arts.length?`<section class="sec"><h2>ধারাগুলো</h2><input class="in" type="search" id="lf" placeholder="ধারা নম্বর বা শব্দ লিখুন" aria-label="এই আইনের ভেতরে খুঁজুন"><p class="mut sm" id="lc" style="margin:8px 0" aria-live="polite"></p>${ps.length>1?`<p class="bar" id="lp">${ps.map(p=>`<button class="btn" data-p="${p}">${PL[p]||(p==='tab'?'ছক':'মূল আইন')}</button>`).join('')}</p>`:''}<div class="rows" id="ll"></div><p class="bar"><button class="btn" id="lm">আরও দেখুন</button></p></section>`:'<p class="note">এই আইনের অনুবাদ চলছে।</p>'}`);
   if(!arts.length)return;
   let lim=60,list=arts;
   const draw=()=>{$('#ll').innerHTML=list.slice(0,lim).map(a=>row(a,{nl:1})).join('');$('#lm').hidden=list.length<=lim;$('#lc').textContent=bn(list.length)+'টা ধারা'};
   $('#lf').oninput=e=>{const q=nf(e.target.value).trim(),n=en(q).replace(/^(ধারা|art\.?)\s*/,'');
-    list=!q?arts:/^\d/.test(n)?arts.filter(a=>a.num===n).concat(arts.filter(a=>a.num!==n&&a.num.startsWith(n))):find(q,arts,400).list;lim=60;draw()};
+    list=!q?arts:/^\d/.test(n)?arts.filter(a=>a.num===n).sort(codeFirst).concat(arts.filter(a=>a.num!==n&&a.num.startsWith(n))):find(q,arts,400).list;lim=60;draw()};
+  $$('#lp button').forEach(b=>b.onclick=()=>{const on=b.classList.contains('on');$$('#lp button').forEach(x=>{x.classList.toggle('on',x===b&&!on);x.setAttribute('aria-pressed',x===b&&!on)});$('#lf').value='';list=on?arts:arts.filter(a=>a.part===b.dataset.p);lim=60;draw()});
   $('#lm').onclick=()=>{lim+=100;draw()};draw();
 }
 
@@ -359,7 +364,7 @@ async function artView(a){
   ${a.simple?`<section class="easy"><h2>সহজ কথায়</h2>${fmt(a.simple)}</section>`:''}
   <div class="bar"><button class="btn" id="hear" hidden>${ic('ear')}<span>শুনুন</span></button><button class="btn" id="sv">${ic('save')}<span></span></button><button class="btn" id="cp">${ic('share')}<span>কপি করুন</span></button></div>
   <div id="rest"><p class="mut">বাকিটা খোলা হচ্ছে…</p></div>
-  <div class="pager">${pv?`<a class="btn" href="#${esc(pv.id)}">‹ আগের ধারা ${bn(esc(pv.num))}</a>`:'<span></span>'}${nx?`<a class="btn" href="#${esc(nx.id)}">পরের ধারা ${bn(esc(nx.num))} ›</a>`:''}</div></article>`);
+  <div class="pager">${pv?`<a class="btn" href="#${esc(pv.id)}">‹ ${pv.part===a.part?'আগের ধারা '+bn(esc(pv.num)):esc(artLabel(pv))}</a>`:'<span></span>'}${nx?`<a class="btn" href="#${esc(nx.id)}">${nx.part===a.part?'পরের ধারা '+bn(esc(nx.num)):esc(artLabel(nx))} ›</a>`:''}</div></article>`);
   const sv=$('#sv'),ds=()=>{const o=SAV.has(a.id);sv.classList.toggle('on',o);sv.setAttribute('aria-pressed',o);sv.lastChild.textContent=o?'রাখা আছে':'রেখে দিন'};ds();
   sv.onclick=()=>{SAV.has(a.id)?SAV.delete(a.id):SAV.add(a.id);store('ak-saved',JSON.stringify([...SAV]));ds();toast(SAV.has(a.id)?'“রাখা” পাতায় পাবেন':'সরানো হয়েছে')};
   let x;
@@ -427,7 +432,7 @@ const PRI={imm286:3,cit91:3,lav300:2.500,strada285:1.500,cc:1.500,cp:1.500,cpc:1
 const TID=new Set(TOPICS.flatMap(t=>t[5].map(x=>x[1])));
 function find(q,pool=A,max=1e9){
   const T=toks(q),num=en(nf(q)).replace(/^(ধারা|art\.?|articolo)\s*/,'').trim();
-  const exact=/^\d+(-\w+)?$/.test(num)?pool.filter(a=>a.num===num):[];
+  const exact=/^\d+(-\w+)?$/.test(num)?pool.filter(a=>a.num===num).sort(codeFirst):[];
   const sc=[];
   if(T.length&&!exact.length)for(const a of pool){if(exact.includes(a))continue;let n=0,s=0;
     for(const vs of T){let b=0;vs.forEach((w,i)=>{const k=i?.8:1;if(inc(a.nt,w))b=Math.max(b,8*k);else if(inc(a.nk,w))b=Math.max(b,5*k);else if(inc(a.ns,w))b=Math.max(b,4*k)});if(b){n++;s+=b}}
@@ -489,7 +494,7 @@ const TQL=TOPICS.flatMap(t=>t[5].map(x=>({id:x[1],q:x[0],o:wk(x[0]),k:' '+(bk(nf
 function suggest(q){
   vocab();
   const raw=nf(q),num=en(raw).replace(/^(ধারা|art\.?|articolo)\s*/,'').trim();
-  if(/^\d/.test(num)){const s=a=>(PRI[a.law]||0)+(TID.has(a.id)?4:0)-(a.f===2?6:0);
+  if(/^\d/.test(num)){const s=a=>(a.part==='code'?0:-20)+(PRI[a.law]||0)+(TID.has(a.id)?4:0)-(a.f===2?6:0);
     const ex=A.filter(a=>a.num===num).sort((x,y)=>s(y)-s(x)),st=A.filter(a=>a.num!==num&&a.num.startsWith(num)&&TID.has(a.id));
     return {words:[],qs:[],arts:ex.concat(st).slice(0,8),laws:D.laws.filter(l=>l.n&&l.short_it.includes(num)).slice(0,2),gl:[],alts:[]}}
   const all=raw.match(WRE)||[];if(!all.length)return null;
@@ -687,7 +692,7 @@ function about(){
   put(`${back('more','আরও')}<h1>এই অ্যাপ সম্পর্কে</h1><p class="note"><b>এটা আইনি পরামর্শ নয়।</b> অনুবাদ ও ব্যাখ্যা খসড়া, কোনো আইনজীবী যাচাই করেননি। আদালত, Questura বা অন্য অফিসে শুধু সরকারি ইতালিয়ান পাঠই চলে।</p>
   <section class="sec"><h2>চিহ্নের মানে</h2><p>${TAG[1]} অনুবাদটা আইনের প্রথম দিকের পাঠের। এখনকার নিয়ম ব্যাখ্যা ও সংশোধনীতে বলা আছে। এমন ধারা ${bn(c[1])}টা।</p><p>${TAG[2]} ধারাটা বাতিল বা অবৈধ ঘোষিত। এমন ধারা ${bn(c[2])}টা।</p></section>
   <section class="sec"><h2>সাহায্য কোথায় পাবেন</h2><ul><li><b>Patronato:</b> পারমেসো, পেনশন, ভাতা, বেকার ভাতার কাগজে সাহায্য করে।</li><li><b>CAF:</b> কর আর ISEE-র কাগজ করে।</li><li><b>আইনজীবী (avvocato):</b> মামলা, বহিষ্কার, পুলিশের কাগজে। আয় কম হলে সরকারি খরচে আইনজীবীর (gratuito patrocinio) কথা জিজ্ঞেস করুন।</li></ul></section>
-  <section class="sec"><h2>কে বানিয়েছেন</h2><p>এই বিশ্বকোষ তৈরি করেছেন <a href="https://github.com/mony3d" target="_blank" rel="noopener"><b>mony</b></a>, ইতালিতে থাকা বাংলাদেশিদের জন্য। অনুবাদ ও ব্যাখ্যা লিখতে AI (Claude) ব্যবহার করা হয়েছে।</p></section>
+  <section class="sec"><h2>কে বানিয়েছেন</h2><p>এই বিশ্বকোষ তৈরি করেছেন <a href="https://mony3d.github.io/monys/profile/" target="_blank" rel="noopener"><b>ফয়সাল জামান মনি</b></a>, ইতালিতে থাকা বাংলাদেশিদের জন্য। অনুবাদ ও ব্যাখ্যা লিখতে AI (Claude) ব্যবহার করা হয়েছে।</p></section>
   <p class="mut sm" style="margin-top:22px">তথ্য তৈরির তারিখ ${bn(esc(D.built))}। ${bn(A.length)}টা ধারা, ${bn(D.laws.filter(l=>l.n).length)}টা আইন।</p>`);
 }
 
